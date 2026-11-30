@@ -1,0 +1,51 @@
+{
+  "jlptLevel": "N2",
+  "units": [
+    {
+      "id": "n2_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Business & Nuanced Grammar",
+      "titleId": "Unit 1: Tata Bahasa Bisnis & Nuansa N2",
+      "descriptionEn": "Master ～甲斐がある, ～わけにはいかない, and formal N2 compounds.",
+      "descriptionId": "Kuasai pola ～甲斐がある, ～わけにはいかない, dan kata majemuk N2.",
+      "guidebookEn": "～甲斐があって means 'worth the effort of doing ~'.",
+      "guidebookId": "～甲斐があって berarti 'sepadan dengan usaha yang dilakukan'.",
+      "bannerColorHex": "#CE82FF",
+      "lessons": [
+        {
+          "id": "n2_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Effort & Worth (〜甲斐あって)",
+          "titleId": "Hasil Usaha (〜甲斐あって)",
+          "xpReward": 35,
+          "exercises": [
+            {
+              "id": "n2_u1_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '解決' mean?",
+              "promptId": "Apa arti dari '解決'?",
+              "japaneseText": "解決",
+              "romajiText": "kaiketsu",
+              "correctAnswer": "Solution / Penyelesaian",
+              "options": ["Solution / Penyelesaian", "Explanation / Penjelasan", "Preparation / Persiapan", "Comparison / Perbandingan"]
+            },
+            {
+              "id": "n2_u1_l1_e2",
+              "orderIndex": 2,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete: 努力した＿＿、合格した。",
+              "promptId": "Lengkapi: 努力した＿＿、合格した。",
+              "japaneseText": "努力した＿＿、合格した。",
+              "romajiText": "Doryoku shita ____, goukaku shita.",
+              "correctAnswer": "甲斐あって",
+              "options": ["甲斐あって", "どころか", "ものなら", "わりに"],
+              "hintEn": "Because the effort paid off",
+              "hintId": "Karena usahanya membuahkan hasil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

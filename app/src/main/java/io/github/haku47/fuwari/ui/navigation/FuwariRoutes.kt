@@ -1,0 +1,13 @@
+package io.github.haku47.fuwari.ui.navigation
+
+object FuwariRoutes {
+    const val SPLASH = "splash"
+    const val PATH = "tab_path"
+    const val AKSARA = "tab_aksara"
+    const val PRACTICE = "tab_practice"
+    const val PROFILE = "tab_profile"
+    const val LESSON = "lesson/{lessonId}?refill={refill}"
+
+    fun lesson(lessonId: String, isRefill: Boolean = false): String =
+        "lesson/$lessonId?refill=$isRefill"
+}

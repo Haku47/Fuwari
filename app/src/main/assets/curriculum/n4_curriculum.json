@@ -1,0 +1,60 @@
+{
+  "jlptLevel": "N4",
+  "units": [
+    {
+      "id": "n4_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Te-Form & Daily Experiences",
+      "titleId": "Unit 1: Bentuk-Te & Pengalaman Sehari-hari",
+      "descriptionEn": "Master ～てみる (try doing), ～ている, and N4 core vocabulary.",
+      "descriptionId": "Kuasai pola ～てみる (mencoba), ～ている, dan kosakata inti N4.",
+      "guidebookEn": "Attach みる to the て-form of a verb to express 'try doing something': 食べてみる (try eating).",
+      "guidebookId": "Gabungkan bentuk-て dengan みる untuk menyatakan 'mencoba melakukan sesuatu': 食べてみる (mencoba makan).",
+      "bannerColorHex": "#58CC02",
+      "lessons": [
+        {
+          "id": "n4_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Trying New Things (〜てみる)",
+          "titleId": "Mencoba Hal Baru (〜てみる)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "id": "n4_u1_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '食べてみます' mean?",
+              "promptId": "Apa arti dari '食べてみます'?",
+              "japaneseText": "食べてみます",
+              "romajiText": "Tabete mimasu",
+              "correctAnswer": "I will try eating it / Saya akan coba makan",
+              "options": ["I will try eating it / Saya akan coba makan", "I finished eating / Saya selesai makan", "I want to eat / Saya ingin makan", "I must eat / Saya harus makan"]
+            },
+            {
+              "id": "n4_u1_l1_e2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '図書館'?",
+              "promptId": "Bagaimana cara membaca '図書館'?",
+              "japaneseText": "図書館",
+              "targetKanji": "図",
+              "correctAnswer": "としょかん",
+              "options": ["としょかん", "としょうかん", "ずしょかん", "とうしょかん"]
+            },
+            {
+              "id": "n4_u1_l1_e3",
+              "orderIndex": 3,
+              "type": "SentenceBuilder",
+              "promptEn": "Build: 'I will try speaking Japanese'",
+              "promptId": "Susun: 'Saya akan coba berbicara bahasa Jepang'",
+              "japaneseText": "日本語 で 話して みます",
+              "romajiText": "Nihongo de hanashite mimasu",
+              "correctAnswer": "日本語 で 話して みます",
+              "wordBank": ["話して", "日本語", "みます", "で", "を"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

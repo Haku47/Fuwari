@@ -1,0 +1,255 @@
+package io.github.haku47.fuwari.ui.navigation
+
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.FitnessCenter
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Translate
+import androidx.compose.material3.Icon
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import io.github.haku47.fuwari.core.di.AppContainer
+import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
+import io.github.haku47.fuwari.ui.screens.aksara.AksaraViewModel
+import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
+import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
+import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
+import io.github.haku47.fuwari.ui.screens.path.LearningPathViewModel
+import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
+import io.github.haku47.fuwari.ui.screens.practice.PracticeViewModel
+import io.github.haku47.fuwari.ui.screens.profile.ProfileScreen
+import io.github.haku47.fuwari.ui.screens.profile.ProfileViewModel
+import io.github.haku47.fuwari.ui.screens.splash.FuwariSplashScreen
+import io.github.haku47.fuwari.ui.screens.splash.SplashViewModel
+import io.github.haku47.fuwari.ui.theme.FuwariTheme
+
+private data class BottomTab(
+    val route: String,
+    val labelEn: String,
+    val labelId: String,
+    val icon: ImageVector
+)
+
+private val BOTTOM_TABS = listOf(
+    BottomTab(FuwariRoutes.PATH, "Learn", "Belajar", Icons.Rounded.AutoStories),
+    BottomTab(FuwariRoutes.AKSARA, "Aksara", "Aksara", Icons.Rounded.Translate),
+    BottomTab(FuwariRoutes.PRACTICE, "Practice", "Latihan", Icons.Rounded.FitnessCenter),
+    BottomTab(FuwariRoutes.PROFILE, "Profile", "Profil", Icons.Rounded.Person)
+)
+
+@Composable
+fun FuwariNavGraph(
+    container: AppContainer,
+    splashViewModel: SplashViewModel
+) {
+    val navController = rememberNavController()
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val currentRoute = backStackEntry?.destination?.route
+
+    val pathViewModel = remember {
+        LearningPathViewModel(
+            curriculumRepository = container.curriculumRepository,
+            progressRepository = container.progressRepository,
+            preferencesRepository = container.preferencesRepository,
+            placementTestEngine = container.placementTestEngine
+        )
+    }
+    val aksaraViewModel = remember {
+        AksaraViewModel(
+            kanjiRepository = container.kanjiRepository,
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
+        )
+    }
+    val practiceViewModel = remember {
+        PracticeViewModel(
+            progressRepository = container.progressRepository,
+            kanjiRepository = container.kanjiRepository,
+            preferencesRepository = container.preferencesRepository
+        )
+    }
+    val profileViewModel = remember {
+        ProfileViewModel(
+            progressRepository = container.progressRepository,
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
+        )
+    }
+
+    val showBottomBar = currentRoute in setOf(
+        FuwariRoutes.PATH,
+        FuwariRoutes.AKSARA,
+        FuwariRoutes.PRACTICE,
+        FuwariRoutes.PROFILE
+    )
+    val colors = FuwariTheme.colors
+    val pathState by pathViewModel.uiState.collectAsStateWithLifecycle()
+
+    Scaffold(
+        containerColor = colors.background,
+        bottomBar = {
+            if (showBottomBar) {
+                NavigationBar(
+                    containerColor = colors.surfaceCard
+                ) {
+                    BOTTOM_TABS.forEach { tab ->
+                        val selected = currentRoute == tab.route
+                        NavigationBarItem(
+                            selected = selected,
+                            onClick = {
+                                navController.navigate(tab.route) {
+                                    popUpTo(navController.graph.findStartDestination().id) {
+                                        saveState = true
+                                    }
+                                    launchSingleTop = true
+                                    restoreState = true
+                                }
+                            },
+                            icon = { Icon(tab.icon, contentDescription = tab.labelEn) },
+                            label = { Text(if (pathState.isIndonesian) tab.labelId else tab.labelEn) },
+                            colors = NavigationBarItemDefaults.colors(
+                                selectedIconColor = colors.skyPrimary,
+                                selectedTextColor = colors.skyPrimary,
+                                indicatorColor = colors.skyContainer,
+                                unselectedIconColor = colors.textSecondary,
+                                unselectedTextColor = colors.textSecondary
+                            )
+                        )
+                    }
+                }
+            }
+        }
+    ) { innerPadding ->
+        NavHost(
+            navController = navController,
+            startDestination = FuwariRoutes.SPLASH,
+            modifier = Modifier.padding(bottom = if (showBottomBar) innerPadding.calculateBottomPadding() else innerPadding.calculateTopPadding() * 0f)
+        ) {
+            composable(FuwariRoutes.SPLASH) {
+                val splashState by splashViewModel.uiState.collectAsStateWithLifecycle()
+                FuwariSplashScreen(
+                    uiState = splashState,
+                    onReadyToNavigate = {
+                        navController.navigate(FuwariRoutes.PATH) {
+                            popUpTo(FuwariRoutes.SPLASH) { inclusive = true }
+                        }
+                    }
+                )
+            }
+
+            composable(FuwariRoutes.PATH) {
+                val state by pathViewModel.uiState.collectAsStateWithLifecycle()
+                LearningPathScreen(
+                    uiState = state,
+                    onSwitchJlpt = pathViewModel::switchJlptLevel,
+                    onToggleJlptSwitcher = pathViewModel::setShowJlptSwitcher,
+                    onOpenGuidebook = pathViewModel::openGuidebook,
+                    onTogglePlacementTest = pathViewModel::setShowPlacementTest,
+                    onSubmitPlacementTest = pathViewModel::submitPlacementTest,
+                    onStartLesson = { lessonId ->
+                        navController.navigate(FuwariRoutes.lesson(lessonId, isRefill = false))
+                    }
+                )
+            }
+
+            composable(FuwariRoutes.AKSARA) {
+                val state by aksaraViewModel.uiState.collectAsStateWithLifecycle()
+                AksaraScreen(
+                    uiState = state,
+                    onSelectTab = aksaraViewModel::selectTab,
+                    onSelectJlptFilter = aksaraViewModel::selectJlptFilter,
+                    onToggleRadicalFilter = aksaraViewModel::toggleRadicalFilter,
+                    onSearchChange = aksaraViewModel::updateSearchQuery,
+                    onOpenDetail = aksaraViewModel::openDetail,
+                    onSpeak = aksaraViewModel::speak,
+                    onToggleBookmark = aksaraViewModel::toggleBookmark,
+                    onSrsRate = aksaraViewModel::recordSrs
+                )
+            }
+
+            composable(FuwariRoutes.PRACTICE) {
+                val state by practiceViewModel.uiState.collectAsStateWithLifecycle()
+                val aksaraState by aksaraViewModel.uiState.collectAsStateWithLifecycle()
+                PracticeScreen(
+                    uiState = state,
+                    availableKanji = aksaraState.items,
+                    onStartFreeHeartRefill = {
+                        navController.navigate(FuwariRoutes.lesson("refill", isRefill = true))
+                    },
+                    onStartCalligraphyDrill = practiceViewModel::startCalligraphyDrill,
+                    onCloseCalligraphyDrill = practiceViewModel::closeCalligraphyDrill,
+                    onDismissMistake = practiceViewModel::dismissMistake
+                )
+            }
+
+            composable(FuwariRoutes.PROFILE) {
+                val state by profileViewModel.uiState.collectAsStateWithLifecycle()
+                ProfileScreen(
+                    uiState = state,
+                    onUpdateProfile = profileViewModel::updateProfile,
+                    onSetThemeMode = profileViewModel::setThemeMode,
+                    onSetLanguage = profileViewModel::setLanguage,
+                    onSetShowFurigana = profileViewModel::setShowFurigana,
+                    onSetShowRomaji = profileViewModel::setShowRomaji,
+                    onSetShowStrokeGuide = profileViewModel::setShowStrokeGuide,
+                    onSetZenMode = profileViewModel::setZenMode,
+                    onSetTtsSpeed = profileViewModel::setTtsSpeed,
+                    onGenerateBackupJson = profileViewModel::generateBackupJson,
+                    onImportBackupJson = profileViewModel::importBackupJson,
+                    onExportSuccess = profileViewModel::notifyExportSuccess,
+                    onClearMessage = profileViewModel::clearBackupMessage
+                )
+            }
+
+            composable(
+                route = FuwariRoutes.LESSON,
+                arguments = listOf(
+                    navArgument("lessonId") { type = NavType.StringType },
+                    navArgument("refill") {
+                        type = NavType.BoolType
+                        defaultValue = false
+                    }
+                )
+            ) { entry ->
+                val lessonId = entry.arguments?.getString("lessonId").orEmpty()
+                val isRefill = entry.arguments?.getBoolean("refill") ?: false
+                val lessonViewModel = remember(lessonId, isRefill) {
+                    LessonViewModel(
+                        lessonId = lessonId,
+                        isRefillDrill = isRefill,
+                        curriculumRepository = container.curriculumRepository,
+                        progressRepository = container.progressRepository,
+                        preferencesRepository = container.preferencesRepository,
+                        ttsManager = container.ttsManager
+                    )
+                }
+                val state by lessonViewModel.uiState.collectAsStateWithLifecycle()
+                LessonScreen(
+                    uiState = state,
+                    onSpeak = lessonViewModel::speak,
+                    onSubmitAnswer = lessonViewModel::submitAnswer,
+                    onContinue = lessonViewModel::continueToNext,
+                    onStartFreeRefill = lessonViewModel::startFreeHeartRefill,
+                    onExit = { navController.popBackStack() }
+                )
+            }
+        }
+    }
+}

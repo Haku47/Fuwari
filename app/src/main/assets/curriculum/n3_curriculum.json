@@ -1,0 +1,51 @@
+{
+  "jlptLevel": "N3",
+  "units": [
+    {
+      "id": "n3_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Intermediate Expressions & Conjecture",
+      "titleId": "Unit 1: Ekspresi Menengah & Dugaan",
+      "descriptionEn": "Learn ～そう (looks like), ～らしい (it seems), and N3 Kanji compounds.",
+      "descriptionId": "Pelajari ～そう (sepertinya), ～らしい (kabarnya), dan gabungan Kanji N3.",
+      "guidebookEn": "Verb stem + そう expresses visual appearance of an imminent event: 雨が降りそうです (It looks like it's about to rain).",
+      "guidebookId": "Akar kata kerja + そう menyatakan dugaan visual: 雨が降りそうです (Sepertinya akan turun hujan).",
+      "bannerColorHex": "#FF9600",
+      "lessons": [
+        {
+          "id": "n3_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Visual Conjecture (〜そう)",
+          "titleId": "Dugaan Visual (〜そう)",
+          "xpReward": 30,
+          "exercises": [
+            {
+              "id": "n3_u1_l1_e1",
+              "orderIndex": 1,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete: 雨が降り＿＿です。",
+              "promptId": "Lengkapi: 雨が降り＿＿です。",
+              "japaneseText": "雨が降り＿＿です。",
+              "romajiText": "Ame ga furi ____ desu.",
+              "correctAnswer": "そう",
+              "options": ["そう", "よう", "らしい", "はず"],
+              "hintEn": "About to happen based on what you see",
+              "hintId": "Akan terjadi berdasarkan penglihatan"
+            },
+            {
+              "id": "n3_u1_l1_e2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "What does '約束' mean?",
+              "promptId": "Apa arti dari '約束'?",
+              "japaneseText": "約束",
+              "targetKanji": "約",
+              "correctAnswer": "Promise / Janji (やくそく)",
+              "options": ["Promise / Janji (やくそく)", "Reason / Alasan", "Memory / Kenangan", "Result / Hasil"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

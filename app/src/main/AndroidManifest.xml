@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 100% Offline-First & Zero-Login: No INTERNET or account permissions required -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".FuwariApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_fuwari_splash"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_fuwari_splash"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fuwari">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Fuwari.Starting"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

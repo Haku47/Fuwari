@@ -1,0 +1,51 @@
+{
+  "jlptLevel": "N1",
+  "units": [
+    {
+      "id": "n1_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Literary & Executive Japanese",
+      "titleId": "Unit 1: Bahasa Sastra & Eksekutif N1",
+      "descriptionEn": "Explore advanced N1 idioms, ～余り, and nuanced literary Kanji.",
+      "descriptionId": "Pelajari idiom tingkat lanjut N1, ～余り, dan Kanji sastra.",
+      "guidebookEn": "～の余り expresses an extreme emotional state leading to an action: 嬉しさの余り泣いた (Cried out of sheer joy).",
+      "guidebookId": "～の余り menyatakan emosi yang meluap hingga memicu tindakan.",
+      "bannerColorHex": "#FFC800",
+      "lessons": [
+        {
+          "id": "n1_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Extreme Emotion (〜の余り)",
+          "titleId": "Emosi Meluap (〜の余り)",
+          "xpReward": 40,
+          "exercises": [
+            {
+              "id": "n1_u1_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '曖昧' mean?",
+              "promptId": "Apa arti dari '曖昧'?",
+              "japaneseText": "曖昧",
+              "romajiText": "aimai",
+              "correctAnswer": "Ambiguous / Samar",
+              "options": ["Ambiguous / Samar", "Clear / Jelas", "Strict / Ketat", "Urgent / Mendesak"]
+            },
+            {
+              "id": "n1_u1_l1_e2",
+              "orderIndex": 2,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete: 嬉しさの＿＿、涙が出た。",
+              "promptId": "Lengkapi: 嬉しさの＿＿、涙が出た。",
+              "japaneseText": "嬉しさの＿＿、涙が出た。",
+              "romajiText": "Ureshisa no ____, namida ga deta.",
+              "correctAnswer": "余り",
+              "options": ["余り", "極み", "限り", "ばかり"],
+              "hintEn": "Out of extreme happiness",
+              "hintId": "Karena terlalu gembira"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

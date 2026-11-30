@@ -1,0 +1,5 @@
+HSPLio/github/haku47/fuwari/FuwariApp;->onCreate()V
+HSPLio/github/haku47/fuwari/MainActivity;->onCreate(Landroid/os/Bundle;)V
+HSPLio/github/haku47/fuwari/core/perf/FrameRateHelper;->requestMaxRefreshRate(Landroid/view/Window;)V
+HSPLio/github/haku47/fuwari/ui/screens/splash/FuwariSplashScreenKt;->FuwariSplashScreen(Lio/github/haku47/fuwari/ui/screens/splash/SplashUiState;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V
+HSPLio/github/haku47/fuwari/ui/components/Fuwari3DButtonKt;->Fuwari3DButton**
