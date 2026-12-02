@@ -57,14 +57,30 @@ fun PracticeScreen(
 
     Scaffold(
         containerColor = colors.background,
+        topBar = {
+            Surface(
+                color = colors.background,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(modifier = Modifier.statusBarsPadding()) {
+                    Text(
+                        text = if (isId) "Pusat Latihan" else "Practice Hub",
+                        style = MaterialTheme.typography.headlineMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = colors.textPrimary,
+                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)
+                    )
+                    androidx.compose.material3.HorizontalDivider(color = colors.cardBorder)
+                }
+            }
+        },
         modifier = modifier
     ) { innerPadding ->
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
-                .statusBarsPadding()
                 .padding(innerPadding),
-            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 100.dp),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             // Hero Title Banner
