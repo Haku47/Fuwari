@@ -1,6 +1,9 @@
 package io.github.haku47.fuwari.ui.screens.practice
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -13,31 +16,34 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Brush
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Favorite
-import androidx.compose.material.icons.rounded.Psychology
-import androidx.compose.material.icons.rounded.Repeat
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import io.github.haku47.fuwari.ui.components.FuwaMascot
-import io.github.haku47.fuwari.ui.components.Fuwari3DButton
-import io.github.haku47.fuwari.ui.components.Fuwari3DCard
 import io.github.haku47.fuwari.ui.components.FuwariStrokeCanvas
 import io.github.haku47.fuwari.ui.components.MascotMood
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
@@ -63,14 +69,33 @@ fun PracticeScreen(
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(modifier = Modifier.statusBarsPadding()) {
-                    Text(
-                        text = if (isId) "Pusat Latihan" else "Practice Hub",
-                        style = MaterialTheme.typography.headlineMedium,
-                        fontWeight = FontWeight.ExtraBold,
-                        color = colors.textPrimary,
-                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)
-                    )
-                    androidx.compose.material3.HorizontalDivider(color = colors.cardBorder)
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Column {
+                            Text(
+                                text = if (isId) "Dojo Latihan" else "Practice Dojo",
+                                style = MaterialTheme.typography.headlineMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = colors.textPrimary
+                            )
+                            Text(
+                                text = if (isId) "Asah Kanji, goresan & evaluasi diri" else "Sharpen Kanji, strokes & self-review",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = colors.textSecondary
+                            )
+                        }
+                        FuwaMascot(
+                            mood = MascotMood.CHEERING,
+                            size = 44.dp,
+                            accentColor = colors.skyPrimary
+                        )
+                    }
+                    HorizontalDivider(color = colors.cardBorder)
                 }
             }
         },
@@ -80,265 +105,174 @@ fun PracticeScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding),
-            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 24.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            // Hero Title Banner
-            item(key = "practice_hero") {
-                Fuwari3DCard(
-                    containerColor = colors.surfaceCard,
-                    borderColor = colors.skyPrimary.copy(alpha = 0.5f),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
+            // 2-Column Japanese Study Desk Actions
+            item(key = "dojo_actions") {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = if (isId) "SESI LATIHAN CEPAT" else "QUICK DRILL SESSIONS",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = colors.textSecondary,
+                        letterSpacing = 1.1.sp
+                    )
                     Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(18.dp),
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        DojoActionTile(
+                            icon = Icons.Rounded.Favorite,
+                            title = if (isId) "Isi Nyawa" else "Heart Refill",
+                            subtitle = if (isId) "5 soal kilat gratis" else "5 quick free drills",
+                            actionLabel = if (isId) "Mulai" else "Start",
+                            accent = colors.coralPrimary,
+                            accentContainer = colors.coralContainer,
+                            enabled = true,
+                            onClick = onStartFreeHeartRefill,
+                            modifier = Modifier.weight(1f)
+                        )
+                        DojoActionTile(
+                            icon = Icons.Rounded.Brush,
+                            title = if (isId) "Kanvas Goresan" else "Stroke Dojo",
+                            subtitle = if (isId) "${availableKanji.size} karakter siap" else "${availableKanji.size} chars ready",
+                            actionLabel = if (isId) "Tulis" else "Write",
+                            accent = colors.skyPrimary,
+                            accentContainer = colors.skyContainer,
+                            enabled = availableKanji.isNotEmpty(),
+                            onClick = { onStartCalligraphyDrill(availableKanji) },
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                }
+            }
+
+            // Mistake Review Bank (Clean Grouped List)
+            item(key = "mistakes_section") {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                text = if (isId) "Pusat Latihan & Lab" else "Practice & Training Hub",
-                                style = MaterialTheme.typography.headlineMedium,
-                                color = colors.textPrimary,
-                                fontWeight = FontWeight.ExtraBold
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                text = if (isId) {
-                                    "Asah pemahaman Kanji, tulis goresan Kana, dan ulas kembali soal-soal tersulit."
-                                } else {
-                                    "Sharpen Kanji mastery, practice stroke order writing, and review mistakes."
-                                },
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = colors.textSecondary
-                            )
-                        }
-                        Spacer(Modifier.width(12.dp))
-                        FuwaMascot(
-                            mood = MascotMood.CHEERING,
-                            size = 64.dp,
-                            accentColor = colors.skyPrimary
-                        )
-                    }
-                }
-            }
-
-            // Free Heart Refill Card
-            item(key = "heart_refill_card") {
-                Fuwari3DCard(
-                    borderColor = colors.coralPrimary.copy(alpha = 0.5f),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                imageVector = Icons.Rounded.Favorite,
-                                contentDescription = null,
-                                tint = colors.coralPrimary,
-                                modifier = Modifier.size(24.dp)
-                            )
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = if (isId) "Isi Nyawa Gratis (5/5 Nyawa)" else "Free Heart Refill (5/5 Hearts)",
-                                style = MaterialTheme.typography.titleLarge,
-                                color = colors.textPrimary,
-                                fontWeight = FontWeight.ExtraBold
-                            )
-                        }
-                        Spacer(Modifier.height(6.dp))
                         Text(
-                            text = if (isId) {
-                                "Jawab 5 soal latihan singkat untuk memulihkan 5 nyawa secara 100% gratis kapan saja."
-                            } else {
-                                "Answer 5 quick practice questions to refill all 5 hearts 100% free anytime."
-                            },
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = colors.textSecondary
+                            text = if (isId) "CATATAN EVALUASI" else "MISTAKE REVIEW BANK",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = colors.textSecondary,
+                            letterSpacing = 1.1.sp
                         )
-                        Spacer(Modifier.height(14.dp))
-                        Fuwari3DButton(
-                            onClick = onStartFreeHeartRefill,
-                            containerColor = colors.coralPrimary,
-                            shadowColor = colors.coralShadow,
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = if (uiState.mistakes.isEmpty()) colors.matchaContainer else colors.coralContainer
+                        ) {
+                            Text(
+                                text = "${uiState.mistakes.size} ${if (isId) "item" else "items"}",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = if (uiState.mistakes.isEmpty()) colors.matchaPrimary else colors.coralPrimary,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
+                    }
+
+                    if (uiState.mistakes.isEmpty()) {
+                        Surface(
+                            shape = RoundedCornerShape(16.dp),
+                            color = colors.surfaceCard,
+                            border = BorderStroke(1.dp, colors.cardBorder),
                             modifier = Modifier.fillMaxWidth()
                         ) {
-                            Icon(Icons.Rounded.Repeat, contentDescription = null, modifier = Modifier.size(20.dp))
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = if (isId) "MULAI LATIHAN NYAWA" else "START HEART REFILL",
-                                style = MaterialTheme.typography.labelLarge
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Calligraphy & Stroke Lab Card
-            item(key = "calligraphy_card") {
-                Fuwari3DCard(
-                    borderColor = colors.skyPrimary.copy(alpha = 0.5f),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                imageVector = Icons.Rounded.Brush,
-                                contentDescription = null,
-                                tint = colors.skyPrimary,
-                                modifier = Modifier.size(24.dp)
-                            )
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = if (isId) "Latihan Menulis Kanji & Kana" else "Kanji & Kana Writing Lab",
-                                style = MaterialTheme.typography.titleLarge,
-                                color = colors.textPrimary,
-                                fontWeight = FontWeight.ExtraBold
-                            )
-                        }
-                        Spacer(Modifier.height(6.dp))
-                        Text(
-                            text = if (isId) {
-                                "Latih urutan goresan Kanji & Kana secara langsung pada kanvas interaktif."
-                            } else {
-                                "Practice Kanji & Kana stroke order writing on the interactive canvas."
-                            },
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = colors.textSecondary
-                        )
-                        Spacer(Modifier.height(14.dp))
-                        Fuwari3DButton(
-                            onClick = { onStartCalligraphyDrill(availableKanji) },
-                            enabled = availableKanji.isNotEmpty(),
-                            containerColor = colors.skyPrimary,
-                            shadowColor = colors.skyShadow,
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Icon(Icons.Rounded.Brush, contentDescription = null, modifier = Modifier.size(20.dp))
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = if (isId) "LATIHAN MENULIS" else "PRACTICE WRITING",
-                                style = MaterialTheme.typography.labelLarge
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Mistakes Section Header
-            item(key = "mistakes_title") {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Icon(
-                            imageVector = Icons.Rounded.Psychology,
-                            contentDescription = null,
-                            tint = colors.matchaPrimary,
-                            modifier = Modifier.size(24.dp)
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Text(
-                            text = if (isId) "Bank Catatan Kesalahan (${uiState.mistakes.size})"
-                            else "Mistake Review Bank (${uiState.mistakes.size})",
-                            style = MaterialTheme.typography.titleLarge,
-                            color = colors.textPrimary,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
-                }
-            }
-
-            // Mistakes Items or Empty State
-            if (uiState.mistakes.isEmpty()) {
-                item(key = "no_mistakes") {
-                    Fuwari3DCard(
-                        borderColor = colors.matchaPrimary.copy(alpha = 0.4f),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(18.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Icon(
-                                imageVector = Icons.Rounded.CheckCircle,
-                                contentDescription = null,
-                                tint = colors.matchaPrimary,
-                                modifier = Modifier.size(36.dp)
-                            )
-                            Spacer(Modifier.width(14.dp))
-                            Column {
-                                Text(
-                                    text = if (isId) "Semua Soal Sudah Dikuasai!" else "All Mistakes Cleared!",
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = colors.matchaPrimary,
-                                    fontWeight = FontWeight.ExtraBold
-                                )
-                                Spacer(Modifier.height(2.dp))
-                                Text(
-                                    text = if (isId) {
-                                        "Belum ada catatan kesalahan baru. Teruskan semangat belajarmu!"
-                                    } else {
-                                        "No mistakes logged yet. Keep floating through lessons!"
-                                    },
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = colors.textSecondary
-                                )
-                            }
-                        }
-                    }
-                }
-            } else {
-                items(
-                    items = uiState.mistakes,
-                    key = { it.id },
-                    contentType = { "mistake_item" }
-                ) { mistake ->
-                    Fuwari3DCard(
-                        borderColor = colors.coralPrimary.copy(alpha = 0.35f),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(16.dp),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = mistake.prompt,
-                                    style = MaterialTheme.typography.bodyLarge,
-                                    fontWeight = FontWeight.Bold,
-                                    color = colors.textPrimary
-                                )
-                                Spacer(Modifier.height(4.dp))
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(18.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
                                 Surface(
-                                    shape = RoundedCornerShape(8.dp),
-                                    color = colors.matchaContainer
+                                    shape = CircleShape,
+                                    color = colors.matchaContainer,
+                                    modifier = Modifier.size(42.dp)
                                 ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.CheckCircle,
+                                            contentDescription = null,
+                                            tint = colors.matchaPrimary,
+                                            modifier = Modifier.size(24.dp)
+                                        )
+                                    }
+                                }
+                                Spacer(Modifier.width(14.dp))
+                                Column {
                                     Text(
-                                        text = "→ ${mistake.correctAnswer}",
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = colors.matchaPrimary,
-                                        fontWeight = FontWeight.ExtraBold,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                                        text = if (isId) "Semua Soal Sudah Dikuasai" else "All Mistakes Cleared",
+                                        style = MaterialTheme.typography.titleMedium,
+                                        color = colors.textPrimary,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    Spacer(Modifier.height(2.dp))
+                                    Text(
+                                        text = if (isId) {
+                                            "Belum ada catatan kesalahan baru. Lanjutkan belajarmu!"
+                                        } else {
+                                            "No mistakes logged yet. Keep progressing through lessons!"
+                                        },
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = colors.textSecondary
                                     )
                                 }
                             }
-                            Spacer(Modifier.width(10.dp))
-                            IconButton(onClick = { onDismissMistake(mistake.id) }) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Check,
-                                    contentDescription = "Mark Reviewed",
-                                    tint = colors.matchaPrimary,
-                                    modifier = Modifier.size(24.dp)
-                                )
+                        }
+                    } else {
+                        Surface(
+                            shape = RoundedCornerShape(16.dp),
+                            color = colors.surfaceCard,
+                            border = BorderStroke(1.dp, colors.cardBorder),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column {
+                                uiState.mistakes.forEachIndexed { index, mistake ->
+                                    Row(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .padding(horizontal = 16.dp, vertical = 14.dp),
+                                        horizontalArrangement = Arrangement.SpaceBetween,
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Column(modifier = Modifier.weight(1f)) {
+                                            Text(
+                                                text = mistake.prompt,
+                                                style = MaterialTheme.typography.bodyMedium,
+                                                fontWeight = FontWeight.SemiBold,
+                                                color = colors.textPrimary
+                                            )
+                                            Spacer(Modifier.height(4.dp))
+                                            Text(
+                                                text = "→ ${mistake.correctAnswer}",
+                                                style = MaterialTheme.typography.labelLarge,
+                                                color = colors.matchaPrimary,
+                                                fontWeight = FontWeight.Bold
+                                            )
+                                        }
+                                        Spacer(Modifier.width(10.dp))
+                                        IconButton(onClick = { onDismissMistake(mistake.id) }) {
+                                            Icon(
+                                                imageVector = Icons.Rounded.Check,
+                                                contentDescription = "Mark Reviewed",
+                                                tint = colors.matchaPrimary,
+                                                modifier = Modifier.size(22.dp)
+                                            )
+                                        }
+                                    }
+                                    if (index < uiState.mistakes.lastIndex) {
+                                        HorizontalDivider(
+                                            color = colors.cardBorder,
+                                            modifier = Modifier.padding(horizontal = 16.dp)
+                                        )
+                                    }
+                                }
                             }
                         }
                     }
@@ -353,7 +287,8 @@ fun PracticeScreen(
         Dialog(onDismissRequest = onCloseCalligraphyDrill) {
             Surface(
                 shape = RoundedCornerShape(24.dp),
-                color = colors.background
+                color = colors.background,
+                border = BorderStroke(1.dp, colors.cardBorder)
             ) {
                 Column(
                     modifier = Modifier.padding(22.dp),
@@ -400,15 +335,90 @@ fun PracticeScreen(
 
                     Spacer(Modifier.height(18.dp))
 
-                    Fuwari3DButton(
+                    OutlinedButton(
                         onClick = onCloseCalligraphyDrill,
-                        containerColor = colors.matchaPrimary,
-                        shadowColor = colors.matchaShadow,
+                        shape = RoundedCornerShape(12.dp),
+                        border = BorderStroke(1.5.dp, colors.matchaPrimary),
+                        colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.matchaPrimary),
                         modifier = Modifier.fillMaxWidth()
                     ) {
-                        Text(if (isId) "SELESAI MENULIS" else "DONE WRITING", style = MaterialTheme.typography.labelLarge)
+                        Text(
+                            text = if (isId) "SELESAI MENULIS" else "DONE WRITING",
+                            fontWeight = FontWeight.Bold
+                        )
                     }
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DojoActionTile(
+    icon: ImageVector,
+    title: String,
+    subtitle: String,
+    actionLabel: String,
+    accent: Color,
+    accentContainer: Color,
+    enabled: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val colors = FuwariTheme.colors
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = colors.surfaceCard,
+        border = BorderStroke(1.dp, colors.cardBorder),
+        modifier = modifier.clickable(enabled = enabled, onClick = onClick)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp)
+        ) {
+            Surface(
+                shape = CircleShape,
+                color = accentContainer,
+                modifier = Modifier.size(40.dp)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = icon,
+                        contentDescription = null,
+                        tint = accent,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            Text(
+                text = title,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.ExtraBold,
+                color = colors.textPrimary
+            )
+            Spacer(Modifier.height(2.dp))
+            Text(
+                text = subtitle,
+                style = MaterialTheme.typography.bodySmall,
+                color = colors.textSecondary
+            )
+            Spacer(Modifier.height(12.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = actionLabel,
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = if (enabled) accent else colors.textSecondary
+                )
+                Spacer(Modifier.width(4.dp))
+                Icon(
+                    imageVector = Icons.Rounded.PlayArrow,
+                    contentDescription = null,
+                    tint = if (enabled) accent else colors.textSecondary,
+                    modifier = Modifier.size(16.dp)
+                )
             }
         }
     }
