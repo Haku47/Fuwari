@@ -27,8 +27,9 @@ enum class AksaraTab { HIRAGANA, KATAKANA, KANJI }
 @Immutable
 data class AksaraUiState(
     val selectedTab: AksaraTab = AksaraTab.KANJI,
-    val jlptFilter: String = "ALL",
+    val jlptFilter: String = "N5",
     val radicalFilter: String? = null,
+    val bookmarkedOnly: Boolean = false,
     val searchQuery: String = "",
     val isIndonesian: Boolean = true,
     val showStrokeGuide: Boolean = true,
@@ -45,8 +46,9 @@ class AksaraViewModel(
 ) : ViewModel() {
 
     private val tabFlow = MutableStateFlow(AksaraTab.KANJI)
-    private val jlptFilterFlow = MutableStateFlow("ALL")
+    private val jlptFilterFlow = MutableStateFlow("N5")
     private val radicalFilterFlow = MutableStateFlow<String?>(null)
+    private val bookmarkedOnlyFlow = MutableStateFlow(false)
     private val searchQueryFlow = MutableStateFlow("")
     private val selectedIdFlow = MutableStateFlow<String?>(null)
 
@@ -76,7 +78,8 @@ class AksaraViewModel(
         preferencesRepository.preferencesFlow,
         itemsFlow,
         selectedIdFlow,
-        ttsManager.isReady
+        ttsManager.isReady,
+        bookmarkedOnlyFlow
     ) { values ->
         val tab = values[0] as AksaraTab
         val jlpt = values[1] as String
@@ -87,17 +90,19 @@ class AksaraViewModel(
         val rawItems = values[5] as ImmutableList<KanjiItem>
         val selectedId = values[6] as String?
         val ttsReady = values[7] as Boolean
+        val bookmarkedOnly = values[8] as Boolean
 
-        val filtered = if (radical != null) {
-            rawItems.filter { radical in it.radicals }.toImmutableList()
-        } else {
-            rawItems
-        }
+        val filtered = rawItems.asSequence()
+            .filter { radical == null || radical in it.radicals }
+            .filter { !bookmarkedOnly || it.isBookmarked }
+            .toList()
+            .toImmutableList()
 
         AksaraUiState(
             selectedTab = tab,
             jlptFilter = jlpt,
             radicalFilter = radical,
+            bookmarkedOnly = bookmarkedOnly,
             searchQuery = query,
             isIndonesian = prefs.language == AppLanguage.ID,
             showStrokeGuide = prefs.showStrokeGuide,
@@ -124,6 +129,10 @@ class AksaraViewModel(
     fun toggleRadicalFilter(radical: String) {
         radicalFilterFlow.value = if (radicalFilterFlow.value == radical) null else radical
         selectedIdFlow.value = null
+    }
+
+    fun toggleBookmarkedOnly() {
+        bookmarkedOnlyFlow.value = !bookmarkedOnlyFlow.value
     }
 
     fun updateSearchQuery(query: String) {

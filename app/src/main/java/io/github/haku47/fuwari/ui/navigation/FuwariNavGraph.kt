@@ -193,6 +193,7 @@ fun FuwariNavGraph(
                     onSelectJlptFilter = aksaraViewModel::selectJlptFilter,
                     onToggleRadicalFilter = aksaraViewModel::toggleRadicalFilter,
                     onSearchChange = aksaraViewModel::updateSearchQuery,
+                    onToggleBookmarkedOnly = aksaraViewModel::toggleBookmarkedOnly,
                     onOpenDetail = aksaraViewModel::openDetail,
                     onSpeak = aksaraViewModel::speak,
                     onToggleBookmark = aksaraViewModel::toggleBookmark,
