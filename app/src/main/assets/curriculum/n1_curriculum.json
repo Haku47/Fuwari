@@ -10,7 +10,7 @@
       "descriptionId": "Pelajari idiom tingkat lanjut N1, ～余り, dan Kanji sastra.",
       "guidebookEn": "～の余り expresses an extreme emotional state leading to an action: 嬉しさの余り泣いた (Cried out of sheer joy).",
       "guidebookId": "～の余り menyatakan emosi yang meluap hingga memicu tindakan.",
-      "bannerColorHex": "#FFC800",
+      "bannerColorHex": "#6C7BFF",
       "lessons": [
         {
           "id": "n1_u1_l1",
@@ -58,6 +58,2438 @@
                 "Out of time / Kehabisan waktu",
                 "Waste time / Membuang waktu",
                 "Strict deadline / Tenggat waktu ketat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u2",
+      "orderIndex": 2,
+      "titleEn": "Unit 2: Psychology & Emotion",
+      "titleId": "Unit 2: Psikologi & Emosi",
+      "descriptionEn": "Master N1 Kanji & compounds for psychology & emotion.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema psikologi & emosi.",
+      "guidebookEn": "Master N1 Kanji & compounds for psychology & emotion.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema psikologi & emosi.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "n1_u2_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u2_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '残酷' mean?",
+              "promptId": "Apa arti dari '残酷'?",
+              "japaneseText": "残酷",
+              "furiganaText": "ざんこく",
+              "romajiText": "ざんこく",
+              "audioText": "残酷",
+              "correctAnswer": "Kekejaman",
+              "options": [
+                "Korea, Brilliant, Clear",
+                "pelatih, sutradara, direktur",
+                "Kekejaman",
+                "Boar"
+              ]
+            },
+            {
+              "id": "n1_u2_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "愁",
+              "furiganaText": "うれい",
+              "romajiText": "shuu / urei",
+              "audioText": "愁",
+              "correctAnswer": "愁",
+              "options": [
+                "煮",
+                "及",
+                "愁",
+                "滋"
+              ]
+            },
+            {
+              "id": "n1_u2_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "昧": "Gelap, Samar",
+                "余": "Berlebih, Sisa",
+                "久": "Lama",
+                "幽": "Terpencil, Samar"
+              }
+            },
+            {
+              "id": "n1_u2_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '久'?",
+              "promptId": "Bagaimana cara membaca '久'?",
+              "japaneseText": "久",
+              "furiganaText": "ひさしい",
+              "romajiText": "kyuu / hisashii",
+              "audioText": "久",
+              "targetKanji": "久",
+              "correctAnswer": "kyuu / hisashii",
+              "options": [
+                "kyuu / hisashii",
+                "han / urusai",
+                "chi / shirushi",
+                "u / imo"
+              ]
+            },
+            {
+              "id": "n1_u2_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '幽' mean?",
+              "promptId": "Apa arti dari '幽'?",
+              "japaneseText": "幽",
+              "furiganaText": "ユウ",
+              "romajiText": "yuu",
+              "audioText": "幽",
+              "correctAnswer": "Terpencil, Samar",
+              "options": [
+                "Auspicious, Blessed, Good fortune",
+                "miskin",
+                "Luka, Terluka",
+                "Terpencil, Samar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u2_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u2_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '奪' mean?",
+              "promptId": "Apa arti dari '奪'?",
+              "japaneseText": "奪",
+              "furiganaText": "うばう",
+              "romajiText": "datsu / ubau",
+              "audioText": "奪",
+              "correctAnswer": "Merebut, Merampas",
+              "options": [
+                "Membuka, Pencerahan",
+                "Merebut, Merampas",
+                "Teologi",
+                "Cold, Severe, Strict"
+              ]
+            },
+            {
+              "id": "n1_u2_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "孤",
+              "furiganaText": "コ",
+              "romajiText": "ko",
+              "audioText": "孤",
+              "correctAnswer": "孤",
+              "options": [
+                "俵",
+                "孤",
+                "殖",
+                "堀"
+              ]
+            },
+            {
+              "id": "n1_u2_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "患者": "pasien",
+                "餓": "Kelaparan berat",
+                "撃つ": "Menembak",
+                "伏": "Tiarap, Tersembunyi"
+              }
+            },
+            {
+              "id": "n1_u2_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '撃つ'?",
+              "promptId": "Bagaimana cara membaca '撃つ'?",
+              "japaneseText": "撃つ",
+              "furiganaText": "うつ",
+              "romajiText": "うつ",
+              "audioText": "撃つ",
+              "targetKanji": "撃",
+              "correctAnswer": "うつ",
+              "options": [
+                "kou / hagane",
+                "うつ",
+                "じゅうじつ",
+                "shuu / osameru"
+              ]
+            },
+            {
+              "id": "n1_u2_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '伏' mean?",
+              "promptId": "Apa arti dari '伏'?",
+              "japaneseText": "伏",
+              "furiganaText": "ふせる",
+              "romajiText": "fuku / fuseru",
+              "audioText": "伏",
+              "correctAnswer": "Tiarap, Tersembunyi",
+              "options": [
+                "Terbelah, Robek",
+                "Tiarap, Tersembunyi",
+                "Adroit, Ingenuity, Skilled",
+                "Peck, Pick up"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u2_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u2_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '祈' mean?",
+              "promptId": "Apa arti dari '祈'?",
+              "japaneseText": "祈",
+              "furiganaText": "いのる",
+              "romajiText": "ki / inoru",
+              "audioText": "祈",
+              "correctAnswer": "Berdoa",
+              "options": [
+                "Berdoa",
+                "Semi-, Wakil",
+                "syarat",
+                "Fetters, Lock, Shackles"
+              ]
+            },
+            {
+              "id": "n1_u2_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "拝見します",
+              "furiganaText": "はいけんします",
+              "romajiText": "はいけんします",
+              "audioText": "拝見します",
+              "correctAnswer": "拝見します",
+              "options": [
+                "盲",
+                "輩",
+                "据",
+                "拝見します"
+              ]
+            },
+            {
+              "id": "n1_u2_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "雅": "Elegan, Anggun",
+                "忠": "Kesetiaan",
+                "徳": "Kebajikan, Moral",
+                "宗教学": "Teologi"
+              }
+            },
+            {
+              "id": "n1_u2_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '徳'?",
+              "promptId": "Bagaimana cara membaca '徳'?",
+              "japaneseText": "徳",
+              "furiganaText": "トク",
+              "romajiText": "toku",
+              "audioText": "徳",
+              "targetKanji": "徳",
+              "correctAnswer": "toku",
+              "options": [
+                "toku",
+                "kan / yurui",
+                "shin / tsutsumashii",
+                "hin / shikirini"
+              ]
+            },
+            {
+              "id": "n1_u2_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '宗教学' mean?",
+              "promptId": "Apa arti dari '宗教学'?",
+              "japaneseText": "宗教学",
+              "furiganaText": "しゅうきょうがく",
+              "romajiText": "しゅうきょうがく",
+              "audioText": "宗教学",
+              "correctAnswer": "Teologi",
+              "options": [
+                "panen",
+                "Utang, Obligasi",
+                "Ratu, Putri",
+                "Teologi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u3",
+      "orderIndex": 3,
+      "titleEn": "Unit 3: Law, Ethics & Politics",
+      "titleId": "Unit 3: Hukum, Etika & Politik",
+      "descriptionEn": "Master N1 Kanji & compounds for law, ethics & politics.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema hukum, etika & politik.",
+      "guidebookEn": "Master N1 Kanji & compounds for law, ethics & politics.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema hukum, etika & politik.",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "n1_u3_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u3_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '侠' mean?",
+              "promptId": "Apa arti dari '侠'?",
+              "japaneseText": "侠",
+              "furiganaText": "キョウ",
+              "romajiText": "kyou",
+              "audioText": "侠",
+              "correctAnswer": "Ksatria, Gagah",
+              "options": [
+                "Ksatria, Gagah",
+                "Diarrhea",
+                "Anak perempuan, Gadis",
+                "Careful inquiry, Headstrong, Listen"
+              ]
+            },
+            {
+              "id": "n1_u3_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "即ち",
+              "furiganaText": "tsunawachi",
+              "romajiText": "tsunawachi",
+              "audioText": "即ち",
+              "correctAnswer": "即ち",
+              "options": [
+                "即ち",
+                "民謡",
+                "祉",
+                "筋"
+              ]
+            },
+            {
+              "id": "n1_u3_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "僕": "Aku (laki-laki)",
+                "俊": "Cerdas, Berbakat",
+                "兼": "Merangkap, Sekaligus",
+                "倉": "Gudang"
+              }
+            },
+            {
+              "id": "n1_u3_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '兼'?",
+              "promptId": "Bagaimana cara membaca '兼'?",
+              "japaneseText": "兼",
+              "furiganaText": "かねる",
+              "romajiText": "ken / kaneru",
+              "audioText": "兼",
+              "targetKanji": "兼",
+              "correctAnswer": "ken / kaneru",
+              "options": [
+                "bai / uta",
+                "ken / kaneru",
+                "はながら",
+                "しぼう"
+              ]
+            },
+            {
+              "id": "n1_u3_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '倉' mean?",
+              "promptId": "Apa arti dari '倉'?",
+              "japaneseText": "倉",
+              "furiganaText": "くら",
+              "romajiText": "sou / kura",
+              "audioText": "倉",
+              "correctAnswer": "Gudang",
+              "options": [
+                "Berusaha, bekerja keras",
+                "Gudang",
+                "Abuse, Breakage, Evil",
+                "Meludah, Muntah, Mengaku"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u3_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u3_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '嘱' mean?",
+              "promptId": "Apa arti dari '嘱'?",
+              "japaneseText": "嘱",
+              "furiganaText": "ショク",
+              "romajiText": "shoku",
+              "audioText": "嘱",
+              "correctAnswer": "Mempercayakan, Memesan",
+              "options": [
+                "hebat",
+                "Base(ball), Bases, Fort",
+                "Usang, Dihapuskan",
+                "Mempercayakan, Memesan"
+              ]
+            },
+            {
+              "id": "n1_u3_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "句",
+              "furiganaText": "ク",
+              "romajiText": "ku",
+              "audioText": "句",
+              "correctAnswer": "句",
+              "options": [
+                "索",
+                "虚",
+                "弥",
+                "句"
+              ]
+            },
+            {
+              "id": "n1_u3_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "塚": "Gundukan tanah, Makam",
+                "墓": "Kuburan, Makam",
+                "拝啓": "Dengan hormat",
+                "塾": "Bimbingan belajar (juku)"
+              }
+            },
+            {
+              "id": "n1_u3_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '拝啓'?",
+              "promptId": "Bagaimana cara membaca '拝啓'?",
+              "japaneseText": "拝啓",
+              "furiganaText": "はいけい",
+              "romajiText": "はいけい",
+              "audioText": "拝啓",
+              "targetKanji": "拝",
+              "correctAnswer": "はいけい",
+              "options": [
+                "hakushu",
+                "gi / azamuku",
+                "はいけい",
+                "u / imo"
+              ]
+            },
+            {
+              "id": "n1_u3_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '塾' mean?",
+              "promptId": "Apa arti dari '塾'?",
+              "japaneseText": "塾",
+              "furiganaText": "ジュク",
+              "romajiText": "juku",
+              "audioText": "塾",
+              "correctAnswer": "Bimbingan belajar (juku)",
+              "options": [
+                "Dosa, Kejahatan",
+                "Boy (ancient), Lad",
+                "Petunjuk",
+                "Bimbingan belajar (juku)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u3_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u3_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '刀' mean?",
+              "promptId": "Apa arti dari '刀'?",
+              "japaneseText": "刀",
+              "furiganaText": "かたな",
+              "romajiText": "tou / katana",
+              "audioText": "刀",
+              "correctAnswer": "Knife, Saber, Sword",
+              "options": [
+                "Knife, Saber, Sword",
+                "Fabric, Weave",
+                "Boulder, Crag, Rock",
+                "telanjang"
+              ]
+            },
+            {
+              "id": "n1_u3_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "巳",
+              "furiganaText": "み",
+              "romajiText": "shi / mi",
+              "audioText": "巳",
+              "correctAnswer": "巳",
+              "options": [
+                "護",
+                "鶏肉",
+                "闘",
+                "巳"
+              ]
+            },
+            {
+              "id": "n1_u3_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "弔": "Condolences, Funeral, Mourning",
+                "威": "Wibawa, Mengancam",
+                "氏": "Clan, Family name, Surname",
+                "姻": "Pernikahan"
+              }
+            },
+            {
+              "id": "n1_u3_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '氏'?",
+              "promptId": "Bagaimana cara membaca '氏'?",
+              "japaneseText": "氏",
+              "furiganaText": "-うじ",
+              "romajiText": "shi / uji",
+              "audioText": "氏",
+              "targetKanji": "氏",
+              "correctAnswer": "shi / uji",
+              "options": [
+                "ken / kaneru",
+                "shi / uji",
+                "kyaku / kaette",
+                "jin"
+              ]
+            },
+            {
+              "id": "n1_u3_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '姻' mean?",
+              "promptId": "Apa arti dari '姻'?",
+              "japaneseText": "姻",
+              "furiganaText": "イン",
+              "romajiText": "in",
+              "audioText": "姻",
+              "correctAnswer": "Pernikahan",
+              "options": [
+                "Pernikahan",
+                "Cordial, Deliberate, Fervent",
+                "Iblis, Hantu",
+                "Advise, Encourage, Mat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u4",
+      "orderIndex": 4,
+      "titleEn": "Unit 4: Literature & Aesthetics",
+      "titleId": "Unit 4: Sastra & Estetika",
+      "descriptionEn": "Master N1 Kanji & compounds for literature & aesthetics.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema sastra & estetika.",
+      "guidebookEn": "Master N1 Kanji & compounds for literature & aesthetics.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema sastra & estetika.",
+      "bannerColorHex": "#FFA94D",
+      "lessons": [
+        {
+          "id": "n1_u4_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u4_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '弐' mean?",
+              "promptId": "Apa arti dari '弐'?",
+              "japaneseText": "弐",
+              "furiganaText": "そえ",
+              "romajiText": "ji / soe",
+              "audioText": "弐",
+              "correctAnswer": "Ii, Second, Two",
+              "options": [
+                "Melihat , memeriksa",
+                "Blok, Satuan",
+                "Ii, Second, Two",
+                "Ask, Investigate, Twist"
+              ]
+            },
+            {
+              "id": "n1_u4_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "尾",
+              "furiganaText": "お",
+              "romajiText": "bi / o",
+              "audioText": "尾",
+              "correctAnswer": "尾",
+              "options": [
+                "爽",
+                "尾",
+                "著",
+                "遵"
+              ]
+            },
+            {
+              "id": "n1_u4_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "穴": "Aperture, Cave, Den",
+                "舌": "Clapper, Reed, Tongue",
+                "宏": "Large, Wide",
+                "圭": "Angle, Corner, Edge"
+              }
+            },
+            {
+              "id": "n1_u4_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '宏'?",
+              "promptId": "Bagaimana cara membaca '宏'?",
+              "japaneseText": "宏",
+              "furiganaText": "ひろい",
+              "romajiText": "kou / hiroi",
+              "audioText": "宏",
+              "targetKanji": "宏",
+              "correctAnswer": "kou / hiroi",
+              "options": [
+                "chiku",
+                "kou / hiroi",
+                "satsu / zure",
+                "じしゅく"
+              ]
+            },
+            {
+              "id": "n1_u4_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '圭' mean?",
+              "promptId": "Apa arti dari '圭'?",
+              "japaneseText": "圭",
+              "furiganaText": "ケ",
+              "romajiText": "ke",
+              "audioText": "圭",
+              "correctAnswer": "Angle, Corner, Edge",
+              "options": [
+                "Impurity, Nigori, Uncleanness",
+                "Angle, Corner, Edge",
+                "Dawn, Daybreak, Morning",
+                "Congratulations, Good luck, Joy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u4_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u4_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '把' mean?",
+              "promptId": "Apa arti dari '把'?",
+              "japaneseText": "把",
+              "furiganaText": "ハ",
+              "romajiText": "ha",
+              "audioText": "把",
+              "correctAnswer": "Bunch, Counter for bundles, Faggot",
+              "options": [
+                "Ahli waris, Penerus",
+                "Bunch, Counter for bundles, Faggot",
+                "Go, Leave, Quit",
+                "Force, Imminent, Spur on"
+              ]
+            },
+            {
+              "id": "n1_u4_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "屈",
+              "furiganaText": "かがむ",
+              "romajiText": "kutsu / kagamu",
+              "audioText": "屈",
+              "correctAnswer": "屈",
+              "options": [
+                "憎らしい",
+                "藻",
+                "屈",
+                "寮"
+              ]
+            },
+            {
+              "id": "n1_u4_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "岳": "Mountain, Peak, Point",
+                "叔": "Uncle, Youth",
+                "沢": "Brilliance, Grace, Marsh",
+                "孟": "Beginning, Chief"
+              }
+            },
+            {
+              "id": "n1_u4_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '沢'?",
+              "promptId": "Bagaimana cara membaca '沢'?",
+              "japaneseText": "沢",
+              "furiganaText": "うるおい",
+              "romajiText": "taku / uruoi",
+              "audioText": "沢",
+              "targetKanji": "沢",
+              "correctAnswer": "taku / uruoi",
+              "options": [
+                "boku",
+                "taku / uruoi",
+                "hyaku",
+                "yuu / sasou"
+              ]
+            },
+            {
+              "id": "n1_u4_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '孟' mean?",
+              "promptId": "Apa arti dari '孟'?",
+              "japaneseText": "孟",
+              "furiganaText": "かしら",
+              "romajiText": "bou / kashira",
+              "audioText": "孟",
+              "correctAnswer": "Beginning, Chief",
+              "options": [
+                "haus",
+                "aneh",
+                "Beginning, Chief",
+                "Examination, Investigate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u4_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u4_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '昂' mean?",
+              "promptId": "Apa arti dari '昂'?",
+              "japaneseText": "昂",
+              "furiganaText": "あがる",
+              "romajiText": "kou / agaru",
+              "audioText": "昂",
+              "correctAnswer": "Rise",
+              "options": [
+                "Crystal, Sparkle of jewelry",
+                "Oppress, Tyrannize",
+                "Rise",
+                "Monkey"
+              ]
+            },
+            {
+              "id": "n1_u4_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "泡",
+              "furiganaText": "あわ",
+              "romajiText": "hou / awa",
+              "audioText": "泡",
+              "correctAnswer": "泡",
+              "options": [
+                "諒",
+                "泡",
+                "花柄",
+                "腸"
+              ]
+            },
+            {
+              "id": "n1_u4_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "泣": "Cry, Moan, Weep",
+                "披": "Expose, Open",
+                "斉": "Adjusted, Alike, Equal",
+                "肪": "Fat, Obese"
+              }
+            },
+            {
+              "id": "n1_u4_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '斉'?",
+              "promptId": "Bagaimana cara membaca '斉'?",
+              "japaneseText": "斉",
+              "furiganaText": "あたる",
+              "romajiText": "sai / ataru",
+              "audioText": "斉",
+              "targetKanji": "斉",
+              "correctAnswer": "sai / ataru",
+              "options": [
+                "きっさてん",
+                "きたえる",
+                "sen / urayamu",
+                "sai / ataru"
+              ]
+            },
+            {
+              "id": "n1_u4_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '肪' mean?",
+              "promptId": "Apa arti dari '肪'?",
+              "japaneseText": "肪",
+              "furiganaText": "ボウ",
+              "romajiText": "bou",
+              "audioText": "肪",
+              "correctAnswer": "Fat, Obese",
+              "options": [
+                "Act of play, Bunting, Curtain",
+                "Fat, Obese",
+                "Ballad, Noh chanting, Sing",
+                "Clique, Faction, Group"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u5",
+      "orderIndex": 5,
+      "titleEn": "Unit 5: Science & Medicine",
+      "titleId": "Unit 5: Sains & Kedokteran",
+      "descriptionEn": "Master N1 Kanji & compounds for science & medicine.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema sains & kedokteran.",
+      "guidebookEn": "Master N1 Kanji & compounds for science & medicine.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema sains & kedokteran.",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "n1_u5_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u5_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '花柄' mean?",
+              "promptId": "Apa arti dari '花柄'?",
+              "japaneseText": "花柄",
+              "furiganaText": "はながら",
+              "romajiText": "はながら",
+              "audioText": "花柄",
+              "correctAnswer": "Motif bunga",
+              "options": [
+                "Friendship, Intimacy",
+                "Chastity, Fidelity, Maneuver",
+                "Motif bunga",
+                "Baron, Court rank, Peerage"
+              ]
+            },
+            {
+              "id": "n1_u5_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "浄",
+              "furiganaText": "きよい",
+              "romajiText": "jou / kiyoi",
+              "audioText": "浄",
+              "correctAnswer": "浄",
+              "options": [
+                "弁",
+                "渉",
+                "浄",
+                "淑"
+              ]
+            },
+            {
+              "id": "n1_u5_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "為": "Advantage, As a result of, Be of use",
+                "恒": "Always, Constancy",
+                "阻": "Deter, Impede, Obstruct",
+                "昭": "Bright, Shining"
+              }
+            },
+            {
+              "id": "n1_u5_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '阻'?",
+              "promptId": "Bagaimana cara membaca '阻'?",
+              "japaneseText": "阻",
+              "furiganaText": "はばむ",
+              "romajiText": "so / habamu",
+              "audioText": "阻",
+              "targetKanji": "阻",
+              "correctAnswer": "so / habamu",
+              "options": [
+                "so / habamu",
+                "shin / tsutsumashii",
+                "mai",
+                "ou / sakura"
+              ]
+            },
+            {
+              "id": "n1_u5_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '昭' mean?",
+              "promptId": "Apa arti dari '昭'?",
+              "japaneseText": "昭",
+              "furiganaText": "ショウ",
+              "romajiText": "shou",
+              "audioText": "昭",
+              "correctAnswer": "Bright, Shining",
+              "options": [
+                "Paulownia",
+                "Bind, Contract, Do up hair",
+                "kebijaksanaan",
+                "Bright, Shining"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u5_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u5_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '玲' mean?",
+              "promptId": "Apa arti dari '玲'?",
+              "japaneseText": "玲",
+              "furiganaText": "レイ",
+              "romajiText": "rei",
+              "audioText": "玲",
+              "correctAnswer": "Sound of jewels",
+              "options": [
+                "Kompromi, Damai",
+                "Pemimpin, Mengatur",
+                "Abhor, Death anniversary, Detestable",
+                "Sound of jewels"
+              ]
+            },
+            {
+              "id": "n1_u5_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "倭",
+              "furiganaText": "したがう",
+              "romajiText": "i / shitagau",
+              "audioText": "倭",
+              "correctAnswer": "倭",
+              "options": [
+                "智",
+                "眉",
+                "巡",
+                "倭"
+              ]
+            },
+            {
+              "id": "n1_u5_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "唄": "Ballad, Song",
+                "恩": "Benefit, Blessing, Favor",
+                "虹": "Rainbow",
+                "天皇誕生日": "Hari ulang tahun kaisar"
+              }
+            },
+            {
+              "id": "n1_u5_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '虹'?",
+              "promptId": "Bagaimana cara membaca '虹'?",
+              "japaneseText": "虹",
+              "furiganaText": "にじ",
+              "romajiText": "kou / niji",
+              "audioText": "虹",
+              "targetKanji": "虹",
+              "correctAnswer": "kou / niji",
+              "options": [
+                "sui / ho",
+                "kou / niji",
+                "shinpan",
+                "sai / irodori"
+              ]
+            },
+            {
+              "id": "n1_u5_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '天皇誕生日' mean?",
+              "promptId": "Apa arti dari '天皇誕生日'?",
+              "japaneseText": "天皇誕生日",
+              "furiganaText": "てんのうたんじょうび",
+              "romajiText": "てんのうたんじょうび",
+              "audioText": "天皇誕生日",
+              "correctAnswer": "Hari ulang tahun kaisar",
+              "options": [
+                "Be arbitrary, Be born, Declension",
+                "Hari ulang tahun kaisar",
+                "Mata-mata, Mengintai",
+                "Article, Collusion, Friendship"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u5_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u5_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '挿' mean?",
+              "promptId": "Apa arti dari '挿'?",
+              "japaneseText": "挿",
+              "furiganaText": "さす",
+              "romajiText": "sou / sasu",
+              "audioText": "挿",
+              "correctAnswer": "Graft, Insert, Put in",
+              "options": [
+                "Kokoh, Keras",
+                "Graft, Insert, Put in",
+                "gurun",
+                "Perawat"
+              ]
+            },
+            {
+              "id": "n1_u5_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "晃",
+              "furiganaText": "あきらか",
+              "romajiText": "kou / akiraka",
+              "audioText": "晃",
+              "correctAnswer": "晃",
+              "options": [
+                "天皇誕生日",
+                "縄",
+                "晃",
+                "滑"
+              ]
+            },
+            {
+              "id": "n1_u5_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "秩": "Order, Regularity, Salary",
+                "拳": "Fist",
+                "祥": "Auspicious, Blessedness, Good fortune",
+                "紋": "Family crest, Figures"
+              }
+            },
+            {
+              "id": "n1_u5_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '祥'?",
+              "promptId": "Bagaimana cara membaca '祥'?",
+              "japaneseText": "祥",
+              "furiganaText": "きざし",
+              "romajiText": "shou / kizashi",
+              "audioText": "祥",
+              "targetKanji": "祥",
+              "correctAnswer": "shou / kizashi",
+              "options": [
+                "shou / kizashi",
+                "tada",
+                "sho / utoi",
+                "kan / wazurau"
+              ]
+            },
+            {
+              "id": "n1_u5_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '紋' mean?",
+              "promptId": "Apa arti dari '紋'?",
+              "japaneseText": "紋",
+              "furiganaText": "モン",
+              "romajiText": "mon",
+              "audioText": "紋",
+              "correctAnswer": "Family crest, Figures",
+              "options": [
+                "Aliansi, Persekutuan",
+                "Emblem, Evidence, Imprint",
+                "Family crest, Figures",
+                "Laziness, Neglect"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u6",
+      "orderIndex": 6,
+      "titleEn": "Unit 6: Conflict & Strategy",
+      "titleId": "Unit 6: Konflik & Strategi",
+      "descriptionEn": "Master N1 Kanji & compounds for conflict & strategy.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema konflik & strategi.",
+      "guidebookEn": "Master N1 Kanji & compounds for conflict & strategy.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema konflik & strategi.",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "n1_u6_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u6_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '授' mean?",
+              "promptId": "Apa arti dari '授'?",
+              "japaneseText": "授",
+              "furiganaText": "さずかる",
+              "romajiText": "ju / sazukaru",
+              "audioText": "授",
+              "correctAnswer": "Confer, Grant, Impart",
+              "options": [
+                "Sakura",
+                "Fog, Mist",
+                "Furthermore, Still, Yet",
+                "Confer, Grant, Impart"
+              ]
+            },
+            {
+              "id": "n1_u6_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "紗",
+              "furiganaText": "うすぎぬ",
+              "romajiText": "sa / usuginu",
+              "audioText": "紗",
+              "correctAnswer": "紗",
+              "options": [
+                "紗",
+                "審判",
+                "斜め後ろ",
+                "娠"
+              ]
+            },
+            {
+              "id": "n1_u6_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "尉": "Jailer, Military officer, Old man",
+                "彬": "Gentle, Refined",
+                "捷": "Fast, Victory",
+                "貢": "Finance, Support, Tribute"
+              }
+            },
+            {
+              "id": "n1_u6_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '捷'?",
+              "promptId": "Bagaimana cara membaca '捷'?",
+              "japaneseText": "捷",
+              "furiganaText": "はやい",
+              "romajiText": "shou / hayai",
+              "audioText": "捷",
+              "targetKanji": "捷",
+              "correctAnswer": "shou / hayai",
+              "options": [
+                "ryou / itsu",
+                "chou / hareru",
+                "shou / hayai",
+                "seiketsu"
+              ]
+            },
+            {
+              "id": "n1_u6_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '貢' mean?",
+              "promptId": "Apa arti dari '貢'?",
+              "japaneseText": "貢",
+              "furiganaText": "みつぐ",
+              "romajiText": "ku / mitsugu",
+              "audioText": "貢",
+              "correctAnswer": "Finance, Support, Tribute",
+              "options": [
+                "Blessing, Favor, Grace",
+                "suru melampirkan",
+                "Finance, Support, Tribute",
+                "Emulate, Imitate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u6_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u6_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '添付する' mean?",
+              "promptId": "Apa arti dari '添付する'?",
+              "japaneseText": "添付する",
+              "furiganaText": "tenpu",
+              "romajiText": "tenpu",
+              "audioText": "添付する",
+              "correctAnswer": "suru melampirkan",
+              "options": [
+                "Apologize, Refuse, Thank",
+                "suru melampirkan",
+                "Beat, Hit, Slap",
+                "Iri, Cemburu"
+              ]
+            },
+            {
+              "id": "n1_u6_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "粘",
+              "furiganaText": "ねばる",
+              "romajiText": "nen / nebaru",
+              "audioText": "粘",
+              "correctAnswer": "粘",
+              "options": [
+                "喫",
+                "繊",
+                "粘",
+                "狭"
+              ]
+            },
+            {
+              "id": "n1_u6_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "琉": "Gem, Lapis lazuli, Precious stone",
+                "渚": "Beach, Shore, Strand",
+                "描く": "melukis/menggambar",
+                "窒": "Obstruct, Plug up"
+              }
+            },
+            {
+              "id": "n1_u6_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '描く'?",
+              "promptId": "Bagaimana cara membaca '描く'?",
+              "japaneseText": "描く",
+              "furiganaText": "kaku",
+              "romajiText": "kaku",
+              "audioText": "描く",
+              "targetKanji": "描",
+              "correctAnswer": "kaku",
+              "options": [
+                "hin / akiraka",
+                "kuse",
+                "kaku",
+                "kaku / ashi"
+              ]
+            },
+            {
+              "id": "n1_u6_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '窒' mean?",
+              "promptId": "Apa arti dari '窒'?",
+              "japaneseText": "窒",
+              "furiganaText": "チツ",
+              "romajiText": "chitsu",
+              "audioText": "窒",
+              "correctAnswer": "Obstruct, Plug up",
+              "options": [
+                "Janji, Kontrak",
+                "Obstruct, Plug up",
+                "Reef, Sunken rock",
+                "Filsafat, Bijaksana"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u6_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u6_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '鹿' mean?",
+              "promptId": "Apa arti dari '鹿'?",
+              "japaneseText": "鹿",
+              "furiganaText": "か",
+              "romajiText": "roku / ka",
+              "audioText": "鹿",
+              "correctAnswer": "Deer",
+              "options": [
+                "End, Finish",
+                "saham",
+                "Barbarian",
+                "Deer"
+              ]
+            },
+            {
+              "id": "n1_u6_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "紳",
+              "furiganaText": "シン",
+              "romajiText": "shin",
+              "audioText": "紳",
+              "correctAnswer": "紳",
+              "options": [
+                "珠",
+                "紳",
+                "沼",
+                "棋"
+              ]
+            },
+            {
+              "id": "n1_u6_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "就職します": "Mendapat pekerjaan",
+                "逮捕": "menangkap",
+                "菫": "The violet",
+                "廊下": "Koridor"
+              }
+            },
+            {
+              "id": "n1_u6_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '菫'?",
+              "promptId": "Bagaimana cara membaca '菫'?",
+              "japaneseText": "菫",
+              "furiganaText": "すみれ",
+              "romajiText": "kin / sumire",
+              "audioText": "菫",
+              "targetKanji": "菫",
+              "correctAnswer": "kin / sumire",
+              "options": [
+                "shuu / hagi",
+                "kin / sumire",
+                "kan / ito",
+                "げんじつ"
+              ]
+            },
+            {
+              "id": "n1_u6_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '廊下' mean?",
+              "promptId": "Apa arti dari '廊下'?",
+              "japaneseText": "廊下",
+              "furiganaText": "ろうか",
+              "romajiText": "ろうか",
+              "audioText": "廊下",
+              "correctAnswer": "Koridor",
+              "options": [
+                "syarat",
+                "Blink, Twinkle, Wink",
+                "Koridor",
+                "Apricot"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Philosophy & Religion",
+      "titleId": "Unit 7: Filsafat & Agama",
+      "descriptionEn": "Master N1 Kanji & compounds for philosophy & religion.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema filsafat & agama.",
+      "guidebookEn": "Master N1 Kanji & compounds for philosophy & religion.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema filsafat & agama.",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "n1_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '禄' mean?",
+              "promptId": "Apa arti dari '禄'?",
+              "japaneseText": "禄",
+              "furiganaText": "さいわい",
+              "romajiText": "roku / saiwai",
+              "audioText": "禄",
+              "correctAnswer": "Allowance, Fief, Grant",
+              "options": [
+                "Allowance, Fief, Grant",
+                "Cekung",
+                "Eventide, Opportunity, Salt water",
+                "Accumulate, Continually, Involvement"
+              ]
+            },
+            {
+              "id": "n1_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "滋",
+              "furiganaText": "シ",
+              "romajiText": "shi",
+              "audioText": "滋",
+              "correctAnswer": "滋",
+              "options": [
+                "軍隊",
+                "肪",
+                "滋",
+                "圭"
+              ]
+            },
+            {
+              "id": "n1_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "棺": "Casket, Coffin",
+                "竣": "End, Finish",
+                "愉": "Happy, Pleasure, Rejoice",
+                "敦": "Industry, Kindliness"
+              }
+            },
+            {
+              "id": "n1_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '愉'?",
+              "promptId": "Bagaimana cara membaca '愉'?",
+              "japaneseText": "愉",
+              "furiganaText": "たのしい",
+              "romajiText": "yu / tanoshii",
+              "audioText": "愉",
+              "targetKanji": "愉",
+              "correctAnswer": "yu / tanoshii",
+              "options": [
+                "sha / ni",
+                "seki / gata",
+                "ななめうしろ",
+                "yu / tanoshii"
+              ]
+            },
+            {
+              "id": "n1_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '敦' mean?",
+              "promptId": "Apa arti dari '敦'?",
+              "japaneseText": "敦",
+              "furiganaText": "あつい",
+              "romajiText": "tai / atsui",
+              "audioText": "敦",
+              "correctAnswer": "Industry, Kindliness",
+              "options": [
+                "Kartu tahun baru",
+                "File, Five, Five-man squad",
+                "Industry, Kindliness",
+                "Adjust, Darning, Mend"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '携' mean?",
+              "promptId": "Apa arti dari '携'?",
+              "japaneseText": "携",
+              "furiganaText": "たずさえる",
+              "romajiText": "kei / tazusaeru",
+              "audioText": "携",
+              "correctAnswer": "Armed with, Bring along, Carry (in hand)",
+              "options": [
+                "Bread, Food, Provisions",
+                "Armed with, Bring along, Carry (in hand)",
+                "Pave, Shop, Store",
+                "Diarrhea"
+              ]
+            },
+            {
+              "id": "n1_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "裁",
+              "furiganaText": "さばく",
+              "romajiText": "sai / sabaku",
+              "audioText": "裁",
+              "correctAnswer": "裁",
+              "options": [
+                "燦",
+                "裁",
+                "炎",
+                "叙"
+              ]
+            },
+            {
+              "id": "n1_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "須": "By all means, Necessarily, Ought",
+                "詔": "Imperial edict",
+                "酢": "Acid, Sour, Tart",
+                "遥": "Distant, Far off, Long ago"
+              }
+            },
+            {
+              "id": "n1_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '酢'?",
+              "promptId": "Bagaimana cara membaca '酢'?",
+              "japaneseText": "酢",
+              "furiganaText": "す",
+              "romajiText": "saku / su",
+              "audioText": "酢",
+              "targetKanji": "酢",
+              "correctAnswer": "saku / su",
+              "options": [
+                "retsu / otoru",
+                "goku",
+                "oou",
+                "saku / su"
+              ]
+            },
+            {
+              "id": "n1_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '遥' mean?",
+              "promptId": "Apa arti dari '遥'?",
+              "japaneseText": "遥",
+              "furiganaText": "はるか",
+              "romajiText": "you / haruka",
+              "audioText": "遥",
+              "correctAnswer": "Distant, Far off, Long ago",
+              "options": [
+                "Distant, Far off, Long ago",
+                "Construct, Erect, Frame",
+                "rantai",
+                "Rejoice, Take pleasure in"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '盲腸' mean?",
+              "promptId": "Apa arti dari '盲腸'?",
+              "japaneseText": "盲腸",
+              "furiganaText": "もうちょう",
+              "romajiText": "もうちょう",
+              "audioText": "盲腸",
+              "correctAnswer": "Usus buntu",
+              "options": [
+                "Bear a grudge, Hatred, Malice",
+                "Usus buntu",
+                "Mengisi",
+                "menggerakan hati, mendesak"
+              ]
+            },
+            {
+              "id": "n1_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "囲碁。将棋",
+              "furiganaText": "いご。しょうぎ",
+              "romajiText": "いご。しょうぎ",
+              "audioText": "囲碁。将棋",
+              "correctAnswer": "囲碁。将棋",
+              "options": [
+                "弘",
+                "囲碁。将棋",
+                "天皇誕生日",
+                "隠"
+              ]
+            },
+            {
+              "id": "n1_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "禍": "Calamity, Curse, Evil",
+                "源": "Origin, Source",
+                "漠": "Desert, Obscure, Vague",
+                "滑": "Fail exam, Slide, Slip"
+              }
+            },
+            {
+              "id": "n1_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '漠'?",
+              "promptId": "Bagaimana cara membaca '漠'?",
+              "japaneseText": "漠",
+              "furiganaText": "バク",
+              "romajiText": "baku",
+              "audioText": "漠",
+              "targetKanji": "漠",
+              "correctAnswer": "baku",
+              "options": [
+                "i / hebi",
+                "you / utai",
+                "katsu / suberu",
+                "baku"
+              ]
+            },
+            {
+              "id": "n1_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '滑' mean?",
+              "promptId": "Apa arti dari '滑'?",
+              "japaneseText": "滑",
+              "furiganaText": "すべる",
+              "romajiText": "katsu / suberu",
+              "audioText": "滑",
+              "correctAnswer": "Fail exam, Slide, Slip",
+              "options": [
+                "Beach, Seashore",
+                "Fail exam, Slide, Slip",
+                "Pure",
+                "After, Back, Behind"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Formal Written Expressions",
+      "titleId": "Unit 8: Ragam Tulis Formal N1",
+      "descriptionEn": "Master N1 Kanji & compounds for formal written expressions.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema ragam tulis formal n1.",
+      "guidebookEn": "Master N1 Kanji & compounds for formal written expressions.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema ragam tulis formal n1.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "n1_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '漏' mean?",
+              "promptId": "Apa arti dari '漏'?",
+              "japaneseText": "漏",
+              "furiganaText": "もらす",
+              "romajiText": "rou / morasu",
+              "audioText": "漏",
+              "correctAnswer": "Escape, Leak, Time",
+              "options": [
+                "Happiness, Welfare",
+                "Escape, Leak, Time",
+                "penjurian",
+                "Arc, Arch, Bow"
+              ]
+            },
+            {
+              "id": "n1_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "頑",
+              "furiganaText": "かたくな",
+              "romajiText": "gan / katakuna",
+              "audioText": "頑",
+              "correctAnswer": "頑",
+              "options": [
+                "記憶",
+                "佐",
+                "頑",
+                "排"
+              ]
+            },
+            {
+              "id": "n1_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "酪": "Broth, Dairy products, Fruit juice",
+                "我慢する": "Bersabar",
+                "徴": "Collect, Indications, Omen",
+                "模": "Copy, Imitation, Mock"
+              }
+            },
+            {
+              "id": "n1_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '徴'?",
+              "promptId": "Bagaimana cara membaca '徴'?",
+              "japaneseText": "徴",
+              "furiganaText": "しるし",
+              "romajiText": "chi / shirushi",
+              "audioText": "徴",
+              "targetKanji": "徴",
+              "correctAnswer": "chi / shirushi",
+              "options": [
+                "ton / buta",
+                "bou",
+                "chi / shirushi",
+                "shi / zuke"
+              ]
+            },
+            {
+              "id": "n1_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '模' mean?",
+              "promptId": "Apa arti dari '模'?",
+              "japaneseText": "模",
+              "furiganaText": "ボ",
+              "romajiText": "bo",
+              "audioText": "模",
+              "correctAnswer": "Copy, Imitation, Mock",
+              "options": [
+                "Copy, Imitation, Mock",
+                "Acquire skill, Mature, Mellow",
+                "Barbarian, Foreign",
+                "Tank, Tub, Vat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '翠' mean?",
+              "promptId": "Apa arti dari '翠'?",
+              "japaneseText": "翠",
+              "furiganaText": "かわせみ",
+              "romajiText": "sui / kawasemi",
+              "audioText": "翠",
+              "correctAnswer": "Green, Kingfisher",
+              "options": [
+                "Treetops, Twig",
+                "Sparkling water",
+                "Green, Kingfisher",
+                "Red snapper, Sea bream"
+              ]
+            },
+            {
+              "id": "n1_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "聡",
+              "furiganaText": "さとい",
+              "romajiText": "sou / satoi",
+              "audioText": "聡",
+              "correctAnswer": "聡",
+              "options": [
+                "聡",
+                "充",
+                "棄",
+                "棋"
+              ]
+            },
+            {
+              "id": "n1_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "電化製品": "Barang elektronik",
+                "儀": "A matter, Affair, Case",
+                "瑳": "Artful smile, Brilliant white luster of a gem, Polish",
+                "綱": "Cable, Class (genus), Cord"
+              }
+            },
+            {
+              "id": "n1_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '瑳'?",
+              "promptId": "Bagaimana cara membaca '瑳'?",
+              "japaneseText": "瑳",
+              "furiganaText": "みがく",
+              "romajiText": "sa / migaku",
+              "audioText": "瑳",
+              "targetKanji": "瑳",
+              "correctAnswer": "sa / migaku",
+              "options": [
+                "sen / urayamu",
+                "sa / migaku",
+                "shiki / ori",
+                "kou / satsuki"
+              ]
+            },
+            {
+              "id": "n1_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '綱' mean?",
+              "promptId": "Apa arti dari '綱'?",
+              "japaneseText": "綱",
+              "furiganaText": "つな",
+              "romajiText": "kou / tsuna",
+              "audioText": "綱",
+              "correctAnswer": "Cable, Class (genus), Cord",
+              "options": [
+                "Butterfly",
+                "Cable, Class (genus), Cord",
+                "Ballot, Label, Sign",
+                "(parallels of) latitude, Horizontal, Left & right"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '稼' mean?",
+              "promptId": "Apa arti dari '稼'?",
+              "japaneseText": "稼",
+              "furiganaText": "かせぐ",
+              "romajiText": "ka / kasegu",
+              "audioText": "稼",
+              "correctAnswer": "Earn money, Earnings, Work",
+              "options": [
+                "Adjust, Darning, Mend",
+                "Blessing, Favor, Grace",
+                "Earn money, Earnings, Work",
+                "Frasa, Kalimat"
+              ]
+            },
+            {
+              "id": "n1_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "熙",
+              "furiganaText": "あきらか",
+              "romajiText": "ki / akiraka",
+              "audioText": "熙",
+              "correctAnswer": "熙",
+              "options": [
+                "徳",
+                "免許",
+                "織",
+                "熙"
+              ]
+            },
+            {
+              "id": "n1_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "潟": "Lagoon",
+                "慰": "Amusement, Cheer, Comfort",
+                "熟": "Acquire skill, Mature, Mellow",
+                "褒めます": "Memuji"
+              }
+            },
+            {
+              "id": "n1_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '熟'?",
+              "promptId": "Bagaimana cara membaca '熟'?",
+              "japaneseText": "熟",
+              "furiganaText": "うれる",
+              "romajiText": "juku / ureru",
+              "audioText": "熟",
+              "targetKanji": "熟",
+              "correctAnswer": "juku / ureru",
+              "options": [
+                "kasegu",
+                "ryaku / koyomi",
+                "shin / okasu",
+                "juku / ureru"
+              ]
+            },
+            {
+              "id": "n1_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '褒めます' mean?",
+              "promptId": "Apa arti dari '褒めます'?",
+              "japaneseText": "褒めます",
+              "furiganaText": "ほめます",
+              "romajiText": "ほめます",
+              "audioText": "褒めます",
+              "correctAnswer": "Memuji",
+              "options": [
+                "Memuji",
+                "Immature, Young",
+                "Bangsawan",
+                "Polish"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Executive N1 Mastery",
+      "titleId": "Unit 9: Penguasaan Eksekutif N1",
+      "descriptionEn": "Master N1 Kanji & compounds for executive n1 mastery.",
+      "descriptionId": "Kuasai Kanji & kosakata N1 untuk tema penguasaan eksekutif n1.",
+      "guidebookEn": "Master N1 Kanji & compounds for executive n1 mastery.",
+      "guidebookId": "Kuasai Kanji & kosakata N1 untuk tema penguasaan eksekutif n1.",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "n1_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Part 1: Core Vocabulary & Kanji",
+          "titleId": "Bagian 1: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '操作' mean?",
+              "promptId": "Apa arti dari '操作'?",
+              "japaneseText": "操作",
+              "furiganaText": "そうさ",
+              "romajiText": "そうさ",
+              "audioText": "操作",
+              "correctAnswer": "Pengoperasian",
+              "options": [
+                "Comrade, Fellow, Office",
+                "Kipas ventilasi",
+                "Pengoperasian",
+                "Wise"
+              ]
+            },
+            {
+              "id": "n1_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "薦",
+              "furiganaText": "すすめる",
+              "romajiText": "sen / susumeru",
+              "audioText": "薦",
+              "correctAnswer": "薦",
+              "options": [
+                "椎",
+                "桑",
+                "垣",
+                "薦"
+              ]
+            },
+            {
+              "id": "n1_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "縦": "Height, Length, Self-indulgent",
+                "誕生日": "Hari ulang tahun",
+                "儒": "Confucian",
+                "遼": "Distant"
+              }
+            },
+            {
+              "id": "n1_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '儒'?",
+              "promptId": "Bagaimana cara membaca '儒'?",
+              "japaneseText": "儒",
+              "furiganaText": "ジュ",
+              "romajiText": "ju",
+              "audioText": "儒",
+              "targetKanji": "儒",
+              "correctAnswer": "ju",
+              "options": [
+                "etsu",
+                "fun",
+                "ju",
+                "daitouryou"
+              ]
+            },
+            {
+              "id": "n1_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '遼' mean?",
+              "promptId": "Apa arti dari '遼'?",
+              "japaneseText": "遼",
+              "furiganaText": "リョウ",
+              "romajiText": "ryou",
+              "audioText": "遼",
+              "correctAnswer": "Distant",
+              "options": [
+                "Distant",
+                "Pengacara",
+                "Big dipper, Dots and cross radical (no. 68), Sake dipper",
+                "Sopan,hati-hati,rapi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Part 2: Core Vocabulary & Kanji",
+          "titleId": "Bagian 2: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n1_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '錦' mean?",
+              "promptId": "Apa arti dari '錦'?",
+              "japaneseText": "錦",
+              "furiganaText": "にしき",
+              "romajiText": "kin / nishiki",
+              "audioText": "錦",
+              "correctAnswer": "Brocade, Fine dress, Honors",
+              "options": [
+                "Sapling, Seedling, Shoot",
+                "(kokuji), Bounding-box, Frame",
+                "Brocade, Fine dress, Honors",
+                "Furthermore, Still, Yet"
+              ]
+            },
+            {
+              "id": "n1_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "矯",
+              "furiganaText": "ためる",
+              "romajiText": "kyou / tameru",
+              "audioText": "矯",
+              "correctAnswer": "矯",
+              "options": [
+                "矯",
+                "琉",
+                "亜",
+                "渥"
+              ]
+            },
+            {
+              "id": "n1_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "謡": "Ballad, Noh chanting, Sing",
+                "新鮮": "segar, fresh",
+                "懲": "Chastise, Discipline, Penal",
+                "燦": "Brilliant"
+              }
+            },
+            {
+              "id": "n1_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '懲'?",
+              "promptId": "Bagaimana cara membaca '懲'?",
+              "japaneseText": "懲",
+              "furiganaText": "こらしめる",
+              "romajiText": "chou / korashimeru",
+              "audioText": "懲",
+              "targetKanji": "懲",
+              "correctAnswer": "chou / korashimeru",
+              "options": [
+                "ko / tora",
+                "kazai",
+                "chou / korashimeru",
+                "chou / tsuri"
+              ]
+            },
+            {
+              "id": "n1_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '燦' mean?",
+              "promptId": "Apa arti dari '燦'?",
+              "japaneseText": "燦",
+              "furiganaText": "あきらか",
+              "romajiText": "san / akiraka",
+              "audioText": "燦",
+              "correctAnswer": "Brilliant",
+              "options": [
+                "Carry through, Practice, Step on",
+                "Brilliant",
+                "Arrest, Constrict, Fasten",
+                "Menjadi kotor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Part 3: Core Vocabulary & Kanji",
+          "titleId": "Bagian 3: Kosakata & Kanji Inti",
+          "xpReward": 40,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n1_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '韻' mean?",
+              "promptId": "Apa arti dari '韻'?",
+              "japaneseText": "韻",
+              "furiganaText": "イン",
+              "romajiText": "in",
+              "audioText": "韻",
+              "correctAnswer": "Elegance, Rhyme, Tone",
+              "options": [
+                "Elegance, Rhyme, Tone",
+                "Pingpong",
+                "Alternation, Transfer",
+                "Abandon, Discard, Reject"
+              ]
+            },
+            {
+              "id": "n1_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Tap the word you hear",
+              "promptId": "Pilih kata yang kamu dengar",
+              "japaneseText": "騎",
+              "furiganaText": "キ",
+              "romajiText": "ki",
+              "audioText": "騎",
+              "correctAnswer": "騎",
+              "options": [
+                "騎",
+                "殴る",
+                "秦",
+                "槙"
+              ]
+            },
+            {
+              "id": "n1_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match the Japanese words with their meanings",
+              "promptId": "Cocokkan kata Jepang dengan artinya",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "繰": "Look up, Reel, Refer to",
+                "藩": "Clan, Enclosure",
+                "離婚します": "Bercerai",
+                "礎": "Cornerstone, Foundation stone"
+              }
+            },
+            {
+              "id": "n1_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '離婚します'?",
+              "promptId": "Bagaimana cara membaca '離婚します'?",
+              "japaneseText": "離婚します",
+              "furiganaText": "りこんします",
+              "romajiText": "りこんします",
+              "audioText": "離婚します",
+              "targetKanji": "離",
+              "correctAnswer": "りこんします",
+              "options": [
+                "りこんします",
+                "くわしい",
+                "ya / iru",
+                "shou / kane"
+              ]
+            },
+            {
+              "id": "n1_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '礎' mean?",
+              "promptId": "Apa arti dari '礎'?",
+              "japaneseText": "礎",
+              "furiganaText": "いしずえ",
+              "romajiText": "so / ishizue",
+              "audioText": "礎",
+              "correctAnswer": "Cornerstone, Foundation stone",
+              "options": [
+                "Build, Character, Crank",
+                "Brew, Cause",
+                "Cornerstone, Foundation stone",
+                "Hobi , kegemaran"
               ]
             }
           ]

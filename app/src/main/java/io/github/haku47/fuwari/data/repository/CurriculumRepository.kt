@@ -30,7 +30,7 @@ class CurriculumRepository(
     private val json: Json
 ) {
     private fun targetSeedVersion(jlptLevel: String): Int = when (jlptLevel.uppercase()) {
-        "N5", "N4" -> 2
+        "N5", "N4", "N3", "N2", "N1" -> 2
         else -> 1
     }
 
