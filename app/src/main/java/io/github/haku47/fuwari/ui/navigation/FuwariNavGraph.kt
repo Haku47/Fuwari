@@ -28,6 +28,8 @@ import androidx.navigation.navArgument
 import io.github.haku47.fuwari.core.di.AppContainer
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraViewModel
+import io.github.haku47.fuwari.ui.screens.auth.AuthScreen
+import io.github.haku47.fuwari.ui.screens.auth.AuthViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
 import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
@@ -54,7 +56,8 @@ private val BOTTOM_TABS = listOf(
 
 @Composable
 fun FuwariNavGraph(
-    container: AppContainer
+    container: AppContainer,
+    startDestination: String = FuwariRoutes.PATH
 ) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -84,6 +87,7 @@ fun FuwariNavGraph(
     }
     val profileViewModel = remember {
         ProfileViewModel(
+            authRepository = container.authRepository,
             progressRepository = container.progressRepository,
             preferencesRepository = container.preferencesRepository,
             ttsManager = container.ttsManager
@@ -136,9 +140,36 @@ fun FuwariNavGraph(
     ) { innerPadding ->
         NavHost(
             navController = navController,
-            startDestination = FuwariRoutes.PATH,
+            startDestination = startDestination,
             modifier = Modifier.padding(bottom = if (showBottomBar) innerPadding.calculateBottomPadding() else innerPadding.calculateTopPadding() * 0f)
         ) {
+            composable(FuwariRoutes.AUTH) {
+                val authViewModel = remember {
+                    AuthViewModel(
+                        authRepository = container.authRepository,
+                        progressRepository = container.progressRepository,
+                        preferencesRepository = container.preferencesRepository
+                    )
+                }
+                val state by authViewModel.uiState.collectAsStateWithLifecycle()
+                val onAuthDone = {
+                    navController.navigate(FuwariRoutes.PATH) {
+                        popUpTo(FuwariRoutes.AUTH) { inclusive = true }
+                    }
+                }
+                AuthScreen(
+                    uiState = state,
+                    onSwitchMode = authViewModel::switchMode,
+                    onLogin = { id, pw -> authViewModel.login(id, pw, onAuthDone) },
+                    onRegister = { u, e, p, cp, q, a ->
+                        authViewModel.register(u, e, p, cp, q, a, onAuthDone)
+                    },
+                    onLookupQuestion = authViewModel::lookupSecurityQuestion,
+                    onResetPassword = authViewModel::resetPassword,
+                    onContinueAsGuest = { authViewModel.continueAsGuest(onAuthDone) }
+                )
+            }
+
             composable(FuwariRoutes.PATH) {
                 val state by pathViewModel.uiState.collectAsStateWithLifecycle()
                 LearningPathScreen(
@@ -200,7 +231,14 @@ fun FuwariNavGraph(
                     onGenerateBackupJson = profileViewModel::generateBackupJson,
                     onImportBackupJson = profileViewModel::importBackupJson,
                     onExportSuccess = profileViewModel::notifyExportSuccess,
-                    onClearMessage = profileViewModel::clearBackupMessage
+                    onClearMessage = profileViewModel::clearBackupMessage,
+                    onLogout = {
+                        profileViewModel.logout {
+                            navController.navigate(FuwariRoutes.AUTH) {
+                                popUpTo(0) { inclusive = true }
+                            }
+                        }
+                    }
                 )
             }
 

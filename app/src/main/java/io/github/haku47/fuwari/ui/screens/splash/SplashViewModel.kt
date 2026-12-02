@@ -4,6 +4,7 @@ import androidx.compose.runtime.Immutable
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
+import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
@@ -21,12 +22,14 @@ import kotlinx.coroutines.launch
 @Immutable
 data class SplashUiState(
     val isAppReady: Boolean = false,
+    val isLoggedIn: Boolean = false,
     val progress: Float = 0.15f,
     val statusLabel: String = "Preparing Fuwari..."
 )
 
 class SplashViewModel(
     private val preferencesRepository: UserPreferencesRepository,
+    private val authRepository: AuthRepository,
     private val progressRepository: ProgressRepository,
     private val curriculumRepository: CurriculumRepository,
     private val kanjiRepository: KanjiRepository,
@@ -58,8 +61,9 @@ class SplashViewModel(
                 ttsManager.warmUp()
             }
 
+            val loggedIn = authRepository.getCurrentUserSnapshot() != null
             awaitAll(taskA, taskB, taskC)
-            _uiState.update { it.copy(progress = 1.0f, isAppReady = true) }
+            _uiState.update { it.copy(progress = 1.0f, isLoggedIn = loggedIn, isAppReady = true) }
         }
     }
 }

@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.data.repository.AppLanguage
+import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.ThemeMode
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
@@ -40,6 +41,7 @@ data class ProfileUiState(
 )
 
 class ProfileViewModel(
+    private val authRepository: AuthRepository,
     private val progressRepository: ProgressRepository,
     private val preferencesRepository: UserPreferencesRepository,
     private val ttsManager: JapaneseTtsManager
@@ -138,5 +140,12 @@ class ProfileViewModel(
 
     fun clearBackupMessage() {
         backupMessageFlow.value = null
+    }
+
+    fun logout(onLoggedOut: () -> Unit) {
+        viewModelScope.launch {
+            authRepository.logout()
+            onLoggedOut()
+        }
     }
 }

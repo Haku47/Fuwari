@@ -3,8 +3,10 @@ package io.github.haku47.fuwari.core.di
 import android.content.Context
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.data.local.FuwariDatabase
+import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
+import io.github.haku47.fuwari.data.repository.LocalAuthRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.usecase.PlacementTestEngine
@@ -35,6 +37,13 @@ class AppContainer(context: Context) {
 
     val preferencesRepository: UserPreferencesRepository by lazy {
         UserPreferencesRepository(appContext)
+    }
+
+    val authRepository: AuthRepository by lazy {
+        LocalAuthRepository(
+            context = appContext,
+            json = json
+        )
     }
 
     val streakAndXpEngine: StreakAndXpEngine by lazy {

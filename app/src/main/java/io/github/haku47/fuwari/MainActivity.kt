@@ -28,6 +28,7 @@ class MainActivity : ComponentActivity() {
         val container = (application as FuwariApp).container
         splashViewModel = SplashViewModel(
             preferencesRepository = container.preferencesRepository,
+            authRepository = container.authRepository,
             progressRepository = container.progressRepository,
             curriculumRepository = container.curriculumRepository,
             kanjiRepository = container.kanjiRepository,
@@ -40,6 +41,7 @@ class MainActivity : ComponentActivity() {
         }
 
         setContent {
+            val splashState by splashViewModel.uiState.collectAsStateWithLifecycle()
             val prefs by container.preferencesRepository.preferencesFlow.collectAsStateWithLifecycle(
                 initialValue = container.preferencesRepository.defaultPreferences
             )
@@ -49,8 +51,15 @@ class MainActivity : ComponentActivity() {
                 ThemeMode.DARK -> true
             }
 
-            FuwariTheme(darkTheme = isDark) {
-                FuwariNavGraph(container = container)
+            if (splashState.isAppReady) {
+                val startDest = if (splashState.isLoggedIn) {
+                    io.github.haku47.fuwari.ui.navigation.FuwariRoutes.PATH
+                } else {
+                    io.github.haku47.fuwari.ui.navigation.FuwariRoutes.AUTH
+                }
+                FuwariTheme(darkTheme = isDark) {
+                    FuwariNavGraph(container = container, startDestination = startDest)
+                }
             }
         }
     }

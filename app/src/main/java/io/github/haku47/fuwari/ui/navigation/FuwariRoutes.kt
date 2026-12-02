@@ -2,6 +2,7 @@ package io.github.haku47.fuwari.ui.navigation
 
 object FuwariRoutes {
     const val SPLASH = "splash"
+    const val AUTH = "auth"
     const val PATH = "tab_path"
     const val AKSARA = "tab_aksara"
     const val PRACTICE = "tab_practice"

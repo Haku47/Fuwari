@@ -99,6 +99,7 @@ fun ProfileScreen(
     onImportBackupJson: (String) -> Unit,
     onExportSuccess: () -> Unit,
     onClearMessage: () -> Unit,
+    onLogout: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -601,6 +602,20 @@ fun ProfileScreen(
                                 onValueChange = onSetTtsSpeed,
                                 valueRange = 0.6f..1.4f,
                                 steps = 7
+                            )
+                        }
+
+                        Spacer(Modifier.height(14.dp))
+
+                        Fuwari3DButton(
+                            onClick = onLogout,
+                            containerColor = colors.coralPrimary,
+                            shadowColor = colors.coralShadow,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(
+                                text = if (isId) "KELUAR / GANTI AKUN" else "LOGOUT / SWITCH ACCOUNT",
+                                style = MaterialTheme.typography.labelLarge
                             )
                         }
                     }
