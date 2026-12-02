@@ -50,4 +50,7 @@ interface ProgressDao {
 
     @Query("DELETE FROM mistakes")
     suspend fun clearAllMistakes()
+
+    @Query("DELETE FROM card_mastery")
+    suspend fun clearAllMastery()
 }

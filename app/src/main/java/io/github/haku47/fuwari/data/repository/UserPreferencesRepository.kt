@@ -105,4 +105,11 @@ class UserPreferencesRepository(private val context: Context) {
     suspend fun setCurriculumSeedVersion(level: String, version: Int) {
         context.dataStore.edit { it[intPreferencesKey("curriculum_seed_${level.lowercase()}")] = version }
     }
+
+    suspend fun getAccountSnapshot(userId: String): String? =
+        context.dataStore.data.first()[stringPreferencesKey("account_snapshot_$userId")]
+
+    suspend fun saveAccountSnapshot(userId: String, backupJson: String) {
+        context.dataStore.edit { it[stringPreferencesKey("account_snapshot_$userId")] = backupJson }
+    }
 }

@@ -28,6 +28,7 @@ data class ProfileUiState(
     val streakDays: Int = 0,
     val completedLessonsCount: Int = 0,
     val kanjiMasteredCount: Int = 0,
+    val jlptProgressMap: Map<String, Float> = emptyMap(),
     val streakHistoryEpochDays: ImmutableList<Long> = persistentListOf(),
     val themeMode: ThemeMode = ThemeMode.DARK,
     val language: AppLanguage = AppLanguage.ID,
@@ -63,6 +64,7 @@ class ProfileViewModel(
             streakDays = progress.streakDays,
             completedLessonsCount = progress.completedLessonIds.size,
             kanjiMasteredCount = masteryCount,
+            jlptProgressMap = computeJlptProgress(progress.completedLessonIds),
             streakHistoryEpochDays = progress.streakHistoryEpochDays.toImmutableList(),
             themeMode = prefs.themeMode,
             language = prefs.language,
@@ -144,8 +146,23 @@ class ProfileViewModel(
 
     fun logout(onLoggedOut: () -> Unit) {
         viewModelScope.launch {
+            val user = authRepository.getCurrentUserSnapshot()
+            if (user != null && !user.isGuest) {
+                val snapshot = progressRepository.exportBackupJson()
+                preferencesRepository.saveAccountSnapshot(user.id, snapshot)
+            }
+            progressRepository.resetProgress()
             authRepository.logout()
             onLoggedOut()
+        }
+    }
+
+    private fun computeJlptProgress(completedLessonIds: List<String>): Map<String, Float> {
+        val totals = mapOf("N5" to 28, "N4" to 28, "N3" to 2, "N2" to 2, "N1" to 2)
+        return totals.mapValues { (level, total) ->
+            val prefix = "${level.lowercase()}_"
+            val done = completedLessonIds.count { it.startsWith(prefix) }
+            (done.toFloat() / total.toFloat()).coerceIn(0f, 1f)
         }
     }
 }

@@ -367,8 +367,9 @@ fun ProfileScreen(
                                         }
                                     }
                                     Spacer(Modifier.height(6.dp))
+                                    val levelProgress = uiState.jlptProgressMap[level] ?: 0f
                                     FuwariProgressBar(
-                                        progress = if (isCurrentLevel) 0.65f else if (level < uiState.currentJlpt) 1f else 0.12f,
+                                        progress = levelProgress,
                                         fillColor = barColor,
                                         trackColor = colors.cardBorder,
                                         modifier = Modifier

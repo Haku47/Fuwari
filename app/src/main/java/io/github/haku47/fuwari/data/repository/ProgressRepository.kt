@@ -34,8 +34,29 @@ class ProgressRepository(
 
     suspend fun ensureLocalProfile() = withContext(Dispatchers.IO) {
         if (progressDao.getUserProgress() == null) {
-            progressDao.upsertUserProgress(UserProgressEntity())
+            progressDao.upsertUserProgress(UserProgressEntity(avatarColorHex = "#6C7BFF"))
         }
+    }
+
+    suspend fun resetProgress(displayName: String = "Fuwari Learner") = withContext(Dispatchers.IO) {
+        progressDao.upsertUserProgress(
+            UserProgressEntity(
+                id = 1,
+                displayName = displayName.trim().ifBlank { "Fuwari Learner" },
+                avatarColorHex = "#6C7BFF",
+                currentJlpt = "N5",
+                totalXp = 0,
+                streakDays = 0,
+                lastActiveEpochDay = 0L,
+                hearts = 5,
+                completedLessonIds = emptyList(),
+                legendaryLessonIds = emptyList(),
+                unlockedJlptLevels = listOf("N5", "N4", "N3", "N2", "N1"),
+                streakHistoryEpochDays = emptyList()
+            )
+        )
+        progressDao.clearAllMistakes()
+        progressDao.clearAllMastery()
     }
 
     suspend fun validateDailyStreak() = withContext(Dispatchers.IO) {

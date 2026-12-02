@@ -60,7 +60,12 @@ class AuthViewModel(
             _uiState.update { it.copy(isLoading = true, errorMessage = null, successMessage = null) }
             val result = authRepository.login(identifier, password)
             result.onSuccess { user ->
-                syncProfileName(user.username)
+                val snapshot = preferencesRepository.getAccountSnapshot(user.id)
+                if (snapshot != null) {
+                    progressRepository.importBackupJson(snapshot)
+                } else {
+                    progressRepository.resetProgress(user.username)
+                }
                 _uiState.update { it.copy(isLoading = false) }
                 onAuthenticated()
             }.onFailure { err ->
@@ -93,7 +98,7 @@ class AuthViewModel(
             _uiState.update { it.copy(isLoading = true, errorMessage = null, successMessage = null) }
             val result = authRepository.register(username, email, password, securityQuestion, securityAnswer)
             result.onSuccess { user ->
-                syncProfileName(user.username)
+                progressRepository.resetProgress(user.username)
                 _uiState.update { it.copy(isLoading = false) }
                 onAuthenticated()
             }.onFailure { err ->
@@ -160,7 +165,8 @@ class AuthViewModel(
     fun continueAsGuest(onAuthenticated: () -> Unit) {
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, errorMessage = null) }
-            authRepository.continueAsGuest()
+            val guest = authRepository.continueAsGuest()
+            progressRepository.resetProgress(guest.username)
             _uiState.update { it.copy(isLoading = false) }
             onAuthenticated()
         }
