@@ -53,6 +53,7 @@ class AppContainer(context: Context) {
         CurriculumRepository(
             context = appContext,
             curriculumDao = database.curriculumDao(),
+            preferencesRepository = preferencesRepository,
             json = json
         )
     }

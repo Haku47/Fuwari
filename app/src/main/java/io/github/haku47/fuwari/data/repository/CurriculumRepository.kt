@@ -26,22 +26,35 @@ import kotlinx.serialization.json.decodeFromStream
 class CurriculumRepository(
     private val context: Context,
     private val curriculumDao: CurriculumDao,
+    private val preferencesRepository: UserPreferencesRepository,
     private val json: Json
 ) {
+    private fun targetSeedVersion(jlptLevel: String): Int = when (jlptLevel.uppercase()) {
+        "N5", "N4" -> 2
+        else -> 1
+    }
+
     suspend fun isInitialSeedComplete(): Boolean = withContext(Dispatchers.IO) {
         curriculumDao.getUnitCount() > 0
     }
 
     suspend fun ensureInitialSeed() = withContext(Dispatchers.IO) {
-        if (curriculumDao.getUnitCountForLevel("N5") == 0) {
-            importLevelFromAssets("N5")
-        }
+        ensureLevelLoaded("N5")
     }
 
     @OptIn(ExperimentalSerializationApi::class)
     suspend fun ensureLevelLoaded(jlptLevel: String) = withContext(Dispatchers.IO) {
-        if (curriculumDao.getUnitCountForLevel(jlptLevel) == 0) {
+        val count = curriculumDao.getUnitCountForLevel(jlptLevel)
+        val savedVersion = preferencesRepository.getCurriculumSeedVersion(jlptLevel)
+        val targetVersion = targetSeedVersion(jlptLevel)
+        if (count == 0 || savedVersion < targetVersion) {
+            if (count > 0) {
+                curriculumDao.deleteExercisesForLevel("${jlptLevel.lowercase()}_")
+                curriculumDao.deleteLessonsForLevel(jlptLevel)
+                curriculumDao.deleteUnitsForLevel(jlptLevel)
+            }
             importLevelFromAssets(jlptLevel)
+            preferencesRepository.setCurriculumSeedVersion(jlptLevel, targetVersion)
         }
     }
 

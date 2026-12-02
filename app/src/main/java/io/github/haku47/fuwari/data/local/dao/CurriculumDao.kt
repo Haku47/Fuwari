@@ -43,6 +43,15 @@ interface CurriculumDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertExercises(exercises: List<ExerciseEntity>)
 
+    @Query("DELETE FROM exercises WHERE lessonId LIKE :jlptPrefix || '%'")
+    suspend fun deleteExercisesForLevel(jlptPrefix: String)
+
+    @Query("DELETE FROM lessons WHERE jlptLevel = :jlptLevel")
+    suspend fun deleteLessonsForLevel(jlptLevel: String)
+
+    @Query("DELETE FROM units WHERE jlptLevel = :jlptLevel")
+    suspend fun deleteUnitsForLevel(jlptLevel: String)
+
     @Transaction
     suspend fun insertCurriculumBatch(
         units: List<UnitEntity>,

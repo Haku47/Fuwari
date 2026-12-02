@@ -98,4 +98,11 @@ class UserPreferencesRepository(private val context: Context) {
     suspend fun setKanjiSeedVersion(version: Int) {
         context.dataStore.edit { it[Keys.KANJI_SEED_VERSION] = version }
     }
+
+    suspend fun getCurriculumSeedVersion(level: String): Int =
+        context.dataStore.data.first()[intPreferencesKey("curriculum_seed_${level.lowercase()}")] ?: 0
+
+    suspend fun setCurriculumSeedVersion(level: String, version: Int) {
+        context.dataStore.edit { it[intPreferencesKey("curriculum_seed_${level.lowercase()}")] = version }
+    }
 }
