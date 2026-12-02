@@ -29,7 +29,7 @@ class KanjiRepository(
     private val json: Json
 ) {
     companion object {
-        const val CURRENT_KANJI_SEED_VERSION = 2
+        const val CURRENT_KANJI_SEED_VERSION = 3
     }
 
     @OptIn(ExperimentalSerializationApi::class)

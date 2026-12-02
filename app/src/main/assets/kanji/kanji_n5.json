@@ -3400,5 +3400,38 @@
         "meaningId": "Ruang tamu"
       }
     ]
+  },
+  {
+    "id": "kanji_n5_kyou_cap",
+    "character": "京",
+    "category": "KANJI",
+    "jlptLevel": "N5",
+    "strokeCount": 8,
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [],
+    "romaji": "kyou",
+    "meaningEn": "Capital",
+    "meaningId": "Ibu kota",
+    "radicals": [
+      "亠"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "東京行き",
+        "reading": "とうきょういき",
+        "meaningEn": "Tujuan tokyo",
+        "meaningId": "Tujuan tokyo"
+      },
+      {
+        "word": "上京",
+        "reading": "joukyou",
+        "meaningEn": "menuju ke ibu kota (tokyo)",
+        "meaningId": "menuju ke ibu kota (tokyo)"
+      }
+    ]
   }
 ]
