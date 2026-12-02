@@ -6461,5 +6461,158 @@
         "meaningId": "Hari pengumpulan sampah"
       }
     ]
+  },
+  {
+    "id": "kanji_n4_4ee3",
+    "character": "代",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "タイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "-が.わり",
+      "-がわ.り",
+      "か.える",
+      "か.わり"
+    ],
+    "romaji": "tai / gawari",
+    "meaningEn": "Age, Change, Charge",
+    "meaningId": "Age, Change, Charge",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "電報代",
+        "reading": "でんぽうだい",
+        "meaningEn": "Biaya telegram",
+        "meaningId": "Biaya telegram"
+      },
+      {
+        "word": "電話代",
+        "reading": "でんわだい",
+        "meaningEn": "Rekening telepon, biaya telepon",
+        "meaningId": "Rekening telepon, biaya telepon"
+      },
+      {
+        "word": "～代",
+        "reading": "～だい",
+        "meaningEn": "Rekening, ongkos, tarif, sewa, biaya",
+        "meaningId": "Rekening, ongkos, tarif, sewa, biaya"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_6b7b",
+    "character": "死",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "し.に-",
+      "し.ぬ"
+    ],
+    "romaji": "shi / shini",
+    "meaningEn": "Death, Die",
+    "meaningId": "Death, Die",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "死にます",
+        "reading": "しにます",
+        "meaningEn": "Meninggal, mati",
+        "meaningId": "Meninggal, mati"
+      },
+      {
+        "word": "死亡",
+        "reading": "shibou",
+        "meaningEn": "kematian",
+        "meaningId": "kematian"
+      },
+      {
+        "word": "死体",
+        "reading": "shitai",
+        "meaningEn": "mayat",
+        "meaningId": "mayat"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_670d",
+    "character": "服",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "romaji": "fuku",
+    "meaningEn": "Admit, Clothing, Discharge",
+    "meaningId": "Admit, Clothing, Discharge",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "子供の服",
+        "reading": "こどものふく",
+        "meaningEn": "Pakaian anak",
+        "meaningId": "Pakaian anak"
+      },
+      {
+        "word": "紳士服",
+        "reading": "しんしふく",
+        "meaningEn": "Pakaian pria",
+        "meaningId": "Pakaian pria"
+      },
+      {
+        "word": "婦人服",
+        "reading": "ふじんふく",
+        "meaningEn": "Pakaian wanita",
+        "meaningId": "Pakaian wanita"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_66dc",
+    "character": "曜",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 18,
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "romaji": "you",
+    "meaningEn": "Weekday",
+    "meaningId": "Weekday",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "月曜日",
+        "reading": "げつようび",
+        "meaningEn": "Hari senin",
+        "meaningId": "Hari senin"
+      },
+      {
+        "word": "火曜日",
+        "reading": "かようび",
+        "meaningEn": "Hari selasa",
+        "meaningId": "Hari selasa"
+      },
+      {
+        "word": "水曜日",
+        "reading": "すいようび",
+        "meaningEn": "Hari rabo",
+        "meaningId": "Hari rabo"
+      }
+    ]
   }
 ]

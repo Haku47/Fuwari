@@ -87,7 +87,7 @@ Fuwari/
 3. Pastikan file `local.properties` memiliki `sdk.dir` yang sesuai dengan lokasi Android SDK di komputer Anda.
 4. Lakukan **Sync Project with Gradle Files**, lalu jalankan ke emulator/perangkat (**Run**) atau build APK melalui **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
 
-> **Catatan:** Saat ini repositori belum menyertakan Gradle Wrapper (`gradlew` / `gradlew.bat`), sehingga proses build disarankan langsung melalui Android Studio.
+> **Catatan:** Anda juga dapat melakukan build langsung dari terminal menggunakan Gradle Wrapper (`./gradlew assembleDebug` atau `gradlew.bat assembleDebug`).
 
 ---
 
@@ -99,3 +99,9 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 - [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur & peningkatan teknis.
 - [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi.
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
+
+---
+
+## Atribusi Data
+
+- Data Kanji JLPT N5–N1 dilengkapi menggunakan dataset [jlpt_kanji_json_msgpack](https://github.com/christianytan/jlpt_kanji_json_msgpack) / [kanjiapi.dev](https://kanjiapi.dev/) yang bersumber dari file kamus **EDICT** & **KANJIDIC** milik *Electronic Dictionary Research and Development Group (EDRDG)* serta daftar JLPT dari Jonathan Waller.
