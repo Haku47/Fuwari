@@ -32,6 +32,8 @@ data class AksaraUiState(
     val searchQuery: String = "",
     val isIndonesian: Boolean = true,
     val showStrokeGuide: Boolean = true,
+    val isTtsReady: Boolean = true,
+    val deafFriendlyMode: Boolean = false,
     val items: ImmutableList<KanjiItem> = persistentListOf(),
     val selectedItem: KanjiItem? = null
 )
@@ -73,7 +75,8 @@ class AksaraViewModel(
         searchQueryFlow,
         preferencesRepository.preferencesFlow,
         itemsFlow,
-        selectedIdFlow
+        selectedIdFlow,
+        ttsManager.isReady
     ) { values ->
         val tab = values[0] as AksaraTab
         val jlpt = values[1] as String
@@ -83,6 +86,7 @@ class AksaraViewModel(
         @Suppress("UNCHECKED_CAST")
         val rawItems = values[5] as ImmutableList<KanjiItem>
         val selectedId = values[6] as String?
+        val ttsReady = values[7] as Boolean
 
         val filtered = if (radical != null) {
             rawItems.filter { radical in it.radicals }.toImmutableList()
@@ -97,6 +101,8 @@ class AksaraViewModel(
             searchQuery = query,
             isIndonesian = prefs.language == AppLanguage.ID,
             showStrokeGuide = prefs.showStrokeGuide,
+            isTtsReady = ttsReady,
+            deafFriendlyMode = prefs.deafFriendlyMode,
             items = filtered,
             selectedItem = selectedId?.let { id -> rawItems.firstOrNull { it.id == id } }
         )

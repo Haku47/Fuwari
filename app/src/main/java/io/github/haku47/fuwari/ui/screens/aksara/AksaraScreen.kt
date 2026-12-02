@@ -287,6 +287,8 @@ fun AksaraScreen(
             item = selected,
             isIndonesian = uiState.isIndonesian,
             showStrokeGuide = uiState.showStrokeGuide,
+            isTtsReady = uiState.isTtsReady,
+            deafFriendlyMode = uiState.deafFriendlyMode,
             onDismiss = { onOpenDetail(null) },
             onSpeak = onSpeak,
             onToggleBookmark = { onToggleBookmark(selected) },

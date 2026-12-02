@@ -30,9 +30,13 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import android.content.Intent
+import android.speech.tts.TextToSpeech
+import androidx.compose.ui.platform.LocalContext
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import io.github.haku47.fuwari.ui.components.Fuwari3DButton
 import io.github.haku47.fuwari.ui.components.Fuwari3DCard
@@ -45,6 +49,8 @@ fun KanjiDetailSheet(
     item: KanjiItem,
     isIndonesian: Boolean,
     showStrokeGuide: Boolean,
+    isTtsReady: Boolean = true,
+    deafFriendlyMode: Boolean = false,
     onDismiss: () -> Unit,
     onSpeak: (String) -> Unit,
     onToggleBookmark: () -> Unit,
@@ -52,6 +58,7 @@ fun KanjiDetailSheet(
     onSrsRate: (Int) -> Unit
 ) {
     val colors = FuwariTheme.colors
+    val context = LocalContext.current
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -122,13 +129,22 @@ fun KanjiDetailSheet(
                 }
 
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    IconButton(onClick = { onSpeak(item.character) }) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
-                            contentDescription = "Speak",
-                            tint = colors.skyPrimary,
-                            modifier = Modifier.size(26.dp)
-                        )
+                    if (!deafFriendlyMode) {
+                        val heroSpeakText = if (item.category == "KANJI") {
+                            item.kunyomi.firstOrNull()?.replace(".", "")
+                                ?: item.onyomi.firstOrNull()
+                                ?: item.character
+                        } else {
+                            item.character
+                        }
+                        IconButton(onClick = { onSpeak(heroSpeakText) }) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = "Speak",
+                                tint = colors.skyPrimary,
+                                modifier = Modifier.size(26.dp)
+                            )
+                        }
                     }
                     IconButton(onClick = onToggleBookmark) {
                         Icon(
@@ -142,6 +158,54 @@ fun KanjiDetailSheet(
             }
 
             Spacer(Modifier.height(16.dp))
+
+            if (!isTtsReady && !deafFriendlyMode) {
+                Surface(
+                    shape = RoundedCornerShape(12.dp),
+                    color = colors.coralContainer,
+                    border = BorderStroke(1.dp, colors.coralPrimary.copy(alpha = 0.5f)),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Row(
+                        modifier = Modifier.padding(12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text(
+                            text = if (isIndonesian) {
+                                "Suara TTS Jepang (ja-JP) belum terpasang di perangkat."
+                            } else {
+                                "Japanese TTS voice (ja-JP) is not installed on this device."
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.textPrimary,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = colors.coralPrimary,
+                            modifier = Modifier.clickable {
+                                runCatching {
+                                    context.startActivity(
+                                        Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA)
+                                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                                    )
+                                }
+                            }
+                        ) {
+                            Text(
+                                text = if (isIndonesian) "Pasang" else "Install",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White,
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                            )
+                        }
+                    }
+                }
+                Spacer(Modifier.height(14.dp))
+            }
 
             // Stroke Order Interactive Canvas
             if (item.strokePathsSvg.isNotEmpty()) {
@@ -183,8 +247,22 @@ fun KanjiDetailSheet(
                                     text = item.onyomi.joinToString(" ・ "),
                                     style = MaterialTheme.typography.bodyLarge,
                                     fontWeight = FontWeight.Bold,
-                                    color = colors.textPrimary
+                                    color = colors.textPrimary,
+                                    modifier = Modifier.weight(1f)
                                 )
+                                if (!deafFriendlyMode) {
+                                    IconButton(
+                                        onClick = { onSpeak(item.onyomi.first()) },
+                                        modifier = Modifier.size(32.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
+                                            contentDescription = "Speak Onyomi",
+                                            tint = colors.skyPrimary,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
+                                }
                             }
                         }
 
@@ -211,8 +289,22 @@ fun KanjiDetailSheet(
                                     text = item.kunyomi.joinToString(" ・ "),
                                     style = MaterialTheme.typography.bodyLarge,
                                     fontWeight = FontWeight.Bold,
-                                    color = colors.matchaPrimary
+                                    color = colors.matchaPrimary,
+                                    modifier = Modifier.weight(1f)
                                 )
+                                if (!deafFriendlyMode) {
+                                    IconButton(
+                                        onClick = { onSpeak(item.kunyomi.first().replace(".", "")) },
+                                        modifier = Modifier.size(32.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
+                                            contentDescription = "Speak Kunyomi",
+                                            tint = colors.matchaPrimary,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
+                                }
                             }
                         }
                     }
