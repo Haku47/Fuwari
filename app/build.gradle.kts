@@ -55,6 +55,68 @@ android {
     }
 }
 
+val generatedTransparencyDir = layout.buildDirectory.dir("generated/source/fuwariTransparency")
+
+val generateSourceTransparency by tasks.registering {
+    val rootDirFile = rootProject.projectDir
+    val outDir = generatedTransparencyDir
+    outputs.dir(outDir)
+    outputs.upToDateWhen { false }
+    doLast {
+        val skipDirs = setOf(".git", ".gradle", ".kotlin", ".idea", "build", "wrapper", ".vscode")
+        val trackedExts = setOf("kt", "kts", "xml", "json", "md", "pro", "properties", "toml", "txt")
+        var ktLines = 0L
+        var ktFiles = 0
+        var totalLines = 0L
+        var totalFiles = 0
+
+        fun scan(dir: File) {
+            val children = dir.listFiles() ?: return
+            for (child in children) {
+                if (child.isDirectory) {
+                    if (child.name !in skipDirs) scan(child)
+                } else {
+                    val ext = child.extension.lowercase()
+                    if (ext in trackedExts) {
+                        val lines = child.useLines { it.count().toLong() }
+                        totalFiles++
+                        totalLines += lines
+                        if (ext == "kt") {
+                            ktFiles++
+                            ktLines += lines
+                        }
+                    }
+                }
+            }
+        }
+        scan(rootDirFile)
+
+        val pkgDir = outDir.get().asFile.resolve("io/github/haku47/fuwari/generated")
+        pkgDir.mkdirs()
+        fun fmt(n: Long): String = n.toString().reversed().chunked(3).joinToString(",").reversed()
+        pkgDir.resolve("SourceTransparencyStats.kt").writeText(
+            """
+            package io.github.haku47.fuwari.generated
+
+            internal object SourceTransparencyStats {
+                const val KOTLIN_LINES = "${fmt(ktLines)}"
+                const val KOTLIN_FILES = $ktFiles
+                const val TOTAL_LINES = "${fmt(totalLines)}"
+                const val TOTAL_FILES = $totalFiles
+            }
+            """.trimIndent() + "\n"
+        )
+    }
+}
+
+android.sourceSets.named("main") {
+    java.srcDir(generatedTransparencyDir)
+}
+
+tasks.named("preBuild") {
+    dependsOn(generateSourceTransparency)
+}
+
 ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
     arg("room.incremental", "true")

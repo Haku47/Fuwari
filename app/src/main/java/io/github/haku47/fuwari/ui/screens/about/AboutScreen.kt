@@ -55,6 +55,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import io.github.haku47.fuwari.generated.SourceTransparencyStats
 import io.github.haku47.fuwari.ui.components.FuwaMascot
 import io.github.haku47.fuwari.ui.components.MascotMood
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
@@ -312,14 +313,14 @@ fun AboutScreen(
                         ) {
                             TransparencyStatBox(
                                 label = "Kotlin Lines",
-                                value = "9,200+",
-                                filesLabel = "68 files",
+                                value = SourceTransparencyStats.KOTLIN_LINES,
+                                filesLabel = "${SourceTransparencyStats.KOTLIN_FILES} files",
                                 modifier = Modifier.weight(1f)
                             )
                             TransparencyStatBox(
                                 label = "Total Lines",
-                                value = "87,900+",
-                                filesLabel = "99 files",
+                                value = SourceTransparencyStats.TOTAL_LINES,
+                                filesLabel = "${SourceTransparencyStats.TOTAL_FILES} files",
                                 modifier = Modifier.weight(1f)
                             )
                         }
