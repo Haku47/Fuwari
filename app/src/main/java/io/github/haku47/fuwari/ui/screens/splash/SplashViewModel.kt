@@ -11,7 +11,6 @@ import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -21,7 +20,6 @@ import kotlinx.coroutines.launch
 
 @Immutable
 data class SplashUiState(
-    val isSystemSplashReady: Boolean = false,
     val isAppReady: Boolean = false,
     val progress: Float = 0.15f,
     val statusLabel: String = "Preparing Fuwari..."
@@ -44,11 +42,6 @@ class SplashViewModel(
 
     private fun runStartupPipeline() {
         viewModelScope.launch {
-            // Release Android 12+ system splash immediately (< 100ms) to hand off to FuwariSplashScreen
-            _uiState.update { it.copy(isSystemSplashReady = true, progress = 0.25f) }
-
-            val minDisplayDeferred = async { delay(650L) }
-
             val taskA = async(Dispatchers.IO) {
                 val prefs = preferencesRepository.preferencesFlow.first()
                 ttsManager.setSpeechRate(prefs.ttsSpeed)
@@ -65,13 +58,7 @@ class SplashViewModel(
                 ttsManager.warmUp()
             }
 
-            taskA.await()
-            _uiState.update { it.copy(progress = 0.60f, statusLabel = "Loading Kanji & JLPT N5–N1...") }
-
-            awaitAll(taskB, taskC)
-            _uiState.update { it.copy(progress = 0.92f, statusLabel = "Ready to float!") }
-
-            minDisplayDeferred.await()
+            awaitAll(taskA, taskB, taskC)
             _uiState.update { it.copy(progress = 1.0f, isAppReady = true) }
         }
     }

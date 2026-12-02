@@ -350,6 +350,23 @@ private fun LessonNodeBubble(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = modifier
     ) {
+        if (lesson.status == LessonNodeStatus.CURRENT) {
+            Surface(
+                shape = RoundedCornerShape(8.dp),
+                color = accentColor,
+                shadowElevation = 2.dp,
+                modifier = Modifier.padding(bottom = 6.dp)
+            ) {
+                Text(
+                    text = if (isIndonesian) "MULAI" else "START",
+                    style = MaterialTheme.typography.labelSmall,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = Color.White,
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp)
+                )
+            }
+        }
+
         Box(
             contentAlignment = Alignment.Center,
             modifier = Modifier
@@ -391,6 +408,7 @@ private fun LessonNodeBubble(
         Text(
             text = if (isIndonesian) lesson.titleId else lesson.titleEn,
             style = MaterialTheme.typography.labelMedium,
+            fontWeight = if (lesson.status == LessonNodeStatus.CURRENT) FontWeight.Bold else FontWeight.Medium,
             color = if (lesson.status == LessonNodeStatus.LOCKED) colors.textSecondary else colors.textPrimary,
             textAlign = TextAlign.Center,
             maxLines = 2,

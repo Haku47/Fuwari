@@ -3,48 +3,48 @@ package io.github.haku47.fuwari.ui.theme
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color
 
-// Primary (Sky Cloud Blue)
-val SkyPrimary = Color(0xFF1CB0F6)
-val SkyShadow = Color(0xFF1899D6)
-val SkyContainer = Color(0xFFDDF4FF)
+// Primary (Fuji Indigo - original Fuwari identity)
+val SkyPrimary = Color(0xFF6C7BFF)
+val SkyShadow = Color(0xFF4B56CC)
+val SkyContainer = Color(0xFFE5E8FF)
 
-// Secondary / Success (Matcha Mint)
-val MatchaPrimary = Color(0xFF58CC02)
-val MatchaShadow = Color(0xFF46A302)
-val MatchaContainer = Color(0xFFD7FFB8)
+// Secondary / Success (Seiji Jade Teal)
+val MatchaPrimary = Color(0xFF2EC4B6)
+val MatchaShadow = Color(0xFF1F9489)
+val MatchaContainer = Color(0xFFD6F7F3)
 
-// Accent / Streak (Sakura Coral & Flame)
-val CoralPrimary = Color(0xFFFF4B4B)
-val CoralShadow = Color(0xFFEA2B2B)
-val CoralContainer = Color(0xFFFFDFE0)
-val FlameOrange = Color(0xFFFF9600)
-val FlameShadow = Color(0xFFCC7800)
+// Accent / Streak (Sakura Coral & Lantern Amber)
+val CoralPrimary = Color(0xFFFF6B8B)
+val CoralShadow = Color(0xFFD14767)
+val CoralContainer = Color(0xFFFFE4EB)
+val FlameOrange = Color(0xFFFFA94D)
+val FlameShadow = Color(0xFFCC7D29)
 
-// Legendary / JLPT Tiers
-val GoldPrimary = Color(0xFFFFC800)
-val GoldShadow = Color(0xFFE5A500)
-val LegendaryPurple = Color(0xFFCE82FF)
-val LegendaryShadow = Color(0xFFA568CC)
+// Legendary / JLPT Tiers (Kitsune Gold & Wisteria)
+val GoldPrimary = Color(0xFFF4C430)
+val GoldShadow = Color(0xFFC49818)
+val LegendaryPurple = Color(0xFFB388FF)
+val LegendaryShadow = Color(0xFF8358CC)
 
-// Neutral Surfaces - Light
-val LightBackground = Color(0xFFFFFFFF)
-val LightSurfaceCard = Color(0xFFF7F7F7)
-val LightCardBorder = Color(0xFFE5E5E5)
-val LightTextPrimary = Color(0xFF3C3C3C)
-val LightTextSecondary = Color(0xFF777777)
+// Neutral Surfaces - Light (Warm Washi Paper)
+val LightBackground = Color(0xFFFAF8F5)
+val LightSurfaceCard = Color(0xFFF1EDE6)
+val LightCardBorder = Color(0xFFE0D9CE)
+val LightTextPrimary = Color(0xFF232533)
+val LightTextSecondary = Color(0xFF6A6F85)
 
-// Neutral Surfaces - Dark (AMOLED)
-val DarkBackground = Color(0xFF131F24)
-val DarkSurfaceCard = Color(0xFF202F36)
-val DarkCardBorder = Color(0xFF37464F)
-val DarkTextPrimary = Color(0xFFFFFFFF)
-val DarkTextSecondary = Color(0xFFAFAFAF)
+// Neutral Surfaces - Dark (Deep Sumi-Indigo)
+val DarkBackground = Color(0xFF0F111A)
+val DarkSurfaceCard = Color(0xFF1A1D2B)
+val DarkCardBorder = Color(0xFF2B3045)
+val DarkTextPrimary = Color(0xFFF3F4F8)
+val DarkTextSecondary = Color(0xFFA0A6BD)
 
 // Splash gradients
-val SplashLightTop = Color(0xFF1CB0F6)
-val SplashLightBottom = Color(0xFF56CCF2)
-val SplashDarkTop = Color(0xFF131F24)
-val SplashDarkBottom = Color(0xFF1B2D36)
+val SplashLightTop = Color(0xFF6C7BFF)
+val SplashLightBottom = Color(0xFF98A3FF)
+val SplashDarkTop = Color(0xFF0F111A)
+val SplashDarkBottom = Color(0xFF1C2038)
 
 @Immutable
 data class FuwariColors(
@@ -87,7 +87,7 @@ val DarkFuwariColors = FuwariColors(
     cardBorder = DarkCardBorder,
     textPrimary = DarkTextPrimary,
     textSecondary = DarkTextSecondary,
-    skyContainer = Color(0xFF15384B),
-    matchaContainer = Color(0xFF1E3A12),
-    coralContainer = Color(0xFF421C1E),
+    skyContainer = Color(0xFF232852),
+    matchaContainer = Color(0xFF143838),
+    coralContainer = Color(0xFF451E2B),
 )

@@ -28,20 +28,37 @@
               "japaneseText": "曖昧",
               "romajiText": "aimai",
               "correctAnswer": "Ambiguous / Samar",
-              "options": ["Ambiguous / Samar", "Clear / Jelas", "Strict / Ketat", "Urgent / Mendesak"]
-            },
+              "options": [
+                "Ambiguous / Samar",
+                "Clear / Jelas",
+                "Strict / Ketat",
+                "Urgent / Mendesak"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n1_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Executive Composure (余裕・明確)",
+          "titleId": "Ketenangan Eksekutif (余裕・明確)",
+          "xpReward": 40,
+          "exercises": [
             {
-              "id": "n1_u1_l1_e2",
-              "orderIndex": 2,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete: 嬉しさの＿＿、涙が出た。",
-              "promptId": "Lengkapi: 嬉しさの＿＿、涙が出た。",
-              "japaneseText": "嬉しさの＿＿、涙が出た。",
-              "romajiText": "Ureshisa no ____, namida ga deta.",
-              "correctAnswer": "余り",
-              "options": ["余り", "極み", "限り", "ばかり"],
-              "hintEn": "Out of extreme happiness",
-              "hintId": "Karena terlalu gembira"
+              "id": "n1_u1_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '時間に 余裕がある' mean?",
+              "promptId": "Apa arti dari '時間に 余裕がある'?",
+              "japaneseText": "時間に 余裕がある",
+              "romajiText": "Jikan ni yoyuu ga aru",
+              "correctAnswer": "Have plenty of time / Memiliki kelonggaran waktu",
+              "options": [
+                "Have plenty of time / Memiliki kelonggaran waktu",
+                "Out of time / Kehabisan waktu",
+                "Waste time / Membuang waktu",
+                "Strict deadline / Tenggat waktu ketat"
+              ]
             }
           ]
         }

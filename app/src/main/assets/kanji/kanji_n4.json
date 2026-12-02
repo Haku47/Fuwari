@@ -1,9 +1,24 @@
 [
   {
-    "id": "kanji_n4_zu", "character": "図", "category": "KANJI", "jlptLevel": "N4", "strokeCount": 7,
-    "onyomi": ["ズ", "ト"], "kunyomi": ["え", "はか.る"], "romaji": "zu / to",
-    "meaningEn": "Map, Drawing, Plan", "meaningId": "Peta, Gambar, Rencana",
-    "radicals": ["囗"],
+    "id": "kanji_n4_zu",
+    "character": "図",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "え",
+      "はか.る"
+    ],
+    "romaji": "zu / to",
+    "meaningEn": "Map, Drawing, Plan",
+    "meaningId": "Peta, Gambar",
+    "radicals": [
+      "囗"
+    ],
     "strokePathsSvg": [
       "M19.25,18.25c1.12,1.12,1.5,2.62,1.5,4.25c0,13.25,0,46.75,0,67.5c0,2.38,0,4.5,0,6.25",
       "M21.75,20.25c16.5-1.75,49.5-4.75,62-5.5c3.5-0.21,5.25,1.5,5.25,4.75c0,14.5,0,46,0,66.75c0,3,0,5.62,0,7.75",
@@ -14,15 +29,33 @@
       "M21.5,90.5c15.75-1,44.75-3.25,66.25-3.75"
     ],
     "compounds": [
-      {"word": "図書館", "reading": "としょかん", "meaningEn": "Library", "meaningId": "Perpustakaan"},
-      {"word": "地図", "reading": "ちず", "meaningEn": "Map", "meaningId": "Peta"}
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningEn": "Library",
+        "meaningId": "Perpustakaan"
+      }
     ]
   },
   {
-    "id": "kanji_n4_hanasu", "character": "話", "category": "KANJI", "jlptLevel": "N4", "strokeCount": 13,
-    "onyomi": ["ワ"], "kunyomi": ["はな.す", "はなし"], "romaji": "wa / hanasu",
-    "meaningEn": "Speak, Story, Talk", "meaningId": "Berbicara, Cerita",
-    "radicals": ["言", "舌"],
+    "id": "kanji_n4_hanasu",
+    "character": "話",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はな.す",
+      "はなし"
+    ],
+    "romaji": "wa / hanasu",
+    "meaningEn": "Speak, Story, Talk",
+    "meaningId": "Berbicara, Cerita",
+    "radicals": [
+      "言"
+    ],
     "strokePathsSvg": [
       "M21,16c2.75,1.5,7.1,6.17,7.79,8.5",
       "M11.12,33.58c1.61,0.53,3.72,0.29,5.39,0.16c6.37-0.5,13.62-1.86,19.74-2.85c1.56-0.25,3.42-0.4,5.09-0.07",
@@ -39,8 +72,5288 @@
       "M56.25,88.25c6.5-0.5,18.5-1.75,29-2.25"
     ],
     "compounds": [
-      {"word": "電話", "reading": "でんわ", "meaningEn": "Telephone", "meaningId": "Telepon"},
-      {"word": "会話", "reading": "かいわ", "meaningEn": "Conversation", "meaningId": "Percakapan"}
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaningEn": "Telephone",
+        "meaningId": "Telepon"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yomu",
+    "character": "読",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 14,
+    "onyomi": [
+      "ドク"
+    ],
+    "kunyomi": [
+      "よ.む"
+    ],
+    "romaji": "doku / yomu",
+    "meaningEn": "Read",
+    "meaningId": "Membaca",
+    "radicals": [
+      "言"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "読書",
+        "reading": "どくしょ",
+        "meaningEn": "Reading books",
+        "meaningId": "Membaca buku"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kaku",
+    "character": "書",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "か.く"
+    ],
+    "romaji": "sho / kaku",
+    "meaningEn": "Write",
+    "meaningId": "Menulis",
+    "radicals": [
+      "日"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaningEn": "Dictionary",
+        "meaningId": "Kamus"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_taberu",
+    "character": "食",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ショク"
+    ],
+    "kunyomi": [
+      "た.べる"
+    ],
+    "romaji": "shoku / taberu",
+    "meaningEn": "Eat, Food",
+    "meaningId": "Makan",
+    "radicals": [
+      "食"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "食べ物",
+        "reading": "たべもの",
+        "meaningEn": "Food",
+        "meaningId": "Makanan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_nomu",
+    "character": "飲",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "の.む"
+    ],
+    "romaji": "in / nomu",
+    "meaningEn": "Drink",
+    "meaningId": "Minum",
+    "radicals": [
+      "食"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "飲み物",
+        "reading": "のみもの",
+        "meaningEn": "Beverage",
+        "meaningId": "Minuman"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kau",
+    "character": "買",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "か.う"
+    ],
+    "romaji": "bai / kau",
+    "meaningEn": "Buy",
+    "meaningId": "Membeli",
+    "radicals": [
+      "貝"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "meaningEn": "Shopping",
+        "meaningId": "Belanja"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_mono",
+    "character": "物",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ブツ",
+      "モツ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "romaji": "butsu / mono",
+    "meaningEn": "Thing, Object",
+    "meaningId": "Benda, Barang",
+    "radicals": [
+      "牛"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "動物",
+        "reading": "どうぶつ",
+        "meaningEn": "Animal",
+        "meaningId": "Hewan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_inu",
+    "character": "犬",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "いぬ"
+    ],
+    "romaji": "ken / inu",
+    "meaningEn": "Dog",
+    "meaningId": "Anjing",
+    "radicals": [
+      "犬"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "子犬",
+        "reading": "こいぬ",
+        "meaningEn": "Puppy",
+        "meaningId": "Anak anjing"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hana",
+    "character": "花",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "romaji": "ka / hana",
+    "meaningEn": "Flower",
+    "meaningId": "Bunga",
+    "radicals": [
+      "艸"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "meaningEn": "Fireworks",
+        "meaningId": "Kembang api"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_mise",
+    "character": "店",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "みせ"
+    ],
+    "romaji": "ten / mise",
+    "meaningEn": "Shop, Store",
+    "meaningId": "Toko",
+    "radicals": [
+      "广"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "meaningEn": "Clerk",
+        "meaningId": "Pegawai toko"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_sha",
+    "character": "社",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "やしろ"
+    ],
+    "romaji": "sha / yashiro",
+    "meaningEn": "Company, Shrine",
+    "meaningId": "Perusahaan",
+    "radicals": [
+      "示"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaningEn": "Company",
+        "meaningId": "Perusahaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_in",
+    "character": "員",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "romaji": "in",
+    "meaningEn": "Member, Employee",
+    "meaningId": "Anggota, Karyawan",
+    "radicals": [
+      "口"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "社員",
+        "reading": "しゃいん",
+        "meaningEn": "Company employee",
+        "meaningId": "Karyawan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_byou",
+    "character": "病",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "ビョウ"
+    ],
+    "kunyomi": [
+      "や.む"
+    ],
+    "romaji": "byou / yamumu",
+    "meaningEn": "Illness, Sick",
+    "meaningId": "Sakit, Penyakit",
+    "radicals": [
+      "疒"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "meaningEn": "Hospital",
+        "meaningId": "Rumah sakit"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_in_hosp",
+    "character": "院",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "romaji": "in",
+    "meaningEn": "Institution, Hospital",
+    "meaningId": "Institusi",
+    "radicals": [
+      "阜"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "入院",
+        "reading": "にゅういん",
+        "meaningEn": "Hospitalization",
+        "meaningId": "Rawat inap"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ie",
+    "character": "家",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や"
+    ],
+    "romaji": "ka / ie",
+    "meaningEn": "House, Home, Family",
+    "meaningId": "Rumah, Keluarga",
+    "radicals": [
+      "宀"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaningEn": "Family",
+        "meaningId": "Keluarga"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_zoku",
+    "character": "族",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "ゾク"
+    ],
+    "kunyomi": [],
+    "romaji": "zoku",
+    "meaningEn": "Tribe, Family",
+    "meaningId": "Suku, Keluarga",
+    "radicals": [
+      "方"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaningEn": "Family",
+        "meaningId": "Keluarga"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_haha",
+    "character": "母",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは"
+    ],
+    "romaji": "bo / haha",
+    "meaningEn": "Mother",
+    "meaningId": "Ibu",
+    "radicals": [
+      "毋"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お母さん",
+        "reading": "おかあさん",
+        "meaningEn": "Mother",
+        "meaningId": "Ibu"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_chichi",
+    "character": "父",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "romaji": "fu / chichi",
+    "meaningEn": "Father",
+    "meaningId": "Ayah",
+    "radicals": [
+      "父"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お父さん",
+        "reading": "おとうさん",
+        "meaningEn": "Father",
+        "meaningId": "Ayah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ani",
+    "character": "兄",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "あに"
+    ],
+    "romaji": "kei / ani",
+    "meaningEn": "Older brother",
+    "meaningId": "Kakak laki-laki",
+    "radicals": [
+      "儿"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaningEn": "Siblings",
+        "meaningId": "Saudara kandung"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ane",
+    "character": "姉",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "あね"
+    ],
+    "romaji": "shi / ane",
+    "meaningEn": "Older sister",
+    "meaningId": "Kakak perempuan",
+    "radicals": [
+      "女"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お姉さん",
+        "reading": "おねえさん",
+        "meaningEn": "Older sister",
+        "meaningId": "Kakak perempuan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_oto",
+    "character": "弟",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "テイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "おとうと"
+    ],
+    "romaji": "tei / otouto",
+    "meaningEn": "Younger brother",
+    "meaningId": "Adik laki-laki",
+    "radicals": [
+      "弓"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "弟",
+        "reading": "おとうと",
+        "meaningEn": "Younger brother",
+        "meaningId": "Adik laki-laki"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_imouto",
+    "character": "妹",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "いもうと"
+    ],
+    "romaji": "mai / imouto",
+    "meaningEn": "Younger sister",
+    "meaningId": "Adik perempuan",
+    "radicals": [
+      "女"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "妹",
+        "reading": "いもうと",
+        "meaningEn": "Younger sister",
+        "meaningId": "Adik perempuan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_den",
+    "character": "電",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [],
+    "romaji": "den",
+    "meaningEn": "Electricity",
+    "meaningId": "Listrik",
+    "radicals": [
+      "雨"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "meaningEn": "Train",
+        "meaningId": "Kereta listrik"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_omou",
+    "character": "思",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "おも.う"
+    ],
+    "romaji": "shi / omou",
+    "meaningEn": "Think",
+    "meaningId": "Berpikir",
+    "radicals": [
+      "田",
+      "心"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "思い出します",
+        "reading": "おもいだします",
+        "meaningEn": "Teringat",
+        "meaningId": "Teringat"
+      },
+      {
+        "word": "思います",
+        "reading": "おもいます",
+        "meaningEn": "Mengira, berfikir",
+        "meaningId": "Mengira, berfikir"
+      },
+      {
+        "word": "不思議な",
+        "reading": "ふしぎな",
+        "meaningEn": "Luar biasa, aneh",
+        "meaningId": "Luar biasa, aneh"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kangaeru",
+    "character": "考",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かんが.える"
+    ],
+    "romaji": "kou / kangaeru",
+    "meaningEn": "Consider, Think",
+    "meaningId": "Memikirkan",
+    "radicals": [
+      "耂"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "考えます",
+        "reading": "かんがえます",
+        "meaningEn": "Berfikir, memikirkan",
+        "meaningId": "Berfikir, memikirkan"
+      },
+      {
+        "word": "参考",
+        "reading": "sankou",
+        "meaningEn": "referensi, konsultasi",
+        "meaningId": "referensi, konsultasi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shiru",
+    "character": "知",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "し.る"
+    ],
+    "romaji": "chi / shiru",
+    "meaningEn": "Know",
+    "meaningId": "Tahu, Mengenal",
+    "radicals": [
+      "矢",
+      "口"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "知ります",
+        "reading": "しります",
+        "meaningEn": "Mengenal, mengetahui",
+        "meaningId": "Mengenal, mengetahui"
+      },
+      {
+        "word": "知事",
+        "reading": "ちじ",
+        "meaningEn": "Gubernur",
+        "meaningId": "Gubernur"
+      },
+      {
+        "word": "ごみ収集日のお知らせ",
+        "reading": "ごみしゅうしゅうびのおしらせ",
+        "meaningEn": "Pemberitahuan hari pembuangan",
+        "meaningId": "Pemberitahuan hari pembuangan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kotaeru",
+    "character": "答",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "こた.える",
+      "こた.え"
+    ],
+    "romaji": "tou / kotae",
+    "meaningEn": "Answer",
+    "meaningId": "Menjawab, Jawaban",
+    "radicals": [
+      "竹",
+      "合"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "答え",
+        "reading": "こたえ",
+        "meaningEn": "Jawaban",
+        "meaningId": "Jawaban"
+      },
+      {
+        "word": "贈答の習慣",
+        "reading": "ぞうとうのしゅうかん",
+        "meaningEn": "Tukar menukar hadiah",
+        "meaningId": "Tukar menukar hadiah"
+      },
+      {
+        "word": "回答",
+        "reading": "かいとう",
+        "meaningEn": "Jawaban",
+        "meaningId": "Jawaban"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tou",
+    "character": "問",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "と.う",
+      "と.い"
+    ],
+    "romaji": "mon / tou",
+    "meaningEn": "Question, Ask",
+    "meaningId": "Pertanyaan, Bertanya",
+    "radicals": [
+      "門",
+      "口"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "meaningEn": "Masalah, soal",
+        "meaningId": "Masalah, soal"
+      },
+      {
+        "word": "質問します",
+        "reading": "しつもんします",
+        "meaningEn": "Bertanya",
+        "meaningId": "Bertanya"
+      },
+      {
+        "word": "学問",
+        "reading": "gakumon",
+        "meaningEn": "studi, kesarjanaan",
+        "meaningId": "studi, kesarjanaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shitsu",
+    "character": "質",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 15,
+    "onyomi": [
+      "シツ",
+      "シチ"
+    ],
+    "kunyomi": [],
+    "romaji": "shitsu",
+    "meaningEn": "Quality, Question",
+    "meaningId": "Kualitas, Pertanyaan",
+    "radicals": [
+      "貝"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "質問します",
+        "reading": "しつもんします",
+        "meaningEn": "Bertanya",
+        "meaningId": "Bertanya"
+      },
+      {
+        "word": "たんぱく質",
+        "reading": "たんぱくしつ",
+        "meaningEn": "Protein",
+        "meaningId": "Protein"
+      },
+      {
+        "word": "神経質な",
+        "reading": "しんけいしつな",
+        "meaningEn": "Penggugup, mudah gelisah",
+        "meaningId": "Penggugup, mudah gelisah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_dai",
+    "character": "題",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 18,
+    "onyomi": [
+      "ダイ"
+    ],
+    "kunyomi": [],
+    "romaji": "dai",
+    "meaningEn": "Topic, Problem",
+    "meaningId": "Topik, Soal",
+    "radicals": [
+      "頁"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaningEn": "Pekerjaan rumah / PR",
+        "meaningId": "Pekerjaan rumah / PR"
+      },
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "meaningEn": "Masalah, soal",
+        "meaningId": "Masalah, soal"
+      },
+      {
+        "word": "話題",
+        "reading": "wadai",
+        "meaningEn": "topik",
+        "meaningId": "topik"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ben",
+    "character": "勉",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "ベン"
+    ],
+    "kunyomi": [],
+    "romaji": "ben",
+    "meaningEn": "Exertion, Study",
+    "meaningId": "Usaha, Belajar",
+    "radicals": [
+      "力"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "勉強します",
+        "reading": "べんきょうします",
+        "meaningEn": "Belajar",
+        "meaningId": "Belajar"
+      },
+      {
+        "word": "勉強",
+        "reading": "benkyou",
+        "meaningEn": "belajar",
+        "meaningId": "belajar"
+      },
+      {
+        "word": "勉強する",
+        "reading": "benkyou",
+        "meaningEn": "suru belajar",
+        "meaningId": "suru belajar"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tsuyoi",
+    "character": "強",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "つよ.い"
+    ],
+    "romaji": "kyou / tsuyoi",
+    "meaningEn": "Strong",
+    "meaningId": "Kuat",
+    "radicals": [
+      "弓",
+      "虫"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "勉強します",
+        "reading": "べんきょうします",
+        "meaningEn": "Belajar",
+        "meaningId": "Belajar"
+      },
+      {
+        "word": "強い",
+        "reading": "つよい",
+        "meaningEn": "Kuat",
+        "meaningId": "Kuat"
+      },
+      {
+        "word": "気が強い",
+        "reading": "きがつよい",
+        "meaningEn": "Berkemauan keras",
+        "meaningId": "Berkemauan keras"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_narau",
+    "character": "習",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "なら.う"
+    ],
+    "romaji": "shuu / narau",
+    "meaningEn": "Learn, Practice",
+    "meaningId": "Belajar, Berlatih",
+    "radicals": [
+      "羽",
+      "白"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "習います",
+        "reading": "ならいます",
+        "meaningEn": "Belajar (kepada)",
+        "meaningId": "Belajar (kepada)"
+      },
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "meaningEn": "Latihan",
+        "meaningId": "Latihan"
+      },
+      {
+        "word": "贈答の習慣",
+        "reading": "ぞうとうのしゅうかん",
+        "meaningEn": "Tukar menukar hadiah",
+        "meaningId": "Tukar menukar hadiah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_oshieru",
+    "character": "教",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おし.える"
+    ],
+    "romaji": "kyou / oshieru",
+    "meaningEn": "Teach",
+    "meaningId": "Mengajar",
+    "radicals": [
+      "攵"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "教師",
+        "reading": "きょうし",
+        "meaningEn": "Guru,dosen (dipakai untuk kalangan sendiri)",
+        "meaningId": "Guru,dosen (dipakai untuk kalangan sendiri)"
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaningEn": "Ruang kelas",
+        "meaningId": "Ruang kelas"
+      },
+      {
+        "word": "教えます",
+        "reading": "おしえます",
+        "meaningEn": "Mengajar",
+        "meaningId": "Mengajar"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tamesu",
+    "character": "試",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "ため.す",
+      "こころ.みる"
+    ],
+    "romaji": "shi / tamesu",
+    "meaningEn": "Try, Test",
+    "meaningId": "Mencoba, Ujian",
+    "radicals": [
+      "言",
+      "式"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaningEn": "Ujian",
+        "meaningId": "Ujian"
+      },
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "meaningEn": "Pertandingan",
+        "meaningId": "Pertandingan"
+      },
+      {
+        "word": "試し",
+        "reading": "tameshi",
+        "meaningEn": "percobaan",
+        "meaningId": "percobaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ken_test",
+    "character": "験",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 18,
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "romaji": "ken",
+    "meaningEn": "Test, Verify",
+    "meaningId": "Ujian, Menguji",
+    "radicals": [
+      "馬"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "meaningEn": "Ujian",
+        "meaningId": "Ujian"
+      },
+      {
+        "word": "経験",
+        "reading": "けいけん",
+        "meaningEn": "Pengalaman",
+        "meaningId": "Pengalaman"
+      },
+      {
+        "word": "実験",
+        "reading": "じっけん",
+        "meaningEn": "Percobaan",
+        "meaningId": "Percobaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kan_han",
+    "character": "漢",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "romaji": "kan",
+    "meaningEn": "China, Han",
+    "meaningId": "Tiongkok, Han",
+    "radicals": [
+      "氵"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "meaningEn": "Kanji",
+        "meaningId": "Kanji"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ji_char",
+    "character": "字",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "あざ"
+    ],
+    "romaji": "ji",
+    "meaningEn": "Character, Letter",
+    "meaningId": "Huruf, Karakter",
+    "radicals": [
+      "宀",
+      "子"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "字",
+        "reading": "じ",
+        "meaningEn": "Huruf",
+        "meaningId": "Huruf"
+      },
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "meaningEn": "Kanji",
+        "meaningId": "Kanji"
+      },
+      {
+        "word": "数字",
+        "reading": "suugaku",
+        "meaningEn": "matematika",
+        "meaningId": "matematika"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_bun",
+    "character": "文",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "romaji": "bun",
+    "meaningEn": "Sentence, Literature",
+    "meaningId": "Kalimat, Sastra",
+    "radicals": [
+      "文"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "文房具",
+        "reading": "ぶんぼうぐ",
+        "meaningEn": "Alat tulis",
+        "meaningId": "Alat tulis"
+      },
+      {
+        "word": "文化の日",
+        "reading": "ぶんかのひ",
+        "meaningEn": "Hari kebudayaan",
+        "meaningId": "Hari kebudayaan"
+      },
+      {
+        "word": "文芸",
+        "reading": "ぶんげい",
+        "meaningEn": "Film kesusastraan",
+        "meaningId": "Film kesusastraan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ei",
+    "character": "英",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [],
+    "romaji": "ei",
+    "meaningEn": "English, Brilliant",
+    "meaningId": "Inggris, Cemerlang",
+    "radicals": [
+      "艹",
+      "央"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "meaningEn": "Bahasa inggris",
+        "meaningId": "Bahasa inggris"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_oto_x",
+    "character": "音",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "オン",
+      "イン"
+    ],
+    "kunyomi": [
+      "おと",
+      "ね"
+    ],
+    "romaji": "on / oto",
+    "meaningEn": "Sound",
+    "meaningId": "Suara, Bunyi",
+    "radicals": [
+      "音"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaningEn": "Musik",
+        "meaningId": "Musik"
+      },
+      {
+        "word": "音楽家",
+        "reading": "おんがくか",
+        "meaningEn": "Musisi",
+        "meaningId": "Musisi"
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaningEn": "Suara, bunyi",
+        "meaningId": "Suara, bunyi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tanoshii",
+    "character": "楽",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "ガク",
+      "ラク"
+    ],
+    "kunyomi": [
+      "たの.しい"
+    ],
+    "romaji": "gaku / tanoshii",
+    "meaningEn": "Music, Comfort, Fun",
+    "meaningId": "Musik, Menyenangkan",
+    "radicals": [
+      "木"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaningEn": "Senang",
+        "meaningId": "Senang"
+      },
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaningEn": "Musik",
+        "meaningId": "Musik"
+      },
+      {
+        "word": "音楽家",
+        "reading": "おんがくか",
+        "meaningEn": "Musisi",
+        "meaningId": "Musisi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_uta",
+    "character": "歌",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 14,
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "うた",
+      "うた.う"
+    ],
+    "romaji": "ka / uta",
+    "meaningEn": "Song, Sing",
+    "meaningId": "Lagu, Menyanyi",
+    "radicals": [
+      "欠"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "歌",
+        "reading": "うた",
+        "meaningEn": "Lagu",
+        "meaningId": "Lagu"
+      },
+      {
+        "word": "歌舞伎",
+        "reading": "かぶき",
+        "meaningEn": "Kabuki (drama tradisional jepang)",
+        "meaningId": "Kabuki (drama tradisional jepang)"
+      },
+      {
+        "word": "演歌",
+        "reading": "えんか",
+        "meaningEn": "Lagu tradisional jepang populer",
+        "meaningId": "Lagu tradisional jepang populer"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ga",
+    "character": "画",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ガ",
+      "カク"
+    ],
+    "kunyomi": [],
+    "romaji": "ga / kaku",
+    "meaningEn": "Picture, Stroke",
+    "meaningId": "Gambar, Goresan",
+    "radicals": [
+      "田"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaningEn": "Film",
+        "meaningId": "Film"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "meaningEn": "Bioskop",
+        "meaningId": "Bioskop"
+      },
+      {
+        "word": "画家",
+        "reading": "がか",
+        "meaningEn": "Pelukis",
+        "meaningId": "Pelukis"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_utsuru",
+    "character": "映",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "うつ.る",
+      "うつ.す"
+    ],
+    "romaji": "ei / utsuru",
+    "meaningEn": "Reflect, Project",
+    "meaningId": "Memantul, Menayangkan",
+    "radicals": [
+      "日",
+      "央"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaningEn": "Film",
+        "meaningId": "Film"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "meaningEn": "Bioskop",
+        "meaningId": "Bioskop"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_utsusu",
+    "character": "写",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "うつ.す"
+    ],
+    "romaji": "sha / utsusu",
+    "meaningEn": "Copy, Photograph",
+    "meaningId": "Menyalin, Foto",
+    "radicals": [
+      "冖"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaningEn": "Foto",
+        "meaningId": "Foto"
+      },
+      {
+        "word": "写真屋",
+        "reading": "しゃしんや",
+        "meaningEn": "Tempat cuci cetak foto",
+        "meaningId": "Tempat cuci cetak foto"
+      },
+      {
+        "word": "写真現像",
+        "reading": "しゃしんげんぞう",
+        "meaningEn": "Cuci cetak foto",
+        "meaningId": "Cuci cetak foto"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shin_true",
+    "character": "真",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ま"
+    ],
+    "romaji": "shin / ma",
+    "meaningEn": "True, Reality",
+    "meaningId": "Benar, Nyata",
+    "radicals": [
+      "目"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaningEn": "Foto",
+        "meaningId": "Foto"
+      },
+      {
+        "word": "写真屋",
+        "reading": "しゃしんや",
+        "meaningEn": "Tempat cuci cetak foto",
+        "meaningId": "Tempat cuci cetak foto"
+      },
+      {
+        "word": "写真現像",
+        "reading": "しゃしんげんぞう",
+        "meaningEn": "Cuci cetak foto",
+        "meaningId": "Cuci cetak foto"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tabi",
+    "character": "旅",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "リョ"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "romaji": "ryo / tabi",
+    "meaningEn": "Trip, Travel",
+    "meaningId": "Perjalanan, Wisata",
+    "radicals": [
+      "方"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "旅行用品",
+        "reading": "りょこうようひん",
+        "meaningEn": "Peralatan wisata",
+        "meaningId": "Peralatan wisata"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "meaningEn": "Tamasya",
+        "meaningId": "Tamasya"
+      },
+      {
+        "word": "旅行社",
+        "reading": "りょこうしゃ",
+        "meaningEn": "Agen perjalanan",
+        "meaningId": "Agen perjalanan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_noru",
+    "character": "乗",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "の.る"
+    ],
+    "romaji": "jou / noru",
+    "meaningEn": "Ride",
+    "meaningId": "Naik (Kendaraan)",
+    "radicals": [
+      "禾"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "乗り場",
+        "reading": "のりば",
+        "meaningEn": "Tempat naik",
+        "meaningId": "Tempat naik"
+      },
+      {
+        "word": "乗り換えます",
+        "reading": "のりかえます",
+        "meaningEn": "Ganti, pindah kendaraan",
+        "meaningId": "Ganti, pindah kendaraan"
+      },
+      {
+        "word": "乗り物",
+        "reading": "のりもの",
+        "meaningEn": "Kendaraan",
+        "meaningId": "Kendaraan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_oriru",
+    "character": "降",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "お.りる",
+      "ふ.る"
+    ],
+    "romaji": "kou / oriru",
+    "meaningEn": "Descend, Fall",
+    "meaningId": "Turun",
+    "radicals": [
+      "阝"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "降ります",
+        "reading": "ふります",
+        "meaningEn": "Turun hujan",
+        "meaningId": "Turun hujan"
+      },
+      {
+        "word": "降水確率",
+        "reading": "こうすいかくりつ",
+        "meaningEn": "Kemungkinan hujan",
+        "meaningId": "Kemungkinan hujan"
+      },
+      {
+        "word": "降る",
+        "reading": "ザーザー（ふる）",
+        "meaningEn": "Hujan lebat",
+        "meaningId": "Hujan lebat"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hakobu",
+    "character": "運",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "ウン"
+    ],
+    "kunyomi": [
+      "はこ.ぶ"
+    ],
+    "romaji": "un / hakobu",
+    "meaningEn": "Carry, Luck",
+    "meaningId": "Membawa, Nasib",
+    "radicals": [
+      "辶",
+      "軍"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "運転手",
+        "reading": "うんてんしゅ",
+        "meaningEn": "Sopir",
+        "meaningId": "Sopir"
+      },
+      {
+        "word": "運転します",
+        "reading": "うんてんします",
+        "meaningEn": "Menyetir, mengendarai",
+        "meaningId": "Menyetir, mengendarai"
+      },
+      {
+        "word": "運動会",
+        "reading": "うんどうかい",
+        "meaningEn": "Pesta olahraga, pertandingan olahraga",
+        "meaningId": "Pesta olahraga, pertandingan olahraga"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_korobu",
+    "character": "転",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "ころ.ぶ"
+    ],
+    "romaji": "ten / korobu",
+    "meaningEn": "Revolve, Turn",
+    "meaningId": "Berputar, Berubah",
+    "radicals": [
+      "車"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "meaningEn": "Sepeda",
+        "meaningId": "Sepeda"
+      },
+      {
+        "word": "運転手",
+        "reading": "うんてんしゅ",
+        "meaningEn": "Sopir",
+        "meaningId": "Sopir"
+      },
+      {
+        "word": "運転します",
+        "reading": "うんてんします",
+        "meaningEn": "Menyetir, mengendarai",
+        "meaningId": "Menyetir, mengendarai"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_aruku",
+    "character": "歩",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ホ",
+      "ブ"
+    ],
+    "kunyomi": [
+      "ある.く"
+    ],
+    "romaji": "ho / aruku",
+    "meaningEn": "Walk",
+    "meaningId": "Berjalan",
+    "radicals": [
+      "止"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "歩いて",
+        "reading": "あるいて",
+        "meaningEn": "Jalan kaki",
+        "meaningId": "Jalan kaki"
+      },
+      {
+        "word": "歩きます",
+        "reading": "あるきます",
+        "meaningEn": "Berjalan kaki",
+        "meaningId": "Berjalan kaki"
+      },
+      {
+        "word": "歩道",
+        "reading": "ほどう",
+        "meaningEn": "Trotoar",
+        "meaningId": "Trotoar"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hashiru",
+    "character": "走",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はし.る"
+    ],
+    "romaji": "sou / hashiru",
+    "meaningEn": "Run",
+    "meaningId": "Berlari",
+    "radicals": [
+      "走"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "走る",
+        "reading": "はしる",
+        "meaningEn": "Berlari",
+        "meaningId": "Berlari"
+      },
+      {
+        "word": "競走します",
+        "reading": "きょうそうします",
+        "meaningEn": "Berlomba lari",
+        "meaningId": "Berlomba lari"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_okiru",
+    "character": "起",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "お.きる"
+    ],
+    "romaji": "ki / okiru",
+    "meaningEn": "Wake up, Rise",
+    "meaningId": "Bangun",
+    "radicals": [
+      "走",
+      "己"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "起きます",
+        "reading": "おきます",
+        "meaningEn": "Bangun tidur",
+        "meaningId": "Bangun tidur"
+      },
+      {
+        "word": "起こします",
+        "reading": "おこします",
+        "meaningEn": "Membangunkan (orang)",
+        "meaningId": "Membangunkan (orang)"
+      },
+      {
+        "word": "縁起が悪い",
+        "reading": "えんぎがわるい",
+        "meaningEn": "Membawa sial",
+        "meaningId": "Membawa sial"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hataraku",
+    "character": "働",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "はたら.く"
+    ],
+    "romaji": "dou / hataraku",
+    "meaningEn": "Work",
+    "meaningId": "Bekerja",
+    "radicals": [
+      "人",
+      "動"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "働きます",
+        "reading": "はたらきます",
+        "meaningEn": "Bekerja",
+        "meaningId": "Bekerja"
+      },
+      {
+        "word": "働きすぎ",
+        "reading": "はたらきすぎ",
+        "meaningEn": "Terlalu banyak bekerja",
+        "meaningId": "Terlalu banyak bekerja"
+      },
+      {
+        "word": "労働",
+        "reading": "roudou",
+        "meaningEn": "buruh",
+        "meaningId": "buruh"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tsukuru",
+    "character": "作",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "サク",
+      "サ"
+    ],
+    "kunyomi": [
+      "つく.る"
+    ],
+    "romaji": "saku / tsukuru",
+    "meaningEn": "Make, Create",
+    "meaningId": "Membuat",
+    "radicals": [
+      "人",
+      "乍"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "作ります",
+        "reading": "つくります",
+        "meaningEn": "Membuat",
+        "meaningId": "Membuat"
+      },
+      {
+        "word": "作家",
+        "reading": "さっか",
+        "meaningEn": "Pengarang",
+        "meaningId": "Pengarang"
+      },
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "meaningEn": "Karangan",
+        "meaningId": "Karangan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tsukau",
+    "character": "使",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つか.う"
+    ],
+    "romaji": "shi / tsukau",
+    "meaningEn": "Use",
+    "meaningId": "Menggunakan",
+    "radicals": [
+      "人",
+      "吏"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "使います",
+        "reading": "つかいます",
+        "meaningEn": "Memakai",
+        "meaningId": "Memakai"
+      },
+      {
+        "word": "使用禁止",
+        "reading": "しようきんし",
+        "meaningEn": "Dilarang pakai",
+        "meaningId": "Dilarang pakai"
+      },
+      {
+        "word": "使用中",
+        "reading": "しようちゅう",
+        "meaningEn": "Sedang dipakai",
+        "meaningId": "Sedang dipakai"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yoo",
+    "character": "用",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "もち.いる"
+    ],
+    "romaji": "you",
+    "meaningEn": "Use, Business",
+    "meaningId": "Penggunaan, Urusan",
+    "radicals": [
+      "用"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "スポーツ用品",
+        "reading": "スポーツようひん",
+        "meaningEn": "Peralatan olahraga",
+        "meaningId": "Peralatan olahraga"
+      },
+      {
+        "word": "旅行用品",
+        "reading": "りょこうようひん",
+        "meaningEn": "Peralatan wisata",
+        "meaningId": "Peralatan wisata"
+      },
+      {
+        "word": "用事",
+        "reading": "ようじ",
+        "meaningEn": "Urusan",
+        "meaningId": "Urusan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_motsu",
+    "character": "持",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "も.つ"
+    ],
+    "romaji": "ji / motsu",
+    "meaningEn": "Hold, Have",
+    "meaningId": "Memegang, Memiliki",
+    "radicals": [
+      "扌",
+      "寺"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "持ちます",
+        "reading": "もちます",
+        "meaningEn": "Membawa",
+        "meaningId": "Membawa"
+      },
+      {
+        "word": "持って行きます",
+        "reading": "もっていきます",
+        "meaningEn": "Membawa pergi",
+        "meaningId": "Membawa pergi"
+      },
+      {
+        "word": "持って来ます",
+        "reading": "もってきます",
+        "meaningEn": "Membawa datang",
+        "meaningId": "Membawa datang"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_matsu",
+    "character": "待",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "ま.つ"
+    ],
+    "romaji": "tai / matsu",
+    "meaningEn": "Wait",
+    "meaningId": "Menunggu",
+    "radicals": [
+      "彳",
+      "寺"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お待ちください",
+        "reading": "おまちください",
+        "meaningEn": "Tunggu sebentar",
+        "meaningId": "Tunggu sebentar"
+      },
+      {
+        "word": "待ちます",
+        "reading": "まちまｓう",
+        "meaningEn": "Menunggu",
+        "meaningId": "Menunggu"
+      },
+      {
+        "word": "招待します",
+        "reading": "しょうたいします",
+        "meaningEn": "Mengundang",
+        "meaningId": "Mengundang"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_okuru",
+    "character": "送",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "おく.る"
+    ],
+    "romaji": "sou / okuru",
+    "meaningEn": "Send",
+    "meaningId": "Mengirim",
+    "radicals": [
+      "辶"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "送ります",
+        "reading": "おくります",
+        "meaningEn": "Mengirim",
+        "meaningId": "Mengirim"
+      },
+      {
+        "word": "放送します",
+        "reading": "ほうそうします",
+        "meaningEn": "Menyiarkan",
+        "meaningId": "Menyiarkan"
+      },
+      {
+        "word": "放送",
+        "reading": "housou",
+        "meaningEn": "pengiriman",
+        "meaningId": "pengiriman"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kasu",
+    "character": "貸",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "か.す"
+    ],
+    "romaji": "tai / kasu",
+    "meaningEn": "Lend",
+    "meaningId": "Meminjamkan",
+    "radicals": [
+      "貝"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "貸します",
+        "reading": "かします",
+        "meaningEn": "Meminjamkan / menyewakan",
+        "meaningId": "Meminjamkan / menyewakan"
+      },
+      {
+        "word": "貸してください",
+        "reading": "かしてください",
+        "meaningEn": "Tolong pinjamkan",
+        "meaningId": "Tolong pinjamkan"
+      },
+      {
+        "word": "貸す",
+        "reading": "kasu",
+        "meaningEn": "meminjamkan",
+        "meaningId": "meminjamkan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kariru",
+    "character": "借",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "シャク"
+    ],
+    "kunyomi": [
+      "か.りる"
+    ],
+    "romaji": "shaku / kariru",
+    "meaningEn": "Borrow",
+    "meaningId": "Meminjam",
+    "radicals": [
+      "人",
+      "昔"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "借ります",
+        "reading": "かります",
+        "meaningEn": "Meminjam / menyewa",
+        "meaningId": "Meminjam / menyewa"
+      },
+      {
+        "word": "借金",
+        "reading": "shakkin",
+        "meaningEn": "hutang, pinjaman",
+        "meaningId": "hutang, pinjaman"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kaesu",
+    "character": "返",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "かえ.す"
+    ],
+    "romaji": "hen / kaesu",
+    "meaningEn": "Return (something)",
+    "meaningId": "Mengembalikan",
+    "radicals": [
+      "辶",
+      "反"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "返します",
+        "reading": "かえします",
+        "meaningEn": "Mengembalikan",
+        "meaningId": "Mengembalikan"
+      },
+      {
+        "word": "返事",
+        "reading": "へんじ",
+        "meaningEn": "Balasan, jawaban",
+        "meaningId": "Balasan, jawaban"
+      },
+      {
+        "word": "ひっくり返す",
+        "reading": "hikkurikaesu",
+        "meaningEn": "terguling, jungkir balik",
+        "meaningId": "terguling, jungkir balik"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_uru",
+    "character": "売",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "う.る"
+    ],
+    "romaji": "bai / uru",
+    "meaningEn": "Sell",
+    "meaningId": "Menjual",
+    "radicals": [
+      "士",
+      "儿"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "meaningEn": "Mesin jual otomatis",
+        "meaningId": "Mesin jual otomatis"
+      },
+      {
+        "word": "売り場",
+        "reading": "うりば",
+        "meaningEn": "Tempat penjualan",
+        "meaningId": "Tempat penjualan"
+      },
+      {
+        "word": "切符売り場",
+        "reading": "きっぷうりば",
+        "meaningEn": "Loket penjualan karcis",
+        "meaningId": "Loket penjualan karcis"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_arau",
+    "character": "洗",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "あら.う"
+    ],
+    "romaji": "sen / arau",
+    "meaningEn": "Wash",
+    "meaningId": "Mencuci",
+    "radicals": [
+      "氵",
+      "先"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お手洗い",
+        "reading": "おてあらい",
+        "meaningEn": "Kamar kecil, WC",
+        "meaningId": "Kamar kecil, WC"
+      },
+      {
+        "word": "洗面所",
+        "reading": "せんめんじょ",
+        "meaningEn": "Tempat cuci tangan",
+        "meaningId": "Tempat cuci tangan"
+      },
+      {
+        "word": "洗います",
+        "reading": "あらいます",
+        "meaningEn": "Mencuci",
+        "meaningId": "Mencuci"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kiru",
+    "character": "着",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "チャク"
+    ],
+    "kunyomi": [
+      "き.る",
+      "つ.く"
+    ],
+    "romaji": "chaku / kiru",
+    "meaningEn": "Wear, Arrive",
+    "meaningId": "Memakai, Tiba",
+    "radicals": [
+      "羊",
+      "目"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "～着",
+        "reading": "～ちゃく",
+        "meaningEn": "Berangkat ke / tiba pukul",
+        "meaningId": "Berangkat ke / tiba pukul"
+      },
+      {
+        "word": "上着",
+        "reading": "うわぎ",
+        "meaningEn": "Baju,jaket",
+        "meaningId": "Baju,jaket"
+      },
+      {
+        "word": "下着",
+        "reading": "したぎ",
+        "meaningEn": "Pakaian dalam",
+        "meaningId": "Pakaian dalam"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_akeru",
+    "character": "開",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あ.ける",
+      "ひら.く"
+    ],
+    "romaji": "kai / akeru",
+    "meaningEn": "Open",
+    "meaningId": "Membuka",
+    "radicals": [
+      "門",
+      "开"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "開けます",
+        "reading": "あけます",
+        "meaningEn": "Membuka",
+        "meaningId": "Membuka"
+      },
+      {
+        "word": "穴が開いている",
+        "reading": "あながあいている",
+        "meaningEn": "Berlubang",
+        "meaningId": "Berlubang"
+      },
+      {
+        "word": "開始",
+        "reading": "kaishi",
+        "meaningEn": "pembukaan",
+        "meaningId": "pembukaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shimeru",
+    "character": "閉",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "し.める",
+      "と.じる"
+    ],
+    "romaji": "hei / shimeru",
+    "meaningEn": "Close, Shut",
+    "meaningId": "Menutup",
+    "radicals": [
+      "門",
+      "才"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "閉めます",
+        "reading": "しめます",
+        "meaningEn": "Menutup",
+        "meaningId": "Menutup"
+      },
+      {
+        "word": "閉まります",
+        "reading": "しまります",
+        "meaningEn": "Tertutup",
+        "meaningId": "Tertutup"
+      },
+      {
+        "word": "閉じます",
+        "reading": "とじます",
+        "meaningEn": "Menutup, memejamkan",
+        "meaningId": "Menutup, memejamkan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hajimeru",
+    "character": "始",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "はじ.める"
+    ],
+    "romaji": "shi / hajimeru",
+    "meaningEn": "Begin",
+    "meaningId": "Memulai",
+    "radicals": [
+      "女",
+      "台"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "始めます",
+        "reading": "はじめます",
+        "meaningEn": "Mulai",
+        "meaningId": "Mulai"
+      },
+      {
+        "word": "開始",
+        "reading": "kaishi",
+        "meaningEn": "pembukaan",
+        "meaningId": "pembukaan"
+      },
+      {
+        "word": "始まり",
+        "reading": "hajimari",
+        "meaningEn": "permulaan",
+        "meaningId": "permulaan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_owaru",
+    "character": "終",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "お.わる"
+    ],
+    "romaji": "shuu / owaru",
+    "meaningEn": "End, Finish",
+    "meaningId": "Selesai, Berakhir",
+    "radicals": [
+      "糸",
+      "冬"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "終わります",
+        "reading": "おわります",
+        "meaningEn": "Selesai",
+        "meaningId": "Selesai"
+      },
+      {
+        "word": "終わり",
+        "reading": "owari",
+        "meaningEn": "akhir",
+        "meaningId": "akhir"
+      },
+      {
+        "word": "最終",
+        "reading": "saishuu",
+        "meaningEn": "terakhir, penghabisan",
+        "meaningId": "terakhir, penghabisan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tomaru",
+    "character": "止",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "と.まる",
+      "と.める"
+    ],
+    "romaji": "shi / tomaru",
+    "meaningEn": "Stop",
+    "meaningId": "Berhenti",
+    "radicals": [
+      "止"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "止めます",
+        "reading": "とめます",
+        "meaningEn": "Menghentikan",
+        "meaningId": "Menghentikan"
+      },
+      {
+        "word": "止まれ",
+        "reading": "とまれ",
+        "meaningEn": "Berhenti",
+        "meaningId": "Berhenti"
+      },
+      {
+        "word": "進入禁止",
+        "reading": "しんにゅうきんし",
+        "meaningEn": "Dilarang masuk",
+        "meaningId": "Dilarang masuk"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ugoku",
+    "character": "動",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "うご.く"
+    ],
+    "romaji": "dou / ugoku",
+    "meaningEn": "Move",
+    "meaningId": "Bergerak",
+    "radicals": [
+      "重",
+      "力"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "meaningEn": "Mesin jual otomatis",
+        "meaningId": "Mesin jual otomatis"
+      },
+      {
+        "word": "動物園",
+        "reading": "どうぶつえん",
+        "meaningEn": "Kebun binatang",
+        "meaningId": "Kebun binatang"
+      },
+      {
+        "word": "自動券売機",
+        "reading": "じどうけんばいき",
+        "meaningEn": "Mesin karcis otomatis",
+        "meaningId": "Mesin karcis otomatis"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_wakareru",
+    "character": "別",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "ベツ"
+    ],
+    "kunyomi": [
+      "わか.れる"
+    ],
+    "romaji": "betsu / wakareru",
+    "meaningEn": "Separate, Different",
+    "meaningId": "Berpisah, Berbeda",
+    "radicals": [
+      "口",
+      "刂"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "別々に",
+        "reading": "べつべつに",
+        "meaningEn": "Sendiri-sendiri / masing-masing",
+        "meaningId": "Sendiri-sendiri / masing-masing"
+      },
+      {
+        "word": "別の",
+        "reading": "べつの",
+        "meaningEn": "Yang lain",
+        "meaningId": "Yang lain"
+      },
+      {
+        "word": "特別な",
+        "reading": "とくべつな",
+        "meaningEn": "Istimewa, khusus",
+        "meaningId": "Istimewa, khusus"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_toku",
+    "character": "特",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "トク"
+    ],
+    "kunyomi": [],
+    "romaji": "toku",
+    "meaningEn": "Special",
+    "meaningId": "Khusus, Istimewa",
+    "radicals": [
+      "牛",
+      "寺"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "特急",
+        "reading": "とっきゅう",
+        "meaningEn": "Super ekspres",
+        "meaningId": "Super ekspres"
+      },
+      {
+        "word": "特に",
+        "reading": "とくに",
+        "meaningEn": "Terutama, khususnya",
+        "meaningId": "Terutama, khususnya"
+      },
+      {
+        "word": "特別な",
+        "reading": "とくべつな",
+        "meaningEn": "Istimewa, khusus",
+        "meaningId": "Istimewa, khusus"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_isogu",
+    "character": "急",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "いそ.ぐ"
+    ],
+    "romaji": "kyuu / isogu",
+    "meaningEn": "Hurry, Sudden",
+    "meaningId": "Terburu-buru, Mendadak",
+    "radicals": [
+      "心"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "急行",
+        "reading": "きゅうこう",
+        "meaningEn": "Ekspres",
+        "meaningId": "Ekspres"
+      },
+      {
+        "word": "特急",
+        "reading": "とっきゅう",
+        "meaningEn": "Super ekspres",
+        "meaningId": "Super ekspres"
+      },
+      {
+        "word": "急ぎます",
+        "reading": "いそぎます",
+        "meaningEn": "Buru-buru",
+        "meaningId": "Buru-buru"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hayai",
+    "character": "早",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はや.い"
+    ],
+    "romaji": "sou / hayai",
+    "meaningEn": "Early, Fast",
+    "meaningId": "Awal, Cepat",
+    "radicals": [
+      "日",
+      "十"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "早く／速く",
+        "reading": "はやく",
+        "meaningEn": "Dengan Cepat",
+        "meaningId": "Dengan Cepat"
+      },
+      {
+        "word": "早い，速い",
+        "reading": "はやい",
+        "meaningEn": "Cepat",
+        "meaningId": "Cepat"
+      },
+      {
+        "word": "早退します",
+        "reading": "そうたいします",
+        "meaningEn": "Pulang sebelum waktunya",
+        "meaningId": "Pulang sebelum waktunya"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_chikai",
+    "character": "近",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "ちか.い"
+    ],
+    "romaji": "kin / chikai",
+    "meaningEn": "Near",
+    "meaningId": "Dekat",
+    "radicals": [
+      "辶",
+      "斤"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "近く",
+        "reading": "ちかく",
+        "meaningEn": "Dekat",
+        "meaningId": "Dekat"
+      },
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "meaningEn": "Dekat",
+        "meaningId": "Dekat"
+      },
+      {
+        "word": "最近",
+        "reading": "さいきん",
+        "meaningEn": "Akhir-akhir ini",
+        "meaningId": "Akhir-akhir ini"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tooi",
+    "character": "遠",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "とお.い"
+    ],
+    "romaji": "en / tooi",
+    "meaningEn": "Far",
+    "meaningId": "Jauh",
+    "radicals": [
+      "辶",
+      "袁"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "meaningEn": "Jauh",
+        "meaningId": "Jauh"
+      },
+      {
+        "word": "遠く",
+        "reading": "とおく",
+        "meaningEn": "Jauh, tempat yang jauh",
+        "meaningId": "Jauh, tempat yang jauh"
+      },
+      {
+        "word": "遠慮なく",
+        "reading": "えんりょなく",
+        "meaningEn": "Tanpa malu-malu",
+        "meaningId": "Tanpa malu-malu"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hiroi",
+    "character": "広",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろ.い"
+    ],
+    "romaji": "kou / hiroi",
+    "meaningEn": "Wide, Spacious",
+    "meaningId": "Luas",
+    "radicals": [
+      "广"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaningEn": "Luas",
+        "meaningId": "Luas"
+      },
+      {
+        "word": "広告",
+        "reading": "koukoku",
+        "meaningEn": "iklan",
+        "meaningId": "iklan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_omoi",
+    "character": "重",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ジュウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "おも.い",
+      "かさ.ねる"
+    ],
+    "romaji": "juu / omoi",
+    "meaningEn": "Heavy, Important",
+    "meaningId": "Berat, Penting",
+    "radicals": [
+      "里"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaningEn": "Berat",
+        "meaningId": "Berat"
+      },
+      {
+        "word": "重役",
+        "reading": "じゅうやく",
+        "meaningEn": "Direktur",
+        "meaningId": "Direktur"
+      },
+      {
+        "word": "重い病気",
+        "reading": "おもいびょうき",
+        "meaningEn": "Sakit keras/parah",
+        "meaningId": "Sakit keras/parah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_karui",
+    "character": "軽",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かる.い"
+    ],
+    "romaji": "kei / karui",
+    "meaningEn": "Light (weight)",
+    "meaningId": "Ringan",
+    "radicals": [
+      "車"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaningEn": "Ringan",
+        "meaningId": "Ringan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yowai",
+    "character": "弱",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "ジャク"
+    ],
+    "kunyomi": [
+      "よわ.い"
+    ],
+    "romaji": "jaku / yowai",
+    "meaningEn": "Weak",
+    "meaningId": "Lemah",
+    "radicals": [
+      "弓"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "弱い",
+        "reading": "よわい",
+        "meaningEn": "Lemah",
+        "meaningId": "Lemah"
+      },
+      {
+        "word": "気が弱い",
+        "reading": "きがよわい",
+        "meaningEn": "Penakut, berjiwa lemah",
+        "meaningId": "Penakut, berjiwa lemah"
+      },
+      {
+        "word": "弱まる",
+        "reading": "yowamaru",
+        "meaningEn": "melemah, menjadi lemah",
+        "meaningId": "melemah, menjadi lemah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_akarui",
+    "character": "明",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "あか.るい"
+    ],
+    "romaji": "mei / akarui",
+    "meaningEn": "Bright, Clear",
+    "meaningId": "Terang, Jelas",
+    "radicals": [
+      "日",
+      "月"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "明日",
+        "reading": "あした",
+        "meaningEn": "Besok",
+        "meaningId": "Besok"
+      },
+      {
+        "word": "明後日",
+        "reading": "あさって",
+        "meaningEn": "Besok lusa",
+        "meaningId": "Besok lusa"
+      },
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaningEn": "Terang",
+        "meaningId": "Terang"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kurai",
+    "character": "暗",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 13,
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "くら.い"
+    ],
+    "romaji": "an / kurai",
+    "meaningEn": "Dark",
+    "meaningId": "Gelap",
+    "radicals": [
+      "日",
+      "音"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaningEn": "Gelap",
+        "meaningId": "Gelap"
+      },
+      {
+        "word": "暗証番号",
+        "reading": "あんしょうばんごう",
+        "meaningEn": "PIN",
+        "meaningId": "PIN"
+      },
+      {
+        "word": "暗記",
+        "reading": "anki",
+        "meaningEn": "menghafal",
+        "meaningId": "menghafal"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_atsui",
+    "character": "暑",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "あつ.い"
+    ],
+    "romaji": "sho / atsui",
+    "meaningEn": "Hot (weather)",
+    "meaningId": "Panas (Cuaca)",
+    "radicals": [
+      "日",
+      "者"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "暑い、熱い",
+        "reading": "あつい",
+        "meaningEn": "Panas",
+        "meaningId": "Panas"
+      },
+      {
+        "word": "蒸し暑い",
+        "reading": "むしあつい",
+        "meaningEn": "Panas lembab",
+        "meaningId": "Panas lembab"
+      },
+      {
+        "word": "暑い",
+        "reading": "atsui",
+        "meaningEn": "panas (udara)",
+        "meaningId": "panas (udara)"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_samui",
+    "character": "寒",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "さむ.い"
+    ],
+    "romaji": "kan / samui",
+    "meaningEn": "Cold (weather)",
+    "meaningId": "Dingin (Cuaca)",
+    "radicals": [
+      "宀"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "寒い",
+        "reading": "さむい",
+        "meaningEn": "Dingin suhu",
+        "meaningId": "Dingin suhu"
+      },
+      {
+        "word": "寒気がします",
+        "reading": "さむけがします",
+        "meaningEn": "Kedinginan",
+        "meaningId": "Kedinginan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_warui",
+    "character": "悪",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "アク"
+    ],
+    "kunyomi": [
+      "わる.い"
+    ],
+    "romaji": "aku / warui",
+    "meaningEn": "Bad, Evil",
+    "meaningId": "Buruk, Jahat",
+    "radicals": [
+      "心"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "meaningEn": "Jelek",
+        "meaningId": "Jelek"
+      },
+      {
+        "word": "都合が悪い",
+        "reading": "つごうがわるい",
+        "meaningEn": "Ada halangan",
+        "meaningId": "Ada halangan"
+      },
+      {
+        "word": "気分が悪い",
+        "reading": "きぶんがわるい",
+        "meaningEn": "Tidak enak badan",
+        "meaningId": "Tidak enak badan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yoi",
+    "character": "良",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "よ.い",
+      "い.い"
+    ],
+    "romaji": "ryou / yoi",
+    "meaningEn": "Good",
+    "meaningId": "Baik",
+    "radicals": [
+      "艮"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kanji_n4_tadashii",
+    "character": "正",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ただ.しい"
+    ],
+    "romaji": "sei / tadashii",
+    "meaningEn": "Correct, Right",
+    "meaningId": "Benar, Tepat",
+    "radicals": [
+      "止"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "meaningEn": "Betul,benar",
+        "meaningId": "Betul,benar"
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaningEn": "Tahun baru",
+        "meaningId": "Tahun baru"
+      },
+      {
+        "word": "修正液",
+        "reading": "しゅうせいえき",
+        "meaningEn": "Tip ex",
+        "meaningId": "Tip ex"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_oya",
+    "character": "親",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 16,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "おや",
+      "した.しい"
+    ],
+    "romaji": "shin / oya",
+    "meaningEn": "Parent, Intimate",
+    "meaningId": "Orang Tua, Akrab",
+    "radicals": [
+      "立",
+      "木",
+      "見"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "meaningEn": "Orang tua",
+        "meaningId": "Orang tua"
+      },
+      {
+        "word": "親子どんぶり",
+        "reading": "おやこどんぶり",
+        "meaningEn": "Nasi yang atasanya daging ayam dan telur",
+        "meaningId": "Nasi yang atasanya daging ayam dan telur"
+      },
+      {
+        "word": "親切にします",
+        "reading": "しんせつにします",
+        "meaningEn": "Bersikap ramah",
+        "meaningId": "Bersikap ramah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kiru_cut",
+    "character": "切",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "セツ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "き.る"
+    ],
+    "romaji": "setsu / kiru",
+    "meaningEn": "Cut, Earnest",
+    "meaningId": "Memotong, Sungguh-sungguh",
+    "radicals": [
+      "七",
+      "刀"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "切ります",
+        "reading": "きります",
+        "meaningEn": "Memotong / menggunting",
+        "meaningId": "Memotong / menggunting"
+      },
+      {
+        "word": "切符",
+        "reading": "きっぷ",
+        "meaningEn": "Karcis",
+        "meaningId": "Karcis"
+      },
+      {
+        "word": "切手",
+        "reading": "きって",
+        "meaningEn": "Perangko",
+        "meaningId": "Perangko"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ben_conv",
+    "character": "便",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "ベン",
+      "ビン"
+    ],
+    "kunyomi": [
+      "たよ.り"
+    ],
+    "romaji": "ben / bin",
+    "meaningEn": "Convenience, Mail",
+    "meaningId": "Praktis, Pos",
+    "radicals": [
+      "人",
+      "更"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "郵便局",
+        "reading": "ゆうびんきょく",
+        "meaningEn": "Kantor pos",
+        "meaningId": "Kantor pos"
+      },
+      {
+        "word": "便利（な）",
+        "reading": "べんり（な）",
+        "meaningEn": "Praktis",
+        "meaningId": "Praktis"
+      },
+      {
+        "word": "船便",
+        "reading": "ふなびん",
+        "meaningEn": "Pos laut",
+        "meaningId": "Pos laut"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ri",
+    "character": "利",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "き.く"
+    ],
+    "romaji": "ri",
+    "meaningEn": "Profit, Benefit",
+    "meaningId": "Keuntungan, Manfaat",
+    "radicals": [
+      "禾",
+      "刂"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "便利（な）",
+        "reading": "べんり（な）",
+        "meaningEn": "Praktis",
+        "meaningId": "Praktis"
+      },
+      {
+        "word": "利用します",
+        "reading": "りようします",
+        "meaningEn": "Memakai,menggunakan",
+        "meaningId": "Memakai,menggunakan"
+      },
+      {
+        "word": "権利",
+        "reading": "kenri",
+        "meaningEn": "hak",
+        "meaningId": "hak"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_fu",
+    "character": "不",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "フ",
+      "ブ"
+    ],
+    "kunyomi": [],
+    "romaji": "fu",
+    "meaningEn": "Not, Un-",
+    "meaningId": "Tidak, Bukan",
+    "radicals": [
+      "一"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "不便な",
+        "reading": "ふべんな",
+        "meaningEn": "Tidak praktis",
+        "meaningId": "Tidak praktis"
+      },
+      {
+        "word": "不燃ごみ／燃えないごみ",
+        "reading": "ふねんごみ／もえないごみ",
+        "meaningEn": "Sampah yang tidak dapat dibakar",
+        "meaningId": "Sampah yang tidak dapat dibakar"
+      },
+      {
+        "word": "不思議な",
+        "reading": "ふしぎな",
+        "meaningEn": "Luar biasa, aneh",
+        "meaningId": "Luar biasa, aneh"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_aru",
+    "character": "有",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ユウ",
+      "ウ"
+    ],
+    "kunyomi": [
+      "あ.る"
+    ],
+    "romaji": "yuu / aru",
+    "meaningEn": "Exist, Have",
+    "meaningId": "Ada, Memiliki",
+    "radicals": [
+      "月"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "有名（な）",
+        "reading": "ゆうめい（な）",
+        "meaningEn": "Terkenal",
+        "meaningId": "Terkenal"
+      },
+      {
+        "word": "有る",
+        "reading": "aru",
+        "meaningEn": "ada (benda mati)",
+        "meaningId": "ada (benda mati)"
+      },
+      {
+        "word": "有名",
+        "reading": "yuumei",
+        "meaningEn": "terkenal",
+        "meaningId": "terkenal"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ji_self",
+    "character": "自",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "みずか.ら"
+    ],
+    "romaji": "ji / shi",
+    "meaningEn": "Self",
+    "meaningId": "Diri Sendiri",
+    "radicals": [
+      "自"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "meaningEn": "Mesin jual otomatis",
+        "meaningId": "Mesin jual otomatis"
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "meaningEn": "Sepeda",
+        "meaningId": "Sepeda"
+      },
+      {
+        "word": "自動券売機",
+        "reading": "じどうけんばいき",
+        "meaningEn": "Mesin karcis otomatis",
+        "meaningId": "Mesin karcis otomatis"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yo",
+    "character": "世",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "セイ",
+      "セ"
+    ],
+    "kunyomi": [
+      "よ"
+    ],
+    "romaji": "sei / yo",
+    "meaningEn": "World, Generation",
+    "meaningId": "Dunia, Generasi",
+    "radicals": [
+      "一"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "これからお世話になります",
+        "reading": "これからおせわになります",
+        "meaningEn": "Mulai sekarang saya akan",
+        "meaningId": "Mulai sekarang saya akan"
+      },
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaningEn": "Dunia",
+        "meaningId": "Dunia"
+      },
+      {
+        "word": "いろいろお世話になりました",
+        "reading": "いろいろおせわいなりました",
+        "meaningEn": "Terima kasih banyak bantuan anda",
+        "meaningId": "Terima kasih banyak bantuan anda"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kai_world",
+    "character": "界",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [],
+    "romaji": "kai",
+    "meaningEn": "World, Boundary",
+    "meaningId": "Dunia, Batas",
+    "radicals": [
+      "田"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaningEn": "Dunia",
+        "meaningId": "Dunia"
+      },
+      {
+        "word": "世界中",
+        "reading": "せかいじゅう",
+        "meaningEn": "Seluruh dunia",
+        "meaningId": "Seluruh dunia"
+      },
+      {
+        "word": "世界的に",
+        "reading": "せかいてきに",
+        "meaningEn": "Seluruh dunia",
+        "meaningId": "Seluruh dunia"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_miyako",
+    "character": "都",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "ト",
+      "ツ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "romaji": "to / tsu",
+    "meaningEn": "Metropolis, Capital",
+    "meaningId": "Ibu Kota, Kota Besar",
+    "radicals": [
+      "者",
+      "阝"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "都道府県",
+        "reading": "とどうふけん",
+        "meaningEn": "Prefektur",
+        "meaningId": "Prefektur"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaningEn": "Kondisi, keadaan",
+        "meaningId": "Kondisi, keadaan"
+      },
+      {
+        "word": "都合がいい",
+        "reading": "つごうがいい",
+        "meaningEn": "Tidak ada halangan",
+        "meaningId": "Tidak ada halangan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shi_city",
+    "character": "市",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "いち"
+    ],
+    "romaji": "shi / ichi",
+    "meaningEn": "City, Market",
+    "meaningId": "Kota, Pasar",
+    "radicals": [
+      "巾"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "市役所",
+        "reading": "しやくしょ",
+        "meaningEn": "Kantor balaikota",
+        "meaningId": "Kantor balaikota"
+      },
+      {
+        "word": "市",
+        "reading": "し",
+        "meaningEn": "Kota",
+        "meaningId": "Kota"
+      },
+      {
+        "word": "市長",
+        "reading": "しちょう",
+        "meaningEn": "Wali kota",
+        "meaningId": "Wali kota"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_machi",
+    "character": "町",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "まち"
+    ],
+    "romaji": "chou / machi",
+    "meaningEn": "Town",
+    "meaningId": "Kota Kecil",
+    "radicals": [
+      "田",
+      "丁"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "町",
+        "reading": "まち",
+        "meaningEn": "Kota",
+        "meaningId": "Kota"
+      },
+      {
+        "word": "町長",
+        "reading": "ちょうちょう",
+        "meaningEn": "Kepala daerah",
+        "meaningId": "Kepala daerah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_mura",
+    "character": "村",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "むら"
+    ],
+    "romaji": "son / mura",
+    "meaningEn": "Village",
+    "meaningId": "Desa",
+    "radicals": [
+      "木",
+      "寸"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "村",
+        "reading": "むら",
+        "meaningEn": "Desa",
+        "meaningId": "Desa"
+      },
+      {
+        "word": "村長",
+        "reading": "そんちょう",
+        "meaningEn": "Kepala desa",
+        "meaningId": "Kepala desa"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_chi_ground",
+    "character": "地",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "チ",
+      "ジ"
+    ],
+    "kunyomi": [],
+    "romaji": "chi / ji",
+    "meaningEn": "Ground, Earth",
+    "meaningId": "Tanah, Bumi",
+    "radicals": [
+      "土",
+      "也"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "地下",
+        "reading": "ちか",
+        "meaningEn": "Bawah tanah , basement",
+        "meaningId": "Bawah tanah , basement"
+      },
+      {
+        "word": "遊園地",
+        "reading": "ゆうえんち",
+        "meaningEn": "Tempat hiburan",
+        "meaningId": "Tempat hiburan"
+      },
+      {
+        "word": "地下鉄",
+        "reading": "ちかてつ",
+        "meaningEn": "Kereta bawah tanah",
+        "meaningId": "Kereta bawah tanah"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kata",
+    "character": "方",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "romaji": "hou / kata",
+    "meaningEn": "Direction, Person",
+    "meaningId": "Arah, Orang",
+    "radicals": [
+      "方"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "あの方",
+        "reading": "あのかた",
+        "meaningEn": "Orang itu (sopan)",
+        "meaningId": "Orang itu (sopan)"
+      },
+      {
+        "word": "読み方",
+        "reading": "よみかた",
+        "meaningEn": "Cara membaca",
+        "meaningId": "Cara membaca"
+      },
+      {
+        "word": "～方",
+        "reading": "～かた",
+        "meaningEn": "Cara~",
+        "meaningId": "Cara~"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ba",
+    "character": "場",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "ば"
+    ],
+    "romaji": "jou / ba",
+    "meaningEn": "Place",
+    "meaningId": "Tempat",
+    "radicals": [
+      "土"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "売り場",
+        "reading": "うりば",
+        "meaningEn": "Tempat penjualan",
+        "meaningId": "Tempat penjualan"
+      },
+      {
+        "word": "催し物会場",
+        "reading": "もよおしものかいじょう",
+        "meaningEn": "Tempat pertunjukan",
+        "meaningId": "Tempat pertunjukan"
+      },
+      {
+        "word": "乗り場",
+        "reading": "のりば",
+        "meaningEn": "Tempat naik",
+        "meaningId": "Tempat naik"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tokoro",
+    "character": "所",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "ところ"
+    ],
+    "romaji": "sho / tokoro",
+    "meaningEn": "Place",
+    "meaningId": "Tempat",
+    "radicals": [
+      "戸",
+      "斤"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "事務所",
+        "reading": "じむしょ",
+        "meaningEn": "Kantor",
+        "meaningId": "Kantor"
+      },
+      {
+        "word": "所",
+        "reading": "ところ",
+        "meaningEn": "Tempat",
+        "meaningId": "Tempat"
+      },
+      {
+        "word": "洗面所",
+        "reading": "せんめんじょ",
+        "meaningEn": "Tempat cuci tangan",
+        "meaningId": "Tempat cuci tangan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_shitsu_room",
+    "character": "室",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "シツ"
+    ],
+    "kunyomi": [
+      "むろ"
+    ],
+    "romaji": "shitsu",
+    "meaningEn": "Room",
+    "meaningId": "Ruangan",
+    "radicals": [
+      "宀",
+      "至"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaningEn": "Ruang kelas",
+        "meaningId": "Ruang kelas"
+      },
+      {
+        "word": "会議室",
+        "reading": "かいぎしつ",
+        "meaningEn": "Ruang rapat",
+        "meaningId": "Ruang rapat"
+      },
+      {
+        "word": "寝室",
+        "reading": "しんしつ",
+        "meaningEn": "Kamar tidur",
+        "meaningId": "Kamar tidur"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ya_roof",
+    "character": "屋",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "オク"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "romaji": "oku / ya",
+    "meaningEn": "Roof, Shop",
+    "meaningId": "Atap, Toko",
+    "radicals": [
+      "尸",
+      "至"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "meaningEn": "Kamar",
+        "meaningId": "Kamar"
+      },
+      {
+        "word": "屋上",
+        "reading": "おくじょう",
+        "meaningEn": "Lantai atas",
+        "meaningId": "Lantai atas"
+      },
+      {
+        "word": "～屋",
+        "reading": "～や",
+        "meaningEn": "Toko ~",
+        "meaningId": "Toko ~"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kan_hall",
+    "character": "館",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 16,
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "やかた"
+    ],
+    "romaji": "kan",
+    "meaningEn": "Building, Hall",
+    "meaningId": "Gedung, Balai",
+    "radicals": [
+      "食",
+      "官"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningEn": "Perpustakaan",
+        "meaningId": "Perpustakaan"
+      },
+      {
+        "word": "美術館",
+        "reading": "びじゅつかん",
+        "meaningEn": "Gedung kesenian",
+        "meaningId": "Gedung kesenian"
+      },
+      {
+        "word": "博物館",
+        "reading": "はくぶつかん",
+        "meaningEn": "Museum",
+        "meaningId": "Museum"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kusuri",
+    "character": "薬",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 16,
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [
+      "くすり"
+    ],
+    "romaji": "yaku / kusuri",
+    "meaningEn": "Medicine",
+    "meaningId": "Obat",
+    "radicals": [
+      "艹",
+      "楽"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "薬",
+        "reading": "くすり",
+        "meaningEn": "Obat",
+        "meaningId": "Obat"
+      },
+      {
+        "word": "薬学",
+        "reading": "やくがく",
+        "meaningEn": "Farmasi",
+        "meaningId": "Farmasi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_moto",
+    "character": "元",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "ゲン",
+      "ガン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "romaji": "gen / moto",
+    "meaningEn": "Origin, Health",
+    "meaningId": "Asal, Sehat",
+    "radicals": [
+      "二",
+      "儿"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "元日",
+        "reading": "がんじつ",
+        "meaningEn": "Tahun baru",
+        "meaningId": "Tahun baru"
+      },
+      {
+        "word": "元気（な）",
+        "reading": "げんき（な）",
+        "meaningEn": "Sehat",
+        "meaningId": "Sehat"
+      },
+      {
+        "word": "お元気ですか",
+        "reading": "おげんきですか",
+        "meaningEn": "Apa kabar ?",
+        "meaningId": "Apa kabar ?"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kokoro",
+    "character": "心",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "こころ"
+    ],
+    "romaji": "shin / kokoro",
+    "meaningEn": "Heart, Mind",
+    "meaningId": "Hati, Pikiran",
+    "radicals": [
+      "心"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "心配します",
+        "reading": "しんぱいします",
+        "meaningEn": "Khawatir",
+        "meaningId": "Khawatir"
+      },
+      {
+        "word": "熱心な",
+        "reading": "ねっしんな",
+        "meaningEn": "Tekun",
+        "meaningId": "Tekun"
+      },
+      {
+        "word": "心理学",
+        "reading": "しんりがく",
+        "meaningEn": "Psikologi",
+        "meaningId": "Psikologi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_karada",
+    "character": "体",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "タイ",
+      "テイ"
+    ],
+    "kunyomi": [
+      "からだ"
+    ],
+    "romaji": "tai / karada",
+    "meaningEn": "Body",
+    "meaningId": "Tubuh",
+    "radicals": [
+      "人",
+      "本"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "体育の日",
+        "reading": "たいいくのひ",
+        "meaningEn": "Hari kesehatan olahraga",
+        "meaningId": "Hari kesehatan olahraga"
+      },
+      {
+        "word": "体育館",
+        "reading": "たいしかん",
+        "meaningEn": "Kedutaan besar",
+        "meaningId": "Kedutaan besar"
+      },
+      {
+        "word": "体",
+        "reading": "からだ",
+        "meaningEn": "Badan",
+        "meaningId": "Badan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_atama",
+    "character": "頭",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 16,
+    "onyomi": [
+      "トウ",
+      "ズ"
+    ],
+    "kunyomi": [
+      "あたま"
+    ],
+    "romaji": "tou / atama",
+    "meaningEn": "Head",
+    "meaningId": "Kepala",
+    "radicals": [
+      "豆",
+      "頁"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "頭",
+        "reading": "あたま",
+        "meaningEn": "Kepala",
+        "meaningId": "Kepala"
+      },
+      {
+        "word": "頭が痛い",
+        "reading": "あたまがいたい",
+        "meaningEn": "Sakit kepala",
+        "meaningId": "Sakit kepala"
+      },
+      {
+        "word": "頭取",
+        "reading": "とうどり",
+        "meaningEn": "Direktur bank",
+        "meaningId": "Direktur bank"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kao",
+    "character": "顔",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 18,
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "かお"
+    ],
+    "romaji": "gan / kao",
+    "meaningEn": "Face",
+    "meaningId": "Wajah",
+    "radicals": [
+      "彦",
+      "頁"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "顔",
+        "reading": "かお",
+        "meaningEn": "Wajah",
+        "meaningId": "Wajah"
+      },
+      {
+        "word": "笑顔",
+        "reading": "egao",
+        "meaningEn": "wajah senyum",
+        "meaningId": "wajah senyum"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_koe",
+    "character": "声",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "こえ"
+    ],
+    "romaji": "sei / koe",
+    "meaningEn": "Voice",
+    "meaningId": "Suara",
+    "radicals": [
+      "士",
+      "尸"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "声",
+        "reading": "こえ",
+        "meaningEn": "Suara",
+        "meaningId": "Suara"
+      },
+      {
+        "word": "声がします",
+        "reading": "こえがします",
+        "meaningEn": "Terdengar suara",
+        "meaningId": "Terdengar suara"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_iro",
+    "character": "色",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ショク",
+      "シキ"
+    ],
+    "kunyomi": [
+      "いろ"
+    ],
+    "romaji": "shoku / iro",
+    "meaningEn": "Color",
+    "meaningId": "Warna",
+    "radicals": [
+      "色"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "景色",
+        "reading": "けしき",
+        "meaningEn": "Pemandangan",
+        "meaningId": "Pemandangan"
+      },
+      {
+        "word": "色",
+        "reading": "いろ",
+        "meaningEn": "Warna",
+        "meaningId": "Warna"
+      },
+      {
+        "word": "黄色",
+        "reading": "きいろ",
+        "meaningEn": "Kuning",
+        "meaningId": "Kuning"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_aka",
+    "character": "赤",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 7,
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "あか",
+      "あか.い"
+    ],
+    "romaji": "seki / akai",
+    "meaningEn": "Red",
+    "meaningId": "Merah",
+    "radicals": [
+      "赤"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "meaningEn": "Merah",
+        "meaningId": "Merah"
+      },
+      {
+        "word": "赤",
+        "reading": "あか",
+        "meaningEn": "Merah",
+        "meaningId": "Merah"
+      },
+      {
+        "word": "赤ちゃん",
+        "reading": "あかちゃん",
+        "meaningEn": "Bayi",
+        "meaningId": "Bayi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ao",
+    "character": "青",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "あお",
+      "あお.い"
+    ],
+    "romaji": "sei / aoi",
+    "meaningEn": "Blue, Green",
+    "meaningId": "Biru, Hijau",
+    "radicals": [
+      "青"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "meaningEn": "Biru",
+        "meaningId": "Biru"
+      },
+      {
+        "word": "青年",
+        "reading": "せいねん",
+        "meaningEn": "Remaja",
+        "meaningId": "Remaja"
+      },
+      {
+        "word": "青",
+        "reading": "あお",
+        "meaningEn": "Biru",
+        "meaningId": "Biru"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kuro",
+    "character": "黒",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くろ",
+      "くろ.い"
+    ],
+    "romaji": "koku / kuroi",
+    "meaningEn": "Black",
+    "meaningId": "Hitam",
+    "radicals": [
+      "黒"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "黒い",
+        "reading": "くろい",
+        "meaningEn": "Hitam",
+        "meaningId": "Hitam"
+      },
+      {
+        "word": "黒",
+        "reading": "くろ",
+        "meaningEn": "Hitam",
+        "meaningId": "Hitam"
+      },
+      {
+        "word": "黒板",
+        "reading": "kokuban",
+        "meaningEn": "papan tulis hitam",
+        "meaningId": "papan tulis hitam"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_cha",
+    "character": "茶",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "チャ",
+      "サ"
+    ],
+    "kunyomi": [],
+    "romaji": "cha",
+    "meaningEn": "Tea, Brown",
+    "meaningId": "Teh, Cokelat",
+    "radicals": [
+      "艹",
+      "木"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "meaningEn": "Teh jepang / teh hijau",
+        "meaningId": "Teh jepang / teh hijau"
+      },
+      {
+        "word": "紅茶",
+        "reading": "こうちゃ",
+        "meaningEn": "Teh",
+        "meaningId": "Teh"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaningEn": "Coffe shop / cafe",
+        "meaningId": "Coffe shop / cafe"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_haru",
+    "character": "春",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "シュン"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "romaji": "shun / haru",
+    "meaningEn": "Spring",
+    "meaningId": "Musim Semi",
+    "radicals": [
+      "日"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "春分の日",
+        "reading": "しゅんぶんのひ",
+        "meaningEn": "Hari equinox pada musim semi",
+        "meaningId": "Hari equinox pada musim semi"
+      },
+      {
+        "word": "春",
+        "reading": "はる",
+        "meaningEn": "Musim semi",
+        "meaningId": "Musim semi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_natsu",
+    "character": "夏",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なつ"
+    ],
+    "romaji": "ka / natsu",
+    "meaningEn": "Summer",
+    "meaningId": "Musim Panas",
+    "radicals": [
+      "夂"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "夏",
+        "reading": "なつ",
+        "meaningEn": "Musim panas",
+        "meaningId": "Musim panas"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_aki",
+    "character": "秋",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "あき"
+    ],
+    "romaji": "shuu / aki",
+    "meaningEn": "Autumn",
+    "meaningId": "Musim Gugur",
+    "radicals": [
+      "禾",
+      "火"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "秋分の日",
+        "reading": "しゅうぶんのひ",
+        "meaningEn": "Hari equinox pada musim gugur",
+        "meaningId": "Hari equinox pada musim gugur"
+      },
+      {
+        "word": "秋",
+        "reading": "あき",
+        "meaningEn": "Musim gugur",
+        "meaningId": "Musim gugur"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_fuyu",
+    "character": "冬",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 5,
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ふゆ"
+    ],
+    "romaji": "tou / fuyu",
+    "meaningEn": "Winter",
+    "meaningId": "Musim Dingin",
+    "radicals": [
+      "夂"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "冬",
+        "reading": "ふゆ",
+        "meaningEn": "Musim dingin",
+        "meaningId": "Musim dingin"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_asa",
+    "character": "朝",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "romaji": "chou / asa",
+    "meaningEn": "Morning",
+    "meaningId": "Pagi",
+    "radicals": [
+      "月"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "朝",
+        "reading": "あさ",
+        "meaningEn": "Pagi",
+        "meaningId": "Pagi"
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaningEn": "Tadi pagi",
+        "meaningId": "Tadi pagi"
+      },
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "meaningEn": "Setiap pagi",
+        "meaningId": "Setiap pagi"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_hiru",
+    "character": "昼",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "ひる"
+    ],
+    "romaji": "chuu / hiru",
+    "meaningEn": "Daytime, Noon",
+    "meaningId": "Siang",
+    "radicals": [
+      "日",
+      "尺"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "昼",
+        "reading": "ひる",
+        "meaningEn": "Siang",
+        "meaningId": "Siang"
+      },
+      {
+        "word": "昼休み",
+        "reading": "ひるやすみ",
+        "meaningEn": "Istirahat siang",
+        "meaningId": "Istirahat siang"
+      },
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "meaningEn": "Makan siang",
+        "meaningId": "Makan siang"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_yoru",
+    "character": "夜",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "よる",
+      "よ"
+    ],
+    "romaji": "ya / yoru",
+    "meaningEn": "Night",
+    "meaningId": "Malam",
+    "radicals": [
+      "夕"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "夜",
+        "reading": "よる",
+        "meaningEn": "Malam",
+        "meaningId": "Malam"
+      },
+      {
+        "word": "今夜",
+        "reading": "こんや",
+        "meaningEn": "Malam ini",
+        "meaningId": "Malam ini"
+      },
+      {
+        "word": "昨夜",
+        "reading": "ゆうべ",
+        "meaningEn": "Tadi malam",
+        "meaningId": "Tadi malam"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_umi",
+    "character": "海",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "うみ"
+    ],
+    "romaji": "kai / umi",
+    "meaningEn": "Sea, Ocean",
+    "meaningId": "Laut",
+    "radicals": [
+      "氵",
+      "毎"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "海の日",
+        "reading": "うみのひ",
+        "meaningEn": "Hari bahari",
+        "meaningId": "Hari bahari"
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "meaningEn": "Laut",
+        "meaningId": "Laut"
+      },
+      {
+        "word": "海外",
+        "reading": "かいがい",
+        "meaningEn": "Luar negri",
+        "meaningId": "Luar negri"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kaze",
+    "character": "風",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 9,
+    "onyomi": [
+      "フウ"
+    ],
+    "kunyomi": [
+      "かぜ"
+    ],
+    "romaji": "fuu / kaze",
+    "meaningEn": "Wind, Style",
+    "meaningId": "Angin, Gaya",
+    "radicals": [
+      "風"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "風呂場",
+        "reading": "ふろば",
+        "meaningEn": "Kamar mandi",
+        "meaningId": "Kamar mandi"
+      },
+      {
+        "word": "風",
+        "reading": "かぜ",
+        "meaningEn": "Angin",
+        "meaningId": "Angin"
+      },
+      {
+        "word": "台風",
+        "reading": "たいふう",
+        "meaningEn": "Topan",
+        "meaningId": "Topan"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_kami",
+    "character": "紙",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "romaji": "shi / kami",
+    "meaningEn": "Paper",
+    "meaningId": "Kertas",
+    "radicals": [
+      "糸",
+      "氏"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "meaningEn": "Surat",
+        "meaningId": "Surat"
+      },
+      {
+        "word": "紙",
+        "reading": "かみ",
+        "meaningEn": "Kertas",
+        "meaningId": "Kertas"
+      },
+      {
+        "word": "紙くず",
+        "reading": "かみくず",
+        "meaningEn": "Sampah kertas",
+        "meaningId": "Sampah kertas"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ryou",
+    "character": "料",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 10,
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "romaji": "ryou",
+    "meaningEn": "Fee, Material",
+    "meaningId": "Biaya, Bahan",
+    "radicals": [
+      "米",
+      "斗"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaningEn": "Masakan",
+        "meaningId": "Masakan"
+      },
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "meaningEn": "Data, bahan",
+        "meaningId": "Data, bahan"
+      },
+      {
+        "word": "公共料金振り込み",
+        "reading": "こうきょうりょうきんふりこみ",
+        "meaningEn": "Pembayaran rekening listrik,air",
+        "meaningId": "Pembayaran rekening listrik,air"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ri_logic",
+    "character": "理",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "romaji": "ri",
+    "meaningEn": "Reason, Logic",
+    "meaningId": "Alasan, Logika",
+    "radicals": [
+      "王",
+      "里"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaningEn": "Masakan",
+        "meaningId": "Masakan"
+      },
+      {
+        "word": "入国管理局",
+        "reading": "にゅうこくかんりきょく",
+        "meaningEn": "Kantor imigrasi",
+        "meaningId": "Kantor imigrasi"
+      },
+      {
+        "word": "調理師",
+        "reading": "ちょうりし",
+        "meaningEn": "Tukang masak",
+        "meaningId": "Tukang masak"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_aji",
+    "character": "味",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 8,
+    "onyomi": [
+      "ミ"
+    ],
+    "kunyomi": [
+      "あじ"
+    ],
+    "romaji": "mi / aji",
+    "meaningEn": "Taste, Flavor",
+    "meaningId": "Rasa",
+    "radicals": [
+      "口",
+      "未"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "趣味",
+        "reading": "しゅみ",
+        "meaningEn": "Hobi , kegemaran",
+        "meaningId": "Hobi , kegemaran"
+      },
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaningEn": "Arti",
+        "meaningId": "Arti"
+      },
+      {
+        "word": "味",
+        "reading": "あじ",
+        "meaningEn": "Rasa",
+        "meaningId": "Rasa"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_meshi",
+    "character": "飯",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 12,
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "めし"
+    ],
+    "romaji": "han / meshi",
+    "meaningEn": "Meal, Cooked rice",
+    "meaningId": "Nasi, Makanan",
+    "radicals": [
+      "食",
+      "反"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "ご飯",
+        "reading": "ごはん",
+        "meaningEn": "Nasi",
+        "meaningId": "Nasi"
+      },
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "meaningEn": "Makan pagi / sarapan",
+        "meaningId": "Makan pagi / sarapan"
+      },
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "meaningEn": "Makan siang",
+        "meaningId": "Makan siang"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_niku",
+    "character": "肉",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 6,
+    "onyomi": [
+      "ニク"
+    ],
+    "kunyomi": [],
+    "romaji": "niku",
+    "meaningEn": "Meat",
+    "meaningId": "Daging",
+    "radicals": [
+      "肉"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "肉",
+        "reading": "にく",
+        "meaningEn": "Daging",
+        "meaningId": "Daging"
+      },
+      {
+        "word": "焼肉",
+        "reading": "やきにく",
+        "meaningEn": "Daging panggang",
+        "meaningId": "Daging panggang"
+      },
+      {
+        "word": "肉屋",
+        "reading": "にくや",
+        "meaningEn": "Toko daging",
+        "meaningId": "Toko daging"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_no",
+    "character": "野",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "の"
+    ],
+    "romaji": "ya / no",
+    "meaningEn": "Field, Wild",
+    "meaningId": "Lapangan, Liar",
+    "radicals": [
+      "里",
+      "予"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "meaningEn": "Sayuran",
+        "meaningId": "Sayuran"
+      },
+      {
+        "word": "野球",
+        "reading": "やきゅう",
+        "meaningEn": "Baseball",
+        "meaningId": "Baseball"
+      },
+      {
+        "word": "野菜ため",
+        "reading": "やさいため",
+        "meaningEn": "Sayur goreng",
+        "meaningId": "Sayur goreng"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_na_veg",
+    "character": "菜",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "romaji": "sai",
+    "meaningEn": "Vegetable",
+    "meaningId": "Sayuran",
+    "radicals": [
+      "艹",
+      "采"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "meaningEn": "Sayuran",
+        "meaningId": "Sayuran"
+      },
+      {
+        "word": "野菜ため",
+        "reading": "やさいため",
+        "meaningEn": "Sayur goreng",
+        "meaningId": "Sayur goreng"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_tori",
+    "character": "鳥",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 11,
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "とり"
+    ],
+    "romaji": "chou / tori",
+    "meaningEn": "Bird",
+    "meaningId": "Burung",
+    "radicals": [
+      "鳥"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "鳥",
+        "reading": "とり",
+        "meaningEn": "Burung",
+        "meaningId": "Burung"
+      }
+    ]
+  },
+  {
+    "id": "kanji_n4_ushi",
+    "character": "牛",
+    "category": "KANJI",
+    "jlptLevel": "N4",
+    "strokeCount": 4,
+    "onyomi": [
+      "ギュウ"
+    ],
+    "kunyomi": [
+      "うし"
+    ],
+    "romaji": "gyuu / ushi",
+    "meaningEn": "Cow",
+    "meaningId": "Sapi",
+    "radicals": [
+      "牛"
+    ],
+    "strokePathsSvg": [],
+    "compounds": [
+      {
+        "word": "牛乳",
+        "reading": "ぎゅうにゅう",
+        "meaningEn": "Susu",
+        "meaningId": "Susu"
+      },
+      {
+        "word": "牛どん",
+        "reading": "ぎゅうどん",
+        "meaningEn": "Semangkuk nasi dan daging sapi",
+        "meaningId": "Semangkuk nasi dan daging sapi"
+      },
+      {
+        "word": "牡牛座",
+        "reading": "おうしざ",
+        "meaningEn": "Bintang taurus",
+        "meaningId": "Bintang taurus"
+      }
     ]
   }
 ]

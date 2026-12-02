@@ -34,8 +34,9 @@ class MainActivity : ComponentActivity() {
             ttsManager = container.ttsManager
         )
 
+        // Single smooth splash: keep system splash visible while initial tasks seed/warm up
         splashScreen.setKeepOnScreenCondition {
-            !splashViewModel.uiState.value.isSystemSplashReady
+            !splashViewModel.uiState.value.isAppReady
         }
 
         setContent {
@@ -49,10 +50,7 @@ class MainActivity : ComponentActivity() {
             }
 
             FuwariTheme(darkTheme = isDark) {
-                FuwariNavGraph(
-                    container = container,
-                    splashViewModel = splashViewModel
-                )
+                FuwariNavGraph(container = container)
             }
         }
     }

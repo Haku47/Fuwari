@@ -161,13 +161,6 @@ fun FuwariSplashScreen(
                 fontWeight = FontWeight.ExtraBold
             )
 
-            Text(
-                text = "ふわり",
-                style = MaterialTheme.typography.headlineMedium,
-                color = Color.White.copy(alpha = 0.92f),
-                fontWeight = FontWeight.Bold
-            )
-
             Spacer(modifier = Modifier.height(10.dp))
 
             Surface(

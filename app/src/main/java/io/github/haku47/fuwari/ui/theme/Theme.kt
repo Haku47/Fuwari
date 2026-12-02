@@ -9,7 +9,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.staticCompositionLocalOf
 
-val LocalFuwariColors = staticCompositionLocalOf { LightFuwariColors }
+val LocalFuwariColors = staticCompositionLocalOf { DarkFuwariColors }
 
 private val LightColorScheme = lightColorScheme(
     primary = SkyPrimary,
@@ -54,7 +54,7 @@ object FuwariTheme {
 
 @Composable
 fun FuwariTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
+    darkTheme: Boolean = true,
     content: @Composable () -> Unit
 ) {
     val fuwariColors = if (darkTheme) DarkFuwariColors else LightFuwariColors

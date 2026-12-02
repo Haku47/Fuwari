@@ -28,20 +28,37 @@
               "japaneseText": "解決",
               "romajiText": "kaiketsu",
               "correctAnswer": "Solution / Penyelesaian",
-              "options": ["Solution / Penyelesaian", "Explanation / Penjelasan", "Preparation / Persiapan", "Comparison / Perbandingan"]
-            },
+              "options": [
+                "Solution / Penyelesaian",
+                "Explanation / Penjelasan",
+                "Preparation / Persiapan",
+                "Comparison / Perbandingan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n2_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Decisions & Solutions (決定・解決)",
+          "titleId": "Keputusan & Penyelesaian (決定・解決)",
+          "xpReward": 35,
+          "exercises": [
             {
-              "id": "n2_u1_l1_e2",
-              "orderIndex": 2,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete: 努力した＿＿、合格した。",
-              "promptId": "Lengkapi: 努力した＿＿、合格した。",
-              "japaneseText": "努力した＿＿、合格した。",
-              "romajiText": "Doryoku shita ____, goukaku shita.",
-              "correctAnswer": "甲斐あって",
-              "options": ["甲斐あって", "どころか", "ものなら", "わりに"],
-              "hintEn": "Because the effort paid off",
-              "hintId": "Karena usahanya membuahkan hasil"
+              "id": "n2_u1_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '問題を 解決する' mean?",
+              "promptId": "Apa arti dari '問題を 解決する'?",
+              "japaneseText": "問題を 解決する",
+              "romajiText": "Mondai o kaiketsu suru",
+              "correctAnswer": "To resolve a problem / Memecahkan masalah",
+              "options": [
+                "To resolve a problem / Memecahkan masalah",
+                "To create a problem / Membuat masalah",
+                "To ignore a problem / Mengabaikan masalah",
+                "To delay a problem / Menunda masalah"
+              ]
             }
           ]
         }

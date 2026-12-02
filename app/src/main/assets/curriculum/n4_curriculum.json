@@ -28,7 +28,12 @@
               "japaneseText": "食べてみます",
               "romajiText": "Tabete mimasu",
               "correctAnswer": "I will try eating it / Saya akan coba makan",
-              "options": ["I will try eating it / Saya akan coba makan", "I finished eating / Saya selesai makan", "I want to eat / Saya ingin makan", "I must eat / Saya harus makan"]
+              "options": [
+                "I will try eating it / Saya akan coba makan",
+                "I finished eating / Saya selesai makan",
+                "I want to eat / Saya ingin makan",
+                "I must eat / Saya harus makan"
+              ]
             },
             {
               "id": "n4_u1_l1_e2",
@@ -39,18 +44,77 @@
               "japaneseText": "図書館",
               "targetKanji": "図",
               "correctAnswer": "としょかん",
-              "options": ["としょかん", "としょうかん", "ずしょかん", "とうしょかん"]
-            },
+              "options": [
+                "としょかん",
+                "としょうかん",
+                "ずしょかん",
+                "とうしょかん"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n4_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Ongoing Actions (〜ている)",
+          "titleId": "Aktivitas Sedang Berlangsung (〜ている)",
+          "xpReward": 25,
+          "exercises": [
             {
-              "id": "n4_u1_l1_e3",
-              "orderIndex": 3,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'I will try speaking Japanese'",
-              "promptId": "Susun: 'Saya akan coba berbicara bahasa Jepang'",
-              "japaneseText": "日本語 で 話して みます",
-              "romajiText": "Nihongo de hanashite mimasu",
-              "correctAnswer": "日本語 で 話して みます",
-              "wordBank": ["話して", "日本語", "みます", "で", "を"]
+              "id": "n4_u1_l2_e1",
+              "orderIndex": 1,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete: 今 本を ＿＿＿ います。",
+              "promptId": "Lengkapi: 今 本を ＿＿＿ います。",
+              "japaneseText": "今 本を ＿＿＿ います。",
+              "romajiText": "Ima hon o ____ imasu.",
+              "correctAnswer": "読んで",
+              "options": [
+                "読んで",
+                "書いて",
+                "話して",
+                "聞いて"
+              ],
+              "hintEn": "Reading a book now",
+              "hintId": "Sedang membaca buku sekarang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4_u2",
+      "orderIndex": 2,
+      "titleEn": "Unit 2: Volition, Intent & Ability",
+      "titleId": "Unit 2: Niat, Rencana & Kemampuan",
+      "descriptionEn": "Express future plans with ～つもり and abilities with Potential Form.",
+      "descriptionId": "Nyatakan rencana dengan ～つもり dan kemampuan dengan Bentuk Potensial.",
+      "guidebookEn": "Verb dictionary form + つもりです expresses strong intention: 日本へ行くつもりです (I intend to go to Japan).",
+      "guidebookId": "Bentuk kamus + つもりです menyatakan niat/rencana pasti: 日本へ行くつもりです (Saya berniat pergi ke Jepang).",
+      "bannerColorHex": "#1CB0F6",
+      "lessons": [
+        {
+          "id": "n4_u2_l1",
+          "orderIndex": 1,
+          "titleEn": "Intent & Plans (〜つもり)",
+          "titleId": "Niat & Rencana (〜つもり)",
+          "xpReward": 25,
+          "exercises": [
+            {
+              "id": "n4_u2_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does '来年 日本へ 行く つもりです' mean?",
+              "promptId": "Apa arti dari '来年 日本へ 行く つもりです'?",
+              "japaneseText": "来年 日本へ 行く つもりです",
+              "romajiText": "Rainen Nihon e iku tsumori desu",
+              "correctAnswer": "I intend to go to Japan next year / Saya berniat pergi ke Jepang tahun depan",
+              "options": [
+                "I intend to go to Japan next year / Saya berniat pergi ke Jepang tahun depan",
+                "I went to Japan last year / Saya pergi ke Jepang tahun lalu",
+                "I want to eat Japanese food / Saya ingin makan makanan Jepang",
+                "I cannot go to Japan / Saya tidak bisa pergi ke Jepang"
+              ]
             }
           ]
         }

@@ -28,12 +28,13 @@ data class ProfileUiState(
     val completedLessonsCount: Int = 0,
     val kanjiMasteredCount: Int = 0,
     val streakHistoryEpochDays: ImmutableList<Long> = persistentListOf(),
-    val themeMode: ThemeMode = ThemeMode.SYSTEM,
+    val themeMode: ThemeMode = ThemeMode.DARK,
     val language: AppLanguage = AppLanguage.ID,
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
     val zenMode: Boolean = false,
+    val deafFriendlyMode: Boolean = false,
     val ttsSpeed: Float = 1.0f,
     val backupMessage: String? = null
 )
@@ -67,6 +68,7 @@ class ProfileViewModel(
             showRomaji = prefs.showRomaji,
             showStrokeGuide = prefs.showStrokeGuide,
             zenMode = prefs.zenMode,
+            deafFriendlyMode = prefs.deafFriendlyMode,
             ttsSpeed = prefs.ttsSpeed,
             backupMessage = message
         )
@@ -104,6 +106,10 @@ class ProfileViewModel(
 
     fun setZenMode(enabled: Boolean) {
         viewModelScope.launch { preferencesRepository.setZenMode(enabled) }
+    }
+
+    fun setDeafFriendlyMode(enabled: Boolean) {
+        viewModelScope.launch { preferencesRepository.setDeafFriendlyMode(enabled) }
     }
 
     fun setTtsSpeed(speed: Float) {

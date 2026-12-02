@@ -13,6 +13,7 @@ import kotlinx.collections.immutable.toImmutableList
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.encodeToString
@@ -23,13 +24,31 @@ class KanjiRepository(
     private val context: Context,
     private val kanjiDao: KanjiDao,
     private val progressDao: ProgressDao,
+    private val preferencesRepository: UserPreferencesRepository,
     private val sm2SrsCalculator: Sm2SrsCalculator,
     private val json: Json
 ) {
+    companion object {
+        const val CURRENT_KANJI_SEED_VERSION = 2
+    }
 
     @OptIn(ExperimentalSerializationApi::class)
     suspend fun ensureInitialSeed() = withContext(Dispatchers.IO) {
-        if (kanjiDao.getKanjiCount() > 0) return@withContext
+        val count = kanjiDao.getKanjiCount()
+        val savedSeedVersion = preferencesRepository.getKanjiSeedVersion()
+        val hasStaleData = count > 0 && (
+            savedSeedVersion < CURRENT_KANJI_SEED_VERSION ||
+                count < 672 ||
+                kanjiDao.getById("kanji_n4_go") != null ||
+                kanjiDao.getById("kanji_n2_k構") != null ||
+                kanjiDao.getById("kanji_ichi")?.strokePathsSvg?.firstOrNull()?.startsWith("M15,15c2.5") == true
+            )
+        if (count > 0 && !hasStaleData) return@withContext
+
+        val bookmarkedIds = if (hasStaleData) kanjiDao.getBookmarkedIds().toHashSet() else emptySet()
+        if (hasStaleData) {
+            kanjiDao.deleteAll()
+        }
 
         val files = listOf(
             "kanji/kana_strokes.json",
@@ -46,13 +65,14 @@ class KanjiRepository(
                 context.assets.open(path).use { stream ->
                     val list: List<KanjiDto> = json.decodeFromStream(stream)
                     list.forEach { dto ->
-                        entities.add(dto.toEntity())
+                        entities.add(dto.toEntity(isBookmarked = dto.id in bookmarkedIds))
                     }
                 }
             }
         }
         if (entities.isNotEmpty()) {
             kanjiDao.insertBatch(entities)
+            preferencesRepository.setKanjiSeedVersion(CURRENT_KANJI_SEED_VERSION)
         }
     }
 
@@ -60,13 +80,13 @@ class KanjiRepository(
         combine(kanjiDao.observeByCategory("HIRAGANA"), progressDao.observeAllMastery()) { list, mastery ->
             val map = mastery.associateBy { it.cardId }
             list.map { it.toDomain(map[it.id]) }.toImmutableList()
-        }
+        }.flowOn(Dispatchers.IO)
 
     fun observeKatakana(): Flow<ImmutableList<KanjiItem>> =
         combine(kanjiDao.observeByCategory("KATAKANA"), progressDao.observeAllMastery()) { list, mastery ->
             val map = mastery.associateBy { it.cardId }
             list.map { it.toDomain(map[it.id]) }.toImmutableList()
-        }
+        }.flowOn(Dispatchers.IO)
 
     fun observeKanji(jlptFilter: String?): Flow<ImmutableList<KanjiItem>> {
         val source = if (jlptFilter == null || jlptFilter == "ALL") {
@@ -77,7 +97,7 @@ class KanjiRepository(
         return combine(source, progressDao.observeAllMastery()) { list, mastery ->
             val map = mastery.associateBy { it.cardId }
             list.map { it.toDomain(map[it.id]) }.toImmutableList()
-        }
+        }.flowOn(Dispatchers.IO)
     }
 
     fun searchKanjiFts(rawQuery: String): Flow<ImmutableList<KanjiItem>> {
@@ -85,14 +105,14 @@ class KanjiRepository(
         return combine(kanjiDao.searchKanjiFts(sanitized), progressDao.observeAllMastery()) { list, mastery ->
             val map = mastery.associateBy { it.cardId }
             list.map { it.toDomain(map[it.id]) }.toImmutableList()
-        }
+        }.flowOn(Dispatchers.IO)
     }
 
     fun observeKanjiById(id: String): Flow<KanjiItem?> =
         combine(kanjiDao.observeById(id), progressDao.observeAllMastery()) { entity, mastery ->
             val map = mastery.associateBy { it.cardId }
             entity?.toDomain(map[entity.id])
-        }
+        }.flowOn(Dispatchers.IO)
 
     suspend fun toggleBookmark(id: String, bookmarked: Boolean) = withContext(Dispatchers.IO) {
         kanjiDao.setBookmarked(id, bookmarked)
@@ -116,7 +136,7 @@ class KanjiRepository(
             .joinToString(" ") { "$it*" }
     }
 
-    private fun KanjiDto.toEntity(): KanjiEntity = KanjiEntity(
+    private fun KanjiDto.toEntity(isBookmarked: Boolean = false): KanjiEntity = KanjiEntity(
         id = id,
         character = character,
         category = category,
@@ -130,7 +150,7 @@ class KanjiRepository(
         radicals = radicals,
         strokePathsSvg = strokePathsSvg,
         compoundsJson = json.encodeToString(compounds),
-        isBookmarked = false
+        isBookmarked = isBookmarked
     )
 
     private fun KanjiEntity.toDomain(mastery: io.github.haku47.fuwari.data.local.entity.CardMasteryEntity?): KanjiItem {

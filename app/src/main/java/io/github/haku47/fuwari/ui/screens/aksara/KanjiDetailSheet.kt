@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -54,133 +55,209 @@ fun KanjiDetailSheet(
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        containerColor = colors.background
+        containerColor = colors.background,
+        tonalElevation = 8.dp
     ) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 20.dp, vertical = 8.dp)
+                .padding(horizontal = 20.dp, vertical = 12.dp)
         ) {
+            // Hero Character Header
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier.weight(1f)
+                ) {
                     Text(
                         text = item.character,
-                        fontSize = 48.sp,
+                        fontSize = 52.sp,
                         fontWeight = FontWeight.ExtraBold,
                         color = colors.textPrimary
                     )
-                    Spacer(Modifier.width(14.dp))
+                    Spacer(Modifier.width(16.dp))
                     Column {
                         Text(
                             text = if (isIndonesian) item.meaningId else item.meaningEn,
                             style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.ExtraBold,
                             color = colors.textPrimary
                         )
-                        Text(
-                            text = "${item.jlptLevel} • ${item.strokeCount} ${if (isIndonesian) "Goresan" else "Strokes"}",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = colors.skyPrimary
-                        )
+                        Spacer(Modifier.height(4.dp))
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(6.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Surface(
+                                shape = RoundedCornerShape(8.dp),
+                                color = colors.skyContainer
+                            ) {
+                                Text(
+                                    text = item.jlptLevel,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = colors.skyPrimary,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                                )
+                            }
+                            Surface(
+                                shape = RoundedCornerShape(8.dp),
+                                color = colors.surfaceCard,
+                                border = BorderStroke(1.dp, colors.cardBorder)
+                            ) {
+                                Text(
+                                    text = "${item.strokeCount} ${if (isIndonesian) "Goresan" else "Strokes"}",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.textSecondary,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                                )
+                            }
+                        }
                     }
                 }
 
-                Row {
+                Row(verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = { onSpeak(item.character) }) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
                             contentDescription = "Speak",
-                            tint = colors.skyPrimary
+                            tint = colors.skyPrimary,
+                            modifier = Modifier.size(26.dp)
                         )
                     }
                     IconButton(onClick = onToggleBookmark) {
                         Icon(
                             imageVector = if (item.isBookmarked) Icons.Rounded.Bookmark else Icons.Rounded.BookmarkBorder,
                             contentDescription = "Bookmark",
-                            tint = if (item.isBookmarked) colors.goldPrimary else colors.textSecondary
+                            tint = if (item.isBookmarked) colors.goldPrimary else colors.textSecondary,
+                            modifier = Modifier.size(26.dp)
                         )
                     }
                 }
             }
 
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(16.dp))
 
-            // Stroke Order Canvas
+            // Stroke Order Interactive Canvas
             if (item.strokePathsSvg.isNotEmpty()) {
                 FuwariStrokeCanvas(
                     strokePathsSvg = item.strokePathsSvg,
                     showGuide = showStrokeGuide,
                     modifier = Modifier.fillMaxWidth()
                 )
-                Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(16.dp))
             }
 
-            // Readings
+            // Readings Card (Onyomi & Kunyomi)
             if (item.onyomi.isNotEmpty() || item.kunyomi.isNotEmpty()) {
-                Fuwari3DCard(modifier = Modifier.fillMaxWidth()) {
-                    Column(modifier = Modifier.padding(14.dp)) {
+                Fuwari3DCard(
+                    borderColor = colors.skyPrimary.copy(alpha = 0.4f),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp)
+                    ) {
                         if (item.onyomi.isNotEmpty()) {
-                            Text(
-                                text = "Onyomi: ${item.onyomi.joinToString("・")}",
-                                style = MaterialTheme.typography.bodyLarge,
-                                fontWeight = FontWeight.Bold,
-                                color = colors.textPrimary
-                            )
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = colors.skyContainer
+                                ) {
+                                    Text(
+                                        text = "Onyomi",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = colors.skyPrimary,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                    )
+                                }
+                                Spacer(Modifier.width(10.dp))
+                                Text(
+                                    text = item.onyomi.joinToString(" ・ "),
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    fontWeight = FontWeight.Bold,
+                                    color = colors.textPrimary
+                                )
+                            }
                         }
+
+                        if (item.onyomi.isNotEmpty() && item.kunyomi.isNotEmpty()) {
+                            Spacer(Modifier.height(10.dp))
+                        }
+
                         if (item.kunyomi.isNotEmpty()) {
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                text = "Kunyomi: ${item.kunyomi.joinToString("・")}",
-                                style = MaterialTheme.typography.bodyLarge,
-                                fontWeight = FontWeight.Bold,
-                                color = colors.skyPrimary
-                            )
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = colors.matchaContainer
+                                ) {
+                                    Text(
+                                        text = "Kunyomi",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = colors.matchaPrimary,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                    )
+                                }
+                                Spacer(Modifier.width(10.dp))
+                                Text(
+                                    text = item.kunyomi.joinToString(" ・ "),
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    fontWeight = FontWeight.Bold,
+                                    color = colors.matchaPrimary
+                                )
+                            }
                         }
                     }
                 }
-                Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(14.dp))
             }
 
-            // Radicals
+            // Radicals Breakdown
             if (item.radicals.isNotEmpty()) {
                 Text(
                     text = if (isIndonesian) "Radikal (ketuk untuk filter)" else "Radicals (tap to filter)",
-                    style = MaterialTheme.typography.labelMedium,
+                    style = MaterialTheme.typography.labelLarge,
                     color = colors.textSecondary
                 )
-                Spacer(Modifier.height(6.dp))
+                Spacer(Modifier.height(8.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     item.radicals.forEach { rad ->
                         Surface(
                             shape = RoundedCornerShape(10.dp),
                             color = colors.skyContainer,
-                            border = BorderStroke(1.dp, colors.skyPrimary.copy(alpha = 0.4f)),
+                            border = BorderStroke(1.5.dp, colors.skyPrimary.copy(alpha = 0.5f)),
                             modifier = Modifier.clickable { onRadicalClick(rad) }
                         ) {
                             Text(
                                 text = rad,
                                 style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold,
                                 color = colors.skyPrimary,
-                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp)
                             )
                         }
                     }
                 }
-                Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(16.dp))
             }
 
-            // Jukugo Compounds
+            // Jukugo Compounds List
             if (item.compounds.isNotEmpty()) {
                 Text(
                     text = if (isIndonesian) "Kata Majemuk (Jukugo)" else "Compound Words (Jukugo)",
                     style = MaterialTheme.typography.titleMedium,
-                    color = colors.textPrimary
+                    color = colors.textPrimary,
+                    fontWeight = FontWeight.Bold
                 )
-                Spacer(Modifier.height(8.dp))
+                Spacer(Modifier.height(10.dp))
                 item.compounds.forEach { comp ->
                     Fuwari3DCard(
                         onClick = { onSpeak(comp.word) },
@@ -191,40 +268,46 @@ fun KanjiDetailSheet(
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .padding(12.dp),
+                                .padding(14.dp),
                             horizontalArrangement = Arrangement.SpaceBetween,
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            Column {
+                            Column(modifier = Modifier.weight(1f)) {
                                 Text(
                                     text = "${comp.word} (${comp.reading})",
                                     style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.Bold,
                                     color = colors.textPrimary
                                 )
+                                Spacer(Modifier.height(2.dp))
                                 Text(
                                     text = if (isIndonesian) comp.meaningId else comp.meaningEn,
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = colors.textSecondary
                                 )
                             }
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
-                                contentDescription = "Speak compound",
-                                tint = colors.skyPrimary
-                            )
+                            IconButton(onClick = { onSpeak(comp.word) }) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
+                                    contentDescription = "Speak compound",
+                                    tint = colors.skyPrimary,
+                                    modifier = Modifier.size(22.dp)
+                                )
+                            }
                         }
                     }
                 }
-                Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(16.dp))
             }
 
-            // SM-2 SRS Self-Rating
+            // SM-2 SRS Mastery Self-Rating
             Text(
                 text = if (isIndonesian) "Penilaian Penguasaan (SM-2 SRS)" else "Mastery Self-Rating (SM-2 SRS)",
                 style = MaterialTheme.typography.titleMedium,
-                color = colors.textPrimary
+                color = colors.textPrimary,
+                fontWeight = FontWeight.Bold
             )
-            Spacer(Modifier.height(8.dp))
+            Spacer(Modifier.height(10.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -263,7 +346,7 @@ fun KanjiDetailSheet(
                 }
             }
 
-            Spacer(Modifier.height(28.dp))
+            Spacer(Modifier.height(32.dp))
         }
     }
 }

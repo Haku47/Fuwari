@@ -24,6 +24,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -62,33 +63,51 @@ fun LessonFeedbackSheet(
                         .navigationBarsPadding()
                         .padding(horizontal = 20.dp, vertical = 18.dp)
                 ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Icon(
-                            imageVector = if (feedback.isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Error,
-                            contentDescription = null,
-                            tint = accentColor,
-                            modifier = Modifier.size(28.dp)
-                        )
-                        Spacer(Modifier.width(10.dp))
-                        Text(
-                            text = if (feedback.isCorrect) {
-                                if (isIndonesian) "Bagus sekali!" else "Nicely done!"
-                            } else {
-                                if (isIndonesian) "Jawaban yang benar:" else "Correct solution:"
-                            },
-                            style = MaterialTheme.typography.titleLarge,
-                            color = accentColor,
-                            fontWeight = FontWeight.ExtraBold
-                        )
-                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Icon(
+                                imageVector = if (feedback.isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Error,
+                                contentDescription = null,
+                                tint = accentColor,
+                                modifier = Modifier.size(30.dp)
+                            )
+                            Spacer(Modifier.width(10.dp))
+                            Column {
+                                Text(
+                                    text = if (feedback.isCorrect) {
+                                        if (isIndonesian) "Bagus sekali!" else "Nicely done!"
+                                    } else {
+                                        if (isIndonesian) "Jawaban yang benar:" else "Correct solution:"
+                                    },
+                                    style = MaterialTheme.typography.titleLarge,
+                                    color = accentColor,
+                                    fontWeight = FontWeight.ExtraBold
+                                )
+                                if (!feedback.isCorrect) {
+                                    Spacer(Modifier.height(4.dp))
+                                    Text(
+                                        text = feedback.correctAnswer,
+                                        style = MaterialTheme.typography.bodyLarge,
+                                        color = colors.coralPrimary,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                }
+                            }
+                        }
 
-                    if (!feedback.isCorrect) {
-                        Spacer(Modifier.height(6.dp))
-                        Text(
-                            text = feedback.correctAnswer,
-                            style = MaterialTheme.typography.bodyLarge,
-                            color = colors.coralPrimary,
-                            fontWeight = FontWeight.Bold
+                        Spacer(Modifier.width(12.dp))
+
+                        FuwaMascot(
+                            mood = if (feedback.isCorrect) MascotMood.CHEERING else MascotMood.THINKING,
+                            size = 52.dp,
+                            accentColor = accentColor
                         )
                     }
 
@@ -196,7 +215,7 @@ fun LessonCelebrationScreen(
 private fun StatPillCard(
     label: String,
     value: String,
-    accent: androidx.compose.ui.graphics.Color,
+    accent: Color,
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors

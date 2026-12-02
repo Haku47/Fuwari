@@ -38,7 +38,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
@@ -48,6 +47,9 @@ import io.github.haku47.fuwari.ui.components.Fuwari3DButton
 import io.github.haku47.fuwari.ui.components.Fuwari3DCard
 import io.github.haku47.fuwari.ui.components.FuwariStrokeCanvas
 import io.github.haku47.fuwari.ui.components.MascotMood
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import io.github.haku47.fuwari.ui.screens.splash.FuwariProgressBar
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
@@ -61,6 +63,16 @@ fun LessonScreen(
     onExit: () -> Unit
 ) {
     val colors = FuwariTheme.colors
+    val haptic = LocalHapticFeedback.current
+
+    LaunchedEffect(uiState.feedback) {
+        if (uiState.deafFriendlyMode && uiState.feedback != null) {
+            haptic.performHapticFeedback(
+                if (uiState.feedback.isCorrect) HapticFeedbackType.TextHandleMove
+                else HapticFeedbackType.LongPress
+            )
+        }
+    }
 
     if (uiState.isCompleted) {
         val total = uiState.exercises.size.coerceAtLeast(1)
@@ -177,6 +189,7 @@ fun LessonScreen(
                         isIndonesian = uiState.isIndonesian,
                         showRomaji = uiState.showRomaji,
                         showStrokeGuide = uiState.showStrokeGuide,
+                        deafFriendlyMode = uiState.deafFriendlyMode,
                         isLocked = uiState.feedback != null,
                         onSpeak = onSpeak,
                         onSubmit = onSubmitAnswer
@@ -252,12 +265,18 @@ private fun ExerciseBody(
     isIndonesian: Boolean,
     showRomaji: Boolean,
     showStrokeGuide: Boolean,
+    deafFriendlyMode: Boolean,
     isLocked: Boolean,
     onSpeak: (String, Boolean) -> Unit,
     onSubmit: (Boolean, String) -> Unit
 ) {
     val colors = FuwariTheme.colors
-    val prompt = if (isIndonesian) exercise.promptId else exercise.promptEn
+    val isVisualConvertedListen = deafFriendlyMode && exercise is Exercise.KanaOrKanjiListen
+    val prompt = if (isVisualConvertedListen) {
+        if (isIndonesian) "Pilih aksara/kata yang sesuai dengan Romaji:" else "Select the Japanese text matching the Romaji:"
+    } else {
+        if (isIndonesian) exercise.promptId else exercise.promptEn
+    }
 
     Column(
         modifier = Modifier
@@ -283,23 +302,32 @@ private fun ExerciseBody(
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = exercise.japaneseText,
-                            style = MaterialTheme.typography.headlineMedium,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = colors.textPrimary
-                        )
-                        if (showRomaji && exercise.romajiText.isNotBlank()) {
-                            Spacer(Modifier.height(4.dp))
+                        if (isVisualConvertedListen) {
                             Text(
-                                text = exercise.romajiText,
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = colors.textSecondary
+                                text = exercise.romajiText.ifBlank { exercise.furiganaText },
+                                style = MaterialTheme.typography.headlineMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = colors.skyPrimary
                             )
+                        } else {
+                            Text(
+                                text = exercise.japaneseText,
+                                style = MaterialTheme.typography.headlineMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = colors.textPrimary
+                            )
+                            if (showRomaji && exercise.romajiText.isNotBlank()) {
+                                Spacer(Modifier.height(4.dp))
+                                Text(
+                                    text = exercise.romajiText,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = colors.textSecondary
+                                )
+                            }
                         }
                     }
 
-                    if (exercise.audioText.isNotBlank()) {
+                    if (!deafFriendlyMode && exercise.audioText.isNotBlank()) {
                         Row {
                             IconButton(onClick = { onSpeak(exercise.audioText, false) }) {
                                 Icon(

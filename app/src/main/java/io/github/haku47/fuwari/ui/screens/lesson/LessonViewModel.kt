@@ -34,6 +34,7 @@ data class LessonUiState(
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
     val zenMode: Boolean = false,
+    val deafFriendlyMode: Boolean = false,
     val hearts: Int = 5,
     val exercises: ImmutableList<Exercise> = persistentListOf(),
     val currentIndex: Int = 0,
@@ -91,6 +92,7 @@ class LessonViewModel(
                     showRomaji = prefs.showRomaji,
                     showStrokeGuide = prefs.showStrokeGuide,
                     zenMode = prefs.zenMode,
+                    deafFriendlyMode = prefs.deafFriendlyMode,
                     hearts = progress.hearts,
                     exercises = exercises.toImmutableList()
                 )

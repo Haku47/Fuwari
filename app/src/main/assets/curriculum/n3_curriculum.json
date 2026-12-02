@@ -28,20 +28,39 @@
               "japaneseText": "雨が降り＿＿です。",
               "romajiText": "Ame ga furi ____ desu.",
               "correctAnswer": "そう",
-              "options": ["そう", "よう", "らしい", "はず"],
+              "options": [
+                "そう",
+                "よう",
+                "らしい",
+                "はず"
+              ],
               "hintEn": "About to happen based on what you see",
               "hintId": "Akan terjadi berdasarkan penglihatan"
-            },
+            }
+          ]
+        },
+        {
+          "id": "n3_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Necessity & Promises (必要・約束)",
+          "titleId": "Kebutuhan & Janji (必要・約束)",
+          "xpReward": 30,
+          "exercises": [
             {
-              "id": "n3_u1_l1_e2",
-              "orderIndex": 2,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "What does '約束' mean?",
-              "promptId": "Apa arti dari '約束'?",
-              "japaneseText": "約束",
-              "targetKanji": "約",
-              "correctAnswer": "Promise / Janji (やくそく)",
-              "options": ["Promise / Janji (やくそく)", "Reason / Alasan", "Memory / Kenangan", "Result / Hasil"]
+              "id": "n3_u1_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'パスポートが 必要です' mean?",
+              "promptId": "Apa arti dari 'パスポートが 必要です'?",
+              "japaneseText": "パスポートが 必要です",
+              "romajiText": "Pasupooto ga hitsuyou desu",
+              "correctAnswer": "A passport is required / Paspor diperlukan",
+              "options": [
+                "A passport is required / Paspor diperlukan",
+                "A passport is forbidden / Paspor dilarang",
+                "I lost my passport / Paspor saya hilang",
+                "A passport is cheap / Paspor murah"
+              ]
             }
           ]
         }

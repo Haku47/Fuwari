@@ -36,8 +36,6 @@ import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
 import io.github.haku47.fuwari.ui.screens.practice.PracticeViewModel
 import io.github.haku47.fuwari.ui.screens.profile.ProfileScreen
 import io.github.haku47.fuwari.ui.screens.profile.ProfileViewModel
-import io.github.haku47.fuwari.ui.screens.splash.FuwariSplashScreen
-import io.github.haku47.fuwari.ui.screens.splash.SplashViewModel
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
 private data class BottomTab(
@@ -49,15 +47,14 @@ private data class BottomTab(
 
 private val BOTTOM_TABS = listOf(
     BottomTab(FuwariRoutes.PATH, "Learn", "Belajar", Icons.Rounded.AutoStories),
-    BottomTab(FuwariRoutes.AKSARA, "Aksara", "Aksara", Icons.Rounded.Translate),
+    BottomTab(FuwariRoutes.AKSARA, "Kana", "Aksara", Icons.Rounded.Translate),
     BottomTab(FuwariRoutes.PRACTICE, "Practice", "Latihan", Icons.Rounded.FitnessCenter),
     BottomTab(FuwariRoutes.PROFILE, "Profile", "Profil", Icons.Rounded.Person)
 )
 
 @Composable
 fun FuwariNavGraph(
-    container: AppContainer,
-    splashViewModel: SplashViewModel
+    container: AppContainer
 ) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -139,21 +136,9 @@ fun FuwariNavGraph(
     ) { innerPadding ->
         NavHost(
             navController = navController,
-            startDestination = FuwariRoutes.SPLASH,
+            startDestination = FuwariRoutes.PATH,
             modifier = Modifier.padding(bottom = if (showBottomBar) innerPadding.calculateBottomPadding() else innerPadding.calculateTopPadding() * 0f)
         ) {
-            composable(FuwariRoutes.SPLASH) {
-                val splashState by splashViewModel.uiState.collectAsStateWithLifecycle()
-                FuwariSplashScreen(
-                    uiState = splashState,
-                    onReadyToNavigate = {
-                        navController.navigate(FuwariRoutes.PATH) {
-                            popUpTo(FuwariRoutes.SPLASH) { inclusive = true }
-                        }
-                    }
-                )
-            }
-
             composable(FuwariRoutes.PATH) {
                 val state by pathViewModel.uiState.collectAsStateWithLifecycle()
                 LearningPathScreen(
@@ -210,6 +195,7 @@ fun FuwariNavGraph(
                     onSetShowRomaji = profileViewModel::setShowRomaji,
                     onSetShowStrokeGuide = profileViewModel::setShowStrokeGuide,
                     onSetZenMode = profileViewModel::setZenMode,
+                    onSetDeafFriendlyMode = profileViewModel::setDeafFriendlyMode,
                     onSetTtsSpeed = profileViewModel::setTtsSpeed,
                     onGenerateBackupJson = profileViewModel::generateBackupJson,
                     onImportBackupJson = profileViewModel::importBackupJson,

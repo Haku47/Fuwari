@@ -7,9 +7,11 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "fuwari_prefs")
@@ -19,13 +21,14 @@ enum class AppLanguage { EN, ID }
 
 @Immutable
 data class UserPreferences(
-    val themeMode: ThemeMode = ThemeMode.SYSTEM,
-    val language: AppLanguage = AppLanguage.ID,
+    val themeMode: ThemeMode = ThemeMode.DARK,
+    val language: AppLanguage = AppLanguage.EN,
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
     val ttsSpeed: Float = 1.0f,
-    val zenMode: Boolean = false
+    val zenMode: Boolean = false,
+    val deafFriendlyMode: Boolean = false
 )
 
 class UserPreferencesRepository(private val context: Context) {
@@ -40,17 +43,20 @@ class UserPreferencesRepository(private val context: Context) {
         val SHOW_STROKE_GUIDE = booleanPreferencesKey("show_stroke_guide")
         val TTS_SPEED = floatPreferencesKey("tts_speed")
         val ZEN_MODE = booleanPreferencesKey("zen_mode")
+        val DEAF_FRIENDLY_MODE = booleanPreferencesKey("deaf_friendly_mode")
+        val KANJI_SEED_VERSION = intPreferencesKey("kanji_seed_version")
     }
 
     val preferencesFlow: Flow<UserPreferences> = context.dataStore.data.map { prefs ->
         UserPreferences(
-            themeMode = prefs[Keys.THEME_MODE]?.let { runCatching { ThemeMode.valueOf(it) }.getOrNull() } ?: ThemeMode.SYSTEM,
-            language = prefs[Keys.LANGUAGE]?.let { runCatching { AppLanguage.valueOf(it) }.getOrNull() } ?: AppLanguage.ID,
+            themeMode = prefs[Keys.THEME_MODE]?.let { runCatching { ThemeMode.valueOf(it) }.getOrNull() } ?: ThemeMode.DARK,
+            language = prefs[Keys.LANGUAGE]?.let { runCatching { AppLanguage.valueOf(it) }.getOrNull() } ?: AppLanguage.EN,
             showFurigana = prefs[Keys.SHOW_FURIGANA] ?: true,
             showRomaji = prefs[Keys.SHOW_ROMAJI] ?: true,
             showStrokeGuide = prefs[Keys.SHOW_STROKE_GUIDE] ?: true,
             ttsSpeed = prefs[Keys.TTS_SPEED] ?: 1.0f,
-            zenMode = prefs[Keys.ZEN_MODE] ?: false
+            zenMode = prefs[Keys.ZEN_MODE] ?: false,
+            deafFriendlyMode = prefs[Keys.DEAF_FRIENDLY_MODE] ?: false
         )
     }
 
@@ -80,5 +86,16 @@ class UserPreferencesRepository(private val context: Context) {
 
     suspend fun setZenMode(enabled: Boolean) {
         context.dataStore.edit { it[Keys.ZEN_MODE] = enabled }
+    }
+
+    suspend fun setDeafFriendlyMode(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.DEAF_FRIENDLY_MODE] = enabled }
+    }
+
+    suspend fun getKanjiSeedVersion(): Int =
+        context.dataStore.data.first()[Keys.KANJI_SEED_VERSION] ?: 0
+
+    suspend fun setKanjiSeedVersion(version: Int) {
+        context.dataStore.edit { it[Keys.KANJI_SEED_VERSION] = version }
     }
 }

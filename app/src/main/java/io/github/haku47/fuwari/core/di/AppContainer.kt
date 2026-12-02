@@ -62,6 +62,7 @@ class AppContainer(context: Context) {
             context = appContext,
             kanjiDao = database.kanjiDao(),
             progressDao = database.progressDao(),
+            preferencesRepository = preferencesRepository,
             sm2SrsCalculator = sm2SrsCalculator,
             json = json
         )

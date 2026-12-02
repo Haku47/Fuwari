@@ -49,6 +49,12 @@ interface KanjiDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(items: List<KanjiEntity>)
 
+    @Query("SELECT id FROM kanji_items WHERE isBookmarked = 1")
+    suspend fun getBookmarkedIds(): List<String>
+
+    @Query("DELETE FROM kanji_items")
+    suspend fun deleteAll()
+
     @Transaction
     suspend fun insertBatch(items: List<KanjiEntity>) {
         insertAll(items)

@@ -4,12 +4,12 @@
     {
       "id": "n5_u1",
       "orderIndex": 1,
-      "titleEn": "Unit 1: Greetings & Hiragana Foundations",
-      "titleId": "Unit 1: Salam & Dasar Hiragana",
-      "descriptionEn": "Master everyday Japanese greetings, self-introduction, and essential Hiragana.",
-      "descriptionId": "Kuasai salam sehari-hari, perkenalan diri, dan dasar Hiragana.",
-      "guidebookEn": "In Japanese, おはようございます (Ohayou gozaimasu) is polite for Good Morning, while こんにちは (Konnichiwa) is used during the day. The topic particle は is pronounced 'wa'!",
-      "guidebookId": "Dalam bahasa Jepang, おはようございます (Ohayou gozaimasu) adalah salam pagi yang sopan, sedangkan こんにちは (Konnichiwa) untuk siang hari. Partikel topik は dibaca 'wa'!",
+      "titleEn": "Unit 1: Everyday Greetings & Hiragana",
+      "titleId": "Unit 1: Salam Sehari-hari & Hiragana",
+      "descriptionEn": "Master Japanese greetings, self-introductions, and fundamental Hiragana.",
+      "descriptionId": "Kuasai salam bahasa Jepang, perkenalan diri, dan dasar Hiragana.",
+      "guidebookEn": "In Japanese, おはようございます (Ohayou gozaimasu) is Good Morning, こんにちは (Konnichiwa) is Good Afternoon, and こんばんは (Konbanwa) is Good Evening.",
+      "guidebookId": "Dalam bahasa Jepang, おはようございます (Ohayou gozaimasu) adalah Selamat Pagi, こんにちは (Konnichiwa) adalah Selamat Siang, dan こんばんは (Konbanwa) adalah Selamat Malam.",
       "bannerColorHex": "#1CB0F6",
       "lessons": [
         {
@@ -26,76 +26,47 @@
               "promptEn": "What does 'こんにちは' mean?",
               "promptId": "Apa arti dari 'こんにちは'?",
               "japaneseText": "こんにちは",
-              "furiganaText": "こんにちは",
               "romajiText": "Konnichiwa",
-              "correctAnswer": "Hello / Halo",
-              "options": ["Hello / Halo", "Goodbye / Selamat tinggal", "Thank you / Terima kasih", "Sorry / Maaf"]
+              "correctAnswer": "Good afternoon / Hello",
+              "options": [
+                "Good afternoon / Hello",
+                "Good morning",
+                "Good night",
+                "Goodbye"
+              ]
             },
             {
               "id": "n5_u1_l1_e2",
               "orderIndex": 2,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Tap what you hear",
-              "promptId": "Pilih yang kamu dengar",
-              "japaneseText": "おはようございます",
-              "furiganaText": "おはようございます",
-              "romajiText": "Ohayou gozaimasu",
-              "audioText": "おはようございます",
-              "correctAnswer": "おはようございます",
-              "options": ["おはようございます", "こんばんは", "おやすみなさい", "さようなら"]
+              "type": "FillInTheBlank",
+              "promptEn": "Complete: ＿＿＿、はじめまして。",
+              "promptId": "Lengkapi: ＿＿＿、はじめまして。",
+              "japaneseText": "＿＿＿、はじめまして。",
+              "romajiText": "____, hajimemashite.",
+              "correctAnswer": "こんにちは",
+              "options": [
+                "こんにちは",
+                "さようなら",
+                "すみません",
+                "おやすみ"
+              ],
+              "hintEn": "Standard Daytime Greeting",
+              "hintId": "Salam Siang Standar"
             },
             {
               "id": "n5_u1_l1_e3",
               "orderIndex": 3,
-              "type": "PairMatching",
-              "promptEn": "Match the Japanese greetings with their meanings",
-              "promptId": "Cocokkan salam Jepang dengan artinya",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "おはよう": "Good morning / Selamat pagi",
-                "こんばんは": "Good evening / Selamat malam",
-                "ありがとう": "Thank you / Terima kasih",
-                "すみません": "Excuse me / Permisi"
-              }
-            },
-            {
-              "id": "n5_u1_l1_e4",
-              "orderIndex": 4,
               "type": "SentenceBuilder",
-              "promptEn": "Build: 'Nice to meet you'",
-              "promptId": "Susun: 'Senang bertemu denganmu'",
-              "japaneseText": "はじめまして よろしく おねがいします",
-              "romajiText": "Hajimemashite yoroshiku onegaishimasu",
-              "correctAnswer": "はじめまして よろしく おねがいします",
-              "wordBank": ["よろしく", "はじめまして", "おねがいします", "ありがとう", "さようなら"]
-            },
-            {
-              "id": "n5_u1_l1_e5",
-              "orderIndex": 5,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete the polite thank you:",
-              "promptId": "Lengkapi ucapan terima kasih sopan:",
-              "japaneseText": "ありがとう ＿＿。",
-              "romajiText": "Arigatou ____.",
-              "correctAnswer": "ございます",
-              "options": ["ございます", "です", "ます", "でした"],
-              "hintEn": "Polite ending for arigatou",
-              "hintId": "Akhiran sopan untuk arigatou"
-            },
-            {
-              "id": "n5_u1_l1_e6",
-              "orderIndex": 6,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Draw Hiragana 'あ' (a)",
-              "promptId": "Tulis Hiragana 'あ' (a)",
-              "japaneseText": "あ",
-              "romajiText": "a",
-              "targetKanji": "あ",
-              "correctAnswer": "あ",
-              "strokePathsSvg": [
-                "M28,32c14-1,33-3,46-6",
-                "M49,17c-1,16-2,47,0,67",
-                "M67,44c-4,24-21,41-37,41c-9,0-15-6-15-14c0-13,14-24,35-26c19-2,32,7,32,20c0,12-9,21-25,24"
+              "promptEn": "Build: 'Hello, nice to meet you'",
+              "promptId": "Susun: 'Halo, senang bertemu dengan Anda'",
+              "japaneseText": "こんにちは はじめまして",
+              "romajiText": "Konnichiwa hajimemashite",
+              "correctAnswer": "こんにちは はじめまして",
+              "wordBank": [
+                "こんにちは",
+                "はじめまして",
+                "ありがとう",
+                "すみません"
               ]
             }
           ]
@@ -103,250 +74,38 @@
         {
           "id": "n5_u1_l2",
           "orderIndex": 2,
-          "titleEn": "Self Introduction (は & です)",
-          "titleId": "Perkenalan Diri (は & です)",
+          "titleEn": "Self-Introduction (自己紹介)",
+          "titleId": "Perkenalan Diri (自己紹介)",
           "xpReward": 20,
           "exercises": [
             {
               "id": "n5_u1_l2_e1",
               "orderIndex": 1,
               "type": "MultipleChoiceMeaning",
-              "promptEn": "What does 'わたしはがくせいです' mean?",
-              "promptId": "Apa arti dari 'わたしはがくせいです'?",
-              "japaneseText": "わたしはがくせいです",
+              "promptEn": "What does 'わたしは 学生です' mean?",
+              "promptId": "Apa arti dari 'わたしは 学生です'?",
+              "japaneseText": "わたしは 学生です",
               "romajiText": "Watashi wa gakusei desu",
-              "correctAnswer": "I am a student / Saya adalah pelajar",
-              "options": ["I am a student / Saya adalah pelajar", "I am a teacher / Saya guru", "You are a student / Kamu pelajar", "I like school / Saya suka sekolah"]
+              "correctAnswer": "I am a student / Saya seorang siswa",
+              "options": [
+                "I am a student / Saya seorang siswa",
+                "I am a teacher / Saya seorang guru",
+                "I am a doctor / Saya seorang dokter",
+                "I am a company employee / Saya seorang karyawan"
+              ]
             },
             {
               "id": "n5_u1_l2_e2",
               "orderIndex": 2,
-              "type": "FillInTheBlank",
-              "promptEn": "Choose the topic particle:",
-              "promptId": "Pilih partikel topik:",
-              "japaneseText": "わたし ＿＿ さくらです。",
-              "romajiText": "Watashi __ Sakura desu.",
-              "correctAnswer": "は",
-              "options": ["は", "を", "に", "が"],
-              "hintEn": "Pronounced 'wa' as a topic marker",
-              "hintId": "Dibaca 'wa' sebagai penanda topik"
-            },
-            {
-              "id": "n5_u1_l2_e3",
-              "orderIndex": 3,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'I am Tanaka'",
-              "promptId": "Susun: 'Saya Tanaka'",
-              "japaneseText": "わたし は たなか です",
-              "romajiText": "Watashi wa Tanaka desu",
-              "correctAnswer": "わたし は たなか です",
-              "wordBank": ["たなか", "は", "わたし", "です", "か"]
-            },
-            {
-              "id": "n5_u1_l2_e4",
-              "orderIndex": 4,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Listen and pick the matching phrase",
-              "promptId": "Dengarkan dan pilih frasa yang cocok",
-              "japaneseText": "にほんじんです",
-              "romajiText": "Nihonjin desu",
-              "audioText": "にほんじんです",
-              "correctAnswer": "にほんじんです",
-              "options": ["にほんじんです", "インドネシアじんです", "がくせいです", "せんせいです"]
-            },
-            {
-              "id": "n5_u1_l2_e5",
-              "orderIndex": 5,
               "type": "PairMatching",
-              "promptEn": "Match roles with meanings",
-              "promptId": "Cocokkan kata dengan artinya",
-              "correctAnswer": "MATCHED",
+              "promptEn": "Match words with their meanings:",
+              "promptId": "Jodohkan kata dengan artinya:",
               "pairs": {
-                "わたし": "I / Saya",
-                "がくせい": "Student / Pelajar",
-                "せんせい": "Teacher / Guru",
-                "ともだち": "Friend / Teman"
+                "わたし": "Saya",
+                "学生": "Siswa",
+                "先生": "Guru",
+                "日本人": "Orang Jepang"
               }
-            },
-            {
-              "id": "n5_u1_l2_e6",
-              "orderIndex": 6,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "How do you read '人' in '日本人'?",
-              "promptId": "Bagaimana cara membaca '人' pada '日本人'?",
-              "japaneseText": "日本人",
-              "targetKanji": "人",
-              "correctAnswer": "じん (jin)",
-              "options": ["じん (jin)", "ひと (hito)", "かた (kata)", "にん (nin)"]
-            }
-          ]
-        },
-        {
-          "id": "n5_u1_l3",
-          "orderIndex": 3,
-          "titleEn": "Numbers 1–10 & Basic Kanji",
-          "titleId": "Angka 1–10 & Kanji Dasar",
-          "xpReward": 25,
-          "exercises": [
-            {
-              "id": "n5_u1_l3_e1",
-              "orderIndex": 1,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "What is the reading of '一'?",
-              "promptId": "Apa bacaan dari '一'?",
-              "japaneseText": "一",
-              "targetKanji": "一",
-              "correctAnswer": "いち (ichi)",
-              "options": ["いち (ichi)", "に (ni)", "さん (san)", "よん (yon)"]
-            },
-            {
-              "id": "n5_u1_l3_e2",
-              "orderIndex": 2,
-              "type": "PairMatching",
-              "promptEn": "Match Kanji numbers",
-              "promptId": "Cocokkan angka Kanji",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "一": "1 (いち)",
-                "二": "2 (に)",
-                "三": "3 (さん)",
-                "五": "5 (ご)"
-              }
-            },
-            {
-              "id": "n5_u1_l3_e3",
-              "orderIndex": 3,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '一' (One)",
-              "promptId": "Tulis Kanji '一' (Satu)",
-              "japaneseText": "一",
-              "romajiText": "ichi",
-              "targetKanji": "一",
-              "correctAnswer": "一",
-              "strokePathsSvg": ["M11,54.25c3.19,0.62,6.25,0.75,9.73,0.5c20.64-1.5,50.39-5.12,68.58-5.24c3.6-0.02,5.77,0.24,7.57,0.49"]
-            },
-            {
-              "id": "n5_u1_l3_e4",
-              "orderIndex": 4,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '二' (Two)",
-              "promptId": "Tulis Kanji '二' (Dua)",
-              "japaneseText": "二",
-              "romajiText": "ni",
-              "targetKanji": "二",
-              "correctAnswer": "二",
-              "strokePathsSvg": [
-                "M25.25,32.4c1.77,0.37,4.78,0.53,6.55,0.37c10.7-0.9,29.08-3.4,41.24-3.76c2.95-0.09,4.73,0.18,6.21,0.36",
-                "M12,80.75c2.37,0.5,6.73,0.67,9.09,0.5c22.66-1.62,48.54-4.75,66.52-4.74c3.95,0,6.33,0.24,8.31,0.49"
-              ]
-            },
-            {
-              "id": "n5_u1_l3_e5",
-              "orderIndex": 5,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does '十' mean?",
-              "promptId": "Apa arti dari '十'?",
-              "japaneseText": "十",
-              "romajiText": "juu",
-              "correctAnswer": "Ten (10) / Sepuluh",
-              "options": ["Ten (10) / Sepuluh", "Seven (7) / Tujuh", "Hundred (100) / Seratus", "Four (4) / Empat"]
-            },
-            {
-              "id": "n5_u1_l3_e6",
-              "orderIndex": 6,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Listen and select the number",
-              "promptId": "Dengarkan dan pilih angkanya",
-              "japaneseText": "さん",
-              "romajiText": "san",
-              "audioText": "さん",
-              "correctAnswer": "三 (3)",
-              "options": ["三 (3)", "二 (2)", "四 (4)", "五 (5)"]
-            }
-          ]
-        },
-        {
-          "id": "n5_u1_l4",
-          "orderIndex": 4,
-          "titleEn": "Unit 1 Review & Mini Boss",
-          "titleId": "Ulasan Unit 1 & Tantangan",
-          "xpReward": 30,
-          "isLegendary": true,
-          "exercises": [
-            {
-              "id": "n5_u1_l4_e1",
-              "orderIndex": 1,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'Excuse me, I am a student'",
-              "promptId": "Susun: 'Permisi, saya adalah pelajar'",
-              "japaneseText": "すみません わたし は がくせい です",
-              "romajiText": "Sumimasen watashi wa gakusei desu",
-              "correctAnswer": "すみません わたし は がくせい です",
-              "wordBank": ["がくせい", "すみません", "です", "は", "わたし"]
-            },
-            {
-              "id": "n5_u1_l4_e2",
-              "orderIndex": 2,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '人' (Person)",
-              "promptId": "Tulis Kanji '人' (Orang)",
-              "japaneseText": "人",
-              "romajiText": "hito",
-              "targetKanji": "人",
-              "correctAnswer": "人",
-              "strokePathsSvg": [
-                "M54.5,20c0.37,2.12,0.23,4.03-0.22,6.27C51.68,39.48,38.25,72.25,16.5,87.25",
-                "M46,54.25c6.12,6,25.51,22.24,35.52,29.72c3.66,2.73,6.94,4.64,11.48,5.53"
-              ]
-            },
-            {
-              "id": "n5_u1_l4_e3",
-              "orderIndex": 3,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does 'おやすみなさい' mean?",
-              "promptId": "Apa arti dari 'おやすみなさい'?",
-              "japaneseText": "おやすみなさい",
-              "romajiText": "Oyasuminasai",
-              "correctAnswer": "Good night / Selamat tidur",
-              "options": ["Good night / Selamat tidur", "Good morning / Selamat pagi", "See you tomorrow / Sampai besok", "You're welcome / Sama-sama"]
-            },
-            {
-              "id": "n5_u1_l4_e4",
-              "orderIndex": 4,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete the question: あなたはがくせい＿＿？",
-              "promptId": "Lengkapi pertanyaan: あなたはがくせい＿＿？",
-              "japaneseText": "あなたはがくせい＿＿？",
-              "romajiText": "Anata wa gakusei ____?",
-              "correctAnswer": "ですか",
-              "options": ["ですか", "です", "は", "を"],
-              "hintEn": "Use か at the end for a question",
-              "hintId": "Gunakan か di akhir untuk kalimat tanya"
-            },
-            {
-              "id": "n5_u1_l4_e5",
-              "orderIndex": 5,
-              "type": "PairMatching",
-              "promptEn": "Match Hiragana & Romaji",
-              "promptId": "Cocokkan Hiragana & Romaji",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "あ": "a",
-                "い": "i",
-                "う": "u",
-                "え": "e"
-              }
-            },
-            {
-              "id": "n5_u1_l4_e6",
-              "orderIndex": 6,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "What does '一人' mean?",
-              "promptId": "Apa arti dari '一人'?",
-              "japaneseText": "一人",
-              "targetKanji": "人",
-              "correctAnswer": "One person / Satu orang (ひとり)",
-              "options": ["One person / Satu orang (ひとり)", "Two people / Dua orang", "Ten people / Sepuluh orang", "Teacher / Guru"]
             }
           ]
         }
@@ -355,349 +114,48 @@
     {
       "id": "n5_u2",
       "orderIndex": 2,
-      "titleEn": "Unit 2: Nature Kanji & Daily Objects",
-      "titleId": "Unit 2: Kanji Alam & Benda Sehari-hari",
-      "descriptionEn": "Learn core nature Kanji (水, 火, 木, 山, 川) and everyday nouns with これ/それ.",
-      "descriptionId": "Pelajari Kanji alam inti (水, 火, 木, 山, 川) dan kata benda dengan これ/それ.",
-      "guidebookEn": "Demonstratives: これ (this, near speaker), それ (that, near listener), あれ (that over there). Nature Kanji like 山 (mountain) and 川 (river) are pictographs!",
-      "guidebookId": "Kata tunjuk: これ (ini), それ (itu), あれ (itu jauh). Kanji alam seperti 山 (gunung) dan 川 (sungai) berasal dari gambar bentuk aslinya!",
+      "titleEn": "Unit 2: Numbers & Kanji Foundations",
+      "titleId": "Unit 2: Angka & Dasar Kanji N5",
+      "descriptionEn": "Learn N5 numbers (1-100), dates, and foundational Kanji (一, 二, 三, 日, 月, 人).",
+      "descriptionId": "Pelajari angka N5 (1-100), tanggal, dan Kanji dasar (一, 二, 三, 日, 月, 人).",
+      "guidebookEn": "The Kanji 日 represents Sun/Day, and 月 represents Moon/Month. Combine them: 一月 (January)!",
+      "guidebookId": "Kanji 日 berarti Matahari/Hari, dan 月 berarti Bulan. Kombinasikan: 一月 (Januari)!",
       "bannerColorHex": "#58CC02",
       "lessons": [
         {
           "id": "n5_u2_l1",
-          "orderIndex": 5,
-          "titleEn": "Elements: Water, Fire & Tree",
-          "titleId": "Elemen: Air, Api & Pohon",
+          "orderIndex": 1,
+          "titleEn": "Counting 1 to 10 (一〜十)",
+          "titleId": "Berhitung 1 sampai 10 (一〜十)",
           "xpReward": 25,
           "exercises": [
             {
               "id": "n5_u2_l1_e1",
               "orderIndex": 1,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does '水' mean?",
-              "promptId": "Apa arti dari '水'?",
-              "japaneseText": "水",
-              "romajiText": "mizu",
-              "correctAnswer": "Water / Air",
-              "options": ["Water / Air", "Fire / Api", "Tree / Pohon", "Mountain / Gunung"]
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "How do you read '三'?",
+              "promptId": "Bagaimana cara membaca '三'?",
+              "japaneseText": "三",
+              "targetKanji": "三",
+              "correctAnswer": "さん (san)",
+              "options": [
+                "さん (san)",
+                "いち (ichi)",
+                "に (ni)",
+                "よん (yon)"
+              ]
             },
             {
               "id": "n5_u2_l1_e2",
               "orderIndex": 2,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '木' (Tree)",
-              "promptId": "Tulis Kanji '木' (Pohon)",
-              "japaneseText": "木",
-              "romajiText": "ki",
-              "targetKanji": "木",
-              "correctAnswer": "木",
-              "strokePathsSvg": [
-                "M19.5,39.11c2.25,0.64,4.78,0.89,7.49,0.64c12.01-1.12,35.64-4.25,53.52-5.14c2.71-0.13,4.83-0.11,6.5,0.38",
-                "M51.75,11.25c1.19,1.19,1.75,2.75,1.75,4.75c0,7.22,0,53.97-0.18,74.25c-0.04,4.35-0.08,7.47-0.12,8.75",
-                "M50.75,38.75c0,1.62-0.78,3.26-1.58,4.61C41.7,55.97,27.08,71.49,13.5,79.25",
-                "M54.5,39.25c4.73,5.21,22.97,22.8,32.78,31.2c2.99,2.56,5.88,4.45,9.72,5.55"
-              ]
-            },
-            {
-              "id": "n5_u2_l1_e3",
-              "orderIndex": 3,
               "type": "PairMatching",
-              "promptEn": "Match Kanji with readings",
-              "promptId": "Cocokkan Kanji dengan bacaannya",
-              "correctAnswer": "MATCHED",
+              "promptEn": "Match numbers Kanji with reading:",
+              "promptId": "Jodohkan Kanji angka dengan cara bacanya:",
               "pairs": {
-                "水": "みず (Water)",
-                "火": "ひ (Fire)",
-                "木": "き (Tree)",
-                "山": "やま (Mountain)"
-              }
-            },
-            {
-              "id": "n5_u2_l1_e4",
-              "orderIndex": 4,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "How do you read '水曜日'?",
-              "promptId": "Bagaimana cara membaca '水曜日'?",
-              "japaneseText": "水曜日",
-              "targetKanji": "水",
-              "correctAnswer": "すいようび (Wednesday)",
-              "options": ["すいようび (Wednesday)", "かようび (Tuesday)", "もくようび (Thursday)", "きんようび (Friday)"]
-            },
-            {
-              "id": "n5_u2_l1_e5",
-              "orderIndex": 5,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Listen and choose the Kanji",
-              "promptId": "Dengarkan dan pilih Kanjinya",
-              "japaneseText": "みず",
-              "romajiText": "mizu",
-              "audioText": "みず",
-              "correctAnswer": "水",
-              "options": ["水", "火", "木", "川"]
-            },
-            {
-              "id": "n5_u2_l1_e6",
-              "orderIndex": 6,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete: ＿＿をのみます (I drink water)",
-              "promptId": "Lengkapi: ＿＿をのみます (Saya minum air)",
-              "japaneseText": "＿＿をのみます。",
-              "romajiText": "____ wo nomimasu.",
-              "correctAnswer": "水",
-              "options": ["水", "火", "木", "山"],
-              "hintEn": "Kanji for water",
-              "hintId": "Kanji untuk air"
-            }
-          ]
-        },
-        {
-          "id": "n5_u2_l2",
-          "orderIndex": 6,
-          "titleEn": "Mountain, River & Sun",
-          "titleId": "Gunung, Sungai & Matahari",
-          "xpReward": 25,
-          "exercises": [
-            {
-              "id": "n5_u2_l2_e1",
-              "orderIndex": 1,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '山' (Mountain)",
-              "promptId": "Tulis Kanji '山' (Gunung)",
-              "japaneseText": "山",
-              "romajiText": "yama",
-              "targetKanji": "山",
-              "correctAnswer": "山",
-              "strokePathsSvg": [
-                "M52.49,17c1.38,1.38,2.26,3.25,2.26,5.25c0,1.03-0.25,49.88-0.25,58.5",
-                "M21.49,49.25c0.88,1.12,1.12,2.75,1.01,4.25c-0.38,5.12-2.25,18.75-3.25,27c-0.37,3.04,0.88,4.12,3.49,3.75c11.88-1.69,48.62-5.12,66-5.5",
-                "M89.24,44.75c1.13,1.25,1.51,3,1.26,5c-0.99,7.87-1.99,18.75-3.49,29.5"
-              ]
-            },
-            {
-              "id": "n5_u2_l2_e2",
-              "orderIndex": 2,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does '川' mean?",
-              "promptId": "Apa arti dari '川'?",
-              "japaneseText": "川",
-              "romajiText": "kawa",
-              "correctAnswer": "River / Sungai",
-              "options": ["River / Sungai", "Mountain / Gunung", "Sun / Matahari", "Moon / Bulan"]
-            },
-            {
-              "id": "n5_u2_l2_e3",
-              "orderIndex": 3,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "What is the reading of '日本'?",
-              "promptId": "Apa bacaan dari '日本'?",
-              "japaneseText": "日本",
-              "targetKanji": "日",
-              "correctAnswer": "にほん (Japan)",
-              "options": ["にほん (Japan)", "にちほん (Sunday)", "ひもと (Origin)", "ほんじつ (Today)"]
-            },
-            {
-              "id": "n5_u2_l2_e4",
-              "orderIndex": 4,
-              "type": "PairMatching",
-              "promptEn": "Match Kanji & Meanings",
-              "promptId": "Cocokkan Kanji & Artinya",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "日": "Sun / Day",
-                "月": "Moon / Month",
-                "山": "Mountain",
-                "川": "River"
-              }
-            },
-            {
-              "id": "n5_u2_l2_e5",
-              "orderIndex": 5,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'Mt. Fuji is big'",
-              "promptId": "Susun: 'Gunung Fuji besar'",
-              "japaneseText": "ふじ山 は おおきい です",
-              "romajiText": "Fujisan wa ookii desu",
-              "correctAnswer": "ふじ山 は おおきい です",
-              "wordBank": ["おおきい", "は", "ふじ山", "です", "ちいさい"]
-            },
-            {
-              "id": "n5_u2_l2_e6",
-              "orderIndex": 6,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Listen and select the Kanji",
-              "promptId": "Dengarkan dan pilih Kanjinya",
-              "japaneseText": "やま",
-              "romajiText": "yama",
-              "audioText": "やま",
-              "correctAnswer": "山",
-              "options": ["山", "川", "日", "月"]
-            }
-          ]
-        },
-        {
-          "id": "n5_u2_l3",
-          "orderIndex": 7,
-          "titleEn": "This & That (これ・それ・あれ)",
-          "titleId": "Ini & Itu (これ・それ・あれ)",
-          "xpReward": 25,
-          "exercises": [
-            {
-              "id": "n5_u2_l3_e1",
-              "orderIndex": 1,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does 'これはほんです' mean?",
-              "promptId": "Apa arti dari 'これはほんです'?",
-              "japaneseText": "これはほんです",
-              "romajiText": "Kore wa hon desu",
-              "correctAnswer": "This is a book / Ini adalah buku",
-              "options": ["This is a book / Ini adalah buku", "That is a pen / Itu pulpen", "This is water / Ini air", "I read a book / Saya baca buku"]
-            },
-            {
-              "id": "n5_u2_l3_e2",
-              "orderIndex": 2,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete: ＿＿はなんですか？ (What is that?)",
-              "promptId": "Lengkapi: ＿＿はなんですか？ (Apa itu?)",
-              "japaneseText": "＿＿はなんですか？",
-              "romajiText": "____ wa nan desu ka?",
-              "correctAnswer": "それ",
-              "options": ["それ", "これ", "どれ", "だれ"],
-              "hintEn": "'That' near the listener",
-              "hintId": "'Itu' di dekat lawan bicara"
-            },
-            {
-              "id": "n5_u2_l3_e3",
-              "orderIndex": 3,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'This is my book'",
-              "promptId": "Susun: 'Ini buku saya'",
-              "japaneseText": "これ は わたし の ほん です",
-              "romajiText": "Kore wa watashi no hon desu",
-              "correctAnswer": "これ は わたし の ほん です",
-              "wordBank": ["の", "これ", "ほん", "は", "わたし", "です"]
-            },
-            {
-              "id": "n5_u2_l3_e4",
-              "orderIndex": 4,
-              "type": "PairMatching",
-              "promptEn": "Match demonstratives",
-              "promptId": "Cocokkan kata tunjuk",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "これ": "This / Ini",
-                "それ": "That / Itu",
-                "あれ": "That over there / Itu jauh",
-                "どれ": "Which one / Yang mana"
-              }
-            },
-            {
-              "id": "n5_u2_l3_e5",
-              "orderIndex": 5,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "What does '本' mean?",
-              "promptId": "Apa arti dari '本'?",
-              "japaneseText": "本",
-              "targetKanji": "本",
-              "correctAnswer": "Book / Buku (ほん)",
-              "options": ["Book / Buku (ほん)", "Tree / Pohon (き)", "Water / Air (みず)", "Person / Orang (ひと)"]
-            },
-            {
-              "id": "n5_u2_l3_e6",
-              "orderIndex": 6,
-              "type": "KanaOrKanjiListen",
-              "promptEn": "Listen and choose",
-              "promptId": "Dengarkan dan pilih",
-              "japaneseText": "それはかばんです",
-              "romajiText": "Sore wa kaban desu",
-              "audioText": "それはかばんです",
-              "correctAnswer": "それはかばんです",
-              "options": ["それはかばんです", "これはほんです", "あれはくるまです", "わたしのかばんです"]
-            }
-          ]
-        },
-        {
-          "id": "n5_u2_l4",
-          "orderIndex": 8,
-          "titleEn": "Unit 2 Mastery Challenge",
-          "titleId": "Tantangan Penguasaan Unit 2",
-          "xpReward": 35,
-          "isLegendary": true,
-          "exercises": [
-            {
-              "id": "n5_u2_l4_e1",
-              "orderIndex": 1,
-              "type": "KanjiOrKanaWriting",
-              "promptEn": "Write Kanji '日' (Sun / Day)",
-              "promptId": "Tulis Kanji '日' (Matahari / Hari)",
-              "japaneseText": "日",
-              "romajiText": "hi / nichi",
-              "targetKanji": "日",
-              "correctAnswer": "日",
-              "strokePathsSvg": [
-                "M31.5,24.5c1.12,1.12,1.75,2.63,1.75,4.25c0,1.3,0,39.25,0,55.5c0,2.97,0,5.08,0,6",
-                "M34.25,26.5c11.88-1.5,35.62-4.25,39.75-4.75c2.75-0.33,4.5,1.25,4.5,4c0,1.62-0.25,40.88-0.25,56.5c0,3.21,0,5.38,0,6",
-                "M34.5,54.75c8-0.75,34.75-3.25,42.75-3.5",
-                "M34.5,85.25c10.75-1,30.5-3,42.5-3.25"
-              ]
-            },
-            {
-              "id": "n5_u2_l4_e2",
-              "orderIndex": 2,
-              "type": "SentenceBuilder",
-              "promptEn": "Build: 'I drink water'",
-              "promptId": "Susun: 'Saya minum air'",
-              "japaneseText": "わたし は 水 を のみます",
-              "romajiText": "Watashi wa mizu wo nomimasu",
-              "correctAnswer": "わたし は 水 を のみます",
-              "wordBank": ["水", "を", "わたし", "のみます", "は"]
-            },
-            {
-              "id": "n5_u2_l4_e3",
-              "orderIndex": 3,
-              "type": "KanjiReadingAndCompound",
-              "promptEn": "How do you read '月曜日'?",
-              "promptId": "Bagaimana cara membaca '月曜日'?",
-              "japaneseText": "月曜日",
-              "targetKanji": "月",
-              "correctAnswer": "げつようび (Monday)",
-              "options": ["げつようび (Monday)", "にちようび (Sunday)", "かようび (Tuesday)", "どようび (Saturday)"]
-            },
-            {
-              "id": "n5_u2_l4_e4",
-              "orderIndex": 4,
-              "type": "MultipleChoiceMeaning",
-              "promptEn": "What does '大きい山' mean?",
-              "promptId": "Apa arti dari '大きい山'?",
-              "japaneseText": "大きい山",
-              "romajiText": "Ookii yama",
-              "correctAnswer": "Big mountain / Gunung besar",
-              "options": ["Big mountain / Gunung besar", "Long river / Sungai panjang", "Tall tree / Pohon tinggi", "Hot fire / Api panas"]
-            },
-            {
-              "id": "n5_u2_l4_e5",
-              "orderIndex": 5,
-              "type": "FillInTheBlank",
-              "promptEn": "Complete: あれは＿＿の本です (That is Tanaka's book)",
-              "promptId": "Lengkapi: あれは＿＿の本です (Itu buku Tanaka)",
-              "japaneseText": "あれはたなか＿＿本です。",
-              "romajiText": "Are wa Tanaka __ hon desu.",
-              "correctAnswer": "の",
-              "options": ["の", "は", "を", "に"],
-              "hintEn": "Possessive particle",
-              "hintId": "Partikel kepemilikan"
-            },
-            {
-              "id": "n5_u2_l4_e6",
-              "orderIndex": 6,
-              "type": "PairMatching",
-              "promptEn": "Match Kanji & Readings",
-              "promptId": "Cocokkan Kanji & Bacaannya",
-              "correctAnswer": "MATCHED",
-              "pairs": {
-                "水": "みず",
-                "火": "ひ",
-                "木": "き",
-                "本": "ほん"
+                "一": "いち (ichi)",
+                "二": "に (ni)",
+                "三": "さん (san)",
+                "四": "よん (yon)"
               }
             }
           ]

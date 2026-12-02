@@ -1,126 +1,1796 @@
 [
   {
-    "id": "hira_a", "character": "あ", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["あ"], "romaji": "a", "meaningEn": "Hiragana a", "meaningId": "Hiragana a",
-    "radicals": ["Kana"],
+    "id": "hira_a",
+    "character": "あ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "あ"
+    ],
+    "romaji": "a",
+    "meaningEn": "Hiragana a",
+    "meaningId": "Hiragana a",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M28,32c14-1,33-3,46-6",
       "M49,17c-1,16-2,47,0,67",
       "M67,44c-4,24-21,41-37,41c-9,0-15-6-15-14c0-13,14-24,35-26c19-2,32,7,32,20c0,12-9,21-25,24"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_i", "character": "い", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 2,
-    "onyomi": [], "kunyomi": ["い"], "romaji": "i", "meaningEn": "Hiragana i", "meaningId": "Hiragana i",
-    "radicals": ["Kana"],
+    "id": "hira_i",
+    "character": "い",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "い"
+    ],
+    "romaji": "i",
+    "meaningEn": "Hiragana i",
+    "meaningId": "Hiragana i",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M26,28c0,18,1,40,9,50c4,5,9,2,14-8",
       "M68,31c7,9,13,22,15,36"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_u", "character": "う", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 2,
-    "onyomi": [], "kunyomi": ["う"], "romaji": "u", "meaningEn": "Hiragana u", "meaningId": "Hiragana u",
-    "radicals": ["Kana"],
+    "id": "hira_u",
+    "character": "う",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "う"
+    ],
+    "romaji": "u",
+    "meaningEn": "Hiragana u",
+    "meaningId": "Hiragana u",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M42,16c8,3,15,6,21,11",
       "M31,45c11-4,24-7,33-4c11,4,14,16,8,30c-5,11-15,19-28,23"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_e", "character": "え", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 2,
-    "onyomi": [], "kunyomi": ["え"], "romaji": "e", "meaningEn": "Hiragana e", "meaningId": "Hiragana e",
-    "radicals": ["Kana"],
+    "id": "hira_e",
+    "character": "え",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "え"
+    ],
+    "romaji": "e",
+    "meaningEn": "Hiragana e",
+    "meaningId": "Hiragana e",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M39,17c8,3,15,6,21,10",
       "M27,43c13-3,28-6,38-8c-8,12-22,29-37,47c9-8,18-13,26-13c7,0,10,5,11,11c1,6,5,9,15,8c7-1,14-2,19-4"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_o", "character": "お", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["お"], "romaji": "o", "meaningEn": "Hiragana o", "meaningId": "Hiragana o",
-    "radicals": ["Kana"],
+    "id": "hira_o",
+    "character": "お",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "お"
+    ],
+    "romaji": "o",
+    "meaningEn": "Hiragana o",
+    "meaningId": "Hiragana o",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M24,33c12-1,25-3,36-6",
       "M41,16c0,17,0,46,0,58c0,9-5,13-13,11c-9-2-14-8-14-16c0-11,13-22,32-24c19-2,32,6,32,19c0,11-8,20-21,23",
       "M69,24c7,4,13,8,18,14"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_ka", "character": "か", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["か"], "romaji": "ka", "meaningEn": "Hiragana ka", "meaningId": "Hiragana ka",
-    "radicals": ["Kana"],
+    "id": "hira_ka",
+    "character": "か",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "か"
+    ],
+    "romaji": "ka",
+    "meaningEn": "Hiragana ka",
+    "meaningId": "Hiragana ka",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M23,41c13-3,26-6,34-5c9,1,12,7,11,22c-1,13-6,23-13,26c-4,2-9-2-13-7",
       "M45,19c-2,17-10,43-22,61",
       "M74,31c7,9,13,20,16,31"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_ki", "character": "き", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 4,
-    "onyomi": [], "kunyomi": ["き"], "romaji": "ki", "meaningEn": "Hiragana ki", "meaningId": "Hiragana ki",
-    "radicals": ["Kana"],
+    "id": "hira_ki",
+    "character": "き",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [],
+    "kunyomi": [
+      "き"
+    ],
+    "romaji": "ki",
+    "meaningEn": "Hiragana ki",
+    "meaningId": "Hiragana ki",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M26,33c16-2,34-5,48-8",
       "M23,51c18-3,38-6,54-10",
       "M43,16c4,15,11,33,18,48",
       "M32,68c-3,12,4,21,21,22c10,1,19-1,26-3"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "hira_ku", "character": "く", "category": "HIRAGANA", "jlptLevel": "KANA", "strokeCount": 1,
-    "onyomi": [], "kunyomi": ["く"], "romaji": "ku", "meaningEn": "Hiragana ku", "meaningId": "Hiragana ku",
-    "radicals": ["Kana"],
+    "id": "hira_ku",
+    "character": "く",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "く"
+    ],
+    "romaji": "ku",
+    "meaningEn": "Hiragana ku",
+    "meaningId": "Hiragana ku",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M62,16c-9,11-21,24-28,33c-3,4-3,7,1,11c9,9,20,20,31,32"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "kata_a", "character": "ア", "category": "KATAKANA", "jlptLevel": "KANA", "strokeCount": 2,
-    "onyomi": [], "kunyomi": ["ア"], "romaji": "a", "meaningEn": "Katakana a", "meaningId": "Katakana a",
-    "radicals": ["Kana"],
+    "id": "hira_ke",
+    "character": "け",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "け"
+    ],
+    "romaji": "ke",
+    "meaningEn": "Hiragana ke",
+    "meaningId": "Hiragana ke",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ko",
+    "character": "こ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "こ"
+    ],
+    "romaji": "ko",
+    "meaningEn": "Hiragana ko",
+    "meaningId": "Hiragana ko",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_sa",
+    "character": "さ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "さ"
+    ],
+    "romaji": "sa",
+    "meaningEn": "Hiragana sa",
+    "meaningId": "Hiragana sa",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_shi",
+    "character": "し",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "し"
+    ],
+    "romaji": "shi",
+    "meaningEn": "Hiragana shi",
+    "meaningId": "Hiragana shi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_su",
+    "character": "す",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "す"
+    ],
+    "romaji": "su",
+    "meaningEn": "Hiragana su",
+    "meaningId": "Hiragana su",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_se",
+    "character": "せ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "せ"
+    ],
+    "romaji": "se",
+    "meaningEn": "Hiragana se",
+    "meaningId": "Hiragana se",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_so",
+    "character": "そ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "そ"
+    ],
+    "romaji": "so",
+    "meaningEn": "Hiragana so",
+    "meaningId": "Hiragana so",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ta",
+    "character": "た",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [],
+    "kunyomi": [
+      "た"
+    ],
+    "romaji": "ta",
+    "meaningEn": "Hiragana ta",
+    "meaningId": "Hiragana ta",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_chi",
+    "character": "ち",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "ち"
+    ],
+    "romaji": "chi",
+    "meaningEn": "Hiragana chi",
+    "meaningId": "Hiragana chi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_tsu",
+    "character": "つ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "つ"
+    ],
+    "romaji": "tsu",
+    "meaningEn": "Hiragana tsu",
+    "meaningId": "Hiragana tsu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_te",
+    "character": "て",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "て"
+    ],
+    "romaji": "te",
+    "meaningEn": "Hiragana te",
+    "meaningId": "Hiragana te",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_to",
+    "character": "と",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "と"
+    ],
+    "romaji": "to",
+    "meaningEn": "Hiragana to",
+    "meaningId": "Hiragana to",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_na",
+    "character": "な",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [],
+    "kunyomi": [
+      "な"
+    ],
+    "romaji": "na",
+    "meaningEn": "Hiragana na",
+    "meaningId": "Hiragana na",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ni",
+    "character": "に",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "に"
+    ],
+    "romaji": "ni",
+    "meaningEn": "Hiragana ni",
+    "meaningId": "Hiragana ni",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_nu",
+    "character": "ぬ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "ぬ"
+    ],
+    "romaji": "nu",
+    "meaningEn": "Hiragana nu",
+    "meaningId": "Hiragana nu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ne",
+    "character": "ね",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "ね"
+    ],
+    "romaji": "ne",
+    "meaningEn": "Hiragana ne",
+    "meaningId": "Hiragana ne",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_no",
+    "character": "の",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "の"
+    ],
+    "romaji": "no",
+    "meaningEn": "Hiragana no",
+    "meaningId": "Hiragana no",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ha",
+    "character": "は",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "は"
+    ],
+    "romaji": "ha",
+    "meaningEn": "Hiragana ha",
+    "meaningId": "Hiragana ha",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_hi",
+    "character": "ひ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "ひ"
+    ],
+    "romaji": "hi",
+    "meaningEn": "Hiragana hi",
+    "meaningId": "Hiragana hi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_fu",
+    "character": "ふ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [],
+    "kunyomi": [
+      "ふ"
+    ],
+    "romaji": "fu",
+    "meaningEn": "Hiragana fu",
+    "meaningId": "Hiragana fu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_he",
+    "character": "へ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "へ"
+    ],
+    "romaji": "he",
+    "meaningEn": "Hiragana he",
+    "meaningId": "Hiragana he",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ho",
+    "character": "ほ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [],
+    "kunyomi": [
+      "ほ"
+    ],
+    "romaji": "ho",
+    "meaningEn": "Hiragana ho",
+    "meaningId": "Hiragana ho",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ma",
+    "character": "ま",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "ま"
+    ],
+    "romaji": "ma",
+    "meaningEn": "Hiragana ma",
+    "meaningId": "Hiragana ma",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_mi",
+    "character": "み",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "み"
+    ],
+    "romaji": "mi",
+    "meaningEn": "Hiragana mi",
+    "meaningId": "Hiragana mi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_mu",
+    "character": "む",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "む"
+    ],
+    "romaji": "mu",
+    "meaningEn": "Hiragana mu",
+    "meaningId": "Hiragana mu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_me",
+    "character": "め",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "め"
+    ],
+    "romaji": "me",
+    "meaningEn": "Hiragana me",
+    "meaningId": "Hiragana me",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_mo",
+    "character": "も",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "も"
+    ],
+    "romaji": "mo",
+    "meaningEn": "Hiragana mo",
+    "meaningId": "Hiragana mo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ya",
+    "character": "や",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "や"
+    ],
+    "romaji": "ya",
+    "meaningEn": "Hiragana ya",
+    "meaningId": "Hiragana ya",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_yu",
+    "character": "ゆ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "ゆ"
+    ],
+    "romaji": "yu",
+    "meaningEn": "Hiragana yu",
+    "meaningId": "Hiragana yu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_yo",
+    "character": "よ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "よ"
+    ],
+    "romaji": "yo",
+    "meaningEn": "Hiragana yo",
+    "meaningId": "Hiragana yo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ra",
+    "character": "ら",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "ら"
+    ],
+    "romaji": "ra",
+    "meaningEn": "Hiragana ra",
+    "meaningId": "Hiragana ra",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ri",
+    "character": "り",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "り"
+    ],
+    "romaji": "ri",
+    "meaningEn": "Hiragana ri",
+    "meaningId": "Hiragana ri",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ru",
+    "character": "る",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "る"
+    ],
+    "romaji": "ru",
+    "meaningEn": "Hiragana ru",
+    "meaningId": "Hiragana ru",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_re",
+    "character": "れ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "れ"
+    ],
+    "romaji": "re",
+    "meaningEn": "Hiragana re",
+    "meaningId": "Hiragana re",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_ro",
+    "character": "ろ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "ろ"
+    ],
+    "romaji": "ro",
+    "meaningEn": "Hiragana ro",
+    "meaningId": "Hiragana ro",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_wa",
+    "character": "わ",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [],
+    "kunyomi": [
+      "わ"
+    ],
+    "romaji": "wa",
+    "meaningEn": "Hiragana wa",
+    "meaningId": "Hiragana wa",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_wo",
+    "character": "を",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [],
+    "kunyomi": [
+      "を"
+    ],
+    "romaji": "wo",
+    "meaningEn": "Hiragana wo",
+    "meaningId": "Hiragana wo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "hira_n",
+    "character": "ん",
+    "category": "HIRAGANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [],
+    "kunyomi": [
+      "ん"
+    ],
+    "romaji": "n",
+    "meaningEn": "Hiragana n",
+    "meaningId": "Hiragana n",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_a",
+    "character": "ア",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ア"
+    ],
+    "kunyomi": [],
+    "romaji": "a",
+    "meaningEn": "Katakana a",
+    "meaningId": "Katakana a",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M23,28c19-2,43-5,58-7c4,0,6,3,3,7c-5,7-14,17-22,24",
       "M51,42c0,18-5,35-21,47"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "kata_i", "character": "イ", "category": "KATAKANA", "jlptLevel": "KANA", "strokeCount": 2,
-    "onyomi": [], "kunyomi": ["イ"], "romaji": "i", "meaningEn": "Katakana i", "meaningId": "Katakana i",
-    "radicals": ["Kana"],
+    "id": "kata_i",
+    "character": "イ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "romaji": "i",
+    "meaningEn": "Katakana i",
+    "meaningId": "Katakana i",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M71,19c-9,14-27,32-48,43",
       "M55,44c0,14,0,34,0,46"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "kata_u", "character": "ウ", "category": "KATAKANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["ウ"], "romaji": "u", "meaningEn": "Katakana u", "meaningId": "Katakana u",
-    "radicals": ["Kana"],
+    "id": "kata_u",
+    "character": "ウ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [],
+    "romaji": "u",
+    "meaningEn": "Katakana u",
+    "meaningId": "Katakana u",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M53,16c0,5,0,12,0,16",
       "M25,33c0,6,0,13,0,20",
       "M25,34c18-2,39-4,56-5c3,0,5,2,4,6c-5,22-17,42-39,55"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "kata_e", "character": "エ", "category": "KATAKANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["エ"], "romaji": "e", "meaningEn": "Katakana e", "meaningId": "Katakana e",
-    "radicals": ["Kana"],
+    "id": "kata_e",
+    "character": "エ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "エ"
+    ],
+    "kunyomi": [],
+    "romaji": "e",
+    "meaningEn": "Katakana e",
+    "meaningId": "Katakana e",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M28,31c15-1,34-3,48-4",
       "M52,30c0,15,0,34,0,48",
       "M19,80c21-1,47-3,67-4"
-    ]
+    ],
+    "compounds": []
   },
   {
-    "id": "kata_o", "character": "オ", "category": "KATAKANA", "jlptLevel": "KANA", "strokeCount": 3,
-    "onyomi": [], "kunyomi": ["オ"], "romaji": "o", "meaningEn": "Katakana o", "meaningId": "Katakana o",
-    "radicals": ["Kana"],
+    "id": "kata_o",
+    "character": "オ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "オ"
+    ],
+    "kunyomi": [],
+    "romaji": "o",
+    "meaningEn": "Katakana o",
+    "meaningId": "Katakana o",
+    "radicals": [
+      "Kana"
+    ],
     "strokePathsSvg": [
       "M21,39c19-2,42-4,62-6",
       "M59,17c0,18,0,50,0,67c0,6-4,8-12,2",
       "M58,39c-10,15-24,30-39,39"
-    ]
+    ],
+    "compounds": []
+  },
+  {
+    "id": "kata_ka",
+    "character": "カ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "romaji": "ka",
+    "meaningEn": "Katakana ka",
+    "meaningId": "Katakana ka",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ki",
+    "character": "キ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [],
+    "romaji": "ki",
+    "meaningEn": "Katakana ki",
+    "meaningId": "Katakana ki",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ku",
+    "character": "ク",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ク"
+    ],
+    "kunyomi": [],
+    "romaji": "ku",
+    "meaningEn": "Katakana ku",
+    "meaningId": "Katakana ku",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ke",
+    "character": "ケ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ケ"
+    ],
+    "kunyomi": [],
+    "romaji": "ke",
+    "meaningEn": "Katakana ke",
+    "meaningId": "Katakana ke",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ko",
+    "character": "コ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [],
+    "romaji": "ko",
+    "meaningEn": "Katakana ko",
+    "meaningId": "Katakana ko",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_sa",
+    "character": "サ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [],
+    "romaji": "sa",
+    "meaningEn": "Katakana sa",
+    "meaningId": "Katakana sa",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_shi",
+    "character": "シ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "romaji": "shi",
+    "meaningEn": "Katakana shi",
+    "meaningId": "Katakana shi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_su",
+    "character": "ス",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ス"
+    ],
+    "kunyomi": [],
+    "romaji": "su",
+    "meaningEn": "Katakana su",
+    "meaningId": "Katakana su",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_se",
+    "character": "セ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "セ"
+    ],
+    "kunyomi": [],
+    "romaji": "se",
+    "meaningEn": "Katakana se",
+    "meaningId": "Katakana se",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_so",
+    "character": "ソ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ソ"
+    ],
+    "kunyomi": [],
+    "romaji": "so",
+    "meaningEn": "Katakana so",
+    "meaningId": "Katakana so",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ta",
+    "character": "タ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "タ"
+    ],
+    "kunyomi": [],
+    "romaji": "ta",
+    "meaningEn": "Katakana ta",
+    "meaningId": "Katakana ta",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_chi",
+    "character": "チ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [],
+    "romaji": "chi",
+    "meaningEn": "Katakana chi",
+    "meaningId": "Katakana chi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_tsu",
+    "character": "ツ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ツ"
+    ],
+    "kunyomi": [],
+    "romaji": "tsu",
+    "meaningEn": "Katakana tsu",
+    "meaningId": "Katakana tsu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_te",
+    "character": "テ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "テ"
+    ],
+    "kunyomi": [],
+    "romaji": "te",
+    "meaningEn": "Katakana te",
+    "meaningId": "Katakana te",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_to",
+    "character": "ト",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [],
+    "romaji": "to",
+    "meaningEn": "Katakana to",
+    "meaningId": "Katakana to",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_na",
+    "character": "ナ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ナ"
+    ],
+    "kunyomi": [],
+    "romaji": "na",
+    "meaningEn": "Katakana na",
+    "meaningId": "Katakana na",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ni",
+    "character": "ニ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ニ"
+    ],
+    "kunyomi": [],
+    "romaji": "ni",
+    "meaningEn": "Katakana ni",
+    "meaningId": "Katakana ni",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_nu",
+    "character": "ヌ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ヌ"
+    ],
+    "kunyomi": [],
+    "romaji": "nu",
+    "meaningEn": "Katakana nu",
+    "meaningId": "Katakana nu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ne",
+    "character": "ネ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [
+      "ネ"
+    ],
+    "kunyomi": [],
+    "romaji": "ne",
+    "meaningEn": "Katakana ne",
+    "meaningId": "Katakana ne",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_no",
+    "character": "ノ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [
+      "ノ"
+    ],
+    "kunyomi": [],
+    "romaji": "no",
+    "meaningEn": "Katakana no",
+    "meaningId": "Katakana no",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ha",
+    "character": "ハ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ハ"
+    ],
+    "kunyomi": [],
+    "romaji": "ha",
+    "meaningEn": "Katakana ha",
+    "meaningId": "Katakana ha",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_hi",
+    "character": "ヒ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [],
+    "romaji": "hi",
+    "meaningEn": "Katakana hi",
+    "meaningId": "Katakana hi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_fu",
+    "character": "フ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [],
+    "romaji": "fu",
+    "meaningEn": "Katakana fu",
+    "meaningId": "Katakana fu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_he",
+    "character": "ヘ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [
+      "ヘ"
+    ],
+    "kunyomi": [],
+    "romaji": "he",
+    "meaningEn": "Katakana he",
+    "meaningId": "Katakana he",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ho",
+    "character": "ホ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 4,
+    "onyomi": [
+      "ホ"
+    ],
+    "kunyomi": [],
+    "romaji": "ho",
+    "meaningEn": "Katakana ho",
+    "meaningId": "Katakana ho",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ma",
+    "character": "マ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "マ"
+    ],
+    "kunyomi": [],
+    "romaji": "ma",
+    "meaningEn": "Katakana ma",
+    "meaningId": "Katakana ma",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_mi",
+    "character": "ミ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ミ"
+    ],
+    "kunyomi": [],
+    "romaji": "mi",
+    "meaningEn": "Katakana mi",
+    "meaningId": "Katakana mi",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_mu",
+    "character": "ム",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ム"
+    ],
+    "kunyomi": [],
+    "romaji": "mu",
+    "meaningEn": "Katakana mu",
+    "meaningId": "Katakana mu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_me",
+    "character": "メ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "メ"
+    ],
+    "kunyomi": [],
+    "romaji": "me",
+    "meaningEn": "Katakana me",
+    "meaningId": "Katakana me",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_mo",
+    "character": "モ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "モ"
+    ],
+    "kunyomi": [],
+    "romaji": "mo",
+    "meaningEn": "Katakana mo",
+    "meaningId": "Katakana mo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ya",
+    "character": "ヤ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [],
+    "romaji": "ya",
+    "meaningEn": "Katakana ya",
+    "meaningId": "Katakana ya",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_yu",
+    "character": "ユ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ユ"
+    ],
+    "kunyomi": [],
+    "romaji": "yu",
+    "meaningEn": "Katakana yu",
+    "meaningId": "Katakana yu",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_yo",
+    "character": "ヨ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [],
+    "romaji": "yo",
+    "meaningEn": "Katakana yo",
+    "meaningId": "Katakana yo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ra",
+    "character": "ラ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ラ"
+    ],
+    "kunyomi": [],
+    "romaji": "ra",
+    "meaningEn": "Katakana ra",
+    "meaningId": "Katakana ra",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ri",
+    "character": "リ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "romaji": "ri",
+    "meaningEn": "Katakana ri",
+    "meaningId": "Katakana ri",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ru",
+    "character": "ル",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ル"
+    ],
+    "kunyomi": [],
+    "romaji": "ru",
+    "meaningEn": "Katakana ru",
+    "meaningId": "Katakana ru",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_re",
+    "character": "レ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 1,
+    "onyomi": [
+      "レ"
+    ],
+    "kunyomi": [],
+    "romaji": "re",
+    "meaningEn": "Katakana re",
+    "meaningId": "Katakana re",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_ro",
+    "character": "ロ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ロ"
+    ],
+    "kunyomi": [],
+    "romaji": "ro",
+    "meaningEn": "Katakana ro",
+    "meaningId": "Katakana ro",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_wa",
+    "character": "ワ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [],
+    "romaji": "wa",
+    "meaningEn": "Katakana wa",
+    "meaningId": "Katakana wa",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_wo",
+    "character": "ヲ",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 3,
+    "onyomi": [
+      "ヲ"
+    ],
+    "kunyomi": [],
+    "romaji": "wo",
+    "meaningEn": "Katakana wo",
+    "meaningId": "Katakana wo",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kata_n",
+    "character": "ン",
+    "category": "KATAKANA",
+    "jlptLevel": "KANA",
+    "strokeCount": 2,
+    "onyomi": [
+      "ン"
+    ],
+    "kunyomi": [],
+    "romaji": "n",
+    "meaningEn": "Katakana n",
+    "meaningId": "Katakana n",
+    "radicals": [
+      "Kana"
+    ],
+    "strokePathsSvg": [],
+    "compounds": []
   }
 ]

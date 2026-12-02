@@ -4,18 +4,34 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- Fuwa Cloud Body (Fit within safe inner 72dp circular mask zone) -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M36,72 C24,72 16,64 16,54 C16,45 22,38 30,37 C33,26 43,20 55,20 C68,20 78,28 80,40 C87,42 92,48 92,56 C92,65 85,72 75,72 Z" />
+        android:pathData="M40,70 C31,70 25,64 25,56 C25,49 29,44 35,43 C37,35 44,30 54,30 C64,30 71,36 73,45 C78,47 82,51 82,58 C82,65 77,70 69,70 Z" />
+
+    <!-- Left Eye -->
     <path
         android:fillColor="#1CB0F6"
-        android:pathData="M43,49 A3,3 0 1,1 43,55 A3,3 0 1,1 43,49 Z" />
+        android:pathData="M44,51 A2.5,2.5 0 1,1 44,56 A2.5,2.5 0 1,1 44,51 Z" />
+
+    <!-- Right Eye -->
     <path
         android:fillColor="#1CB0F6"
-        android:pathData="M65,49 A3,3 0 1,1 65,55 A3,3 0 1,1 65,49 Z" />
+        android:pathData="M64,51 A2.5,2.5 0 1,1 64,56 A2.5,2.5 0 1,1 64,51 Z" />
+
+    <!-- Smile Mouth -->
     <path
         android:strokeColor="#1CB0F6"
-        android:strokeWidth="2.5"
+        android:strokeWidth="2.2"
         android:strokeLineCap="round"
-        android:pathData="M49,57 Q54,62 59,57" />
+        android:pathData="M50,58 Q54,62 58,58" />
+
+    <!-- Rosy Cheeks -->
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M39,56 A2,2 0 1,1 39,60 A2,2 0 1,1 39,56 Z" />
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M69,56 A2,2 0 1,1 69,60 A2,2 0 1,1 69,56 Z" />
 </vector>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Fuwari" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Fuwari" parent="android:Theme.Material.NoActionBar" />
 
     <style name="Theme.Fuwari.Starting" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">#1CB0F6</item>
+        <item name="windowSplashScreenBackground">#0F111A</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_fuwari_splash</item>
         <item name="postSplashScreenTheme">@style/Theme.Fuwari</item>
     </style>

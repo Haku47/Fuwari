@@ -3,6 +3,7 @@ package io.github.haku47.fuwari.ui.screens.aksara
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -19,6 +21,7 @@ import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.Icon
@@ -70,11 +73,29 @@ fun AksaraScreen(
                 .padding(horizontal = 16.dp)
         ) {
             Spacer(Modifier.height(10.dp))
-            Text(
-                text = if (uiState.isIndonesian) "Lab Aksara & Kanji" else "Aksara & Kanji Lab",
-                style = MaterialTheme.typography.headlineLarge,
-                color = colors.textPrimary
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (uiState.isIndonesian) "Lab Aksara & Kanji" else "Kana & Kanji Lab",
+                    style = MaterialTheme.typography.headlineLarge,
+                    color = colors.textPrimary,
+                    fontWeight = FontWeight.ExtraBold
+                )
+                Surface(
+                    shape = RoundedCornerShape(10.dp),
+                    color = colors.skyContainer
+                ) {
+                    Text(
+                        text = "${uiState.items.size} ${if (uiState.isIndonesian) "Aksara" else "Entries"}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = colors.skyPrimary,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                    )
+                }
+            }
 
             Spacer(Modifier.height(12.dp))
 
@@ -183,9 +204,9 @@ fun AksaraScreen(
 
             Spacer(Modifier.height(12.dp))
 
-            // 120 FPS Kanji & Kana Grid
+            // Kanji & Kana Grid
             LazyVerticalGrid(
-                columns = GridCells.Adaptive(minSize = 96.dp),
+                columns = GridCells.Adaptive(minSize = 100.dp),
                 contentPadding = PaddingValues(bottom = 100.dp),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -201,31 +222,58 @@ fun AksaraScreen(
                         borderColor = if (item.masteryRepetitions > 0) colors.matchaPrimary else colors.cardBorder,
                         modifier = Modifier.fillMaxWidth()
                     ) {
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(10.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally
-                        ) {
-                            Text(
-                                text = item.character,
-                                fontSize = 34.sp,
-                                fontWeight = FontWeight.ExtraBold,
-                                color = colors.textPrimary
-                            )
-                            Spacer(Modifier.height(4.dp))
-                            Text(
-                                text = if (uiState.isIndonesian) item.meaningId else item.meaningEn,
-                                style = MaterialTheme.typography.labelSmall,
-                                color = colors.textSecondary,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                            Text(
-                                text = item.jlptLevel,
-                                style = MaterialTheme.typography.labelSmall,
-                                color = colors.skyPrimary
-                            )
+                        Box(modifier = Modifier.fillMaxWidth()) {
+                            if (item.masteryRepetitions > 0) {
+                                Icon(
+                                    imageVector = Icons.Rounded.CheckCircle,
+                                    contentDescription = "Mastered",
+                                    tint = colors.matchaPrimary,
+                                    modifier = Modifier
+                                        .align(Alignment.TopEnd)
+                                        .padding(6.dp)
+                                        .size(16.dp)
+                                )
+                            }
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(10.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally
+                            ) {
+                                Text(
+                                    text = item.character,
+                                    fontSize = 36.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = colors.textPrimary
+                                )
+                                Spacer(Modifier.height(4.dp))
+                                Text(
+                                    text = if (uiState.isIndonesian) item.meaningId else item.meaningEn,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = colors.textSecondary,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                Spacer(Modifier.height(2.dp))
+                                Row(
+                                    horizontalArrangement = Arrangement.spacedBy(4.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Text(
+                                        text = item.jlptLevel,
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = colors.skyPrimary,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    if (item.strokeCount > 0) {
+                                        Text(
+                                            text = "• ${item.strokeCount}g",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = colors.textSecondary
+                                        )
+                                    }
+                                }
+                            }
                         }
                     }
                 }

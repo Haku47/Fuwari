@@ -1,4 +1,4 @@
-# Fuwari (ふわり)
+# Fuwari
 
 > **Weightless Japanese Learning • 100% Free & Offline**
 
