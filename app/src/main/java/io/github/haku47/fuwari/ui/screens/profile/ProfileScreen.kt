@@ -27,6 +27,7 @@ import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.CloudUpload
 import androidx.compose.material.icons.rounded.Edit
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.LocalFireDepartment
 import androidx.compose.material.icons.rounded.Logout
 import androidx.compose.material.icons.rounded.Translate
@@ -102,6 +103,7 @@ fun ProfileScreen(
     onImportBackupJson: (String) -> Unit,
     onExportSuccess: () -> Unit,
     onClearMessage: () -> Unit,
+    onOpenAbout: () -> Unit = {},
     onLogout: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -581,8 +583,23 @@ fun ProfileScreen(
                 }
 
                 item(key = "settings_account") {
-                    SectionLabel(if (isId) "AKUN KOMUNITAS" else "COMMUNITY ACCOUNT")
+                    SectionLabel(if (isId) "AKUN & TENTANG" else "ACCOUNT & ABOUT")
                     Spacer(Modifier.height(8.dp))
+                    OutlinedButton(
+                        onClick = onOpenAbout,
+                        shape = RoundedCornerShape(12.dp),
+                        border = BorderStroke(1.2.dp, colors.skyPrimary),
+                        colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.skyPrimary),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Icon(Icons.Rounded.Info, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            text = if (isId) "TENTANG FUWARI & LISENSI" else "ABOUT FUWARI & LICENSES",
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                    Spacer(Modifier.height(10.dp))
                     OutlinedButton(
                         onClick = onLogout,
                         shape = RoundedCornerShape(12.dp),

@@ -7,6 +7,8 @@ object FuwariRoutes {
     const val AKSARA = "tab_aksara"
     const val PRACTICE = "tab_practice"
     const val PROFILE = "tab_profile"
+    const val ABOUT = "about"
+    const val LICENSES = "licenses"
     const val LESSON = "lesson/{lessonId}?refill={refill}"
 
     fun lesson(lessonId: String, isRefill: Boolean = false): String =

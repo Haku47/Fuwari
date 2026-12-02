@@ -26,6 +26,8 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import io.github.haku47.fuwari.core.di.AppContainer
+import io.github.haku47.fuwari.ui.screens.about.AboutScreen
+import io.github.haku47.fuwari.ui.screens.about.OpenSourceLicensesScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraViewModel
 import io.github.haku47.fuwari.ui.screens.auth.AuthScreen
@@ -233,6 +235,7 @@ fun FuwariNavGraph(
                     onImportBackupJson = profileViewModel::importBackupJson,
                     onExportSuccess = profileViewModel::notifyExportSuccess,
                     onClearMessage = profileViewModel::clearBackupMessage,
+                    onOpenAbout = { navController.navigate(FuwariRoutes.ABOUT) },
                     onLogout = {
                         profileViewModel.logout {
                             navController.navigate(FuwariRoutes.AUTH) {
@@ -240,6 +243,21 @@ fun FuwariNavGraph(
                             }
                         }
                     }
+                )
+            }
+
+            composable(FuwariRoutes.ABOUT) {
+                AboutScreen(
+                    isIndonesian = pathState.isIndonesian,
+                    onBack = { navController.popBackStack() },
+                    onOpenLicenses = { navController.navigate(FuwariRoutes.LICENSES) }
+                )
+            }
+
+            composable(FuwariRoutes.LICENSES) {
+                OpenSourceLicensesScreen(
+                    isIndonesian = pathState.isIndonesian,
+                    onBack = { navController.popBackStack() }
                 )
             }
 
