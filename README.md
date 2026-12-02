@@ -2,14 +2,14 @@
 
 > **Weightless Japanese Learning • 100% Free & Offline**
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang yang dirancang **100% offline-first** dan **zero-login** (tanpa akun, tanpa iklan, dan tanpa izin `INTERNET`). Seluruh materi kurikulum JLPT N5–N1, kamus Kanji/Kana, jadwal ulasan Spaced Repetition, hingga backup progres tersimpan sepenuhnya secara lokal di perangkat.
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline, dengan seluruh materi kurikulum JLPT N5–N1, kamus Kanji/Kana, jadwal ulasan Spaced Repetition, hingga backup progres tersimpan lokal di perangkat.
 
 ---
 
 ## Fitur Utama
 
-- **100% Offline & Zero-Login**
-  - Tidak memerlukan koneksi internet maupun pendaftaran akun (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`).
+- **100% Offline & Open-Source Community**
+  - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, & Mode Tamu) yang siap disambungkan ke backend komunitas.
   - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`).
 - **Kurikulum JLPT N5 – N1 & Placement Test**
   - Jalur belajar terstruktur (`LearningPathScreen`) dari level `N5` hingga `N1` dengan unit, pelajaran, dan mode **Legendary**.

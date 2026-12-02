@@ -4,7 +4,7 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 
 ## 1. Prinsip Desain
 
-- **100% Offline-First & Zero-Login:** Tidak menggunakan izin `INTERNET` maupun autentikasi akun (`AndroidManifest.xml` hanya mendeklarasikan `<queries>` untuk `android.intent.action.TTS_SERVICE`).
+- **100% Offline-First & Local Community Auth:** Tidak menggunakan izin `INTERNET` (`AndroidManifest.xml` hanya mendeklarasikan `<queries>` untuk `android.intent.action.TTS_SERVICE`). Mendukung autentikasi lokal (`LocalAuthRepository` dengan `PBKDF2WithHmacSHA256`) dan mode Tamu melalui kontrak `AuthRepository`.
 - **Manual Dependency Injection:** Menggunakan `AppContainer` (`core/di/AppContainer.kt`) dengan `lazy` initialization untuk menghindari overhead refleksi saat startup.
 - **Performa UI:** Mendukung Baseline Profile (`app/src/main/baseline-prof.txt` + `androidx.profileinstaller`), R8 full mode (`android.enableR8.fullMode=true`), dan `FrameRateHelper` (`core/perf/FrameRateHelper.kt`).
 

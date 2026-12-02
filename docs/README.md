@@ -1,6 +1,6 @@
 # Fuwari Documentation
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi belajar bahasa Jepang berbasis Android yang **100% offline-first** dan **zero-login** (tanpa perlu akun atau koneksi internet).
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi belajar bahasa Jepang berbasis Android yang **100% offline-first** untuk komunitas open-source (mendukung akun lokal/tamu tanpa koneksi internet atau paywall).
 
 ## Daftar Dokumen
 

@@ -130,9 +130,9 @@ fun LearningPathScreen(
                 Spacer(Modifier.height(6.dp))
                 Text(
                     text = if (uiState.isIndonesian) {
-                        "Semua level N5–N1 terbuka penuh tanpa login atau biaya."
+                        "Semua level N5–N1 terbuka penuh secara gratis, tanpa paywall atau iklan."
                     } else {
-                        "All N5–N1 levels are unlocked with zero login or paywalls."
+                        "All N5–N1 levels are unlocked 100% free—no paywalls or ads."
                     },
                     style = MaterialTheme.typography.bodyMedium,
                     color = colors.textSecondary
