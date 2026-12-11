@@ -29,6 +29,7 @@ import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Speed
+import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -72,6 +73,7 @@ fun PracticeScreen(
     onSubmitListeningAnswer: (String) -> Unit = {},
     onNextListeningQuestion: (List<KanjiItem>) -> Unit = {},
     onCloseListeningDrill: () -> Unit = {},
+    onOpenCustomDecks: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -260,6 +262,17 @@ fun PracticeScreen(
                         accentContainer = colors.matchaContainer,
                         enabled = availableKanji.size >= 4,
                         onClick = { onStartListeningDrill(availableKanji) },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    DojoActionTile(
+                        icon = Icons.Rounded.Style,
+                        title = if (isId) "Dek Flashcard Pribadi" else "Custom Flashcard Decks",
+                        subtitle = if (isId) "Buat dek lokal, review flip-card & impor JSON / CSV Anki" else "Create local decks, flip-card study & import JSON / Anki CSV",
+                        actionLabel = if (isId) "Buka Dek" else "Open Decks",
+                        accent = colors.goldPrimary,
+                        accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
+                        enabled = true,
+                        onClick = onOpenCustomDecks,
                         modifier = Modifier.fillMaxWidth()
                     )
                 }

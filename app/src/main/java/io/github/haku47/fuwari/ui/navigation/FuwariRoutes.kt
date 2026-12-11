@@ -9,6 +9,7 @@ object FuwariRoutes {
     const val PROFILE = "tab_profile"
     const val ABOUT = "about"
     const val LICENSES = "licenses"
+    const val CUSTOM_DECKS = "custom_decks"
     const val LESSON = "lesson/{lessonId}?refill={refill}"
 
     fun lesson(lessonId: String, isRefill: Boolean = false): String =

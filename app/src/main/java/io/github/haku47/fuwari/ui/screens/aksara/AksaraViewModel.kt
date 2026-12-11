@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
+import io.github.haku47.fuwari.data.repository.CustomDeckRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.model.KanjiItem
@@ -44,7 +45,8 @@ data class AksaraUiState(
 class AksaraViewModel(
     private val kanjiRepository: KanjiRepository,
     private val preferencesRepository: UserPreferencesRepository,
-    private val ttsManager: JapaneseTtsManager
+    private val ttsManager: JapaneseTtsManager,
+    private val customDeckRepository: CustomDeckRepository? = null
 ) : ViewModel() {
 
     private val tabFlow = MutableStateFlow(AksaraTab.KANJI)
@@ -157,6 +159,22 @@ class AksaraViewModel(
     fun toggleBookmark(item: KanjiItem) {
         viewModelScope.launch {
             kanjiRepository.toggleBookmark(item.id, !item.isBookmarked)
+        }
+    }
+
+    fun saveToCustomDeck(item: KanjiItem) {
+        val repo = customDeckRepository ?: return
+        viewModelScope.launch {
+            val isId = uiState.value.isIndonesian
+            val reading = item.kunyomi.firstOrNull()?.replace(".", "")
+                ?: item.onyomi.firstOrNull()
+                ?: item.romaji
+            val meaning = if (isId) item.meaningId else item.meaningEn
+            repo.quickSaveKanjiCard(
+                front = item.character,
+                reading = reading,
+                back = meaning
+            )
         }
     }
 

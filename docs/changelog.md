@@ -5,7 +5,18 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Compose UI Test terinstrumentasi untuk alur utama & audit R8 / Baseline Profile menjelang `v1.1.0`.
+- Paket persiapan **JFT-Basic A2 & SSW (*Tokutei Ginou*)** (`v1.2.0`).
+- Compose UI Test terinstrumentasi untuk alur utama & audit R8 / Baseline Profile.
+
+---
+
+## [1.1.0] - 2026-12-12
+
+### Added
+- **Custom Flashcard Deck (`CustomDeckScreen` & `CustomDeckRepository`):** Membuat dan menghapus dek pribadi secara 100% offline, menambah/menghapus kartu, sesi belajar *flip-card* dengan TTS, ekspor ke JSON, impor dari JSON maupun **CSV/TSV (ekspor Anki)**, serta tombol simpan cepat (`Save to Custom Deck`) dari `KanjiDetailSheet`.
+- **Indikator Pitch Accent (`PitchAccentAnalyzer` & `PitchAccentBadge`):** Visualisasi kontur nada per mora (*Heiban / 平板*, *Atamadaka / 頭高*, *Nakadaka / 中高*, *Odaka / 尾高*) pada kata majemuk (*compounds*) di `KanjiDetailSheet` dan kartu dek pribadi.
+- **Quick Toggle Furigana & Romaji di `LessonScreen`:** Saklar cepat **`ふりがな ON/OFF`** dan **`Romaji ON/OFF`** langsung di layar sesi pelajaran tanpa perlu kembali ke Settings.
+- **Unit Test Baru:** Penambahan `CustomDeckParserTest` dan `PitchAccentAnalyzerTest`.
 
 ---
 

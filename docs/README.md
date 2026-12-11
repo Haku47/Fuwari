@@ -14,7 +14,7 @@
 ## Ringkasan Proyek
 
 - **Package / Application ID:** `io.github.haku47.fuwari`
-- **Versi:** `1.0.9` (`versionCode = 10`)
+- **Versi:** `1.1.0` (`versionCode = 11`)
 - **Min / Target / Compile SDK:** `26` / `35` / `36`
 - **Bahasa & UI:** Kotlin `2.0.21`, Jetpack Compose (BOM `2024.12.01`), Material 3 (Sumi-Indigo)
 - **Penyimpanan Lokal:** Room `2.6.1` (v2 + `MIGRATION_1_2` + FTS) + DataStore Preferences `1.1.1`

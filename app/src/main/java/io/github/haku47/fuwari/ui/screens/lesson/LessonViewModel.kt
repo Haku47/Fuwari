@@ -31,6 +31,7 @@ data class LessonUiState(
     val lessonTitle: String = "",
     val isLoading: Boolean = true,
     val isIndonesian: Boolean = false,
+    val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
     val zenMode: Boolean = false,
@@ -89,6 +90,7 @@ class LessonViewModel(
                     lessonTitle = title,
                     isLoading = false,
                     isIndonesian = isId,
+                    showFurigana = prefs.showFurigana,
                     showRomaji = prefs.showRomaji,
                     showStrokeGuide = prefs.showStrokeGuide,
                     zenMode = prefs.zenMode,
@@ -102,6 +104,18 @@ class LessonViewModel(
 
     fun speak(text: String, slow: Boolean = false) {
         ttsManager.speak(text, slow = slow)
+    }
+
+    fun toggleFurigana() {
+        val next = !_uiState.value.showFurigana
+        _uiState.update { it.copy(showFurigana = next) }
+        viewModelScope.launch { preferencesRepository.setShowFurigana(next) }
+    }
+
+    fun toggleRomaji() {
+        val next = !_uiState.value.showRomaji
+        _uiState.update { it.copy(showRomaji = next) }
+        viewModelScope.launch { preferencesRepository.setShowRomaji(next) }
     }
 
     fun submitAnswer(isCorrect: Boolean, correctAnswer: String) {

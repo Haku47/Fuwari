@@ -18,9 +18,10 @@
   - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.393 Kanji** (mencakup **100% Jōyō Kanji resmi Jepang** + ekstra JLPT N5–N1) (`AksaraScreen`).
   - Pencarian cepat menggunakan **Room Full-Text Search (FTS)** (`KanjiFtsEntity`) dengan filter tab aktif, level JLPT, radikal, dan **Bookmark**.
   - Detail karakter (`KanjiDetailSheet`) dilengkapi kanvas latihan menulis (`FuwariStrokeCanvas`), parser SVG (`SvgPathParser`), pengaturan sensitivitas goresan (*Ketat / Normal / Santai*) di `StrokeValidator`, umpan balik haptik, serta tombol speaker TTS per bacaan (*Onyomi*/*Kunyomi*) & contoh kata (*compounds*).
-- **Dojo Latihan, SRS (SM-2) & Mode Listening / Dikte**
+- **Dojo Latihan, SRS (SM-2), Custom Flashcard Deck & Mode Listening / Dikte**
   - Penjadwalan ulasan kartu otomatis menggunakan algoritma **SuperMemo-2** (`Sm2SrsCalculator`) dan bank evaluasi kesalahan (`MistakeEntity`).
-  - Filter sesi latihan (`Semua`, `Evaluasi`, `N5`–`N1`), kontrol cepat kecepatan TTS (`0.75x`, `1.0x`, `1.25x`), serta mode **Listening / Dikte** (otomatis beradaptasi menjadi **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif).
+  - **Custom Flashcard Deck (Lokal):** Buat dek kartu pribadi, review *flip-card*, ekspor JSON, serta impor JSON atau **CSV/TSV (Anki)**, dilengkapi indikator visual **Pitch Accent** (*Heiban, Atamadaka, Nakadaka, Odaka*).
+  - Filter sesi latihan (`Semua`, `Evaluasi`, `N5`–`N1`), kontrol cepat kecepatan TTS (`0.75x`, `1.0x`, `1.25x`), quick toggle **Furigana & Romaji** saat pelajaran, serta mode **Listening / Dikte** (otomatis beradaptasi menjadi **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif).
 - **Statistik Progres, Heatmap & Widget**
   - Pelacakan progres JLPT aktual per level, **kalender *heatmap* aktivitas 12 minggu** (`DailyActivityEntity`), sistem **XP**, **Streak**, **Hearts**, serta **Home Screen Widget** (`FuwariStreakWidgetProvider`) bertema Sumi-Indigo.
   - Pengingat belajar harian 100% offline (`StudyReminderScheduler` & `StudyReminderReceiver`) dengan pilihan jam pengingat di `ProfileScreen`.
@@ -37,7 +38,7 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.0.9` (`versionCode = 10`) |
+| **Versi** | `1.1.0` (`versionCode = 11`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
 | **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |

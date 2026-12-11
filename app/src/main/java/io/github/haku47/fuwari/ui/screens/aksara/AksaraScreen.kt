@@ -62,6 +62,7 @@ fun AksaraScreen(
     onOpenDetail: (KanjiItem?) -> Unit,
     onSpeak: (String) -> Unit,
     onToggleBookmark: (KanjiItem) -> Unit,
+    onSaveToDeck: (KanjiItem) -> Unit = {},
     onSrsRate: (String, Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -262,6 +263,7 @@ fun AksaraScreen(
             onDismiss = { onOpenDetail(null) },
             onSpeak = onSpeak,
             onToggleBookmark = { onToggleBookmark(selected) },
+            onSaveToDeck = { onSaveToDeck(selected) },
             onRadicalClick = onToggleRadicalFilter,
             onSrsRate = { q -> onSrsRate(selected.id, q) }
         )

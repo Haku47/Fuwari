@@ -5,6 +5,7 @@ import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.data.local.FuwariDatabase
 import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
+import io.github.haku47.fuwari.data.repository.CustomDeckRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.LocalAuthRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
@@ -82,6 +83,13 @@ class AppContainer(context: Context) {
         ProgressRepository(
             progressDao = database.progressDao(),
             streakAndXpEngine = streakAndXpEngine,
+            json = json
+        )
+    }
+
+    val customDeckRepository: CustomDeckRepository by lazy {
+        CustomDeckRepository(
+            context = appContext,
             json = json
         )
     }

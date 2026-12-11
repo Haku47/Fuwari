@@ -1,5 +1,7 @@
 package io.github.haku47.fuwari.ui.screens.lesson
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -60,6 +62,8 @@ fun LessonScreen(
     onSubmitAnswer: (Boolean, String) -> Unit,
     onContinue: () -> Unit,
     onStartFreeRefill: () -> Unit,
+    onToggleFurigana: () -> Unit = {},
+    onToggleRomaji: () -> Unit = {},
     onExit: () -> Unit
 ) {
     val colors = FuwariTheme.colors
@@ -184,16 +188,57 @@ fun LessonScreen(
                 }
                 else -> {
                     val exercise = uiState.exercises[uiState.currentIndex]
-                    ExerciseBody(
-                        exercise = exercise,
-                        isIndonesian = uiState.isIndonesian,
-                        showRomaji = uiState.showRomaji,
-                        showStrokeGuide = uiState.showStrokeGuide,
-                        deafFriendlyMode = uiState.deafFriendlyMode,
-                        isLocked = uiState.feedback != null,
-                        onSpeak = onSpeak,
-                        onSubmit = onSubmitAnswer
-                    )
+                    Column(modifier = Modifier.fillMaxSize()) {
+                        // Quick Furigana & Romaji Toggle Strip (v1.1.0)
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 20.dp, vertical = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Surface(
+                                shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
+                                color = if (uiState.showFurigana) colors.skyContainer else colors.surfaceCard,
+                                border = BorderStroke(1.dp, if (uiState.showFurigana) colors.skyPrimary else colors.cardBorder),
+                                modifier = Modifier.clickable(onClick = onToggleFurigana)
+                            ) {
+                                Text(
+                                    text = if (uiState.showFurigana) "ふりがな ON" else "ふりがな OFF",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (uiState.showFurigana) colors.skyPrimary else colors.textSecondary,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                )
+                            }
+                            Surface(
+                                shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
+                                color = if (uiState.showRomaji) colors.matchaContainer else colors.surfaceCard,
+                                border = BorderStroke(1.dp, if (uiState.showRomaji) colors.matchaPrimary else colors.cardBorder),
+                                modifier = Modifier.clickable(onClick = onToggleRomaji)
+                            ) {
+                                Text(
+                                    text = if (uiState.showRomaji) "Romaji ON" else "Romaji OFF",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (uiState.showRomaji) colors.matchaPrimary else colors.textSecondary,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                )
+                            }
+                        }
+
+                        ExerciseBody(
+                            exercise = exercise,
+                            isIndonesian = uiState.isIndonesian,
+                            showFurigana = uiState.showFurigana,
+                            showRomaji = uiState.showRomaji,
+                            showStrokeGuide = uiState.showStrokeGuide,
+                            deafFriendlyMode = uiState.deafFriendlyMode,
+                            isLocked = uiState.feedback != null,
+                            onSpeak = onSpeak,
+                            onSubmit = onSubmitAnswer
+                        )
+                    }
                 }
             }
         }
@@ -263,6 +308,7 @@ fun LessonScreen(
 private fun ExerciseBody(
     exercise: Exercise,
     isIndonesian: Boolean,
+    showFurigana: Boolean,
     showRomaji: Boolean,
     showStrokeGuide: Boolean,
     deafFriendlyMode: Boolean,
@@ -310,6 +356,15 @@ private fun ExerciseBody(
                                 color = colors.skyPrimary
                             )
                         } else {
+                            if (showFurigana && exercise.furiganaText.isNotBlank() && exercise.furiganaText != exercise.japaneseText) {
+                                Text(
+                                    text = exercise.furiganaText,
+                                    style = MaterialTheme.typography.labelLarge,
+                                    fontWeight = FontWeight.Bold,
+                                    color = colors.skyPrimary
+                                )
+                                Spacer(Modifier.height(2.dp))
+                            }
                             Text(
                                 text = exercise.japaneseText,
                                 style = MaterialTheme.typography.headlineMedium,

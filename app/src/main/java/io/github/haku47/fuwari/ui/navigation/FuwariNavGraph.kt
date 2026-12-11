@@ -34,6 +34,8 @@ import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraViewModel
 import io.github.haku47.fuwari.ui.screens.auth.AuthScreen
 import io.github.haku47.fuwari.ui.screens.auth.AuthViewModel
+import io.github.haku47.fuwari.ui.screens.deck.CustomDeckScreen
+import io.github.haku47.fuwari.ui.screens.deck.CustomDeckViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
 import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
@@ -79,7 +81,8 @@ fun FuwariNavGraph(
         AksaraViewModel(
             kanjiRepository = container.kanjiRepository,
             preferencesRepository = container.preferencesRepository,
-            ttsManager = container.ttsManager
+            ttsManager = container.ttsManager,
+            customDeckRepository = container.customDeckRepository
         )
     }
     val practiceViewModel = remember {
@@ -94,6 +97,13 @@ fun FuwariNavGraph(
         ProfileViewModel(
             authRepository = container.authRepository,
             progressRepository = container.progressRepository,
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
+        )
+    }
+    val customDeckViewModel = remember {
+        CustomDeckViewModel(
+            customDeckRepository = container.customDeckRepository,
             preferencesRepository = container.preferencesRepository,
             ttsManager = container.ttsManager
         )
@@ -202,6 +212,7 @@ fun FuwariNavGraph(
                     onOpenDetail = aksaraViewModel::openDetail,
                     onSpeak = aksaraViewModel::speak,
                     onToggleBookmark = aksaraViewModel::toggleBookmark,
+                    onSaveToDeck = aksaraViewModel::saveToCustomDeck,
                     onSrsRate = aksaraViewModel::recordSrs
                 )
             }
@@ -224,7 +235,8 @@ fun FuwariNavGraph(
                     onSpeakListeningPrompt = practiceViewModel::speakListeningPrompt,
                     onSubmitListeningAnswer = practiceViewModel::submitListeningAnswer,
                     onNextListeningQuestion = practiceViewModel::nextListeningQuestion,
-                    onCloseListeningDrill = practiceViewModel::closeListeningDrill
+                    onCloseListeningDrill = practiceViewModel::closeListeningDrill,
+                    onOpenCustomDecks = { navController.navigate(FuwariRoutes.CUSTOM_DECKS) }
                 )
             }
 
@@ -287,6 +299,24 @@ fun FuwariNavGraph(
                 )
             }
 
+            composable(FuwariRoutes.CUSTOM_DECKS) {
+                val deckState by customDeckViewModel.uiState.collectAsStateWithLifecycle()
+                CustomDeckScreen(
+                    uiState = deckState,
+                    onBack = { navController.popBackStack() },
+                    onSelectDeck = customDeckViewModel::selectDeck,
+                    onCreateDeck = customDeckViewModel::createDeck,
+                    onDeleteDeck = customDeckViewModel::deleteDeck,
+                    onAddCard = customDeckViewModel::addCard,
+                    onDeleteCard = customDeckViewModel::deleteCard,
+                    onExportAllJson = customDeckViewModel::exportAllDecksJson,
+                    onImportText = customDeckViewModel::importDecksFromText,
+                    onExportSuccess = customDeckViewModel::notifyExportSuccess,
+                    onClearMessage = customDeckViewModel::clearStatusMessage,
+                    onSpeak = customDeckViewModel::speak
+                )
+            }
+
             composable(
                 route = FuwariRoutes.LESSON,
                 arguments = listOf(
@@ -316,6 +346,8 @@ fun FuwariNavGraph(
                     onSubmitAnswer = lessonViewModel::submitAnswer,
                     onContinue = lessonViewModel::continueToNext,
                     onStartFreeRefill = lessonViewModel::startFreeHeartRefill,
+                    onToggleFurigana = lessonViewModel::toggleFurigana,
+                    onToggleRomaji = lessonViewModel::toggleRomaji,
                     onExit = { navController.popBackStack() }
                 )
             }

@@ -20,6 +20,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.BookmarkBorder
+import androidx.compose.material.icons.rounded.LibraryAdd
+import io.github.haku47.fuwari.ui.components.PitchAccentBadge
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -56,6 +58,7 @@ fun KanjiDetailSheet(
     onDismiss: () -> Unit,
     onSpeak: (String) -> Unit,
     onToggleBookmark: () -> Unit,
+    onSaveToDeck: () -> Unit = {},
     onRadicalClick: (String) -> Unit,
     onSrsRate: (Int) -> Unit
 ) {
@@ -147,6 +150,14 @@ fun KanjiDetailSheet(
                                 modifier = Modifier.size(26.dp)
                             )
                         }
+                    }
+                    IconButton(onClick = onSaveToDeck) {
+                        Icon(
+                            imageVector = Icons.Rounded.LibraryAdd,
+                            contentDescription = "Save to Custom Deck",
+                            tint = colors.matchaPrimary,
+                            modifier = Modifier.size(24.dp)
+                        )
                     }
                     IconButton(onClick = onToggleBookmark) {
                         Icon(
@@ -374,7 +385,14 @@ fun KanjiDetailSheet(
                                     fontWeight = FontWeight.Bold,
                                     color = colors.textPrimary
                                 )
-                                Spacer(Modifier.height(2.dp))
+                                if (comp.reading.isNotBlank()) {
+                                    Spacer(Modifier.height(4.dp))
+                                    PitchAccentBadge(
+                                        reading = comp.reading,
+                                        isIndonesian = isIndonesian
+                                    )
+                                }
+                                Spacer(Modifier.height(4.dp))
                                 Text(
                                     text = if (isIndonesian) comp.meaningId else comp.meaningEn,
                                     style = MaterialTheme.typography.bodyMedium,

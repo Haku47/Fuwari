@@ -60,8 +60,8 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 ## Rencana Jangka Panjang (v1.1.0 – v2.0.0)
 
 ### v1.1.0 — Custom Flashcard Deck & Pitch Accent
-- [ ] **Custom Flashcard Deck (Lokal JSON):** Membuat, mengedit, dan menghapus dek kartu pribadi langsung di aplikasi, lengkap dengan ekspor/impor JSON serta kompatibilitas impor dasar CSV/TSV (format ekspor Anki).
-- [ ] **Indikator Pitch Accent & Furigana Toggle:** Penambahan pola aksen nada (*Heiban, Atamadaka, Nakadaka, Odaka*) pada kosakata dan *compounds* di `KanjiDetailSheet`, serta toggle cepat tampilkan/sembunyikan **Furigana** & **Romaji** saat latihan.
+- [x] **Custom Flashcard Deck (Lokal JSON):** Membuat, mengedit, dan menghapus dek kartu pribadi langsung di aplikasi (`CustomDeckScreen` & `CustomDeckRepository`), lengkap dengan review *flip-card*, ekspor/impor JSON, serta impor CSV/TSV (format ekspor Anki) dan tombol simpan cepat dari `KanjiDetailSheet`.
+- [x] **Indikator Pitch Accent & Furigana Toggle:** Penambahan pola aksen nada (*Heiban, Atamadaka, Nakadaka, Odaka* via `PitchAccentAnalyzer` & `PitchAccentBadge`) pada *compounds* di `KanjiDetailSheet` & dek pribadi, serta toggle cepat tampilkan/sembunyikan **Furigana** & **Romaji** langsung saat latihan di `LessonScreen`.
 
 ### v1.2.0 — Paket Persiapan JFT-Basic A2 & SSW (*Tokutei Ginou*)
 - [ ] **Jalur Belajar JFT-Basic A2:** Trek khusus JFT A2 (kosakata kehidupan sehari-hari, percakapan praktis, dan kisi-kisi soal JFT) terpisah dari trek JLPT reguler.

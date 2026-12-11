@@ -63,7 +63,7 @@ import io.github.haku47.fuwari.ui.theme.FuwariTheme
 import kotlinx.coroutines.launch
 
 private const val REPO_URL = "https://github.com/Haku47/Fuwari"
-private val VERSION_LABEL: String get() = "Stable v${BuildConfig.VERSION_NAME} (2026-12-11)"
+private val VERSION_LABEL: String get() = "Stable v${BuildConfig.VERSION_NAME} (2026-12-12)"
 
 @Composable
 fun AboutScreen(
@@ -378,19 +378,19 @@ fun AboutScreen(
                     )
                     val notes = if (isIndonesian) {
                         listOf(
-                            "• Sensitivitas & haptik kanvas goresan + validasi integritas JSON",
-                            "• Filter tab & level JLPT pada pencarian FTS Lab Aksara",
-                            "• Kontrol kecepatan TTS, filter sesi & Listening/Dikte di Dojo Latihan",
-                            "• Kalender heatmap 12 minggu, Room Migration v1→v2 & Backup multi-akun",
-                            "• Pengingat belajar offline, Widget Sumi-Indigo, skala font & kontras tinggi"
+                            "• Dek Flashcard Pribadi (buat/edit/review flip-card, ekspor JSON & impor CSV/TSV Anki)",
+                            "• Indikator Pitch Accent (Heiban, Atamadaka, Nakadaka, Odaka) & simpan cepat ke dek",
+                            "• Toggle cepat Furigana & Romaji langsung di sesi pelajaran",
+                            "• 2.393 Kanji (100% Jōyō Kanji) + 92 Kana dengan stroke order KanjiVG lengkap",
+                            "• Kurikulum JLPT Unit 1–9 lengkap (47 Unit, 143 Pelajaran, 871 Soal) & Adaptive Icon Sumi-Indigo"
                         )
                     } else {
                         listOf(
-                            "• Stroke sensitivity & haptics + automated JSON asset integrity tests",
-                            "• Tab & JLPT level filtering for Script Lab FTS search",
-                            "• TTS speed control, session filters & Listening/Dictation drill",
-                            "• 12-week activity heatmap, explicit Room Migration v1→v2 & multi-account backup",
-                            "• Offline daily reminder, Sumi-Indigo Home Widget, font scale & high contrast"
+                            "• Custom Flashcard Decks (create/study flip-cards, export JSON & import Anki CSV/TSV)",
+                            "• Visual Pitch Accent contours (Heiban, Atamadaka, Nakadaka, Odaka) & 1-tap save to deck",
+                            "• Instant Furigana & Romaji quick toggles inside lessons",
+                            "• 2,393 Kanji (100% official Joyo) + 92 Kana with complete KanjiVG stroke order",
+                            "• Enriched JLPT Units 1–9 (47 Units, 143 Lessons, 871 Exercises) & Sumi-Indigo Adaptive Icon"
                         )
                     }
                     notes.forEach { line ->
