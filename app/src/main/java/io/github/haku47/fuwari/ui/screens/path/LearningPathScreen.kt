@@ -21,6 +21,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.rounded.AcUnit
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.PlayArrow
@@ -307,8 +308,11 @@ fun LearningPathScreen(
         }
     }
 
-    // JLPT N5-N1 Free Switcher Sheet
+    // Open-Source Freeze Domination Info Sheet (Calm, Friendly & Paywall-Free)
     if (uiState.showJlptSwitcher) {
+        val shieldCount = (uiState.streakDays / 5).coerceIn(0, 3)
+        val isActive = shieldCount > 0
+        val progressToNext = (uiState.streakDays % 5).let { if (isActive && it == 0) 5 else it }
         ModalBottomSheet(
             onDismissRequest = { onToggleJlptSwitcher(false) },
             containerColor = colors.background
@@ -316,59 +320,106 @@ fun LearningPathScreen(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 20.dp, vertical = 12.dp)
+                    .padding(horizontal = 22.dp, vertical = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Text(
-                    text = if (isId) "Pilih Level JLPT (100% Gratis)" else "Choose JLPT Track (100% Free)",
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = colors.textPrimary
-                )
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    text = if (isId) {
-                        "Semua level N5–N1 terbuka penuh secara gratis, tanpa paywall atau iklan."
-                    } else {
-                        "All N5–N1 levels are unlocked 100% free—no paywalls or ads."
-                    },
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = colors.textSecondary
-                )
-                Spacer(Modifier.height(16.dp))
-
-                JLPT_LEVELS.forEach { level ->
-                    val selected = level == uiState.currentJlpt
-                    Fuwari3DButton(
-                        onClick = { onSwitchJlpt(level) },
-                        containerColor = if (selected) colors.skyPrimary else colors.surfaceCard,
-                        shadowColor = if (selected) colors.skyShadow else colors.cardBorder,
-                        borderColor = if (selected) null else colors.cardBorder,
-                        contentColor = if (selected) Color.White else colors.textPrimary,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(vertical = 4.dp)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Surface(
+                        shape = CircleShape,
+                        color = if (isActive) colors.matchaContainer else colors.skyContainer,
+                        modifier = Modifier.size(44.dp)
                     ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = Icons.Rounded.AcUnit,
+                                contentDescription = null,
+                                tint = if (isActive) colors.matchaPrimary else colors.skyPrimary,
+                                modifier = Modifier.size(24.dp)
+                            )
+                        }
+                    }
+                    Column {
                         Text(
-                            text = "JLPT $level",
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.ExtraBold
+                            text = if (isId) "Freeze Domination (Perisai Streak)" else "Freeze Domination (Streak Shield)",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = colors.textPrimary
+                        )
+                        Text(
+                            text = if (isActive) {
+                                if (isId) "Aktif • $shieldCount perisai gratis siap melindungi streakmu" else "Active • $shieldCount free shield(s) gently protecting your streak"
+                            } else {
+                                if (isId) "Bertahan 5 hari beruntun untuk membuka secara gratis" else "Keep a 5-day streak to unlock 100% free"
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = if (isActive) colors.matchaPrimary else colors.textSecondary
                         )
                     }
                 }
 
-                Spacer(Modifier.height(10.dp))
+                Surface(
+                    shape = RoundedCornerShape(14.dp),
+                    color = colors.surfaceCard,
+                    border = BorderStroke(1.dp, colors.cardBorder),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Column(
+                        modifier = Modifier.padding(14.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                text = if (isId) "Progres menuju Perisai" else "Shield Progress",
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.Bold,
+                                color = colors.textPrimary
+                            )
+                            Text(
+                                text = "$progressToNext / 5 ${if (isId) "hari" else "days"}",
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = if (isActive) colors.matchaPrimary else colors.skyPrimary
+                            )
+                        }
+                        FuwariProgressBar(
+                            progress = progressToNext / 5f,
+                            fillColor = if (isActive) colors.matchaPrimary else colors.skyPrimary,
+                            trackColor = colors.background,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(8.dp)
+                        )
+                        Text(
+                            text = if (isId) {
+                                "100% Open-Source & Tanpa Paywall: Jika kamu sedang sibuk dan terlewat 1 hari setelah streak ≥ 5 hari, Fuwari otomatis menjaga streakmu tetap aman tanpa stres atau popup mengganggu."
+                            } else {
+                                "100% Open-Source & Paywall-Free: Once you reach a 5-day streak, Fuwari quietly protects 1 missed day automatically—no gems, no guilt, and no intrusive popups."
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.textSecondary
+                        )
+                    }
+                }
 
                 Fuwari3DButton(
-                    onClick = { onTogglePlacementTest(true) },
-                    containerColor = colors.matchaPrimary,
-                    shadowColor = colors.matchaShadow,
+                    onClick = { onToggleJlptSwitcher(false) },
+                    containerColor = colors.skyPrimary,
+                    shadowColor = colors.skyShadow,
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = if (isId) "Ikuti Tes Penempatan (10 Soal)" else "Take Placement Test (10 Qs)",
-                        style = MaterialTheme.typography.labelLarge
+                        text = if (isId) "MENGERTI" else "GOT IT",
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.ExtraBold
                     )
                 }
-                Spacer(Modifier.height(24.dp))
+                Spacer(Modifier.height(18.dp))
             }
         }
     }

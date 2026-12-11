@@ -19,10 +19,10 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AcUnit
 import androidx.compose.material.icons.rounded.AllInclusive
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Favorite
-import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.LocalFireDepartment
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -48,6 +48,9 @@ fun FuwariTopStatsBar(
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
+    val shieldCount = (streakDays / 5).coerceIn(0, 3)
+    val isFreezeActive = shieldCount > 0
+
     Surface(
         color = colors.background,
         modifier = modifier.fillMaxWidth()
@@ -60,31 +63,35 @@ fun FuwariTopStatsBar(
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            // JLPT Level Switcher Pill
+            // Open-Source Freeze Domination / Streak Shield Pill (Unlocked at 5+ days, 100% Free)
             Surface(
                 shape = RoundedCornerShape(14.dp),
-                color = colors.skyContainer,
-                border = BorderStroke(1.5.dp, colors.skyPrimary.copy(alpha = 0.5f)),
+                color = if (isFreezeActive) colors.matchaContainer else colors.skyContainer,
+                border = BorderStroke(
+                    1.2.dp,
+                    if (isFreezeActive) colors.matchaPrimary.copy(alpha = 0.55f)
+                    else colors.skyPrimary.copy(alpha = 0.4f)
+                ),
                 modifier = Modifier
                     .clip(RoundedCornerShape(14.dp))
                     .clickable(onClick = onJlptClick)
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    Icon(
+                        imageVector = Icons.Rounded.AcUnit,
+                        contentDescription = "Freeze Domination Shield",
+                        tint = if (isFreezeActive) colors.matchaPrimary else colors.skyPrimary,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(Modifier.width(5.dp))
                     Text(
-                        text = currentJlpt,
+                        text = if (isFreezeActive) "Freeze ×$shieldCount" else "${streakDays.coerceAtMost(5)}/5d",
                         style = MaterialTheme.typography.labelLarge,
                         fontWeight = FontWeight.ExtraBold,
-                        color = colors.skyPrimary
-                    )
-                    Spacer(Modifier.width(3.dp))
-                    Icon(
-                        imageVector = Icons.Rounded.KeyboardArrowDown,
-                        contentDescription = "Switch JLPT Level",
-                        tint = colors.skyPrimary,
-                        modifier = Modifier.size(18.dp)
+                        color = if (isFreezeActive) colors.matchaPrimary else colors.skyPrimary
                     )
                 }
             }

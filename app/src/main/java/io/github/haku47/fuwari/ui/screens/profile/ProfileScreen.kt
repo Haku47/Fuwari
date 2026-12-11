@@ -119,6 +119,8 @@ fun ProfileScreen(
     onClearMessage: () -> Unit,
     onOpenAbout: () -> Unit = {},
     onLogout: () -> Unit,
+    openSettingsDirectly: Boolean = false,
+    tabRequestNonce: Int = 0,
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -127,7 +129,13 @@ fun ProfileScreen(
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
     var showEditDialog by remember { mutableStateOf(false) }
-    var activeTab by remember { mutableStateOf(ProfileSectionTab.OVERVIEW) }
+    var activeTab by remember {
+        mutableStateOf(if (openSettingsDirectly) ProfileSectionTab.SETTINGS else ProfileSectionTab.OVERVIEW)
+    }
+
+    LaunchedEffect(openSettingsDirectly, tabRequestNonce) {
+        activeTab = if (openSettingsDirectly) ProfileSectionTab.SETTINGS else ProfileSectionTab.OVERVIEW
+    }
 
     val avatarColor = remember(uiState.avatarColorHex) {
         runCatching { Color(android.graphics.Color.parseColor(uiState.avatarColorHex)) }

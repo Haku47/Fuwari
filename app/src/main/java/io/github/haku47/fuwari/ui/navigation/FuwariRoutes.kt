@@ -6,6 +6,7 @@ object FuwariRoutes {
     const val PATH = "tab_path"
     const val AKSARA = "tab_aksara"
     const val PRACTICE = "tab_practice"
+    const val LEADERBOARD = "tab_leaderboard"
     const val PROFILE = "tab_profile"
     const val ABOUT = "about"
     const val LICENSES = "licenses"

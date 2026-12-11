@@ -9,6 +9,14 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 
 ---
 
+## [1.3.5] - 2026-12-12
+
+### Added
+- **Healthy Dojo Leaderboard (`LeaderboardScreen` & tab baru di Bottom Navigation):** Papan kehormatan komunitas sehat sejajar di navigasi bawah (`Learn | Kana | Practice | Rank | Profile`) dengan **Honor Roll Konsistensi Mingguan**, batas skor **150 XP/hari** (anti-*farming*), tanpa zona degradasi, tombol apresiasi positif **`お疲れ様!`**, serta salin **Weekly Dojo Card**.
+- **Freeze Domination (Open-Source Streak Shield):** Menggantikan tombol JLPT kiri atas di `FuwariTopStatsBar` dengan pill **Freeze Shield** gratis & tanpa paywall yang otomatis aktif saat bertahan **≥ 5 hari** dan melindungi 1 hari terlewat secara tenang di `StreakAndXpEngine`.
+
+---
+
 ## [1.3.0] - 2026-12-12
 
 ### Added

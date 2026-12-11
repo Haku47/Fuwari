@@ -1,23 +1,46 @@
 package io.github.haku47.fuwari.ui.navigation
 
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.AutoStories
-import androidx.compose.material.icons.rounded.FitnessCenter
+import androidx.compose.material.icons.automirrored.rounded.Logout
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Person
-import androidx.compose.material.icons.rounded.Translate
+import androidx.compose.material.icons.rounded.Settings
+import androidx.compose.material.icons.rounded.VerifiedUser
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
@@ -26,6 +49,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import io.github.haku47.fuwari.R
 import io.github.haku47.fuwari.core.di.AppContainer
 import io.github.haku47.fuwari.core.reminder.StudyReminderScheduler
 import io.github.haku47.fuwari.ui.screens.about.AboutScreen
@@ -38,6 +62,8 @@ import io.github.haku47.fuwari.ui.screens.deck.CustomDeckScreen
 import io.github.haku47.fuwari.ui.screens.deck.CustomDeckViewModel
 import io.github.haku47.fuwari.ui.screens.jft.JftSswScreen
 import io.github.haku47.fuwari.ui.screens.jft.JftSswViewModel
+import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardScreen
+import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
 import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
@@ -52,16 +78,17 @@ import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
 private data class BottomTab(
     val route: String,
-    val labelEn: String,
-    val labelId: String,
-    val icon: ImageVector
+    val contentDesc: String,
+    @DrawableRes val iconRes: Int,
+    val accentHex: Long
 )
 
 private val BOTTOM_TABS = listOf(
-    BottomTab(FuwariRoutes.PATH, "Learn", "Belajar", Icons.Rounded.AutoStories),
-    BottomTab(FuwariRoutes.AKSARA, "Kana", "Aksara", Icons.Rounded.Translate),
-    BottomTab(FuwariRoutes.PRACTICE, "Practice", "Latihan", Icons.Rounded.FitnessCenter),
-    BottomTab(FuwariRoutes.PROFILE, "Profile", "Profil", Icons.Rounded.Person)
+    BottomTab(FuwariRoutes.PATH, "Learn", R.drawable.ic_nav_learn, 0xFFFF5E7E),
+    BottomTab(FuwariRoutes.AKSARA, "Kana", R.drawable.ic_nav_kana, 0xFF6C7BFF),
+    BottomTab(FuwariRoutes.LEADERBOARD, "Rank", R.drawable.ic_nav_rank, 0xFF2EC4B6),
+    BottomTab(FuwariRoutes.PRACTICE, "Practice", R.drawable.ic_nav_practice, 0xFFFF6B8B),
+    BottomTab(FuwariRoutes.PROFILE, "Profile", R.drawable.ic_nav_profile, 0xFFB388FF)
 )
 
 @Composable
@@ -128,46 +155,186 @@ fun FuwariNavGraph(
             ttsManager = container.ttsManager
         )
     }
+    val leaderboardViewModel = remember {
+        LeaderboardViewModel(
+            progressRepository = container.progressRepository,
+            preferencesRepository = container.preferencesRepository
+        )
+    }
 
     val showBottomBar = currentRoute in setOf(
         FuwariRoutes.PATH,
         FuwariRoutes.AKSARA,
         FuwariRoutes.PRACTICE,
+        FuwariRoutes.LEADERBOARD,
         FuwariRoutes.PROFILE
     )
     val colors = FuwariTheme.colors
     val pathState by pathViewModel.uiState.collectAsStateWithLifecycle()
+    val isId = pathState.isIndonesian
+    var showProfileMenu by remember { mutableStateOf(false) }
+    var profileStartOnSettings by remember { mutableStateOf(false) }
+    var profileTabNonce by remember { mutableIntStateOf(0) }
+
+    val navigateToProfileTab: (Boolean) -> Unit = { openSettings ->
+        profileStartOnSettings = openSettings
+        profileTabNonce++
+        showProfileMenu = false
+        navController.navigate(FuwariRoutes.PROFILE) {
+            popUpTo(navController.graph.findStartDestination().id) {
+                saveState = true
+            }
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
 
     Scaffold(
         containerColor = colors.background,
         bottomBar = {
             if (showBottomBar) {
-                NavigationBar(
-                    containerColor = colors.surfaceCard
+                Surface(
+                    color = colors.background,
+                    modifier = Modifier.fillMaxWidth()
                 ) {
-                    BOTTOM_TABS.forEach { tab ->
-                        val selected = currentRoute == tab.route
-                        NavigationBarItem(
-                            selected = selected,
-                            onClick = {
-                                navController.navigate(tab.route) {
-                                    popUpTo(navController.graph.findStartDestination().id) {
-                                        saveState = true
+                    Column(modifier = Modifier.navigationBarsPadding()) {
+                        HorizontalDivider(color = colors.cardBorder, thickness = 1.dp)
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 10.dp, vertical = 8.dp),
+                            horizontalArrangement = Arrangement.SpaceEvenly,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            BOTTOM_TABS.forEach { tab ->
+                                val isProfileMenuTab = tab.route == FuwariRoutes.PROFILE
+                                val selected = currentRoute == tab.route || (isProfileMenuTab && showProfileMenu)
+                                val accent = Color(tab.accentHex)
+                                Box {
+                                    Surface(
+                                        shape = RoundedCornerShape(14.dp),
+                                        color = if (selected) accent.copy(alpha = 0.16f) else Color.Transparent,
+                                        border = if (selected) BorderStroke(1.5.dp, accent.copy(alpha = 0.65f)) else null,
+                                        modifier = Modifier
+                                            .size(width = 56.dp, height = 46.dp)
+                                            .clickable {
+                                                if (isProfileMenuTab) {
+                                                    showProfileMenu = !showProfileMenu
+                                                } else {
+                                                    showProfileMenu = false
+                                                    navController.navigate(tab.route) {
+                                                        popUpTo(navController.graph.findStartDestination().id) {
+                                                            saveState = true
+                                                        }
+                                                        launchSingleTop = true
+                                                        restoreState = true
+                                                    }
+                                                }
+                                            }
+                                    ) {
+                                        Box(contentAlignment = Alignment.Center) {
+                                            Image(
+                                                painter = painterResource(id = tab.iconRes),
+                                                contentDescription = tab.contentDesc,
+                                                modifier = Modifier
+                                                    .size(if (selected) 32.dp else 28.dp)
+                                                    .alpha(if (selected) 1f else 0.78f)
+                                            )
+                                        }
                                     }
-                                    launchSingleTop = true
-                                    restoreState = true
+
+                                    if (isProfileMenuTab) {
+                                        DropdownMenu(
+                                            expanded = showProfileMenu,
+                                            onDismissRequest = { showProfileMenu = false },
+                                            containerColor = colors.surfaceCard,
+                                            shape = RoundedCornerShape(16.dp),
+                                            border = BorderStroke(1.dp, colors.cardBorder)
+                                        ) {
+                                            DropdownMenuItem(
+                                                text = {
+                                                    Text(
+                                                        text = if (isId) "Profil" else "Profile",
+                                                        fontWeight = FontWeight.Bold,
+                                                        color = colors.textPrimary
+                                                    )
+                                                },
+                                                leadingIcon = {
+                                                    Icon(Icons.Rounded.Person, contentDescription = null, tint = colors.skyPrimary)
+                                                },
+                                                onClick = { navigateToProfileTab(false) }
+                                            )
+                                            DropdownMenuItem(
+                                                text = {
+                                                    Text(
+                                                        text = if (isId) "Pengaturan" else "Settings",
+                                                        fontWeight = FontWeight.Bold,
+                                                        color = colors.textPrimary
+                                                    )
+                                                },
+                                                leadingIcon = {
+                                                    Icon(Icons.Rounded.Settings, contentDescription = null, tint = colors.matchaPrimary)
+                                                },
+                                                onClick = { navigateToProfileTab(true) }
+                                            )
+                                            DropdownMenuItem(
+                                                text = {
+                                                    Text(
+                                                        text = if (isId) "Tentang Fuwari" else "About Fuwari",
+                                                        fontWeight = FontWeight.SemiBold,
+                                                        color = colors.textPrimary
+                                                    )
+                                                },
+                                                leadingIcon = {
+                                                    Icon(Icons.Rounded.Info, contentDescription = null, tint = colors.goldPrimary)
+                                                },
+                                                onClick = {
+                                                    showProfileMenu = false
+                                                    navController.navigate(FuwariRoutes.ABOUT)
+                                                }
+                                            )
+                                            DropdownMenuItem(
+                                                text = {
+                                                    Text(
+                                                        text = if (isId) "Lisensi Open Source" else "Open Source Licenses",
+                                                        fontWeight = FontWeight.SemiBold,
+                                                        color = colors.textPrimary
+                                                    )
+                                                },
+                                                leadingIcon = {
+                                                    Icon(Icons.Rounded.VerifiedUser, contentDescription = null, tint = colors.textSecondary)
+                                                },
+                                                onClick = {
+                                                    showProfileMenu = false
+                                                    navController.navigate(FuwariRoutes.LICENSES)
+                                                }
+                                            )
+                                            HorizontalDivider(color = colors.cardBorder)
+                                            DropdownMenuItem(
+                                                text = {
+                                                    Text(
+                                                        text = if (isId) "Keluar" else "Log Out",
+                                                        fontWeight = FontWeight.Bold,
+                                                        color = colors.coralPrimary
+                                                    )
+                                                },
+                                                leadingIcon = {
+                                                    Icon(Icons.AutoMirrored.Rounded.Logout, contentDescription = null, tint = colors.coralPrimary)
+                                                },
+                                                onClick = {
+                                                    showProfileMenu = false
+                                                    profileViewModel.logout {
+                                                        navController.navigate(FuwariRoutes.AUTH) {
+                                                            popUpTo(0) { inclusive = true }
+                                                        }
+                                                    }
+                                                }
+                                            )
+                                        }
+                                    }
                                 }
-                            },
-                            icon = { Icon(tab.icon, contentDescription = tab.labelEn) },
-                            label = { Text(if (pathState.isIndonesian) tab.labelId else tab.labelEn) },
-                            colors = NavigationBarItemDefaults.colors(
-                                selectedIconColor = colors.skyPrimary,
-                                selectedTextColor = colors.skyPrimary,
-                                indicatorColor = colors.skyContainer,
-                                unselectedIconColor = colors.textSecondary,
-                                unselectedTextColor = colors.textSecondary
-                            )
-                        )
+                            }
+                        }
                     }
                 }
             }
@@ -262,6 +429,14 @@ fun FuwariNavGraph(
                 )
             }
 
+            composable(FuwariRoutes.LEADERBOARD) {
+                val lbState by leaderboardViewModel.uiState.collectAsStateWithLifecycle()
+                LeaderboardScreen(
+                    uiState = lbState,
+                    onToggleCheer = leaderboardViewModel::toggleCheer
+                )
+            }
+
             composable(FuwariRoutes.PROFILE) {
                 val state by profileViewModel.uiState.collectAsStateWithLifecycle()
                 val context = LocalContext.current
@@ -302,7 +477,9 @@ fun FuwariNavGraph(
                                 popUpTo(0) { inclusive = true }
                             }
                         }
-                    }
+                    },
+                    openSettingsDirectly = profileStartOnSettings,
+                    tabRequestNonce = profileTabNonce
                 )
             }
 

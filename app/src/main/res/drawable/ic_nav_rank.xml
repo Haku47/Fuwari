@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Seiji Jade Teal Trophy Cup -->
+    <path
+        android:fillColor="#2EC4B6"
+        android:pathData="M9,6 L23,6 L23,14 C23,18.2 19.9,21.5 16,21.5 C12.1,21.5 9,18.2 9,14 Z" />
+
+    <!-- Cup Handles -->
+    <path
+        android:strokeColor="#2EC4B6"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:pathData="M9,9 C5.8,9 5.5,14.5 9,15.5 M23,9 C26.2,9 26.5,14.5 23,15.5" />
+
+    <!-- Stem & Base -->
+    <path
+        android:fillColor="#1F9489"
+        android:pathData="M14.2,21 L17.8,21 L17.8,25 L14.2,25 Z" />
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M10.5,24.5 L21.5,24.5 C22.3,24.5 23,25.2 23,26 C23,26.8 22.3,27.5 21.5,27.5 L10.5,27.5 C9.7,27.5 9,26.8 9,26 C9,25.2 9.7,24.5 10.5,24.5 Z" />
+
+    <!-- Center Gold Star Accent -->
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M16,9.5 L17.2,12.3 L20.2,12.5 L17.9,14.5 L18.6,17.4 L16,15.8 L13.4,17.4 L14.1,14.5 L11.8,12.5 L14.8,12.3 Z" />
+</vector>

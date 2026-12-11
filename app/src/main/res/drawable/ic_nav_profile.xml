@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Wisteria Purple Circle Badge -->
+    <path
+        android:fillColor="#B388FF"
+        android:pathData="M16,3.5 A12.5,12.5 0 1,1 16,28.5 A12.5,12.5 0 1,1 16,3.5 Z" />
+
+    <!-- Cute White Fuwa Cloud Silhouette Inside -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12.2,21.5 C9.5,21.5 7.8,19.7 7.8,17.4 C7.8,15.3 9.1,13.8 10.9,13.5 C11.5,11.1 13.5,9.6 16.4,9.6 C19.4,9.6 21.5,11.4 22.1,14.1 C23.6,14.7 24.7,15.9 24.7,17.9 C24.7,20.0 23.2,21.5 20.8,21.5 Z" />
+
+    <!-- Tiny Indigo Eyes -->
+    <path
+        android:fillColor="#4B56CC"
+        android:pathData="M13.6,15.8 A1.1,1.1 0 1,1 13.6,18.0 A1.1,1.1 0 1,1 13.6,15.8 Z" />
+    <path
+        android:fillColor="#4B56CC"
+        android:pathData="M18.8,15.8 A1.1,1.1 0 1,1 18.8,18.0 A1.1,1.1 0 1,1 18.8,15.8 Z" />
+</vector>
