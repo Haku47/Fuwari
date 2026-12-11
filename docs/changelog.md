@@ -15,6 +15,9 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 - **Single Source of Truth Versi:** Mengaktifkan `buildConfig = true` dan menghubungkan `AboutScreen` langsung ke `BuildConfig.VERSION_NAME` (tanpa label versi *hardcoded*).
 - **Kustomisasi Tampilan & Aksesibilitas:** Pengaturan skala font aksara Jepang (`Normal / Besar / XL`) via `LocalDensity` serta **Mode Kontras Tinggi** di `FuwariTheme` & `ProfileScreen`.
 - **CI/CD GitHub Actions:** Penambahan workflow `.github/workflows/android-ci.yml` untuk menjalankan `testDebugUnitTest` dan `assembleDebug` secara otomatis pada setiap push/PR.
+- **Pelengkapan Kurikulum JLPT Unit 1–9 (N5–N1, `curriculum seed v3`):** Seluruh Unit 1–9 pada setiap level (`N5`–`N1`) kini memiliki minimal **3 pelajaran lengkap** (total **47 Unit, 143 Pelajaran, 871 Soal**) dengan minimal **6 variasi soal per pelajaran** termasuk latihan menulis goresan (`KanjiOrKanaWriting`) berbasis path SVG KanjiVG asli.
+- **100% Jōyō Kanji Resmi Jepang (`kanji seed v6`):** Penambahan **163 Jōyō Kanji** yang sebelumnya belum tercakup (total kini **2.393 Kanji** + **92 Kana** = **2.485 karakter**), seluruhnya dilengkapi path SVG goresan asli dari **KanjiVG**.
+- **Adaptive Icon Sumi-Indigo:** Pembaruan ikon aplikasi (`@mipmap/ic_launcher` & `@mipmap/ic_launcher_round`) dengan tetap mempertahankan bentuk awan Fuwa dan mengganti warna ke palet **Sumi-Indigo** agar kontras dan jelas di home screen.
 
 ### Fixed
 - **Konsistensi Bahasa Default (English):** Menyamakan state awal seluruh ViewModel (`Auth`, `LearningPath`, `Aksara`, `Practice`, `Lesson`, `Profile`), notifikasi pengingat, dan label **JLPT Track** agar konsisten berbahasa Inggris secara default saat pertama dibuka maupun relaunch, serta otomatis mengikuti pilihan bahasa di Settings.

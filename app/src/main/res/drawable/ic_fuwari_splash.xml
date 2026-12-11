@@ -7,31 +7,33 @@
 
     <!-- Fuwa Cloud Body (Fit within safe inner 72dp circular mask zone) -->
     <path
-        android:fillColor="#FFFFFF"
+        android:fillColor="#F3F4F8"
+        android:strokeColor="#6C7BFF"
+        android:strokeWidth="1.8"
         android:pathData="M40,70 C31,70 25,64 25,56 C25,49 29,44 35,43 C37,35 44,30 54,30 C64,30 71,36 73,45 C78,47 82,51 82,58 C82,65 77,70 69,70 Z" />
 
-    <!-- Left Eye -->
+    <!-- Left Eye (Fuji Indigo Shadow) -->
     <path
-        android:fillColor="#1CB0F6"
-        android:pathData="M44,51 A2.5,2.5 0 1,1 44,56 A2.5,2.5 0 1,1 44,51 Z" />
+        android:fillColor="#4B56CC"
+        android:pathData="M44,51 A2.6,2.6 0 1,1 44,56.2 A2.6,2.6 0 1,1 44,51 Z" />
 
-    <!-- Right Eye -->
+    <!-- Right Eye (Fuji Indigo Shadow) -->
     <path
-        android:fillColor="#1CB0F6"
-        android:pathData="M64,51 A2.5,2.5 0 1,1 64,56 A2.5,2.5 0 1,1 64,51 Z" />
+        android:fillColor="#4B56CC"
+        android:pathData="M64,51 A2.6,2.6 0 1,1 64,56.2 A2.6,2.6 0 1,1 64,51 Z" />
 
     <!-- Smile Mouth -->
     <path
-        android:strokeColor="#1CB0F6"
-        android:strokeWidth="2.2"
+        android:strokeColor="#4B56CC"
+        android:strokeWidth="2.4"
         android:strokeLineCap="round"
-        android:pathData="M50,58 Q54,62 58,58" />
+        android:pathData="M50,58 Q54,62.5 58,58" />
 
-    <!-- Rosy Cheeks -->
+    <!-- Rosy Cheeks (Sakura Coral) -->
     <path
-        android:fillColor="#FF9600"
-        android:pathData="M39,56 A2,2 0 1,1 39,60 A2,2 0 1,1 39,56 Z" />
+        android:fillColor="#FF6B8B"
+        android:pathData="M39,56 A2.2,2.2 0 1,1 39,60.4 A2.2,2.2 0 1,1 39,56 Z" />
     <path
-        android:fillColor="#FF9600"
-        android:pathData="M69,56 A2,2 0 1,1 69,60 A2,2 0 1,1 69,56 Z" />
+        android:fillColor="#FF6B8B"
+        android:pathData="M69,56 A2.2,2.2 0 1,1 69,60.4 A2.2,2.2 0 1,1 69,56 Z" />
 </vector>

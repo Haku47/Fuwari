@@ -36,6 +36,131 @@
               ],
               "hintEn": "About to happen based on what you see",
               "hintId": "Akan terjadi berdasarkan penglihatan"
+            },
+            {
+              "id": "n3_u1_l1_mc_2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '勝'?",
+              "promptId": "Apa arti dari '勝'?",
+              "japaneseText": "勝",
+              "furiganaText": "かつ",
+              "romajiText": "shou / katsu",
+              "audioText": "かつ",
+              "correctAnswer": "Win",
+              "options": [
+                "Win",
+                "Explain",
+                "Throw",
+                "Person in charge"
+              ],
+              "targetKanji": "勝"
+            },
+            {
+              "id": "n3_u1_l1_read_3",
+              "orderIndex": 3,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '相' (Mutual).",
+              "promptId": "Pilih cara baca untuk '相' (Saling).",
+              "japaneseText": "相",
+              "furiganaText": "あい",
+              "romajiText": "sou / ai",
+              "audioText": "あい",
+              "correctAnswer": "あい",
+              "options": [
+                "あい",
+                "たのむ",
+                "ケン",
+                "たつ"
+              ],
+              "targetKanji": "相"
+            },
+            {
+              "id": "n3_u1_l1_listen_4",
+              "orderIndex": 4,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "和",
+              "furiganaText": "やわらぐ",
+              "romajiText": "wa",
+              "audioText": "やわらぐ",
+              "correctAnswer": "和",
+              "options": [
+                "夢",
+                "説",
+                "和",
+                "報"
+              ],
+              "targetKanji": "和"
+            },
+            {
+              "id": "n3_u1_l1_fib_5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Duty' (つとめる).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Tugas' (つとめる).",
+              "japaneseText": "___ (つとめる)",
+              "furiganaText": "つとめる",
+              "romajiText": "mu / tsutomeru",
+              "audioText": "つとめる",
+              "correctAnswer": "務",
+              "options": [
+                "談",
+                "指",
+                "務",
+                "夢"
+              ],
+              "targetKanji": "務",
+              "hintEn": "Meaning: Duty",
+              "hintId": "Arti: Tugas"
+            },
+            {
+              "id": "n3_u1_l1_pair_6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "説": "Explain",
+                "報": "Report",
+                "連": "Connect",
+                "任": "Responsibility"
+              }
+            },
+            {
+              "id": "n3_u1_l1_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '関' (Connection) following the stroke order.",
+              "promptId": "Tulis '関' (Hubungan) sesuai urutan goresan.",
+              "japaneseText": "関",
+              "furiganaText": "せき",
+              "romajiText": "kan / kakawaru",
+              "audioText": "せき",
+              "correctAnswer": "関",
+              "targetKanji": "関",
+              "strokePathsSvg": [
+                "M18.39,15.29c0.91,0.91,1.43,2.47,1.43,3.4c0,3.03,0.01,51.35,0.01,70.18c0,3.28,0,5.66,0,6.76",
+                "M20.02,17.08c2.11-0.09,15.2-2.02,20.11-2.62c2.68-0.32,4.58,0.07,4.55,3.04c-0.04,3.63-0.39,12.69-0.67,19.52c-0.04,0.91-0.14,1.81-0.14,2.41",
+                "M20.95,27.39c6.67-0.89,15.67-2.14,22.38-2.76",
+                "M21.02,38.98c8.11-1.15,14.64-2.03,21.81-2.56",
+                "M63.69,13.01c0.84,0.84,1.13,1.74,1.13,2.98c0,0.56-0.02,13.04-0.04,19.14c0,1.92-0.01,3.2-0.01,3.29",
+                "M65.55,14.66c3.51-0.46,15.87-2.38,20.6-2.99c3.21-0.41,4.62,0.61,4.55,3.96c-0.41,20.46,0.05,63.63,0.05,77.57c0,9.05-5.14,3-8.65-0.14",
+                "M65.99,24.72c4.76-0.22,19.09-1.99,22.9-1.99",
+                "M66.05,36.26c6.7-0.76,14.2-1.76,23.05-2.06",
+                "M41.85,44.67c1.66,1.34,4.28,5.52,4.69,7.61",
+                "M61.7,42.39c0.02,0.24,0.11,0.63-0.03,0.95c-1.17,2.65-2.57,5.44-6.01,9.12",
+                "M37.1,57.11c1.59,0.61,3.52,0.24,5.15,0.06c5.84-0.65,17.04-2.26,22.52-2.75c1.53-0.14,2.95-0.2,4.45,0.15",
+                "M33.29,69.54c1.59,0.64,3.57,0.21,5.2,0.05c7.32-0.73,21.74-2.29,29.12-2.85c2.31-0.17,4.37-0.49,6.64,0.02",
+                "M52.6,58.34c0.52,0.78,0.75,1.71,0.6,2.65c-2.7,16.76-10.45,24.88-21.78,30.13",
+                "M53.99,69.34c3.44,3.79,10.28,11.95,14.75,16.17c1.26,1.19,2.76,2.36,4.63,3.11"
+              ]
             }
           ]
         },
@@ -60,6 +185,264 @@
                 "A passport is forbidden / Paspor dilarang",
                 "I lost my passport / Paspor saya hilang",
                 "A passport is cheap / Paspor murah"
+              ]
+            },
+            {
+              "id": "n3_u1_l2_mc_2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '現'?",
+              "promptId": "Apa arti dari '現'?",
+              "japaneseText": "現",
+              "furiganaText": "あらわれる",
+              "romajiText": "gen / arawareru",
+              "audioText": "あらわれる",
+              "correctAnswer": "Present",
+              "options": [
+                "Discuss",
+                "Lively",
+                "Present",
+                "Blame"
+              ],
+              "targetKanji": "現"
+            },
+            {
+              "id": "n3_u1_l2_read_3",
+              "orderIndex": 3,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '願' (Wish).",
+              "promptId": "Pilih cara baca untuk '願' (Permohonan).",
+              "japaneseText": "願",
+              "furiganaText": "ねがう",
+              "romajiText": "gan / negau",
+              "audioText": "ねがう",
+              "correctAnswer": "ねがう",
+              "options": [
+                "ギ",
+                "まつりごと",
+                "からむ",
+                "ねがう"
+              ],
+              "targetKanji": "願"
+            },
+            {
+              "id": "n3_u1_l2_listen_4",
+              "orderIndex": 4,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "活",
+              "furiganaText": "いきる",
+              "romajiText": "katsu / ikiru",
+              "audioText": "いきる",
+              "correctAnswer": "活",
+              "options": [
+                "活",
+                "負",
+                "談",
+                "治"
+              ],
+              "targetKanji": "活"
+            },
+            {
+              "id": "n3_u1_l2_fib_5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Bundle' (たば).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Ikat' (たば).",
+              "japaneseText": "___ (たば)",
+              "furiganaText": "たば",
+              "romajiText": "soku / taba",
+              "audioText": "たば",
+              "correctAnswer": "束",
+              "options": [
+                "望",
+                "束",
+                "表",
+                "守"
+              ],
+              "targetKanji": "束",
+              "hintEn": "Meaning: Bundle",
+              "hintId": "Arti: Ikat"
+            },
+            {
+              "id": "n3_u1_l2_pair_6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "投": "Throw",
+                "説": "Explain",
+                "責": "Blame",
+                "義": "Righteousness"
+              }
+            },
+            {
+              "id": "n3_u1_l2_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '説' (Explain) following the stroke order.",
+              "promptId": "Tulis '説' (Menjelaskan) sesuai urutan goresan.",
+              "japaneseText": "説",
+              "furiganaText": "とく",
+              "romajiText": "setsu / toku",
+              "audioText": "とく",
+              "correctAnswer": "説",
+              "targetKanji": "説",
+              "strokePathsSvg": [
+                "M24.63,14.75c3.04,1.9,7.86,7.8,8.62,10.75",
+                "M12.62,34.58c1.29,0.48,3.02,0.27,4.38,0.19c7.23-0.41,16.27-1.43,21.64-1.98c1.41-0.14,2.8-0.19,4.2,0.12",
+                "M17.48,47.31c1.28,0.41,3.22,0.39,4.53,0.29c3.59-0.27,9.57-1.07,13.23-1.55c1.5-0.2,3.41-0.58,4.91-0.3",
+                "M18.48,60.08c1.11,0.38,2.78,0.13,3.93,0.05c3.64-0.27,10.2-0.91,13.36-1.59c1.24-0.27,2.74-0.57,4-0.32",
+                "M16.64,71.9c0.86,0.79,1.52,2.03,1.49,3.22c0.76,4.1,1.63,10.95,2.4,16.26c0.16,1.12,0.32,2.17,0.47,3.11",
+                "M19.06,74.12c5.7-0.79,11.88-1.63,17.34-2.44c3.58-0.53,4.56,0.1,3.87,3.7c-0.75,3.94-1.51,8.8-2.85,14.83",
+                "M21.97,92.55c4.08-0.46,8.55-1.07,14.27-1.56c1.02-0.09,2.07-0.17,3.17-0.25",
+                "M52.5,17.12c3.26,2.44,8.43,10.05,9.25,13.85",
+                "M86,13.12c0.03,0.98-0.32,2.12-0.53,2.69c-1.57,4.3-4.89,10.3-10.07,16.15",
+                "M51.73,38.63c0.88,0.88,1.27,1.62,1.5,2.61c0.69,3.05,1.71,10.07,2.64,16.38c0.19,1.31,0.38,2.58,0.56,3.79",
+                "M54.23,40.12c7.61-1.18,20.73-2.41,28.25-3.16c3.39-0.34,5.93,0.58,5.07,4.45c-0.95,4.28-2.43,8.36-3.64,13.97",
+                "M57.36,58.97c5.24-0.34,16.66-1.33,25.14-2.03c1.41-0.12,2.74-0.22,3.95-0.32",
+                "M62.96,64.66c0.06,0.74,0.15,1.93-0.11,2.99C61.12,74.5,54,87.88,42.64,96.22",
+                "M73.14,60.29c1.03,1.03,1.29,2.12,1.31,3.99c0.07,5.13-0.24,12.35-0.24,18.71c0,10.25,1.29,11.76,12.16,11.76c9.87,0,10.62-2,10.62-7.99"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_u1_l3",
+          "orderIndex": 3,
+          "titleEn": "Intermediate Nuance & N3 Kanji Drill",
+          "titleId": "Nuansa Menengah & Latihan Kanji N3",
+          "xpReward": 30,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n3_u1_l3_mc_1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '怖'?",
+              "promptId": "Apa arti dari '怖'?",
+              "japaneseText": "怖",
+              "furiganaText": "こわい",
+              "romajiText": "fu / kowai",
+              "audioText": "こわい",
+              "correctAnswer": "Scary",
+              "options": [
+                "Reside",
+                "Scary",
+                "King",
+                "Accustomed"
+              ],
+              "targetKanji": "怖"
+            },
+            {
+              "id": "n3_u1_l3_read_2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '遊' (Play).",
+              "promptId": "Pilih cara baca untuk '遊' (Play).",
+              "japaneseText": "遊",
+              "furiganaText": "あそばす",
+              "romajiText": "yu / asobasu",
+              "audioText": "あそばす",
+              "correctAnswer": "あそばす",
+              "options": [
+                "リツ",
+                "うまれる",
+                "おとずれる",
+                "あそばす"
+              ],
+              "targetKanji": "遊"
+            },
+            {
+              "id": "n3_u1_l3_listen_3",
+              "orderIndex": 3,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "点",
+              "furiganaText": "さす",
+              "romajiText": "ten / sasu",
+              "audioText": "さす",
+              "correctAnswer": "点",
+              "options": [
+                "点",
+                "星",
+                "較",
+                "任"
+              ],
+              "targetKanji": "点"
+            },
+            {
+              "id": "n3_u1_l3_fib_4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Deliver' (とどける).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Menyampaikan' (とどける).",
+              "japaneseText": "___ (とどける)",
+              "furiganaText": "とどける",
+              "romajiText": "todoku",
+              "audioText": "とどける",
+              "correctAnswer": "届",
+              "options": [
+                "才",
+                "像",
+                "届",
+                "報"
+              ],
+              "targetKanji": "届",
+              "hintEn": "Meaning: Deliver",
+              "hintId": "Arti: Menyampaikan"
+            },
+            {
+              "id": "n3_u1_l3_pair_5",
+              "orderIndex": 5,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "易": "Divination",
+                "極": "Poles",
+                "責": "Blame",
+                "王": "King"
+              }
+            },
+            {
+              "id": "n3_u1_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '覚' (Remember) following the stroke order.",
+              "promptId": "Tulis '覚' (Mengingat) sesuai urutan goresan.",
+              "japaneseText": "覚",
+              "furiganaText": "おぼえる",
+              "romajiText": "kaku / oboeru",
+              "audioText": "おぼえる",
+              "correctAnswer": "覚",
+              "targetKanji": "覚",
+              "strokePathsSvg": [
+                "M30.5,16.5c3.5,3.23,7.25,8.88,7.75,10.5",
+                "M49.25,13c1.64,2,5.59,7.25,6.25,10.5",
+                "M78.06,10.25c0.44,1.12,0.29,2.02-0.33,3C76,16,71.16,21.75,69,24",
+                "M22.67,33.25c-0.3,5.62-2.05,11.75-4.59,17.25",
+                "M24,35.5c21.75-2.38,44.88-4.88,61.5-5.75c11.76-0.62,4.75,5.25,1.5,8",
+                "M36.28,42.83c0.53,0.75,1.31,2.79,1.31,3.83c0,0.81,0,18.28,0,26.84c0,2.4,0,4.09,0,4.54",
+                "M38.22,44.28c3-0.25,25.64-3.34,28.38-3.61c2.28-0.22,3.89,1.08,3.89,3.01c0,4.02-0.17,18.98-0.26,27.19c-0.03,2.76-0.05,4.75-0.05,5.32",
+                "M38.92,54.45c3.8-0.43,23.46-2.57,31.02-3.11",
+                "M39.16,64.17c6.71-0.67,22.7-2.71,30.42-3.04",
+                "M38.94,74.82c6.94-0.7,22.45-2.22,30.17-2.54",
+                "M46.76,78.4c0.07,0.52,0.23,1.38-0.14,2.08c-2.49,4.65-11.86,12.77-25.49,19.9",
+                "M59.19,76.27c0.61,0.82,1.12,1.79,1.12,3.06c0,4.32-0.07,7.83-0.07,10.67c0,6,1.63,7.96,15.03,7.96c14.97,0,16.39-0.59,16.39-8.54"
               ]
             }
           ]
@@ -171,6 +554,32 @@
                 "bohong, kebohongan",
                 "perawatan kesehatan"
               ]
+            },
+            {
+              "id": "n3_u2_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '進' (Advance) following the stroke order.",
+              "promptId": "Tulis '進' (Maju) sesuai urutan goresan.",
+              "japaneseText": "進",
+              "furiganaText": "すすむ",
+              "romajiText": "shin / susumu",
+              "audioText": "すすむ",
+              "correctAnswer": "進",
+              "targetKanji": "進",
+              "strokePathsSvg": [
+                "M54.54,14.25c0.16,1.48-0.04,3.42-0.56,4.69c-3.31,8.08-7.5,14.93-15.07,24.76",
+                "M48.14,31.68c0.78,0.78,1.21,1.69,1.21,2.69c0,10.51,0.04,29.7,0.02,40.26c0,2.13-0.01,3.82-0.01,4.88",
+                "M74.87,14c0.07,0.74-0.02,1.71-0.24,2.35c-1.43,4.05-2.5,6.43-5.77,11.37",
+                "M49.76,33.27c6.73-0.78,24.36-3.17,33.38-4.08c2.31-0.23,4.06-0.35,4.91-0.3",
+                "M69.12,33.66c0.8,0.8,1.23,2.09,1.23,3.58c0,6.76-0.2,23.51-0.2,33.11",
+                "M49.77,46.1c6.36-0.65,22.86-2.85,30.6-3.56c2.04-0.19,3.5-0.41,4.98-0.06",
+                "M50.55,58.57c6.92-0.56,23.46-2.53,31.43-3.1c1.6-0.11,3.42-0.18,4.25-0.1",
+                "M50.42,73.11c6.82-0.79,26.57-2.48,36.2-3.05c2.32-0.14,4.05-0.18,4.88-0.09",
+                "M20.38,18.75c3.84,1.88,9.92,7.71,10.88,10.63",
+                "M13.25,50.5C15.5,51.5,17,51,18,50.75s7.77-2.69,9.25-3.25c4-1.5,5.14-0.44,2.5,4.5C23.88,63,24,59.88,30.5,68c1.66,2.08,1.5,3-1,5.5c-1.38,1.38-8,7.5-9.5,8",
+                "M15.25,83.5c3-0.5,8.92-1.31,13.5-0.75c9.25,1.12,30.07,7.71,34.5,9c12,3.5,18,4,27,3"
+              ]
             }
           ]
         },
@@ -268,6 +677,31 @@
                 "kebakaran besar, lautan api",
                 "sungai"
               ]
+            },
+            {
+              "id": "n3_u2_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '除' (Exclude) following the stroke order.",
+              "promptId": "Tulis '除' (Menghapus) sesuai urutan goresan.",
+              "japaneseText": "除",
+              "furiganaText": "のぞく",
+              "romajiText": "jo / nozoku",
+              "audioText": "のぞく",
+              "correctAnswer": "除",
+              "targetKanji": "除",
+              "strokePathsSvg": [
+                "M12.67,21.92c1.08,0.46,2.36,0.59,3.62,0.33c5.46-1.12,10.97-2.87,13.38-3.58c3.96-1.17,5.71,0.96,4.17,4.08C32.65,25.16,27.33,35.67,25,39",
+                "M25,39c13.62,8.62,8.38,34-0.83,26.5",
+                "M14.37,23c0.81,0.81,0.96,2.12,0.96,3.25c0,0.85-0.11,39.5-0.11,59.75c0,3.74-0.07,6.44-0.11,7.5",
+                "M62.56,12.75c0.08,0.92,0.05,2.44-0.42,3.7c-2.9,7.84-9.02,23.8-22.68,35.13",
+                "M63.29,16.24c5.21,6.14,16.77,18.36,24.08,25.52c1.73,1.69,4.63,4.25,7.67,5.8",
+                "M52.75,46.93c1.17,0.48,3.24,0.45,4.5,0.35c5.51-0.43,13.63-1.47,18.62-1.98c1.37-0.14,2.26-0.3,3.88-0.17",
+                "M45.99,63.16c2.14,0.72,4.27,0.63,6.02,0.51c9.12-0.67,22.7-2.39,30.65-2.74c1.69-0.07,2.96-0.08,3.81,0.11",
+                "M65.04,49.05c1.08,1.08,1.46,2.32,1.46,4.05c0,18.93,0,31.76,0,36.52c0,10.8-5.96,1.92-7.4,0.72",
+                "M50.97,73.25c0.1,0.95-0.01,1.98-0.51,2.8c-2.24,3.71-6.97,8.41-14.58,13.71",
+                "M77.38,73.62c4.71,2.75,12.16,11.3,13.34,15.58"
+              ]
             }
           ]
         },
@@ -364,6 +798,33 @@
                 "Assurance, Clear, Confirm",
                 "Horse",
                 "berbentuk globe"
+              ]
+            },
+            {
+              "id": "n3_u2_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '減' (Decrease) following the stroke order.",
+              "promptId": "Tulis '減' (Berkurang) sesuai urutan goresan.",
+              "japaneseText": "減",
+              "furiganaText": "へる",
+              "romajiText": "gen / heru",
+              "audioText": "へる",
+              "correctAnswer": "減",
+              "targetKanji": "減",
+              "strokePathsSvg": [
+                "M17.75,15.62c4.24,1.68,10.94,6.35,12,8.97",
+                "M15,38.25c3.71,1.28,8.75,5.38,10.75,8",
+                "M14.38,86.86c1.28,0.36,2.52,0,3.28-1.22c3.26-5.19,6.51-11.53,9.47-18.15",
+                "M40.26,33.78c0.61,0.61,0.93,1.47,0.93,2.73c0,17.48-2.32,39.5-11.89,53.52",
+                "M37.9,32.94c2.91,0.49,5.31,0.15,7.82-0.17c8.55-1.1,21.07-3.05,34.37-4.21c2.3-0.2,4.9-0.49,7.23,0.1",
+                "M47.25,48.73c1.5,0.27,2.86,0.1,3.78-0.07c3.25-0.59,6.84-1.41,9.76-2.03c1.5-0.32,2.84-0.36,3.61-0.14",
+                "M45.75,61.11c0.88,0.88,1.36,1.88,1.4,3.04c0.58,2.95,1.04,7.12,1.49,11.35c0.16,1.49,0.31,2.49,0.46,3.95",
+                "M48.1,62.35c5.91-1.19,9.8-2.35,13.27-2.95c2.61-0.45,4.19,0.5,3.6,3.37c-0.7,3.43-1.1,4.99-2.25,10.2",
+                "M50.15,76.38c4.36-0.79,7.15-1.42,11.21-2.08c1.15-0.19,2.39-0.38,3.81-0.58",
+                "M64,12.75c1.43,1.66,2.11,3.26,2.33,5.95c2.29,27.92,9.42,56.3,23.84,71.22c4.63,4.8,4.76,1.07,4.04-6.29",
+                "M85.59,41.62c0.29,1.01,0.12,2.34-0.12,3.92c-1.42,9.32-9.22,31.34-20.67,43.33",
+                "M75.53,11.24c2.83,1.58,7.35,5.2,8.67,7.92"
               ]
             }
           ]
@@ -475,6 +936,33 @@
                 "suara",
                 "opini"
               ]
+            },
+            {
+              "id": "n3_u3_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '貯' (Savings) following the stroke order.",
+              "promptId": "Tulis '貯' (Menabung) sesuai urutan goresan.",
+              "japaneseText": "貯",
+              "furiganaText": "チョ",
+              "romajiText": "cho",
+              "audioText": "チョ",
+              "correctAnswer": "貯",
+              "targetKanji": "貯",
+              "strokePathsSvg": [
+                "M17.59,22.01c0.76,0.76,1.14,2.14,1.14,3.59c0,1.17,0.01,29.78,0.01,40.9c0,2.58,0,4.22,0,4.36",
+                "M19.58,23.71C23,23,36.75,19.96,38.62,19.74c1.56-0.18,2.78,1.01,2.65,2.35c-0.15,1.53-0.12,25.19-0.11,41.53c0,1.86,0,3.62,0,5.25",
+                "M19.8,38.49C24,37.88,36.38,36,40.2,35.55",
+                "M19.46,52.05c5.16-0.67,14.16-1.92,20.5-2.42",
+                "M19.99,67.4c4.88-0.53,14.51-2.03,19.74-2.42",
+                "M23.99,76.12c0.29,1.46,0.04,2.63-0.53,3.69c-1.74,3.22-7.1,11.13-10.58,14.93",
+                "M35.5,75.38c3.63,3.84,7.92,10.81,8.91,14.17",
+                "M68.94,11.88c1.09,1.09,1.64,2.4,1.63,3.8c-0.05,4.43-0.05,8.69-0.05,12.72",
+                "M51.12,29.5c0,3.28-1.9,13.34-2.56,15.56",
+                "M52.08,32.65C63,30,83.5,27,89.3,26.55c10.18-0.78,2.2,6.82,0.11,9.24",
+                "M52.19,52.59c1.41,0.44,4.02,0.4,5.42,0.19C68.12,51.12,80,49,89.51,48.26c2.35-0.18,3.77-0.04,4.95,0.18",
+                "M73.72,53.36c0.96,0.96,1.34,2.26,1.34,3.92c0,13.21,0.03,29.97,0.03,34.18c0,9.41-6.34,1.91-8.47-0.06"
+              ]
             }
           ]
         },
@@ -572,6 +1060,31 @@
                 "memakai (untuk di kepala)",
                 "Sempurna, Lengkap"
               ]
+            },
+            {
+              "id": "n3_u3_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '将' (Leader) following the stroke order.",
+              "promptId": "Tulis '将' (Jenderal) sesuai urutan goresan.",
+              "japaneseText": "将",
+              "furiganaText": "ショウ",
+              "romajiText": "shou",
+              "audioText": "ショウ",
+              "correctAnswer": "将",
+              "targetKanji": "将",
+              "strokePathsSvg": [
+                "M35.12,15.75c0.88,0.88,1.46,2.62,1.46,4.25c0,0.76-0.09,45.77-0.1,69.38c0,2.79,0,5.28,0,7.38",
+                "M17.5,33c3.09,1.98,7.73,8.41,8.5,11.5",
+                "M14,73.97c1.99,0.98,3.32,0.56,4.57-0.65c3.65-3.52,8.36-7.83,11.68-12.32",
+                "M80.23,12.39c0.02,1.23-0.73,2.1-1.38,2.61c-3.87,3-14.18,8.03-28.16,11.26",
+                "M50.27,32.49c2.53,2.33,6.52,9.6,7.16,13.23",
+                "M67.85,28.74c2.09,2.06,5.39,8.49,5.92,11.7",
+                "M92.03,23.96c0.07,0.81,0.04,1.62-0.29,2.35c-1.49,3.31-3.72,7.59-7.91,12.28",
+                "M43.86,59.21c2.77,0.79,6.08,0.5,8.56,0.15c10.69-1.53,26.93-4.18,38.47-5.26c2.76-0.26,5.99-0.34,8.51,0.12",
+                "M80.57,43.83c1.3,1.3,1.78,3.16,1.78,4.85s0.07,39.53,0.07,42.78c0,7.89-5.36,1.17-6.92,0.16",
+                "M60.29,69.01c2.5,1.65,6.45,6.78,7.07,9.34"
+              ]
             }
           ]
         },
@@ -668,6 +1181,36 @@
                 "bidikan",
                 "beasiswa",
                 "Bersaing, Bertengkar"
+              ]
+            },
+            {
+              "id": "n3_u3_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '調' (Investigate) following the stroke order.",
+              "promptId": "Tulis '調' (Menyelidiki) sesuai urutan goresan.",
+              "japaneseText": "調",
+              "furiganaText": "しらべる",
+              "romajiText": "chou / shiraberu",
+              "audioText": "しらべる",
+              "correctAnswer": "調",
+              "targetKanji": "調",
+              "strokePathsSvg": [
+                "M23.12,15.62c2.43,1.43,6.27,5.89,6.88,8.12",
+                "M11.12,33.08c1.51,0.56,3.69,0.25,5.26,0.13c6.51-0.49,13.87-1.33,19.48-2.35c1.77-0.32,3.89-0.48,5.49-0.19",
+                "M17.23,46.81c1.09,0.35,2.54,0.15,3.67,0.05c4.06-0.36,9.18-1.45,12.49-2.06c1.24-0.23,2.51-0.29,3.76-0.05",
+                "M17.48,59.33c1.09,0.37,2.76,0.14,3.89,0.04c3.35-0.28,9.19-1.22,12.04-1.83c1.33-0.28,2.77-0.35,4.12-0.08",
+                "M16.64,72.15c0.79,0.79,1.27,1.99,1.32,2.83c0.71,3.51,1.31,8.41,2,13.15c0.18,1.23,0.36,2.44,0.55,3.62",
+                "M18.31,73.12c6.44-0.89,12.23-2.1,18.17-3c1.49-0.22,2.64,1.29,2.43,2.31c-0.89,4.25-1.66,6.72-3.24,13.78",
+                "M21.22,89.05c4.1-0.46,8.02-1.03,13.18-1.7c0.88-0.12,1.8-0.23,2.77-0.35",
+                "M50.38,21.13c0.75,0.75,1.39,1.99,1.42,3.48C52.5,63.12,50,80.25,39.5,93.25",
+                "M52.6,22.85c5.93-0.84,28.45-3.6,35.02-4.43c4.26-0.54,5.7,0.83,5.7,4.59c0,2.42,0.18,62.17,0.18,67.73c0,11.13-5,4.76-8.32,1.34",
+                "M59.91,39.07c0.96,0.36,2.71,0.31,3.67,0.22c3.1-0.28,13.36-2.23,17.19-2.4c1.6-0.07,2.56,0.06,3.36,0.23",
+                "M70.71,26.37c0.69,0.34,1.11,1.65,1.25,2.4c0.14,0.75,0.01,17.58-0.13,22.36",
+                "M57.33,52.75c1.29,0.5,3.02,0.53,4.56,0.34c6.46-0.8,15.56-2.46,21.22-2.8c1.33-0.08,2.79-0.23,4.11,0.05",
+                "M60.28,61.82c0.97,0.68,1.68,1.61,2,2.92c0.76,3.19,1.49,6.96,2.34,11.88c0.14,0.83,0.29,1.69,0.45,2.59",
+                "M62.29,62.79c6.11-1.27,13.13-2.33,16.96-2.77c2.42-0.28,3.5,1.1,3.21,2.88c-0.58,3.6-1.28,6.46-2.64,11.78",
+                "M65.26,76.92c3.98-0.53,9.49-1.02,13.5-1.25c1.02-0.06,1.96-0.1,2.77-0.12"
               ]
             }
           ]
@@ -779,6 +1322,28 @@
                 "menjijikan, memuakkan",
                 "menghangatkan (suasana)"
               ]
+            },
+            {
+              "id": "n3_u4_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '君' (You) following the stroke order.",
+              "promptId": "Tulis '君' (Kamu) sesuai urutan goresan.",
+              "japaneseText": "君",
+              "furiganaText": "きみ",
+              "romajiText": "kun / kimi",
+              "audioText": "きみ",
+              "correctAnswer": "君",
+              "targetKanji": "君",
+              "strokePathsSvg": [
+                "M29.49,20.59c1.88,0.54,4.04,1.06,6.39,0.85C48,20.38,65,18.25,73.33,17.75c3.32-0.2,5.46,1.31,4.61,4.94c-1.44,6.19-3.44,14.19-5.09,24.64",
+                "M14.75,37.39c3.14,0.21,5.61,0.5,9.07,0.17c19.3-1.82,40.55-4.07,62.58-5.81c3.84-0.3,6.98,0.17,8.72,0.39",
+                "M26.53,52.37c1.73,0.21,4.86,0.11,6.91-0.11c13.81-1.5,24.31-3,34.53-3.94c2.75-0.25,4.99-0.25,7.07-0.04",
+                "M51.96,22.5c0.67,1.38,0.59,2.42,0.29,3.5C46.28,47.18,39,69.5,15.75,88.5",
+                "M39.5,66.6c0.95,0.95,1.32,2.26,1.5,3.4c1.09,6.87,1.8,13.94,2.65,21.25c0.12,1.07,0.25,2.14,0.38,3.21",
+                "M41.64,68.46C54,66.5,71.31,64.38,77.69,63.77c2.81-0.27,4.56,0.98,3.9,3.85C80.23,73.5,79,78.5,76.92,88.52",
+                "M44.04,92.38c6.29-0.63,20.95-2.05,30.6-2.64c1.84-0.11,3.49-0.19,4.87-0.23"
+              ]
             }
           ]
         },
@@ -876,6 +1441,26 @@
                 "menumbuhkan, memelihara",
                 "Batu"
               ]
+            },
+            {
+              "id": "n3_u4_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '付' (Attach) following the stroke order.",
+              "promptId": "Tulis '付' (Menempel) sesuai urutan goresan.",
+              "japaneseText": "付",
+              "furiganaText": "つく",
+              "romajiText": "fu / tsuku",
+              "audioText": "つく",
+              "correctAnswer": "付",
+              "targetKanji": "付",
+              "strokePathsSvg": [
+                "M38.12,14.62c0.25,2.06-0.07,3.73-0.89,5.5C32.03,31.39,24.93,45.58,13,59.29",
+                "M29.03,40.75c1.05,1.05,1.51,2.38,1.51,4.23c0,10.19-0.36,31.65-0.5,43.4C30.02,91.12,30,93.33,30,94.75",
+                "M40.88,42.17c2.46,0.58,5.19,0.55,7.03,0.3c13.46-1.85,28.71-4.22,43.92-5.18c3.05-0.19,4.89-0.12,6.42,0.28",
+                "M74.27,12.83c1.2,1.2,1.76,2.92,1.76,4.77c0,14.52-0.01,67.91-0.01,72.87c0,9.28-6.27,3.41-8.96,0.75",
+                "M50.12,56.62c3.29,2.38,8.51,9.79,9.33,13.49"
+              ]
             }
           ]
         },
@@ -972,6 +1557,29 @@
                 "mengerang, merintih (hewan)",
                 "bersedih",
                 "terguling, jungkir balik"
+              ]
+            },
+            {
+              "id": "n3_u4_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '供' (Offer) following the stroke order.",
+              "promptId": "Tulis '供' (Menawarkan) sesuai urutan goresan.",
+              "japaneseText": "供",
+              "furiganaText": "そなえる",
+              "romajiText": "kyou / kodomo",
+              "audioText": "そなえる",
+              "correctAnswer": "供",
+              "targetKanji": "供",
+              "strokePathsSvg": [
+                "M33.01,18.75c0.21,2.01-0.06,3.4-0.73,5.12C28,34.86,22.07,45.67,12.25,59.04",
+                "M26.03,42.25c0.59,0.61,1.01,1.97,1.01,3.23c0,9.48,0.06,30.41-0.01,42.02C27.01,90.31,27,92.64,27,94.25",
+                "M40.78,38.43c1.9,0.69,4.5,0.5,6.48,0.22c8.85-1.28,24.7-3.57,36.64-4.48c2.23-0.17,4.33-0.34,6.52,0.14",
+                "M52.55,20.6c0.93,0.93,1.57,2.4,1.66,3.91c0.39,7.05,1.13,29.18,1.62,37.21",
+                "M77.07,15.5c0.84,0.84,1.27,2.42,1.16,3.41c-1.6,13.59-2.97,24.84-4.78,41.1",
+                "M36.83,63.33c2.73,0.83,5.75,0.62,8.55,0.36c11.35-1.05,31.28-3.48,45-4.05c2.65-0.11,5.18-0.03,7.79,0.45",
+                "M55.85,72.56c0.12,1.19-0.26,2.51-0.97,3.52c-3,4.3-9.74,11.81-16.97,17.16",
+                "M75.11,71.19c7.26,3.67,17.39,13.18,20.31,20.52"
               ]
             }
           ]
@@ -1083,6 +1691,25 @@
                 "payah, tidak bagus",
                 "Account, Narrative, Scribe"
               ]
+            },
+            {
+              "id": "n3_u5_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '夫' (Husband) following the stroke order.",
+              "promptId": "Tulis '夫' (Suami) sesuai urutan goresan.",
+              "japaneseText": "夫",
+              "furiganaText": "おっと",
+              "romajiText": "fu / otto",
+              "audioText": "おっと",
+              "correctAnswer": "夫",
+              "targetKanji": "夫",
+              "strokePathsSvg": [
+                "M30,36.14c2.37,0.43,4.64,0.49,7.02,0.21c9.48-1.1,25.86-2.98,35.11-3.65c2.19-0.16,4.47-0.22,6.62,0.31",
+                "M20.25,57.63c2.82,0.69,5.67,0.58,8.51,0.27c13.72-1.51,40.82-3.55,52.12-4.27c2.2-0.14,5.38,0,7.38,0.4",
+                "M52.87,14.25c0.63,1.25,1.08,2.92,1.12,5.33c0.76,42.17-9.24,62.04-36.49,76.92",
+                "M54,55.75c9.63,11.28,26.53,29.19,37.32,36.08c3.11,1.99,3.87,2.69,5.18,2.92"
+              ]
             }
           ]
         },
@@ -1180,6 +1807,28 @@
                 "menelus, membelai",
                 "menyalahkan"
               ]
+            },
+            {
+              "id": "n3_u5_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '坂' (Slope) following the stroke order.",
+              "promptId": "Tulis '坂' (Tanjakan) sesuai urutan goresan.",
+              "japaneseText": "坂",
+              "furiganaText": "さか",
+              "romajiText": "han / saka",
+              "audioText": "さか",
+              "correctAnswer": "坂",
+              "targetKanji": "坂",
+              "strokePathsSvg": [
+                "M10.88,40.23c1.5,0.39,3.08,0.53,4.05,0.41c5.33-0.65,15.9-2.52,20.48-3.36c1.62-0.29,2.64-0.17,3.47-0.09",
+                "M25.62,18.5c0.88,0.88,1.46,2.5,1.46,3.5c0,1.02-0.08,27.75-0.08,43.25",
+                "M11.38,72.97c1.57,0.71,3.14,0.45,4.69-0.37c1.57-0.83,14.25-8.14,20.93-12.1",
+                "M47.75,23.49c1.79,0.13,2.63,0.31,4.19,0.17c11.37-1.09,27.32-4.14,35.75-4.36c2.6-0.07,0.67-0.04,3.57-0.04",
+                "M51.25,24.12c0.5,1,0.9,2.12,0.9,3.87c0,22.05-3.53,45.95-17.9,59.25",
+                "M54.09,47c1.3,0.31,2.96,0.28,5.56-0.19c2.6-0.47,17.78-4.25,19.62-4.48C82,42,83.5,44.5,82.45,47.25c-7.68,20.2-15.7,35.12-34.97,43.74",
+                "M55.88,56.12c5.5,0.5,19.57,22.76,31.54,32.09c1.86,1.45,3.22,2.42,4.96,2.91"
+              ]
             }
           ]
         },
@@ -1276,6 +1925,30 @@
                 "suru jalan-jalan",
                 "penyanyi",
                 "pelanggaran"
+              ]
+            },
+            {
+              "id": "n3_u5_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '型' (Model) following the stroke order.",
+              "promptId": "Tulis '型' (Tipe) sesuai urutan goresan.",
+              "japaneseText": "型",
+              "furiganaText": "かた",
+              "romajiText": "kei / kata",
+              "audioText": "かた",
+              "correctAnswer": "型",
+              "targetKanji": "型",
+              "strokePathsSvg": [
+                "M17.54,22.38c1.11,0.38,3.15,0.44,4.27,0.38c8.24-0.43,18.19-1.89,26.67-2.98c1.84-0.24,2.97-0.07,3.9,0.12",
+                "M12.61,39.56c1.9,0.52,3.99,0.44,5.91,0.23c7.52-0.84,24.67-3.51,33.12-4.47c2.11-0.24,4.1-0.43,6.21-0.08",
+                "M28.06,25.73c0.62,1.04,0.94,2.29,0.99,3.39C30,49.5,26.5,59.38,17.58,65.46",
+                "M41.84,23.81c0.74,0.74,1.3,2.19,1.3,3.49c0,2.66-0.08,18.19-0.12,27.07c-0.01,2.2-0.01,4-0.01,5.08",
+                "M66.4,20.05c0.91,0.81,1.62,2.2,1.62,4.44c0,4.77-0.01,14.36-0.02,20.63c0,1.63,0,3.07,0,4.2",
+                "M86.56,13.58c0.93,0.93,1.62,2.29,1.62,3.87c0,9.05,0.02,34.57,0.02,37.65c0,8.77-4.08,2.34-6.44-0.35",
+                "M33.13,70.42c2.37,0.46,4.68,0.29,6.87,0.06c10.41-1.06,21.21-2.06,30.25-2.64c2.18-0.14,4.24-0.31,6.38,0.2",
+                "M52.67,53.62c0.98,0.98,2.02,2.77,2.02,4.64c0,11-0.11,25.75-0.11,30.11",
+                "M17.38,90.48c3.33,1.19,7.09,1.13,10.5,0.83c14.22-1.27,39.81-2.83,56.25-3.19c3.27-0.07,6.53,0.01,9.75,0.7"
               ]
             }
           ]
@@ -1387,6 +2060,27 @@
                 "organisasi, institut",
                 "suru menyetujui, mengaprove"
               ]
+            },
+            {
+              "id": "n3_u6_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '式' (Style) following the stroke order.",
+              "promptId": "Tulis '式' (Upacara) sesuai urutan goresan.",
+              "japaneseText": "式",
+              "furiganaText": "シキ",
+              "romajiText": "shiki",
+              "audioText": "シキ",
+              "correctAnswer": "式",
+              "targetKanji": "式",
+              "strokePathsSvg": [
+                "M17.5,39.45c2.61,0.54,7.43,0.8,10.02,0.54c13.86-1.37,34.52-4.37,56.22-5.48c4.34-0.22,6.97,0.01,9.14,0.28",
+                "M22.46,60.85c1.01,0.33,2.66,0.44,3.68,0.34c8.48-0.81,14.4-2.44,21.9-3.04c1.55-0.12,2.98,0.07,4.27,0.34",
+                "M36.71,62.1c1.03,1.03,1.38,2.15,1.38,3.4c0,4.43-0.1,12.03-0.1,16.5",
+                "M17.54,88.55c0.96,0.82,3.25,0.88,4.34,0.45C33.16,84.5,39.07,82.5,56,76.25",
+                "M55.5,10.5c2,1.75,2.91,3.98,3.25,7.75c2.38,26.38,10,61.75,32,75.25c7.43,4.56,6.12,1.88,4.5-9.5",
+                "M78,11.25c3.85,2.05,9.46,6.74,11.25,10.25"
+              ]
             }
           ]
         },
@@ -1484,6 +2178,29 @@
                 "suru terkejut",
                 "puncak"
               ]
+            },
+            {
+              "id": "n3_u6_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '性' (Nature) following the stroke order.",
+              "promptId": "Tulis '性' (Sifat) sesuai urutan goresan.",
+              "japaneseText": "性",
+              "furiganaText": "さが",
+              "romajiText": "sei",
+              "audioText": "さが",
+              "correctAnswer": "性",
+              "targetKanji": "性",
+              "strokePathsSvg": [
+                "M16,38.75c0,6.43-3.55,15.41-4.48,17.25",
+                "M30.52,30.83c3.72,2.19,9.61,8.98,10.54,12.38",
+                "M25.62,14.75c0.94,0.94,1.71,2.75,1.71,4c0,0.85,0.05,65.88,0.05,69.62c0,5.04-0.01,5.5-0.01,7.38",
+                "M54.01,28.14c0.04,0.7,0.22,1.85-0.08,2.83C51.75,38.12,47.5,49.12,40.75,58",
+                "M53.63,42.17c1.37,0.21,2.66,0.21,3.6,0.13c6-0.49,21.82-2.31,29.4-3.13c1.84-0.2,3.65-0.42,5.5-0.28",
+                "M67.56,13.63c1.22,1.22,2.26,3.37,2.26,5.48c0,1.06,0,60.26,0,70.27",
+                "M50.88,63.53c2,0.22,3.83,0.3,5.87,0.1c7.62-0.75,20.74-1.54,27.35-2.05c1.99-0.15,4.02-0.2,5.77,0.29",
+                "M38.88,90.72c2.93,0.51,5.06,0.6,8.01,0.41c11.74-0.76,35.24-1.76,45.08-1.81c2.54-0.02,5.29,0.18,7.29,0.63"
+              ]
             }
           ]
         },
@@ -1580,6 +2297,32 @@
                 "siang hari",
                 "1.      memaafkan, 2. mengizinkan",
                 "harga, nilai jual"
+              ]
+            },
+            {
+              "id": "n3_u6_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '得' (Gain) following the stroke order.",
+              "promptId": "Tulis '得' (Memperoleh) sesuai urutan goresan.",
+              "japaneseText": "得",
+              "furiganaText": "える",
+              "romajiText": "toku / eru",
+              "audioText": "える",
+              "correctAnswer": "得",
+              "targetKanji": "得",
+              "strokePathsSvg": [
+                "M34.25,12.62c0.05,0.48-0.22,1.32-0.6,1.91c-2.67,4.11-10.17,12.75-18.53,18.22",
+                "M37.09,33c0.16,1,0.08,1.85-0.39,2.78c-3.32,6.54-11.29,18.91-23.45,29.97",
+                "M27.97,54c0.76,0.76,1.4,2.12,1.4,3.16c0,0.42-0.05,24.38-0.06,35.84c0,2.65-0.01,4.63-0.01,5.5",
+                "M52.17,12.66c1.02,1.02,1.33,2.09,1.5,3.35c0.09,0.64,1.51,14.41,2.24,21.72c0.26,2.57,0.43,4.35,0.43,4.46",
+                "M54.26,14.02c3.87-0.35,20.03-1.67,26.49-2.14c3.32-0.24,5.56-0.19,5.25,3.76c-0.45,5.73-1.27,11.67-2.21,18.74c-0.23,1.72-0.46,3.5-0.7,5.36",
+                "M56.01,26.17c7.24-0.67,23.66-2.09,27.99-2.09",
+                "M57.51,39.3c7.99-0.55,16.74-1.43,24.41-1.62",
+                "M40.75,53c2.08,0.5,5.92,0.47,7.99,0.25c15.38-1.62,28.38-3.12,42.84-4.24c3.46-0.27,5.56-0.01,7.3,0.24",
+                "M45.25,67.67c2.31,0.45,4.88,0.47,6.85,0.3c13.75-1.22,27.64-3.22,38.96-3.68c3.24-0.13,5.19-0.12,6.82,0.28",
+                "M81.39,55.08c1.26,1.26,1.76,2.79,1.76,4.77c0,14.56,0.08,27.66-0.01,32.62c-0.14,8.28-5.01,2.78-7.71,0",
+                "M57.83,75.87c2.65,1.59,6.84,6.53,7.5,9"
               ]
             }
           ]
@@ -1691,6 +2434,28 @@
                 "Blade, Counter for flat things, Fragment",
                 "menyapu"
               ]
+            },
+            {
+              "id": "n3_u7_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '求' (Demand) following the stroke order.",
+              "promptId": "Tulis '求' (Demand) sesuai urutan goresan.",
+              "japaneseText": "求",
+              "furiganaText": "もとめる",
+              "romajiText": "kyuu / motomeru",
+              "audioText": "もとめる",
+              "correctAnswer": "求",
+              "targetKanji": "求",
+              "strokePathsSvg": [
+                "M19.75,35.4c2.75,0.47,6.08,0.33,8.77,0.02C41,34,62.3,31.74,74.38,30.83c3.24-0.25,6.66-0.65,9.87,0.05",
+                "M52.27,11.33c1.26,1.26,1.76,2.67,1.76,4.77c0,15.77-0.01,68.02-0.01,77.12c0,8.53-5.77,2.53-8.71,0.25",
+                "M26.27,49.08c3.99,1.48,10.3,6.08,11.29,8.38",
+                "M18.45,83.33c1.18,0.55,2.93,0.42,4.3-0.7c1.7-1.39,14.5-13.38,22.75-21.38",
+                "M81,42.25c0,0.88-0.22,2.08-0.78,2.81c-3.37,4.36-9.59,9.13-15.47,12.19",
+                "M60.25,62.5c3.5,1,17.39,15.53,24.45,20.14c2.06,1.34,5.3,3.48,8.05,4.36",
+                "M69.5,11.5c4.08,1.63,10.54,6.69,11.56,9.22"
+              ]
             }
           ]
         },
@@ -1788,6 +2553,27 @@
                 "Menggantung, Menelepon",
                 "kena"
               ]
+            },
+            {
+              "id": "n3_u7_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '米' (Usa) following the stroke order.",
+              "promptId": "Tulis '米' (Usa) sesuai urutan goresan.",
+              "japaneseText": "米",
+              "furiganaText": "こめ",
+              "romajiText": "bei / kome",
+              "audioText": "こめ",
+              "correctAnswer": "米",
+              "targetKanji": "米",
+              "strokePathsSvg": [
+                "M26.64,25.46c4.03,2.47,10.1,9.45,11.11,13.29",
+                "M78.52,19.64c0.1,0.85-0.21,2.19-0.63,2.91C75.25,27,72.25,30.5,66.56,35.22",
+                "M18,49.25c2.25,0.62,4.8,0.83,8.24,0.5c19.67-1.88,38.77-4.5,52.75-5.25c3.46-0.19,6.13-0.12,8.51,0.5",
+                "M51.75,13.25C53.06,14.56,54,17,54,18.75c0,4.75,0.06,50.93-0.14,70.51c-0.04,3.54-0.07,5.54-0.11,6.49",
+                "M49.38,48.25c0,1.47-0.81,3.5-1.26,4.29C41,64.89,27.22,78.84,13.5,85.75",
+                "M55.75,48.25C60,53,75.38,68.74,83.7,76.96c2.8,2.77,5.74,5.16,9.43,6.79"
+              ]
             }
           ]
         },
@@ -1884,6 +2670,34 @@
                 "perusahaan, usaha, korporasi",
                 "hebat",
                 "Fast, Quick"
+              ]
+            },
+            {
+              "id": "n3_u7_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '歳' (Age) following the stroke order.",
+              "promptId": "Tulis '歳' (Umur) sesuai urutan goresan.",
+              "japaneseText": "歳",
+              "furiganaText": "サイ",
+              "romajiText": "sai",
+              "audioText": "サイ",
+              "correctAnswer": "歳",
+              "targetKanji": "歳",
+              "strokePathsSvg": [
+                "M53.37,9c0.88,0.88,1.21,2.25,1.21,3.75c0,1.02,0.03,10.5,0.03,17.75",
+                "M55.88,20c5.24-0.75,9.87-1.75,15.1-2.5c1.73-0.25,2.93-0.25,4.01,0",
+                "M32.62,17.75c0.88,0.88,1.5,1.62,1.71,3.25c0.59,4.72,0.67,9.12,0.78,12",
+                "M23.5,33.96c4,0.66,6.87,0.46,10.25,0.06c13.75-1.64,30.37-3.95,44-5.03c3.29-0.26,6.25-0.59,9.5,0.06",
+                "M23.01,49.94c0.9,0.9,0.96,2.27,0.92,3.96c-0.36,15.76-4.74,39.71-14.12,47.04",
+                "M20.75,48.98c3.19,0.92,6.79,0.57,10.01,0.06c11.99-1.92,26.07-3.63,38.22-4.86C72.4,43.83,75.6,43.61,79,44.2",
+                "M32.25,60.91c1.19,0.38,3.37,0.52,4.55,0.38c4.57-0.54,12.45-1.54,17.79-2.57c1.94-0.37,3.67-0.31,4.66-0.12",
+                "M45.37,63.37c0.63,0.63,1.16,1.51,1.16,3c0,10.55,0.06,19.26,0.06,22.86c0,8.16-5.22,1.09-6.31,0.18",
+                "M35.6,72.11c0.03,0.43,0.17,1.14-0.05,1.73c-1.67,4.29-4.8,9.79-9.77,16.05",
+                "M53.75,69.38c2.28,2.33,5.9,9.56,6.47,13.18",
+                "M60,35.5c1.45,1.37,2.02,3,2.36,5.94C64.88,63.25,72.5,83,87.8,95.25c8.36,6.69,6.95,3,6.39-5.49",
+                "M83.23,55.12c0.08,0.97,0.16,2.5-0.15,3.89c-1.88,8.21-12.03,27.15-26.77,38.17",
+                "M81.75,37.15c3.1,1.94,8.05,6.36,9.5,9.68"
               ]
             }
           ]
@@ -1995,6 +2809,30 @@
                 "beasiswa",
                 "terakhir, penghabisan"
               ]
+            },
+            {
+              "id": "n3_u8_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '背' (Back) following the stroke order.",
+              "promptId": "Tulis '背' (Back) sesuai urutan goresan.",
+              "japaneseText": "背",
+              "furiganaText": "せ",
+              "romajiText": "hai / se",
+              "audioText": "せ",
+              "correctAnswer": "背",
+              "targetKanji": "背",
+              "strokePathsSvg": [
+                "M22.42,26.82c1.51,0.3,2.66,0.25,4.14-0.05c3.19-0.64,10.94-2.64,13.18-3.16",
+                "M40.36,11.68c1.1,1.1,1.32,2.32,1.32,3.56c0,3.26,0.19,20.54,0.19,22.58",
+                "M19.54,44.52c2.26,1.35,3.99,1.43,5.65,0.75c9.98-4.06,20.68-8.26,25.95-10.52",
+                "M89,13.31c0.16,0.23,0.22,0.87-0.15,1.25c-3.59,3.64-12.47,8.98-20.25,10.88",
+                "M65.39,9.25c0.8,0.8,1.32,2.11,1.32,3.38c0,0.85,0.02,14.84,0.02,17.42c0,7.45,1.4,9,13.98,9c11.92,0,13.79-1.92,13.79-8.77",
+                "M39.84,46.65c0.88,0.88,1.5,2.35,1.5,3.72c0,0.65,0.09,27.25,0,40.38c-0.03,3.95-0.05,6.68-0.08,7.11",
+                "M41.89,48.51c2.56-0.16,26.52-3.19,28.42-3.38c3.41-0.35,4.22,2.66,4.22,3.96c0,7.41-0.14,25.66-0.14,43.03c0,10.62-5.02,4.38-7.25,1.71",
+                "M42.5,63.24c8.74-1.07,23.27-2.4,30.94-2.88",
+                "M42.5,77.14c6.82-0.49,22.99-2.06,30.87-2.33"
+              ]
             }
           ]
         },
@@ -2092,6 +2930,31 @@
                 "memandang",
                 "benci"
               ]
+            },
+            {
+              "id": "n3_u8_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '酒' (Alcohol) following the stroke order.",
+              "promptId": "Tulis '酒' (Alcohol) sesuai urutan goresan.",
+              "japaneseText": "酒",
+              "furiganaText": "さか-",
+              "romajiText": "shu / saka",
+              "audioText": "さか-",
+              "correctAnswer": "酒",
+              "targetKanji": "酒",
+              "strokePathsSvg": [
+                "M20.21,16.92c3.72,1.26,9.61,5.68,10.54,7.65",
+                "M15.71,39.29c4.15,1.39,8.54,4.46,10.76,7.65",
+                "M14.25,84.1c2.12,0.53,3.47-0.08,4.53-1.47c3.09-4.03,6.19-8.96,9-14.1",
+                "M38.53,21.81c1.75,0.31,4.56,0.45,6.3,0.26c10.92-1.2,29.17-3.95,41.69-4.45c2.9-0.12,6.08,0.11,7.53,0.26",
+                "M42.95,39.12c0.65,0.68,1.15,2.1,1.16,3.03c0,0.93,0.02,44.72,0.02,45.18c0,0.46-0.06,2.92-0.06,3.88",
+                "M45.17,40.77c3.66-0.19,39.62-4.79,42.96-4.99c2.78-0.17,4.76,1.01,4.77,3.64c0.01,1.47-0.16,35.31-0.16,45.5c0,1.96,0,3.96-0.21,6.2",
+                "M56.58,23.06c0.75,0.75,1.13,1.61,1.2,3.13c0.72,16.56-1.03,28.94-9.57,36.05",
+                "M71.59,21.21c1.04,1.04,1.46,2.44,1.46,4.18c0,5.65,0.12,15.97,0.12,22.1c0,6.51,0.83,7.66,7.45,7.66c5.17,0,7.38-1.03,8.83-1.98",
+                "M45.96,72.79c9.54-0.54,35.79-3.04,45.31-3.42",
+                "M46.05,87.82c10.08-0.71,32.71-2.01,45.27-2.7"
+              ]
             }
           ]
         },
@@ -2188,6 +3051,30 @@
                 "menerima, menanggapi",
                 "Again, Further, Grow late",
                 "pantas, sesuai"
+              ]
+            },
+            {
+              "id": "n3_u8_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '面' (Face) following the stroke order.",
+              "promptId": "Tulis '面' (Face) sesuai urutan goresan.",
+              "japaneseText": "面",
+              "furiganaText": "おも",
+              "romajiText": "ben / omo",
+              "audioText": "おも",
+              "correctAnswer": "面",
+              "targetKanji": "面",
+              "strokePathsSvg": [
+                "M21.75,20.2c5,0.8,8.29,0.3,12.11-0.07C44.6,19.09,64.08,17.33,78,16.86c3.2-0.11,6.35-0.25,9.5,0.43",
+                "M51.63,22.5c0.03,0.4,0.06,1.04-0.06,1.61c-0.59,2.9-3.57,8.76-7.81,13.25",
+                "M15,40.23c1.51,1.51,2.38,3.27,2.53,4.95c1.11,12.15,2.13,25.88,3.37,41.69c0.13,1.68,0.27,3.39,0.41,5.13",
+                "M18.1,42.54c19.52-1.92,57.1-5.26,68.83-5.55c4.85-0.12,6.97,2.37,6.54,6.13c-1.33,11.55-3.4,25.85-6.28,40.79c-0.3,1.56-0.61,3.13-0.93,4.71",
+                "M38.75,42.5c0.88,0.88,1.47,2.37,1.5,3.75c0.25,11,0.75,27,1,39.5",
+                "M64.5,40c0.88,0.88,1.55,2.75,1.5,3.75c-0.38,7-1.38,32.25-1.75,40.75",
+                "M41.75,55c2.5,0,20-1.75,22.5-1.75",
+                "M42,70.75c4.25-0.5,18-1.5,21.5-1.75",
+                "M21.75,88c15.12-0.88,51.38-2.62,63.75-3"
               ]
             }
           ]
@@ -2299,6 +3186,33 @@
                 "Penuh",
                 "suru menekankan, menegaskan"
               ]
+            },
+            {
+              "id": "n3_u9_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '遅' (Back) following the stroke order.",
+              "promptId": "Tulis '遅' (Back) sesuai urutan goresan.",
+              "japaneseText": "遅",
+              "furiganaText": "おくらす",
+              "romajiText": "chi / okurasu",
+              "audioText": "おくらす",
+              "correctAnswer": "遅",
+              "targetKanji": "遅",
+              "strokePathsSvg": [
+                "M45.78,16.09c1.27,0.47,3.75,0.89,5.1,0.79c6.18-0.44,24.04-2.32,31.14-3c3.22-0.31,5.73-0.05,4.12,3.8c-1.12,2.7-1.84,4.72-2.79,9",
+                "M50.66,30.35c2.83-0.12,19.2-1.46,28.58-2.13c2.75-0.2,4.84-0.34,5.71-0.37",
+                "M48.43,17.25c0.82,0.75,1.25,2.09,1.24,3c-0.23,26.39-3.29,43.63-12.91,57.5",
+                "M59.79,35.59c1.65,1.19,4.26,4.91,4.68,6.77",
+                "M79.89,32.39c0.05,0.71-0.01,1.4-0.29,2.05c-1.35,3.06-2.85,5.43-5.67,9.01",
+                "M53.71,47.39c2.04,0.48,4.18,0.15,6.05-0.05c6.13-0.64,17.05-2.23,23.73-2.73c2.02-0.15,4.11-0.31,6.12,0.06",
+                "M55.18,58.44c1.52,0.62,3.62,0.15,5.18-0.01c5.92-0.58,16.37-1.83,22.26-2.15c1.55-0.08,3.19-0.21,4.71,0.17",
+                "M50.25,70.63c2.24,0.8,4.83,0.45,7.12,0.2c8.04-0.87,22.05-2.81,31.01-3.13c2.03-0.07,4.13-0.16,6.12,0.27",
+                "M70.65,48.56c0.83,0.83,1.02,2.06,1.02,3.56c0,6.51,0.14,15.5,0.07,28.88c-0.01,1.91-0.02,3.76-0.02,5.5",
+                "M20.25,18.75c3.88,1.88,10.03,7.71,11,10.63",
+                "M13.25,50.75c2.25,1,3.75,0.5,4.75,0.25s8.75-3.5,10.25-4s3.59,1.16,2.75,2.75c-7.25,13.75-8,9.25-0.25,19c1.04,1.31,0.75,2.75-0.75,4S21,81,19.5,81.5",
+                "M15.25,83.5c3-0.5,8.96-1.55,13.5-0.75c8.5,1.5,28.75,7,34.5,8.5c12.1,3.16,17.25,4.25,27.25,4.5"
+              ]
             }
           ]
         },
@@ -2396,6 +3310,36 @@
                 "Merapikan, Mengatur",
                 "mengendurkan, melepas"
               ]
+            },
+            {
+              "id": "n3_u9_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '箱' (Bin) following the stroke order.",
+              "promptId": "Tulis '箱' (Bin) sesuai urutan goresan.",
+              "japaneseText": "箱",
+              "furiganaText": "はこ",
+              "romajiText": "sou / hako",
+              "audioText": "はこ",
+              "correctAnswer": "箱",
+              "targetKanji": "箱",
+              "strokePathsSvg": [
+                "M29.5,14.25c0.06,0.88,0,1.71-0.24,2.56C28.02,21.18,22.9,30.97,16.75,37",
+                "M27.73,27.54c2.89,0,13.77-1.54,19-2.69c1.66-0.37,3.02-0.35,4.02-0.1",
+                "M35.62,29.88c1.44,1.28,5.07,6.6,5.43,8.59",
+                "M61.25,12.5c0.1,0.76,0.01,2.25-0.27,2.95C59.72,19.71,57,27,52.75,32.75",
+                "M60.98,23.16c8.63-0.42,18.95-2.91,25.4-3.73c1.7-0.21,2.87-0.43,4.25-0.09",
+                "M72.77,26c0.05,0.66,0.02,1.31-0.21,1.92c-1.19,3.2-2.57,6.58-5.82,10.2",
+                "M16.82,56.12c2.06,0.25,4.07,0.21,5.93-0.02c6.08-0.75,17.09-2.87,23.52-3.94C47.85,51.9,48.75,52,49.75,52",
+                "M34.97,42.5c0.95,0.95,1.31,2.38,1.31,3.61c0,2.39-0.14,32.14-0.18,45.27c-0.01,2.72-0.02,4.72-0.02,5.62",
+                "M35.5,55c0,1.12-0.25,1.85-0.53,2.53C30.87,67.56,22.57,79.6,14.54,86.47",
+                "M39.14,63.75c3.61,1.75,6.42,4.68,9.03,8.58",
+                "M58.19,47c1.03,1.03,1.66,2.77,1.66,4.18c0,1.17,0,29.72,0,41.07c0,2.3,0,3.9,0,4.41",
+                "M60.39,49.07c2.45-0.31,19.64-3.24,24.35-4c3.12-0.51,4.45,0.62,4.43,3.81c-0.03,5.99-0.28,27.9-0.28,42.51c0,1.36,0.09,2.61,0.09,3.85",
+                "M61.09,63.42c6.53-1.17,22.66-3.61,26.95-3.87",
+                "M60.81,77.34c7.08-1.02,20.38-3.09,27.25-3.51",
+                "M61.16,91.81c6.22-0.56,18.97-2.06,26.33-2.64"
+              ]
             }
           ]
         },
@@ -2492,6 +3436,35 @@
                 "Banish, Emit, Fire",
                 "suru melintasi",
                 "Menunjukkan"
+              ]
+            },
+            {
+              "id": "n3_u9_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '静' (Quiet) following the stroke order.",
+              "promptId": "Tulis '静' (Quiet) sesuai urutan goresan.",
+              "japaneseText": "静",
+              "furiganaText": "しず-",
+              "romajiText": "jou / shizu",
+              "audioText": "しず-",
+              "correctAnswer": "静",
+              "targetKanji": "静",
+              "strokePathsSvg": [
+                "M18.16,26.13c1.59,0.62,3.08,0.28,4.46,0.15c5.55-0.53,17.61-1.77,23-2.33c1.39-0.15,2.78-0.15,4.18-0.01",
+                "M33,13.13c1,1,1.47,2.24,1.47,3.44c0,0.47-0.01,19.66,0.04,27",
+                "M19.52,35.61c0.64,0.25,1.82,0.3,2.47,0.25c4.64-0.36,19.32-2.15,23.32-2.54c1.07-0.1,1.86-0.06,2.42-0.01",
+                "M11.13,46.74c2.07,0.56,4.16,0.23,6.24-0.04c8.57-1.1,20-2.44,28.02-3.22c1.86-0.18,4.49-0.36,6.11,0.02",
+                "M22.64,53.8c0.84,0.84,1.35,2.2,1.35,3.23c0,0.53,0.02,22.39,0.03,33.97c0,1.43,0,2.7,0,3.75",
+                "M24.84,55.13c1.43-0.12,12.89-1.52,17.03-2.05c3.26-0.42,4.36,0.6,4.23,3.79c-0.21,5.07-0.33,24.14-0.33,34.38c0,9.25-4.99,1.27-5.56,0.55",
+                "M25.09,65.72C29,65.12,39,64.38,44.7,63.87",
+                "M25.27,77.11c4.98-0.48,14.61-1.48,19.4-1.77",
+                "M65.77,13.25c0.03,0.52,0.16,1.38-0.06,2.08c-1.59,5.05-5.09,13.17-10.99,19.87",
+                "M64.11,23.35c2.03,0,13.5-2.04,15.59-2.5c2.8-0.61,3.8,1.64,2.51,3.55c-3.2,4.73-5.93,8.4-9.32,14.77",
+                "M55.98,41.73c1.89,0.52,3.91,0.66,6.01,0.33c10.76-1.68,15.76-2.06,24.92-2.84c2.28-0.19,3.5,1.26,3.17,3.68c-0.87,6.33-1.84,11.08-3.3,22.07",
+                "M53.05,55.3c2.33,0.45,4.86,0.2,7.46-0.12c9.3-1.16,23.95-2.77,32-3.32c2.46-0.17,5.25-0.24,7.46,0.09",
+                "M55.78,68c1.77,0.21,3.17,0.55,4.97,0.38c9.25-0.85,17.58-1.76,25.9-2.46c1.4-0.12,2.28-0.12,3.33-0.02",
+                "M71.76,42.94c0.9,0.9,1.5,2.31,1.5,3.98c0,13.73-0.18,39.15-0.18,43.83c0,8-5.65,0.17-6.72-1.01"
               ]
             }
           ]

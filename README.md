@@ -2,7 +2,7 @@
 
 > **Weightless Japanese Learning • 100% Free & Offline**
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline dengan isolasi progres per akun, lengkap dengan kurikulum JLPT N5–N1, 2.230 Kanji & 92 Kana, SRS SM-2, pengingat lokal, serta Home Screen Widget.
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline dengan isolasi progres per akun, lengkap dengan kurikulum JLPT N5–N1, 2.393 Kanji (100% Jōyō Kanji) & 92 Kana, SRS SM-2, pengingat lokal, serta Home Screen Widget.
 
 ---
 
@@ -12,10 +12,10 @@
   - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, Mode Tamu, & Logout) dengan isolasi progres per akun.
   - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`, v2 dengan `MIGRATION_1_2` eksplisit) dan *seed versioning* via `DataStore`.
 - **Kurikulum JLPT N5 – N1 Lengkap & Placement Test**
-  - Jalur belajar terstruktur (`LearningPathScreen`) mencakup **47 Unit & 134 Pelajaran** (`N5` & `N4`: 28 pelajaran/level; `N3`–`N1`: 26 pelajaran/level) serta mode **Legendary**.
+  - Jalur belajar terstruktur (`LearningPathScreen`) mencakup **47 Unit, 143 Pelajaran & 871 Soal** (`N5` & `N4`: 31 pelajaran/level; `N3`–`N1`: 27 pelajaran/level, minimal 3 pelajaran di setiap Unit 1–9 dan 6 variasi soal termasuk latihan menulis goresan KanjiVG) serta mode **Legendary**.
   - **Placement Test** (`PlacementTestEngine`) untuk langsung menempatkan pengguna ke level yang sesuai.
 - **Lab Aksara, Pencarian FTS & Kanvas Goresan**
-  - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.230 Kanji JLPT N5–N1** (`AksaraScreen`).
+  - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.393 Kanji** (mencakup **100% Jōyō Kanji resmi Jepang** + ekstra JLPT N5–N1) (`AksaraScreen`).
   - Pencarian cepat menggunakan **Room Full-Text Search (FTS)** (`KanjiFtsEntity`) dengan filter tab aktif, level JLPT, radikal, dan **Bookmark**.
   - Detail karakter (`KanjiDetailSheet`) dilengkapi kanvas latihan menulis (`FuwariStrokeCanvas`), parser SVG (`SvgPathParser`), pengaturan sensitivitas goresan (*Ketat / Normal / Santai*) di `StrokeValidator`, umpan balik haptik, serta tombol speaker TTS per bacaan (*Onyomi*/*Kunyomi*) & contoh kata (*compounds*).
 - **Dojo Latihan, SRS (SM-2) & Mode Listening / Dikte**
@@ -59,7 +59,7 @@ Fuwari/
 │       ├── main/
 │       │   ├── assets/
 │       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5_curriculum.json)
-│       │   │   └── kanji/        # Data 2.230 Kanji N1–N5 & 92 kana_strokes.json
+│       │   │   └── kanji/        # Data 2.393 Kanji (100% Jōyō + JLPT N1–N5) & 92 kana_strokes.json
 │       │   ├── java/io/github/haku47/fuwari/
 │       │   │   ├── core/         # DI, Perf/TTS, Security, Reminder, Stroke parser & validator
 │       │   │   ├── data/         # Room DB (v2), DAO, Entity, DTO, Repository
@@ -112,4 +112,4 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 ## Atribusi Data
 
 - Data Kanji JLPT N5–N1 dilengkapi menggunakan dataset [jlpt_kanji_json_msgpack](https://github.com/christianytan/jlpt_kanji_json_msgpack) / [kanjiapi.dev](https://kanjiapi.dev/) yang bersumber dari file kamus **EDICT** & **KANJIDIC** milik *Electronic Dictionary Research and Development Group (EDRDG)* serta daftar JLPT dari Jonathan Waller.
-- Data urutan goresan (*stroke order SVG*) untuk seluruh 92 Kana dan 2.230 Kanji JLPT N5–N1 bersumber dari proyek [KanjiVG](https://kanjivg.tagaini.net/) oleh Ulrich Apel (lisensi **Creative Commons Attribution-ShareAlike 3.0**).
+- Data urutan goresan (*stroke order SVG*) untuk seluruh 92 Kana dan 2.393 Kanji bersumber dari proyek [KanjiVG](https://kanjivg.tagaini.net/) oleh Ulrich Apel (lisensi **Creative Commons Attribution-ShareAlike 3.0**).

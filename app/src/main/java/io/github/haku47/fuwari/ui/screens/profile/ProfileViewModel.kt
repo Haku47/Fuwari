@@ -196,7 +196,7 @@ class ProfileViewModel(
     }
 
     private fun computeJlptProgress(completedLessonIds: List<String>): Map<String, Float> {
-        val totals = mapOf("N5" to 28, "N4" to 28, "N3" to 26, "N2" to 26, "N1" to 26)
+        val totals = mapOf("N5" to 31, "N4" to 31, "N3" to 27, "N2" to 27, "N1" to 27)
         return totals.mapValues { (level, total) ->
             val prefix = "${level.lowercase()}_"
             val done = completedLessonIds.count { it.startsWith(prefix) }

@@ -34,17 +34,25 @@ class AssetIntegrityTest {
             assertTrue(file.exists(), "Missing ${file.name}")
             val pack = json.decodeFromString<CurriculumPackDto>(file.readText())
             assertEquals(level.uppercase(), pack.jlptLevel)
-            assertTrue(pack.units.isNotEmpty(), "${file.name} has no units")
+            assertTrue(pack.units.size >= 9, "${file.name} should have at least 9 units")
 
-            for (unit in pack.units) {
+            pack.units.forEachIndexed { unitIdx, unit ->
                 assertTrue(allUnitIds.add(unit.id), "Duplicate unit id: ${unit.id}")
-                assertTrue(unit.lessons.isNotEmpty(), "Unit ${unit.id} has no lessons")
+                if (unitIdx < 9) {
+                    assertTrue(unit.lessons.size >= 3, "Unit ${unit.id} should have at least 3 lessons")
+                }
                 for (lesson in unit.lessons) {
                     assertTrue(allLessonIds.add(lesson.id), "Duplicate lesson id: ${lesson.id}")
-                    assertTrue(lesson.exercises.isNotEmpty(), "Lesson ${lesson.id} has no exercises")
+                    assertTrue(lesson.exercises.size >= 6, "Lesson ${lesson.id} should have at least 6 exercises")
                     for (ex in lesson.exercises) {
                         assertTrue(allExerciseIds.add(ex.id), "Duplicate exercise id: ${ex.id}")
                         assertTrue(ex.type.isNotBlank(), "Exercise ${ex.id} has blank type")
+                        if (ex.type == "KanjiOrKanaWriting") {
+                            assertTrue(
+                                ex.strokePathsSvg.isNotEmpty(),
+                                "KanjiOrKanaWriting ${ex.id} must have non-empty strokePathsSvg"
+                            )
+                        }
                     }
                 }
             }

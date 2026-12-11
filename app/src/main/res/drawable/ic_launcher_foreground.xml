@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft Cloud Drop Shadow -->
+    <path
+        android:fillColor="#141729"
+        android:pathData="M40,73 C31,73 25,67 25,59 C25,52 29,47 35,46 C37,38 44,33 54,33 C64,33 71,39 73,48 C78,50 82,54 82,61 C82,68 77,73 69,73 Z" />
+
+    <!-- Fuwa Cloud Body (Same iconic cloud shape, Sumi-Indigo themed) -->
+    <path
+        android:fillColor="#F3F4F8"
+        android:strokeColor="#6C7BFF"
+        android:strokeWidth="2.0"
+        android:pathData="M40,70 C31,70 25,64 25,56 C25,49 29,44 35,43 C37,35 44,30 54,30 C64,30 71,36 73,45 C78,47 82,51 82,58 C82,65 77,70 69,70 Z" />
+
+    <!-- Left Eye (Fuji Indigo Shadow) -->
+    <path
+        android:fillColor="#4B56CC"
+        android:pathData="M44,51 A2.6,2.6 0 1,1 44,56.2 A2.6,2.6 0 1,1 44,51 Z" />
+
+    <!-- Right Eye (Fuji Indigo Shadow) -->
+    <path
+        android:fillColor="#4B56CC"
+        android:pathData="M64,51 A2.6,2.6 0 1,1 64,56.2 A2.6,2.6 0 1,1 64,51 Z" />
+
+    <!-- Smile Mouth -->
+    <path
+        android:strokeColor="#4B56CC"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M50,58 Q54,62.5 58,58" />
+
+    <!-- Rosy Cheeks (Sakura Coral) -->
+    <path
+        android:fillColor="#FF6B8B"
+        android:pathData="M39,56 A2.2,2.2 0 1,1 39,60.4 A2.2,2.2 0 1,1 39,56 Z" />
+    <path
+        android:fillColor="#FF6B8B"
+        android:pathData="M69,56 A2.2,2.2 0 1,1 69,60.4 A2.2,2.2 0 1,1 69,56 Z" />
+</vector>

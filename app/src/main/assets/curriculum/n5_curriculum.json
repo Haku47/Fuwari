@@ -68,6 +68,81 @@
                 "ありがとう",
                 "すみません"
               ]
+            },
+            {
+              "id": "n5_u1_l1_mc_4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '七'?",
+              "promptId": "Apa arti dari '七'?",
+              "japaneseText": "七",
+              "furiganaText": "なな",
+              "romajiText": "shichi / nana",
+              "audioText": "なな",
+              "correctAnswer": "Seven",
+              "options": [
+                "Day",
+                "Person",
+                "One",
+                "Seven"
+              ],
+              "targetKanji": "七"
+            },
+            {
+              "id": "n5_u1_l1_read_5",
+              "orderIndex": 5,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '六' (Six).",
+              "promptId": "Pilih cara baca untuk '六' (Enam).",
+              "japaneseText": "六",
+              "furiganaText": "む",
+              "romajiText": "roku / muttsu",
+              "audioText": "む",
+              "correctAnswer": "む",
+              "options": [
+                "ち",
+                "む",
+                "ヒャク",
+                "ひと"
+              ],
+              "targetKanji": "六"
+            },
+            {
+              "id": "n5_u1_l1_listen_6",
+              "orderIndex": 6,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "万",
+              "furiganaText": "マン",
+              "romajiText": "man",
+              "audioText": "マン",
+              "correctAnswer": "万",
+              "options": [
+                "万",
+                "二",
+                "五",
+                "七"
+              ],
+              "targetKanji": "万"
+            },
+            {
+              "id": "n5_u1_l1_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '三' (Three) following the stroke order.",
+              "promptId": "Tulis '三' (Tiga) sesuai urutan goresan.",
+              "japaneseText": "三",
+              "furiganaText": "み",
+              "romajiText": "san / mittsu",
+              "audioText": "み",
+              "correctAnswer": "三",
+              "targetKanji": "三",
+              "strokePathsSvg": [
+                "M27.5,23.65c3.09,0.73,6.29,0.36,9.4,0.06c10.2-1,27-2.94,38.97-3.57c3.06-0.16,6.09-0.2,9.14,0.23",
+                "M28.75,55.14c3.13,0.76,6.46,0.43,9.64,0.2c10.03-0.72,23.97-2.63,34.73-3.12c2.7-0.12,5.45-0.16,8.13,0.3",
+                "M13,87.83c3.94,1.01,7.72,0.96,11.75,0.72c18.41-1.07,41.27-3.39,61.12-4.07c3.63-0.13,7.2-0.1,10.75,0.78"
+              ]
             }
           ]
         },
@@ -106,6 +181,228 @@
                 "先生": "Guru",
                 "日本人": "Orang Jepang"
               }
+            },
+            {
+              "id": "n5_u1_l2_mc_3",
+              "orderIndex": 3,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '万'?",
+              "promptId": "Apa arti dari '万'?",
+              "japaneseText": "万",
+              "furiganaText": "マン",
+              "romajiText": "man",
+              "audioText": "マン",
+              "correctAnswer": "Ten thousand",
+              "options": [
+                "Six",
+                "Ten thousand",
+                "Nine",
+                "Seven"
+              ],
+              "targetKanji": "万"
+            },
+            {
+              "id": "n5_u1_l2_read_4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '五' (Five).",
+              "promptId": "Pilih cara baca untuk '五' (Lima).",
+              "japaneseText": "五",
+              "furiganaText": "いつ",
+              "romajiText": "go / itsutsu",
+              "audioText": "いつ",
+              "correctAnswer": "いつ",
+              "options": [
+                "よ",
+                "ヒャク",
+                "や",
+                "いつ"
+              ],
+              "targetKanji": "五"
+            },
+            {
+              "id": "n5_u1_l2_listen_5",
+              "orderIndex": 5,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "人",
+              "furiganaText": "ひと",
+              "romajiText": "jin / hito",
+              "audioText": "ひと",
+              "correctAnswer": "人",
+              "options": [
+                "千",
+                "円",
+                "人",
+                "日"
+              ],
+              "targetKanji": "人"
+            },
+            {
+              "id": "n5_u1_l2_fib_6",
+              "orderIndex": 6,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Day' (ひ).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Hari' (ひ).",
+              "japaneseText": "___ (ひ)",
+              "furiganaText": "ひ",
+              "romajiText": "nichi / hi",
+              "audioText": "ひ",
+              "correctAnswer": "日",
+              "options": [
+                "二",
+                "日",
+                "五",
+                "十"
+              ],
+              "targetKanji": "日",
+              "hintEn": "Meaning: Day",
+              "hintId": "Arti: Hari"
+            },
+            {
+              "id": "n5_u1_l2_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '万' (Ten thousand) following the stroke order.",
+              "promptId": "Tulis '万' (Puluh ribu) sesuai urutan goresan.",
+              "japaneseText": "万",
+              "furiganaText": "マン",
+              "romajiText": "man",
+              "audioText": "マン",
+              "correctAnswer": "万",
+              "targetKanji": "万",
+              "strokePathsSvg": [
+                "M14.38,24.73c2.3,0.54,6.52,0.78,8.81,0.54c21.57-2.27,44.44-5.64,64.9-5.98c3.83-0.06,6.12,0.26,8.04,0.53",
+                "M51,41.5c1.45,0.7,3.19,1.43,5.19,1.74c7.31,1.14,17.05,1.94,22.64,1.5c4.64-0.37,6.38,1.08,5.17,4.73C77.88,68,72.75,78.75,63.87,90.4c-7.6,9.97-10.12,3.22-12.62,0.2",
+                "M51.75,25.5c0.5,2,0.22,3.78-0.21,5.89C48.95,43.8,34.75,73.38,13.56,87.97"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n5_u1_l3",
+          "orderIndex": 3,
+          "titleEn": "Polite Phrases & Daily Expressions",
+          "titleId": "Ungkapan Sopan & Sehari-hari",
+          "xpReward": 25,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n5_u1_l3_mc_1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '火'?",
+              "promptId": "Apa arti dari '火'?",
+              "japaneseText": "火",
+              "furiganaText": "ひ",
+              "romajiText": "ka / hi",
+              "audioText": "ひ",
+              "correctAnswer": "Fire",
+              "options": [
+                "Nine",
+                "After",
+                "Hundred",
+                "Fire"
+              ],
+              "targetKanji": "火"
+            },
+            {
+              "id": "n5_u1_l3_read_2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '国' (Country).",
+              "promptId": "Pilih cara baca untuk '国' (Negara).",
+              "japaneseText": "国",
+              "furiganaText": "くに",
+              "romajiText": "koku / kuni",
+              "audioText": "くに",
+              "correctAnswer": "くに",
+              "options": [
+                "かたる",
+                "とし",
+                "くに",
+                "まなぶ"
+              ],
+              "targetKanji": "国"
+            },
+            {
+              "id": "n5_u1_l3_listen_3",
+              "orderIndex": 3,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "口",
+              "furiganaText": "くち",
+              "romajiText": "kou / kuchi",
+              "audioText": "くち",
+              "correctAnswer": "口",
+              "options": [
+                "入",
+                "前",
+                "友",
+                "口"
+              ],
+              "targetKanji": "口"
+            },
+            {
+              "id": "n5_u1_l3_fib_4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Life' (いきる).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Hidup' (いきる).",
+              "japaneseText": "___ (いきる)",
+              "furiganaText": "いきる",
+              "romajiText": "sei / ikiru",
+              "audioText": "いきる",
+              "correctAnswer": "生",
+              "options": [
+                "生",
+                "午",
+                "学",
+                "天"
+              ],
+              "targetKanji": "生",
+              "hintEn": "Meaning: Life",
+              "hintId": "Arti: Hidup"
+            },
+            {
+              "id": "n5_u1_l3_pair_5",
+              "orderIndex": 5,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "本": "Book",
+                "前": "Before",
+                "耳": "Ear",
+                "東": "East"
+              }
+            },
+            {
+              "id": "n5_u1_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '半' (Half) following the stroke order.",
+              "promptId": "Tulis '半' (Setengah) sesuai urutan goresan.",
+              "japaneseText": "半",
+              "furiganaText": "なかば",
+              "romajiText": "han / nakaba",
+              "audioText": "なかば",
+              "correctAnswer": "半",
+              "targetKanji": "半",
+              "strokePathsSvg": [
+                "M26.02,22.58c3.9,2.41,10.07,9.89,11.04,13.63",
+                "M82.75,18.75c0.16,1.19-0.39,2.25-1.01,3.2c-2.57,3.96-7.16,8.76-12.62,12.92",
+                "M28.3,48.57c1.78,0.38,5.07,0.21,6.83,0.03c10.62-1.09,29.12-2.99,38.5-3.67c2.97-0.22,4.75-0.17,6.24,0.02",
+                "M13.5,67.22c2.25,0.91,6.85,1.03,9.22,0.78c18.28-1.87,40.4-3.58,62.61-4.38c4-0.14,6.41,0.25,8.42,0.52",
+                "M52.67,11.5c1.23,1.23,1.85,3.17,1.85,4.4c0,7.6,0.1,54.35,0.1,75.1c0,3.18-0.07,5.46-0.11,6.5"
+              ]
             }
           ]
         }
@@ -157,6 +454,357 @@
                 "三": "さん (san)",
                 "四": "よん (yon)"
               }
+            },
+            {
+              "id": "n5_u2_l1_mc_3",
+              "orderIndex": 3,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '下'?",
+              "promptId": "Apa arti dari '下'?",
+              "japaneseText": "下",
+              "furiganaText": "した",
+              "romajiText": "ka / shita",
+              "audioText": "した",
+              "correctAnswer": "Below",
+              "options": [
+                "Below",
+                "Soil",
+                "Tree",
+                "Book"
+              ],
+              "targetKanji": "下"
+            },
+            {
+              "id": "n5_u2_l1_read_4",
+              "orderIndex": 4,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '木' (Tree).",
+              "promptId": "Pilih cara baca untuk '木' (Pohon).",
+              "japaneseText": "木",
+              "furiganaText": "き",
+              "romajiText": "moku / ki",
+              "audioText": "き",
+              "correctAnswer": "き",
+              "options": [
+                "マン",
+                "き",
+                "かたる",
+                "みず"
+              ],
+              "targetKanji": "木"
+            },
+            {
+              "id": "n5_u2_l1_listen_5",
+              "orderIndex": 5,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "月",
+              "furiganaText": "つき",
+              "romajiText": "getsu / tsuki",
+              "audioText": "つき",
+              "correctAnswer": "月",
+              "options": [
+                "月",
+                "上",
+                "水",
+                "火"
+              ],
+              "targetKanji": "月"
+            },
+            {
+              "id": "n5_u2_l1_fib_6",
+              "orderIndex": 6,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Day' (ひ).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Hari' (ひ).",
+              "japaneseText": "___ (ひ)",
+              "furiganaText": "ひ",
+              "romajiText": "nichi / hi",
+              "audioText": "ひ",
+              "correctAnswer": "日",
+              "options": [
+                "語",
+                "日",
+                "年",
+                "人"
+              ],
+              "targetKanji": "日",
+              "hintEn": "Meaning: Day",
+              "hintId": "Arti: Hari"
+            },
+            {
+              "id": "n5_u2_l1_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '上' (Above) following the stroke order.",
+              "promptId": "Tulis '上' (Atas) sesuai urutan goresan.",
+              "japaneseText": "上",
+              "furiganaText": "うえ",
+              "romajiText": "jou / ue",
+              "audioText": "うえ",
+              "correctAnswer": "上",
+              "targetKanji": "上",
+              "strokePathsSvg": [
+                "M52.31,15.88c1.15,1.15,2.01,3.12,2.01,5.12c0,0.82-0.22,63.62-0.25,64.63",
+                "M58,44.75c7-0.62,14.25-2.5,17.75-3c1.38-0.2,3.5-0.38,4.75,0",
+                "M13.38,88.28c3.6,1.15,7.45,0.62,11.13,0.34c16.23-1.23,41.16-2.66,60.24-2.92c3.65-0.05,7.47-0.32,11,0.82"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n5_u2_l2",
+          "orderIndex": 2,
+          "titleEn": "Days, Dates & Counting Kanji",
+          "titleId": "Kanji Hari, Tanggal & Bilangan",
+          "xpReward": 25,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "n5_u2_l2_mc_1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '大'?",
+              "promptId": "Apa arti dari '大'?",
+              "japaneseText": "大",
+              "furiganaText": "おおきい",
+              "romajiText": "dai / ookii",
+              "audioText": "おおきい",
+              "correctAnswer": "Big",
+              "options": [
+                "South",
+                "Big",
+                "See",
+                "Cheap"
+              ],
+              "targetKanji": "大"
+            },
+            {
+              "id": "n5_u2_l2_read_2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '女' (Female).",
+              "promptId": "Pilih cara baca untuk '女' (Perempuan).",
+              "japaneseText": "女",
+              "furiganaText": "おんな",
+              "romajiText": "jo / onna",
+              "audioText": "おんな",
+              "correctAnswer": "おんな",
+              "options": [
+                "にし",
+                "たつ",
+                "いま",
+                "おんな"
+              ],
+              "targetKanji": "女"
+            },
+            {
+              "id": "n5_u2_l2_listen_3",
+              "orderIndex": 3,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "中",
+              "furiganaText": "なか",
+              "romajiText": "chuu / naka",
+              "audioText": "なか",
+              "correctAnswer": "中",
+              "options": [
+                "年",
+                "中",
+                "気",
+                "小"
+              ],
+              "targetKanji": "中"
+            },
+            {
+              "id": "n5_u2_l2_fib_4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Capital' (キョウ).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Ibu kota' (キョウ).",
+              "japaneseText": "___ (キョウ)",
+              "furiganaText": "キョウ",
+              "romajiText": "kyou",
+              "audioText": "キョウ",
+              "correctAnswer": "京",
+              "options": [
+                "男",
+                "京",
+                "天",
+                "万"
+              ],
+              "targetKanji": "京",
+              "hintEn": "Meaning: Capital",
+              "hintId": "Arti: Ibu kota"
+            },
+            {
+              "id": "n5_u2_l2_pair_5",
+              "orderIndex": 5,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "見": "See",
+                "長": "Long",
+                "金": "Gold",
+                "百": "Hundred"
+              }
+            },
+            {
+              "id": "n5_u2_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '出' (Exit) following the stroke order.",
+              "promptId": "Tulis '出' (Keluar) sesuai urutan goresan.",
+              "japaneseText": "出",
+              "furiganaText": "でる",
+              "romajiText": "shutsu / deru",
+              "audioText": "でる",
+              "correctAnswer": "出",
+              "targetKanji": "出",
+              "strokePathsSvg": [
+                "M52.76,13.38c1.42,1.42,1.86,2.91,1.86,5.31c0,3.18,0.19,61.81,0.19,68.31",
+                "M29.02,36.13c0.98,1.12,1.23,2.87,1.06,4.04c-0.4,2.82-1.02,7.67-2.78,13.4c-0.43,1.41,0.07,2.84,1.55,2.39c10.61-3.24,33.9-5.33,55.97-6.28",
+                "M86.31,30.63c0.94,1.37,1.17,3,0.94,4.87c-0.62,5.12-0.86,7.07-1.66,13.48c-0.15,1.19-0.34,1.9-0.51,3.4",
+                "M25.27,71.13c1.11,1.11,1.6,2.74,1.31,4.29c-0.53,2.8-1.27,8.92-3.03,14.65c-0.43,1.41,0.57,3.11,2.05,2.64c12.9-4.08,41.9-6.21,59.47-7.03",
+                "M85.06,66.88c1.06,1.49,1.56,3.12,1.44,5.37c-0.27,4.8-0.23,9.14-0.45,13.51c-0.08,1.54-0.17,3.17-0.3,4.99"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n5_u2_l3",
+          "orderIndex": 3,
+          "titleEn": "N5 Foundation Kanji Writing",
+          "titleId": "Latihan Menulis Kanji Dasar N5",
+          "xpReward": 30,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "n5_u2_l3_mc_1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '人'?",
+              "promptId": "Apa arti dari '人'?",
+              "japaneseText": "人",
+              "furiganaText": "ひと",
+              "romajiText": "jin / hito",
+              "audioText": "ひと",
+              "correctAnswer": "Person",
+              "options": [
+                "Before",
+                "Sky",
+                "Person",
+                "Nine"
+              ],
+              "targetKanji": "人"
+            },
+            {
+              "id": "n5_u2_l3_read_2",
+              "orderIndex": 2,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '目' (Eye).",
+              "promptId": "Pilih cara baca untuk '目' (Mata).",
+              "japaneseText": "目",
+              "furiganaText": "め",
+              "romajiText": "moku / me",
+              "audioText": "め",
+              "correctAnswer": "め",
+              "options": [
+                "あたらしい",
+                "め",
+                "ふた",
+                "ちから"
+              ],
+              "targetKanji": "目"
+            },
+            {
+              "id": "n5_u2_l3_listen_3",
+              "orderIndex": 3,
+              "type": "KanaOrKanjiListen",
+              "promptEn": "Listen and choose the matching Kanji.",
+              "promptId": "Dengarkan lalu pilih Kanji yang sesuai.",
+              "japaneseText": "休",
+              "furiganaText": "やすむ",
+              "romajiText": "kyuu / yasumu",
+              "audioText": "やすむ",
+              "correctAnswer": "休",
+              "options": [
+                "今",
+                "小",
+                "休",
+                "生"
+              ],
+              "targetKanji": "休"
+            },
+            {
+              "id": "n5_u2_l3_fib_4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete with the Kanji for 'Small' (ちいさい).",
+              "promptId": "Lengkapi dengan Kanji untuk 'Kecil' (ちいさい).",
+              "japaneseText": "___ (ちいさい)",
+              "furiganaText": "ちいさい",
+              "romajiText": "shou / chiisai",
+              "audioText": "ちいさい",
+              "correctAnswer": "小",
+              "options": [
+                "気",
+                "車",
+                "小",
+                "長"
+              ],
+              "targetKanji": "小",
+              "hintEn": "Meaning: Small",
+              "hintId": "Arti: Kecil"
+            },
+            {
+              "id": "n5_u2_l3_pair_5",
+              "orderIndex": 5,
+              "type": "PairMatching",
+              "promptEn": "Match each Kanji with its meaning.",
+              "promptId": "Pasangkan setiap Kanji dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "水": "Water",
+                "山": "Mountain",
+                "西": "West",
+                "男": "Male"
+              }
+            },
+            {
+              "id": "n5_u2_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '京' (Capital) following the stroke order.",
+              "promptId": "Tulis '京' (Ibu kota) sesuai urutan goresan.",
+              "japaneseText": "京",
+              "furiganaText": "キョウ",
+              "romajiText": "kyou",
+              "audioText": "キョウ",
+              "correctAnswer": "京",
+              "targetKanji": "京",
+              "strokePathsSvg": [
+                "M51.44,10.92c1.26,1.26,2.06,2.71,2.06,4.81c0,2.95-0.14,7.52-0.14,9.32",
+                "M15.5,29.55c3.14,0.45,6.19,0.83,9.45,0.35c21.67-3.15,42.67-5.78,58.93-6.57c3.66-0.18,5.53-0.04,8.26,0.5",
+                "M30.3,41.57c1.06,1.06,1.73,2.17,1.87,2.7c0.84,3.2,1.83,9.56,2.92,15.71c0.21,1.18,0.43,1.85,0.66,3.01",
+                "M33.27,43.15c12.23-1.9,31.7-4.88,37.48-5.4C73.54,37.5,76.12,40.08,75,43c-0.95,2.47-2.79,8.86-4.03,12.08",
+                "M36.21,60.53c8.92-1.28,21.37-2.65,32.54-4.03c1.37-0.17,3.25-0.38,4.5-0.25",
+                "M53.52,65.33c0.98,1.17,1.51,2.79,1.51,4.77c0,4.9-0.26,17.4-0.26,21.62c0,9.03-6.71,1-8.21-0.25",
+                "M31.75,73.25c0.12,0.91-0.01,1.79-0.39,2.62c-1.54,3.89-6.74,10.21-13.86,15.38",
+                "M76.12,73.5c5.14,4.19,11.06,10.83,13.38,16.25"
+              ]
             }
           ]
         }
@@ -267,6 +915,29 @@
                 "Hebat",
                 "Umur berapa?(sopan)"
               ]
+            },
+            {
+              "id": "n5_u3_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '学' (Study) following the stroke order.",
+              "promptId": "Tulis '学' (Belajar) sesuai urutan goresan.",
+              "japaneseText": "学",
+              "furiganaText": "まなぶ",
+              "romajiText": "gaku / manabu",
+              "audioText": "まなぶ",
+              "correctAnswer": "学",
+              "targetKanji": "学",
+              "strokePathsSvg": [
+                "M29.5,17.25c3.5,3,6.5,7.25,7.75,9.75",
+                "M49,12c1.25,2,4.75,8.25,5.25,11.5",
+                "M75,11c0.25,1.75-0.12,2.75-0.75,4.25c-1.29,3.1-4.25,7.38-6.5,9.75",
+                "M21.25,33.75c-0.12,4.75-2,12.5-3.75,16.25",
+                "M23.5,36.5c17-1.62,42.38-5.5,60-5.75c9.5-0.13,4.12,5.12,0,9",
+                "M37.25,46.5c1,0.25,3.75,0.25,5.5-0.25s18.25-4,20-4s2.75,0.75,1,2.25S54.5,53.5,53,54.75",
+                "M50.75,55.75c4,8.75,7.18,24.67,1.75,38c-2.75,6.75-7.75,1.25-9.75-2",
+                "M15.75,67.75c1.75,1,4.64,1.36,7.5,1c15.88-2,44.43-6.25,61.37-5.5c2.5,0.11,4.72,0.25,6.39,1"
+              ]
             }
           ]
         },
@@ -364,6 +1035,27 @@
                 "Kereta listrik",
                 "Ikan gabus"
               ]
+            },
+            {
+              "id": "n5_u3_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '先' (Previous) following the stroke order.",
+              "promptId": "Tulis '先' (Dulu) sesuai urutan goresan.",
+              "japaneseText": "先",
+              "furiganaText": "さき",
+              "romajiText": "sen / saki",
+              "audioText": "さき",
+              "correctAnswer": "先",
+              "targetKanji": "先",
+              "strokePathsSvg": [
+                "M37.51,21c0.07,0.62,0.15,1.61-0.14,2.49C35.25,29.88,31.62,37.38,24.5,45",
+                "M38.13,32.04c1.5,0.09,3.95-0.16,4.64-0.22c6.48-0.57,20.36-1.82,27.82-2.94c1.65-0.25,3.66-0.13,5.16,0.27",
+                "M52.81,12.38c1.28,1.28,2.01,3.12,2.01,4.75c0,0.75-0.05,31.92-0.07,32.87",
+                "M15.88,53.26c3.42,0.98,7.15,0.5,10.62,0.22c15.99-1.3,38.99-3.55,59-4.4c2.94-0.13,5.84-0.03,8.75,0.47",
+                "M45.18,55.68c0.32,1.45,0.15,2.48-0.15,3.85C43.24,67.65,35,86.62,20,96.38",
+                "M60.49,53.62c1.07,1.07,1.38,2.71,1.38,4.98c0,7.78-0.22,14.88-0.22,21.89c0,15.14,1.1,16.04,15.85,16.04c14.62,0,15.64-1.78,15.64-11.29"
+              ]
             }
           ]
         },
@@ -460,6 +1152,28 @@
                 "Italia",
                 "Memanjat",
                 "Kereta bawah tanah"
+              ]
+            },
+            {
+              "id": "n5_u3_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '何' (What) following the stroke order.",
+              "promptId": "Tulis '何' (Apa) sesuai urutan goresan.",
+              "japaneseText": "何",
+              "furiganaText": "なに",
+              "romajiText": "nani / nan",
+              "audioText": "なに",
+              "correctAnswer": "何",
+              "targetKanji": "何",
+              "strokePathsSvg": [
+                "M32.5,13.75c0.23,2.1-0.19,3.81-0.8,5.66c-3.95,11.84-9.67,23.37-20.45,37.34",
+                "M26.76,36.5c1.24,1.5,1.54,3.04,1.54,5.5c0,9.46-0.13,30.79-0.17,44.62c-0.01,2.6-0.01,4.94-0.01,6.88",
+                "M38.88,26.64c1.74,0.5,4.68,0.67,6.41,0.5c13.21-1.27,33.84-4.77,46.26-5.86c2.88-0.25,4.63,0.24,6.08,0.49",
+                "M40.87,44c0.75,0.75,1.26,1.62,1.36,2.21c0.67,4.06,1.44,10.16,2.25,16.3c0.27,2.04,0.26,2.01,0.47,3.75",
+                "M43.27,45.6c6.28-1.17,15.14-2.97,19.73-3.72c3.13-0.51,4.4,0.31,3.68,3.51c-0.86,3.86-2.49,10.33-3.28,14.14",
+                "M45.59,63.17c3.71-0.39,9.45-1.24,14.45-1.85c1.89-0.23,3.82-0.47,5.75-0.69",
+                "M83.25,24.75c1,1,1.74,2.18,1.81,4.99c0.33,13.52-0.21,56.44-0.21,61.04c0,10.71-6.35,2.71-9.18-0.77"
               ]
             }
           ]
@@ -571,6 +1285,25 @@
                 "Mie jepang ukuran besar",
                 "2 hari yang lalu , kemarin lusa"
               ]
+            },
+            {
+              "id": "n5_u4_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '分' (Minute) following the stroke order.",
+              "promptId": "Tulis '分' (Menit) sesuai urutan goresan.",
+              "japaneseText": "分",
+              "furiganaText": "わける",
+              "romajiText": "fun / wakaru",
+              "audioText": "わける",
+              "correctAnswer": "分",
+              "targetKanji": "分",
+              "strokePathsSvg": [
+                "M41.12,19.38c0.25,1.24-0.44,3.01-1.1,4.08C34.31,32.72,27.13,40.62,13,51.25",
+                "M54.69,13.75c7.56-0.12,20.68,19.17,29.41,25.95c3.07,2.39,6.02,4.05,10.4,5.3",
+                "M29.35,55.37c2.42,0.83,4.97,0.75,7.42,0.37c11.06-1.7,28.87-5.3,34.1-5.76c3.69-0.33,5.08,1.48,4.88,3.77c-0.54,6.05-5.94,29.03-10.5,36.3c-4.99,7.96-5.74,4.21-9.84-0.49",
+                "M49.12,57.25c0.15,1.49,0.06,2.72-0.56,4.08C43.5,72.5,35.75,82,22.5,90.75"
+              ]
             }
           ]
         },
@@ -668,6 +1401,26 @@
                 "Merayap",
                 "Sepeda"
               ]
+            },
+            {
+              "id": "n5_u4_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '右' (Right) following the stroke order.",
+              "promptId": "Tulis '右' (Kanan) sesuai urutan goresan.",
+              "japaneseText": "右",
+              "furiganaText": "みぎ",
+              "romajiText": "u / migi",
+              "audioText": "みぎ",
+              "correctAnswer": "右",
+              "targetKanji": "右",
+              "strokePathsSvg": [
+                "M53.5,21.5c0.62,1.12,0.69,2.23,0.25,4C49.62,42,39.5,61,25.25,74.25",
+                "M13,42.15c1.9,0.56,5.9,0.52,7.79,0.34c23.41-2.24,49.76-5.74,67.67-6.3c3.24-0.1,6.45,0.31,9.17,0.81",
+                "M41.75,66.5c0.75,0.75,1.35,1.93,1.54,2.95c0.94,5,2.38,16.66,3.07,22.76c0.24,2.15,0.39,2.8,0.39,3.54",
+                "M43.25,68c5.25-0.5,29.75-3.25,37-3.75c1.75-0.12,3.24,1.52,3,2.75c-1,5.12-3.38,18-4.5,23.25",
+                "M47,93.25c5.79-0.2,19.51-1.58,28.25-2.23c2.21-0.17,4.18-0.27,5.75-0.27"
+              ]
             }
           ]
         },
@@ -764,6 +1517,32 @@
                 "Atas",
                 "Pekerjaan rumah / PR",
                 "Badan"
+              ]
+            },
+            {
+              "id": "n5_u4_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '週' (Week) following the stroke order.",
+              "promptId": "Tulis '週' (Minggu (Pekan)) sesuai urutan goresan.",
+              "japaneseText": "週",
+              "furiganaText": "シュウ",
+              "romajiText": "shuu",
+              "audioText": "シュウ",
+              "correctAnswer": "週",
+              "targetKanji": "週",
+              "strokePathsSvg": [
+                "M45.93,17.66c1.02,1.02,1.67,2.55,1.67,4.3c0,21.04,2.53,45.54-8.1,58.79",
+                "M48.49,18.95c9.79-1.25,32.29-4.39,33.41-4.45c4.34-0.24,5.42,1.26,5.42,5.64c0,1.93,0.17,52.16,0.17,56.6c0,9.53-5.28,4.86-8.4,1.69",
+                "M55.43,31.42c0.83,0.25,2.88,0.54,3.72,0.51c4.54-0.18,13.51-1.92,16.84-2.23c1.39-0.13,2.22-0.07,2.91,0.03",
+                "M65.84,22.3c0.99,0.99,1.51,2.32,1.51,3.39c0,3.19-0.07,10.44-0.07,16.81",
+                "M53.61,44.53c1,0.35,2.64,0.41,4.31,0.23C65,44,70.38,43.38,77.01,42.4c1.84-0.27,3.25-0.4,4.81-0.26",
+                "M56.17,53.75c1.08,0.75,1.6,2.01,1.71,2.97c0.5,4.53,1.05,6.63,1.48,10.27c0.17,1.46,0.3,2.58,0.34,2.94",
+                "M58.6,55.4c5.86-1.39,13.69-2.83,16.29-3.02c1.73-0.13,2.48,1,2.28,2.58c-0.38,2.92-1.34,5.94-2.12,9.61",
+                "M60.65,67.64c2.32-0.44,8.3-1.1,13.1-1.63c1.43-0.16,2.69-0.28,3.61-0.34",
+                "M20.71,19c3.1,1.41,8.02,5.8,8.79,8",
+                "M13.25,54.95c2.25,0.92,4.29,0.84,5.25,0.48c2.5-0.93,8.31-4.06,9.75-4.68c2.88-1.24,4.14,0.9,1.5,3.78c-6.38,6.98-6,8.23-0.75,14.1c1.83,2.04,2.03,3.44-1.5,6.12c-5.25,4-7.5,5.75-10.75,8.5",
+                "M13.75,85.75c4.12-0.88,10.41-0.97,15-0.5c7.25,0.75,29.97,5.13,34.5,6c13,2.5,21.25,4.5,30.25,2.75"
               ]
             }
           ]
@@ -875,6 +1654,25 @@
                 "Pintu masuk",
                 "Pakaian anak"
               ]
+            },
+            {
+              "id": "n5_u5_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '天' (Heaven) following the stroke order.",
+              "promptId": "Tulis '天' (Langit) sesuai urutan goresan.",
+              "japaneseText": "天",
+              "furiganaText": "あめ",
+              "romajiText": "ten / ame",
+              "audioText": "あめ",
+              "correctAnswer": "天",
+              "targetKanji": "天",
+              "strokePathsSvg": [
+                "M21.63,24.83c1.81,0.46,5.14,0.4,6.94,0.21c14.55-1.53,35.18-4.16,50.1-5.25c3.01-0.22,4.83,0.22,6.34,0.45",
+                "M25.31,51.64c2.09,0.31,3.47,0.4,5.94,0.11c10.62-1.25,35.88-4.38,45.96-4.93c1.74-0.1,3.62,0.03,5.99,0.45",
+                "M50.32,26c0.68,1,1.3,3.43,1.29,5.37c-0.24,30.51-14.86,50.88-33.86,60.25",
+                "M50.1,51.39C58.71,60,75.07,78.48,86.59,87.05c2.33,1.73,4.41,3.08,7.91,4.2"
+              ]
             }
           ]
         },
@@ -972,6 +1770,27 @@
                 "Semangkuk Nasi dan tempura",
                 "Maple"
               ]
+            },
+            {
+              "id": "n5_u5_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '名' (Name) following the stroke order.",
+              "promptId": "Tulis '名' (Nama) sesuai urutan goresan.",
+              "japaneseText": "名",
+              "furiganaText": "な",
+              "romajiText": "mei / na",
+              "audioText": "な",
+              "correctAnswer": "名",
+              "targetKanji": "名",
+              "strokePathsSvg": [
+                "M54.2,12.64c0.3,1.61-0.07,2.99-0.69,4.24c-3.49,7.13-13.28,19.29-25.96,27.54",
+                "M53.25,24.16c0.88,0.47,1.95,0.5,3.28,0.37c4.37-0.43,11.99-2.47,17.81-4.1c4.18-1.17,5.46,1.02,4.41,3.51C72.25,39.38,43.88,69.62,16,77.5",
+                "M43.62,40.88c3.62,2,8,6,9.68,9.58",
+                "M42,67.81c0.91,0.91,1.62,2.19,1.83,3.33c0.5,2.82,2.15,14.38,3.05,20.86c0.3,2.12,0.52,3.7,0.59,4.25",
+                "M44.53,69.52c10.82-1.38,32.39-4.4,38.01-4.53c2.76-0.06,4.08,1.63,3.25,4.64c-1.13,4.06-3.52,14.04-4.64,20.36",
+                "M47.99,93.99c7.26-0.61,19.65-1.61,29.54-2.37c2.19-0.17,4.24-0.28,6.04-0.31"
+              ]
             }
           ]
         },
@@ -1068,6 +1887,27 @@
                 "Melambaikan",
                 "Kapal laut",
                 "Tidak pandai , tidak pintar , bodoh"
+              ]
+            },
+            {
+              "id": "n5_u5_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '西' (West) following the stroke order.",
+              "promptId": "Tulis '西' (Barat) sesuai urutan goresan.",
+              "japaneseText": "西",
+              "furiganaText": "にし",
+              "romajiText": "sei / nishi",
+              "audioText": "にし",
+              "correctAnswer": "西",
+              "targetKanji": "西",
+              "strokePathsSvg": [
+                "M20.63,24.22c2.31,0.34,6.05,0.3,8.35,0.09c15.15-1.43,36.18-3.38,49.83-4.02c3.84-0.18,6.66-0.09,8.58,0.08",
+                "M18.25,48.63c1.25,1.25,2.14,3.42,2.33,4.49c1.25,6.77,3.24,20.18,5.12,33.35c0.27,1.87,0.53,3.72,0.77,5.53",
+                "M20.75,50.26c17.77-1.6,53.73-5.05,63.68-5.27c4.51-0.1,7.27,2.79,6.55,6.54c-1.6,8.35-4.1,21.97-6.49,32.97c-0.36,1.68-0.61,2.5-1.13,4.6",
+                "M42.75,26.75c0.5,1.25,0.81,3.99,0.85,5.73C43.98,48.84,42,64.5,30.64,73.77",
+                "M60.6,24.46c0.94,1.12,1.74,2.94,1.74,4.67c0,13.33-0.45,21.61-0.45,27.37c0,10.25,0.62,11.14,11.36,11.14c6.38,0,8.94-0.54,10.55-1.53",
+                "M27.34,88.55C40.75,88,66.69,86.2,83,85.97"
               ]
             }
           ]
@@ -1179,6 +2019,27 @@
                 "Tempat tidur",
                 "Ratus juta"
               ]
+            },
+            {
+              "id": "n5_u6_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '安' (Cheap) following the stroke order.",
+              "promptId": "Tulis '安' (Murah) sesuai urutan goresan.",
+              "japaneseText": "安",
+              "furiganaText": "やすい",
+              "romajiText": "an / yasui",
+              "audioText": "やすい",
+              "correctAnswer": "安",
+              "targetKanji": "安",
+              "strokePathsSvg": [
+                "M53.06,13.73c0.92,0.92,1.63,2.6,1.6,3.75c-0.09,3.62-0.09,7.03-0.09,10.33",
+                "M26.67,28.85c0,3.6-3.32,13.5-4.83,15.9",
+                "M27.53,30.96c12.72-1.58,40.97-4.21,54.14-4.86c9.82-0.48,1.45,6.65-2.17,9.9",
+                "M49.87,36.87c0.51,1.45,0.52,3.55,0,5.32c-2.74,9.22-7.03,20.09-13.85,30.42c-1.43,2.17-0.76,2.95,1.26,3.14c8.23,0.75,21.61,4.5,33.74,11.77c4.36,2.61,8.24,5.98,10.24,9.48",
+                "M70,50c0.38,1.48,0.22,3.46-0.26,5.13c-3.88,13.52-17.45,34.6-43.24,42.49",
+                "M15.13,60.22c2.85,0.74,6.22,0.42,9.12,0.2c11.33-0.85,40.73-4.55,64.72-4.64c2.27-0.01,6.19,0.33,8.03,0.96"
+              ]
             }
           ]
         },
@@ -1276,6 +2137,26 @@
                 "Tidak pandai , tidak pintar , bodoh",
                 "Nasi kare"
               ]
+            },
+            {
+              "id": "n5_u6_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '古' (Old) following the stroke order.",
+              "promptId": "Tulis '古' (Lama) sesuai urutan goresan.",
+              "japaneseText": "古",
+              "furiganaText": "ふるい",
+              "romajiText": "ko / furui",
+              "audioText": "ふるい",
+              "correctAnswer": "古",
+              "targetKanji": "古",
+              "strokePathsSvg": [
+                "M11.25,43.25c2.75,0.62,5.54,0.83,9.53,0.5c23.85-2,49.47-4.12,67.35-4.75c4.02-0.14,6.87,0,9.12,0.5",
+                "M52.41,12.5c1.42,1.42,2.13,3.25,2.13,5.06c0,17.05-0.14,39.31-0.14,48.94",
+                "M31,67.77c1.12,1.12,2,2.73,2.24,4.48c0.61,4.43,1.87,12.12,3.22,20.93c0.2,1.31,0.39,2.59,0.57,3.83",
+                "M33.77,69.3c11.97-1.17,36.4-3.39,42.99-3.81c3.74-0.24,5.11,1.39,4.26,4.71c-1.18,4.63-3.81,13.6-5.23,20.06",
+                "M37.88,94.42c7.81-0.36,23.99-1.88,35.14-2.65c1.87-0.13,3.61-0.24,5.18-0.32"
+              ]
             }
           ]
         },
@@ -1372,6 +2253,27 @@
                 "Mudah, gampang",
                 "Ruang makan, Kantin",
                 "Hongkong"
+              ]
+            },
+            {
+              "id": "n5_u6_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '安' (Cheap) following the stroke order.",
+              "promptId": "Tulis '安' (Murah) sesuai urutan goresan.",
+              "japaneseText": "安",
+              "furiganaText": "やすい",
+              "romajiText": "an / yasui",
+              "audioText": "やすい",
+              "correctAnswer": "安",
+              "targetKanji": "安",
+              "strokePathsSvg": [
+                "M53.06,13.73c0.92,0.92,1.63,2.6,1.6,3.75c-0.09,3.62-0.09,7.03-0.09,10.33",
+                "M26.67,28.85c0,3.6-3.32,13.5-4.83,15.9",
+                "M27.53,30.96c12.72-1.58,40.97-4.21,54.14-4.86c9.82-0.48,1.45,6.65-2.17,9.9",
+                "M49.87,36.87c0.51,1.45,0.52,3.55,0,5.32c-2.74,9.22-7.03,20.09-13.85,30.42c-1.43,2.17-0.76,2.95,1.26,3.14c8.23,0.75,21.61,4.5,33.74,11.77c4.36,2.61,8.24,5.98,10.24,9.48",
+                "M70,50c0.38,1.48,0.22,3.46-0.26,5.13c-3.88,13.52-17.45,34.6-43.24,42.49",
+                "M15.13,60.22c2.85,0.74,6.22,0.42,9.12,0.2c11.33-0.85,40.73-4.55,64.72-4.64c2.27-0.01,6.19,0.33,8.03,0.96"
               ]
             }
           ]
@@ -1483,6 +2385,28 @@
                 "Kepala kantor polisi",
                 "Mau pesan apa?"
               ]
+            },
+            {
+              "id": "n5_u7_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '男' (Male) following the stroke order.",
+              "promptId": "Tulis '男' (Laki-laki) sesuai urutan goresan.",
+              "japaneseText": "男",
+              "furiganaText": "おとこ",
+              "romajiText": "dan / otoko",
+              "audioText": "おとこ",
+              "correctAnswer": "男",
+              "targetKanji": "男",
+              "strokePathsSvg": [
+                "M26.5,14.25c0.88,0.88,1.56,1.99,1.73,2.98c0.84,4.77,2.47,16.75,3.34,26.04c0.18,1.95,0.37,2.37,0.55,4.23",
+                "M29,15.95c11.38-1.45,41.21-4.57,49.56-4.71c3.9-0.07,5.44,1.51,4.91,5.29c-0.45,3.21-3.15,15.19-4.94,22.23c-0.41,1.62-0.79,2.99-1.4,4.19",
+                "M54,15.97c0.77,0.77,1,1.91,1,2.79c0.02,6.32,0.2,22,0.2,22.75",
+                "M30.98,30.82C45,29.12,57.12,28,80.53,26.34",
+                "M32.87,44.74c11.38-1.24,28.38-2.99,44.14-3.7",
+                "M19.98,60.98c2.15,0.67,4.58,0.78,6.77,0.53c13.46-1.53,42.24-5.66,51.88-6.86c5.26-0.66,6.86,1.04,5.72,6.27c-1.92,8.83-9,27.39-15.66,33.19c-5.11,4.45-7.44,2.14-9.69-0.86",
+                "M53.22,46.43c0.28,1.32,0.29,3.04-0.2,4.57C49.12,63.12,38,81.25,17.14,92.06"
+              ]
             }
           ]
         },
@@ -1580,6 +2504,34 @@
                 "Mahal / tinggi",
                 "Sering , dengan baik"
               ]
+            },
+            {
+              "id": "n5_u7_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '新' (New) following the stroke order.",
+              "promptId": "Tulis '新' (Baru) sesuai urutan goresan.",
+              "japaneseText": "新",
+              "furiganaText": "あたらしい",
+              "romajiText": "shin / atarashii",
+              "audioText": "あたらしい",
+              "correctAnswer": "新",
+              "targetKanji": "新",
+              "strokePathsSvg": [
+                "M33.72,12.76c0.88,0.88,1.53,2.49,1.53,4.35c0,2.63,0.01,1.9,0.02,9.04",
+                "M18.32,28.69c1.19,0.11,2.61,0.17,3.79,0.03c7.4-0.84,18.02-2.59,25.62-3.22c1.98-0.16,3.19-0.03,4.18,0.02",
+                "M23.62,34.38c3.39,4.82,4.03,8.08,4.34,11.36",
+                "M45.59,29.5c0.62,1.09,0.38,2.59-0.08,3.75c-1.65,4.12-4.74,10.59-5.88,12.61",
+                "M14.17,50.95c1.78,0.27,3.57,0.27,5.34,0.05c7.96-1.02,21.06-2.74,29.12-3.36c1.96-0.15,3.91-0.03,5.87,0.11",
+                "M16.76,63.42c0.83,0.22,3.05,0.44,5.23,0.18c8.88-1.09,17.01-2.34,26.08-3.01c2.2-0.16,2.76-0.23,4.13,0",
+                "M34.38,51c1.12,1.12,1.5,2.75,1.5,4.22c0,1.31-0.15,24.25-0.25,34.78c-0.02,2.8-0.05,4.69-0.06,5",
+                "M34.25,62.84c0,1.41-0.35,2.47-0.87,3.37c-4.25,7.45-12.94,17.12-19.63,21.04",
+                "M39.25,68.5c4.71,2.98,7.9,5.97,9.49,8.43",
+                "M82.74,17.44c-0.12,0.93-0.46,2.3-1.27,3.21C76.25,26.5,70.5,30.62,61.69,35.7",
+                "M59.2,35.14c0.83,0.83,1.53,2.28,1.53,3.96c0,29.15-2.36,38.52-8.98,48.4",
+                "M62.89,47.36c1.98-0.11,3.36-0.31,4.54-0.48c7.82-1.13,18.82-2.38,26.29-3.3c1.18-0.15,3.25-0.17,3.99,0",
+                "M80.32,48.54c0.95,0.95,1.59,2.21,1.59,3.8c0,0.93,0.24,27.72,0.16,40.16c-0.02,2.33-0.04,4.17-0.06,5.25"
+              ]
             }
           ]
         },
@@ -1676,6 +2628,26 @@
                 "Kamus elektronik",
                 "Sumpit",
                 "Berbicara"
+              ]
+            },
+            {
+              "id": "n5_u7_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '古' (Old) following the stroke order.",
+              "promptId": "Tulis '古' (Lama) sesuai urutan goresan.",
+              "japaneseText": "古",
+              "furiganaText": "ふるい",
+              "romajiText": "ko / furui",
+              "audioText": "ふるい",
+              "correctAnswer": "古",
+              "targetKanji": "古",
+              "strokePathsSvg": [
+                "M11.25,43.25c2.75,0.62,5.54,0.83,9.53,0.5c23.85-2,49.47-4.12,67.35-4.75c4.02-0.14,6.87,0,9.12,0.5",
+                "M52.41,12.5c1.42,1.42,2.13,3.25,2.13,5.06c0,17.05-0.14,39.31-0.14,48.94",
+                "M31,67.77c1.12,1.12,2,2.73,2.24,4.48c0.61,4.43,1.87,12.12,3.22,20.93c0.2,1.31,0.39,2.59,0.57,3.83",
+                "M33.77,69.3c11.97-1.17,36.4-3.39,42.99-3.81c3.74-0.24,5.11,1.39,4.26,4.71c-1.18,4.63-3.81,13.6-5.23,20.06",
+                "M37.88,94.42c7.81-0.36,23.99-1.88,35.14-2.65c1.87-0.13,3.61-0.24,5.18-0.32"
               ]
             }
           ]
@@ -1787,6 +2759,25 @@
                 "Ganti, pindah kendaraan",
                 "Kaset video"
               ]
+            },
+            {
+              "id": "n5_u8_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '手' (Hand) following the stroke order.",
+              "promptId": "Tulis '手' (Tangan) sesuai urutan goresan.",
+              "japaneseText": "手",
+              "furiganaText": "て",
+              "romajiText": "shu / te",
+              "audioText": "て",
+              "correctAnswer": "手",
+              "targetKanji": "手",
+              "strokePathsSvg": [
+                "M61.48,11.5c0.02,1-0.61,1.88-1.67,2.9c-3.27,3.15-13.69,8.23-28.57,11.85",
+                "M26.38,42.92c1.8,0.46,3.61,0.67,5.68,0.38C46,41.38,58.4,39,71.37,37.75c1.92-0.19,4.62-0.38,7.25,0.04",
+                "M13.27,62.87c2.71,0.63,4.86,0.6,7.22,0.38c22.63-2.12,46.13-5.62,67.7-7c2.01-0.13,4.83,0,7.46,0.37",
+                "M48.88,23.55C60.38,31,62.73,63.66,57.83,89.87c-2.08,11.13-8.64,2.34-9.89,1.17"
+              ]
             }
           ]
         },
@@ -1884,6 +2875,28 @@
                 "Sakit",
                 "Ganti, pindah kendaraan"
               ]
+            },
+            {
+              "id": "n5_u8_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '言' (Say) following the stroke order.",
+              "promptId": "Tulis '言' (Berkata) sesuai urutan goresan.",
+              "japaneseText": "言",
+              "furiganaText": "いう",
+              "romajiText": "gen / iu",
+              "audioText": "いう",
+              "correctAnswer": "言",
+              "targetKanji": "言",
+              "strokePathsSvg": [
+                "M48.38,11.25c4.38,2.5,8.88,7.75,10.38,11.5",
+                "M14.88,33.98c2.52,0.54,6.91,0.76,9.42,0.54c22.95-2.02,40.82-4.02,59.99-4.73c4.2-0.16,6.73,0.26,8.83,0.53",
+                "M38.63,46.65C40,47,41,47,42.45,46.88c7.06-0.6,18.6-2.27,22.81-2.6c1.86-0.15,3.36-0.15,4.74,0.22",
+                "M37.88,61.4c1.5,0.23,2.75,0.35,4.16,0.23c7.68-0.67,20.23-2.28,24.8-2.85c2.16-0.27,3.66-0.15,5.17,0.22",
+                "M37,74.75c0.81,0.81,1.4,1.76,1.53,2.77c0.85,6.73,1.9,11.43,2.89,18.45c0.18,1.24,0.35,2.43,0.54,3.53",
+                "M39.53,76.74c9.24-1.7,22.59-3.37,30.29-4.25c2.21-0.25,3.55,1.17,3.24,2.32c-0.69,2.52-3.74,12.7-4.94,16.98",
+                "M42.2,95.16c6.19-0.53,16.55-1.39,25.32-2.22c1.33-0.13,2.73-0.12,3.95-0.12"
+              ]
             }
           ]
         },
@@ -1980,6 +2993,22 @@
                 "Ruang kelas",
                 "Berlari",
                 "Gambar"
+              ]
+            },
+            {
+              "id": "n5_u8_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '一' (One) following the stroke order.",
+              "promptId": "Tulis '一' (Satu) sesuai urutan goresan.",
+              "japaneseText": "一",
+              "furiganaText": "ひと",
+              "romajiText": "ichi / hitotsu",
+              "audioText": "ひと",
+              "correctAnswer": "一",
+              "targetKanji": "一",
+              "strokePathsSvg": [
+                "M11,54.25c3.19,0.62,6.25,0.75,9.73,0.5c20.64-1.5,50.39-5.12,68.58-5.24c3.6-0.02,5.77,0.24,7.57,0.49"
               ]
             }
           ]
@@ -2091,6 +3120,25 @@
                 "Sup miso",
                 "Pintu"
               ]
+            },
+            {
+              "id": "n5_u9_l1_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '五' (Five) following the stroke order.",
+              "promptId": "Tulis '五' (Lima) sesuai urutan goresan.",
+              "japaneseText": "五",
+              "furiganaText": "いつ",
+              "romajiText": "go / itsutsu",
+              "audioText": "いつ",
+              "correctAnswer": "五",
+              "targetKanji": "五",
+              "strokePathsSvg": [
+                "M31.75,23.15c2.8,0.67,5.54,0.42,8.36,0.12c9.3-0.99,22.18-2.4,34.14-3.21c2.49-0.17,5.04-0.33,7.5,0.2",
+                "M55.75,25.25c0.62,1.25,1.02,3.01,0.5,5c-3.12,11.88-14,44.12-19.75,59",
+                "M25.5,55.25c2.07,1.24,4.73,1.03,7,0.81c15.49-1.45,29.89-3.03,42.25-4.06c3-0.25,4.25,1.75,3.5,3.75c-2.24,5.96-6,20.75-7.75,31.5",
+                "M11.25,90.5c3.04,0.81,6.52,0.63,9.63,0.41c15.71-1.1,43.9-2.8,67.75-3.8c3.41-0.14,6.9-0.4,10.25,0.39"
+              ]
             }
           ]
         },
@@ -2187,6 +3235,26 @@
                 "Akhir",
                 "Baru",
                 "Italia"
+              ]
+            },
+            {
+              "id": "n5_u9_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '四' (Four) following the stroke order.",
+              "promptId": "Tulis '四' (Empat) sesuai urutan goresan.",
+              "japaneseText": "四",
+              "furiganaText": "よ",
+              "romajiText": "shi / yon",
+              "audioText": "よ",
+              "correctAnswer": "四",
+              "targetKanji": "四",
+              "strokePathsSvg": [
+                "M14.5,31.48c1.51,1.51,2.25,3.27,2.53,5.2c1.14,7.9,2.61,25.18,4.39,40.83c0.29,2.55,0.34,3.81,0.64,6.24",
+                "M17.85,34.04c21.65-1.92,51.52-3.92,67.82-4.3c4.85-0.11,6.31,2.62,6.04,5.38c-0.9,9.02-4.17,28.29-6.41,39.62c-0.49,2.49-0.94,4.6-1.3,6.13",
+                "M40.5,36c0.08,0.64,0.12,1.65-0.16,2.57c-2.22,7.3-5.1,14.55-13.35,22.68",
+                "M59.75,34.25c0.8,1.05,1.44,2.29,1.49,3.92c0.11,3.62,0.05,7.05,0.05,9.89c0,6.94,0.71,7.54,9.47,7.54c4.99,0,8.86-0.72,10.25-1.72",
+                "M22.73,79.32c13.77-0.57,43.64-1.8,61.18-2.08"
               ]
             }
           ]
@@ -2285,6 +3353,25 @@
                 "Berhati-hati, berwaspada",
                 "Suatu tempat"
               ]
+            },
+            {
+              "id": "n5_u9_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '月' (Month) following the stroke order.",
+              "promptId": "Tulis '月' (Bulan) sesuai urutan goresan.",
+              "japaneseText": "月",
+              "furiganaText": "つき",
+              "romajiText": "getsu / tsuki",
+              "audioText": "つき",
+              "correctAnswer": "月",
+              "targetKanji": "月",
+              "strokePathsSvg": [
+                "M34.25,16.25c1,1,1.48,2.38,1.5,4c0.38,33.62,2.38,59.38-11,73.25",
+                "M36.25,19c4.12-0.62,31.49-4.78,33.25-5c4-0.5,5.5,1.12,5.5,4.75c0,2.76-0.5,49.25-0.5,69.5c0,13-6.25,4-8.75,1.75",
+                "M37.25,38c10.25-1.5,27.25-3.75,36.25-4.5",
+                "M37,58.25c8.75-1.12,27-3.5,36.25-4"
+              ]
             }
           ]
         }
@@ -2375,6 +3462,63 @@
                 "Sandal tradisional jepang",
                 "Mantel",
                 "Catatan harian"
+              ]
+            },
+            {
+              "id": "n5_u10_l1_mc_5",
+              "orderIndex": 5,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the meaning of '月'?",
+              "promptId": "Apa arti dari '月'?",
+              "japaneseText": "月",
+              "furiganaText": "つき",
+              "romajiText": "getsu / tsuki",
+              "audioText": "つき",
+              "correctAnswer": "Month",
+              "options": [
+                "Below",
+                "Fire",
+                "Month",
+                "Above"
+              ],
+              "targetKanji": "月"
+            },
+            {
+              "id": "n5_u10_l1_read_6",
+              "orderIndex": 6,
+              "type": "KanjiReadingAndCompound",
+              "promptEn": "Select the reading for '上' (Above).",
+              "promptId": "Pilih cara baca untuk '上' (Atas).",
+              "japaneseText": "上",
+              "furiganaText": "うえ",
+              "romajiText": "jou / ue",
+              "audioText": "うえ",
+              "correctAnswer": "うえ",
+              "options": [
+                "うえ",
+                "ひ",
+                "とし",
+                "つち"
+              ],
+              "targetKanji": "上"
+            },
+            {
+              "id": "n5_u10_l1_write_7",
+              "orderIndex": 7,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '中' (Inside) following the stroke order.",
+              "promptId": "Tulis '中' (Dalam) sesuai urutan goresan.",
+              "japaneseText": "中",
+              "furiganaText": "なか",
+              "romajiText": "chuu / naka",
+              "audioText": "なか",
+              "correctAnswer": "中",
+              "targetKanji": "中",
+              "strokePathsSvg": [
+                "M19.89,36.87c1,1,1.74,2.25,2.01,3.65c1.13,5.71,2.58,13.06,4.17,22.97c0.27,1.68,0.55,4.43,0.83,6.26",
+                "M23.33,39.51C37.12,37.62,70.88,34,84,33.24c4.38-0.25,6,1.14,5.12,4.42c-1.53,5.7-5.61,20.18-6.12,22.09",
+                "M27.74,64.84C40.12,63.62,61.86,62.2,79,60.77c2.36-0.2,5.75-0.27,7.25-0.27",
+                "M52.5,11.5c1.44,1.44,2.25,3.5,2.25,5.06c0,0.9,0.06,56.6-0.15,76.69c-0.03,3.3-0.07,5.6-0.1,6.5"
               ]
             }
           ]
@@ -2473,6 +3617,23 @@
                 "Melepas pakaian",
                 "Lampu lalu lintas"
               ]
+            },
+            {
+              "id": "n5_u10_l2_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '人' (Person) following the stroke order.",
+              "promptId": "Tulis '人' (Orang) sesuai urutan goresan.",
+              "japaneseText": "人",
+              "furiganaText": "ひと",
+              "romajiText": "jin / hito",
+              "audioText": "ひと",
+              "correctAnswer": "人",
+              "targetKanji": "人",
+              "strokePathsSvg": [
+                "M54.5,20c0.37,2.12,0.23,4.03-0.22,6.27C51.68,39.48,38.25,72.25,16.5,87.25",
+                "M46,54.25c6.12,6,25.51,22.24,35.52,29.72c3.66,2.73,6.94,4.64,11.48,5.53"
+              ]
             }
           ]
         },
@@ -2570,6 +3731,24 @@
                 "Tanggal 14 , 14 hari",
                 "Homestay"
               ]
+            },
+            {
+              "id": "n5_u10_l3_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '上' (Above) following the stroke order.",
+              "promptId": "Tulis '上' (Atas) sesuai urutan goresan.",
+              "japaneseText": "上",
+              "furiganaText": "うえ",
+              "romajiText": "jou / ue",
+              "audioText": "うえ",
+              "correctAnswer": "上",
+              "targetKanji": "上",
+              "strokePathsSvg": [
+                "M52.31,15.88c1.15,1.15,2.01,3.12,2.01,5.12c0,0.82-0.22,63.62-0.25,64.63",
+                "M58,44.75c7-0.62,14.25-2.5,17.75-3c1.38-0.2,3.5-0.38,4.75,0",
+                "M13.38,88.28c3.6,1.15,7.45,0.62,11.13,0.34c16.23-1.23,41.16-2.66,60.24-2.92c3.65-0.05,7.47-0.32,11,0.82"
+              ]
             }
           ]
         },
@@ -2666,6 +3845,27 @@
                 "Tanggal , hari",
                 "Tenis",
                 "Tanggal berapa, berapa hari"
+              ]
+            },
+            {
+              "id": "n5_u10_l4_write_6",
+              "orderIndex": 6,
+              "type": "KanjiOrKanaWriting",
+              "promptEn": "Trace '休' (Rest) following the stroke order.",
+              "promptId": "Tulis '休' (Istirahat) sesuai urutan goresan.",
+              "japaneseText": "休",
+              "furiganaText": "やすむ",
+              "romajiText": "kyuu / yasumu",
+              "audioText": "やすむ",
+              "correctAnswer": "休",
+              "targetKanji": "休",
+              "strokePathsSvg": [
+                "M35,16.5c0.25,1.75,0.25,4.25-0.88,6.8C28.91,35.01,22.37,46.02,10.5,60.29",
+                "M26.28,42.5c0.72,1.25,1.26,3.48,1.26,4.75c0,12.75-0.07,29.88-0.26,42.25c-0.02,1.54-0.04,2.97-0.04,4.25",
+                "M37.65,38.83c2.45,0.97,5.18,0.75,7.73,0.54c11.76-0.97,24.94-3.35,37.49-4.01c2.65-0.14,5.39-0.22,7.99,0.39",
+                "M61.43,14c0.82,0.75,1.87,2.12,1.87,3.7c0,8.8,0.05,53.72-0.12,72.05c-0.03,2.88-0.06,4.91-0.08,5.75",
+                "M62.43,38.32c0,2.18-1.1,4.31-1.9,6.04C54.57,57.4,44.96,71.84,35,78.75",
+                "M64.12,38.08c4.45,8.37,16.21,25.33,24.99,33.19c1.96,1.76,4.35,4.18,6.9,5"
               ]
             }
           ]
