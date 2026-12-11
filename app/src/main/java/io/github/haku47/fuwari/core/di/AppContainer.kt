@@ -6,9 +6,11 @@ import io.github.haku47.fuwari.data.local.FuwariDatabase
 import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
 import io.github.haku47.fuwari.data.repository.CustomDeckRepository
+import io.github.haku47.fuwari.data.repository.JftSswRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.LocalAuthRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
+import io.github.haku47.fuwari.data.repository.StoryRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.usecase.PlacementTestEngine
 import io.github.haku47.fuwari.domain.usecase.Sm2SrsCalculator
@@ -89,6 +91,20 @@ class AppContainer(context: Context) {
 
     val customDeckRepository: CustomDeckRepository by lazy {
         CustomDeckRepository(
+            context = appContext,
+            json = json
+        )
+    }
+
+    val jftSswRepository: JftSswRepository by lazy {
+        JftSswRepository(
+            context = appContext,
+            json = json
+        )
+    }
+
+    val storyRepository: StoryRepository by lazy {
+        StoryRepository(
             context = appContext,
             json = json
         )

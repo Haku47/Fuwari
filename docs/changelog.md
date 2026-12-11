@@ -5,8 +5,29 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Paket persiapan **JFT-Basic A2 & SSW (*Tokutei Ginou*)** (`v1.2.0`).
-- Compose UI Test terinstrumentasi untuk alur utama & audit R8 / Baseline Profile.
+- Audio Native Offline opsional, Referensi Tata Bahasa (*Bunpou Reference*), & Simulasi Mini-Moshi (`v1.4.0`).
+
+---
+
+## [1.3.0] - 2026-12-12
+
+### Added
+- **Graded Reading & Story Telling (`StoryScreen` & `folktales_pack.json`):** 4 cerita rakyat Jepang bertingkat N5–N3 (*Momotaro*, *Kaguyahime*, *Urashimatarou*, *Tsuru no Ongaeshi*) dengan toggle Furigana & terjemahan (EN/ID) serta tombol TTS per paragraf.
+- **Tap-to-Lookup Kosakata:** Ketuk kata pada paragraf untuk melihat bacaan, kontur *Pitch Accent*, arti, TTS, dan simpan 1-ketuk ke **Custom Flashcard Deck**.
+- **Mini-Kuis Pemahaman (*Dokkai*):** Soal pemahaman bacaan di akhir setiap cerita.
+
+### Changed
+- **Redesign Learn Menu (`LearningPathScreen`) ke Gaya Japanese Chapter Scroll:** Merombak tampilan *zig-zag stepping stones* menjadi kartu bab bergaya Jepang (`第1章`, `第2章`, ...) dengan *Quick JLPT Bar* (`N5`–`N1`), kartu **Continue Study**, *progress bar* per bab, dan daftar pelajaran vertikal yang konsisten.
+- **Grid Bento 2×3 Seragam di `PracticeScreen` & Tombol `CustomDeckScreen`:** Menyeragamkan tinggi ke-6 kartu Dojo (`164.dp`) dalam 3 baris 2 kolom serta menyamakan tinggi tombol `Import JSON/CSV` dan `Export JSON` (`46.dp`).
+
+---
+
+## [1.2.0] - 2026-12-12
+
+### Added
+- **Persiapan JFT-Basic A2 (`JftSswScreen` & `jft_ssw_pack.json`):** Modul frasa kehidupan sehari-hari dan komunikasi kerja (*Hou-Ren-Sou*) lengkap dengan TTS & kuis pemahaman.
+- **Kosakata Kejuruan SSW (*Tokutei Ginou*):** 6 bidang kerja (*Kaigo*, *Pengolahan Makanan*, *Perhotelan*, *Restoran*, *Pertanian*, *Konstruksi & Otomotif*) lengkap dengan *Pitch Accent*, TTS, dan simpan cepat ke Dek Pribadi.
+- **Simulasi Wawancara Kerja (*Mensetsu*):** Pertanyaan wawancara kerja Jepang (*Jikoshoukai*, motivasi, kelebihan, menangani kesalahan) dengan pemutar TTS, contoh jawaban *Keigo*, dan penyimpanan catatan jawaban pribadi 100% offline.
 
 ---
 

@@ -1,12 +1,7 @@
 package io.github.haku47.fuwari.ui.screens.path
 
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -21,7 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -29,8 +24,10 @@ import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -39,15 +36,15 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import io.github.haku47.fuwari.domain.model.LessonNode
 import io.github.haku47.fuwari.domain.model.LessonNodeStatus
 import io.github.haku47.fuwari.domain.model.UnitItem
@@ -56,8 +53,8 @@ import io.github.haku47.fuwari.ui.components.Fuwari3DButton
 import io.github.haku47.fuwari.ui.components.Fuwari3DCard
 import io.github.haku47.fuwari.ui.components.FuwariTopStatsBar
 import io.github.haku47.fuwari.ui.components.MascotMood
+import io.github.haku47.fuwari.ui.screens.splash.FuwariProgressBar
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
-import kotlin.math.sin
 
 private val JLPT_LEVELS = listOf("N5", "N4", "N3", "N2", "N1")
 
@@ -74,6 +71,22 @@ fun LearningPathScreen(
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
+    val isId = uiState.isIndonesian
+
+    val currentLessonPair = remember(uiState.units) {
+        uiState.units.firstNotNullOfOrNull { u ->
+            u.lessons.firstOrNull { it.status == LessonNodeStatus.CURRENT }?.let { u to it }
+        } ?: uiState.units.firstOrNull()?.let { u ->
+            u.lessons.firstOrNull()?.let { u to it }
+        }
+    }
+
+    val totalLessons = remember(uiState.units) { uiState.units.sumOf { it.lessons.size } }
+    val completedLessons = remember(uiState.units) {
+        uiState.units.sumOf { u ->
+            u.lessons.count { it.status == LessonNodeStatus.COMPLETED || it.status == LessonNodeStatus.LEGENDARY }
+        }
+    }
 
     Scaffold(
         containerColor = colors.background,
@@ -93,17 +106,200 @@ fun LearningPathScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding),
-            contentPadding = PaddingValues(bottom = 100.dp, start = 16.dp, end = 16.dp, top = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(20.dp)
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 96.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            items(
+            // Segmented JLPT Track Selector (Instant N5–N1 switch)
+            item(key = "jlpt_quick_bar") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(colors.surfaceCard, RoundedCornerShape(12.dp))
+                        .padding(4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    JLPT_LEVELS.forEach { level ->
+                        val selected = level == uiState.currentJlpt
+                        Surface(
+                            shape = RoundedCornerShape(9.dp),
+                            color = if (selected) colors.skyPrimary else Color.Transparent,
+                            modifier = Modifier
+                                .weight(1f)
+                                .clickable { onSwitchJlpt(level) }
+                        ) {
+                            Text(
+                                text = level,
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = if (selected) Color.White else colors.textSecondary,
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.padding(vertical = 8.dp)
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Sumi-Indigo "Continue Study" Hero Card
+            if (currentLessonPair != null) {
+                item(key = "continue_hero") {
+                    val (activeUnit, activeLesson) = currentLessonPair
+                    val trackProgress = if (totalLessons > 0) completedLessons.toFloat() / totalLessons.toFloat() else 0f
+                    Surface(
+                        shape = RoundedCornerShape(18.dp),
+                        color = colors.surfaceCard,
+                        border = BorderStroke(1.2.dp, colors.skyPrimary.copy(alpha = 0.55f)),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { onStartLesson(activeLesson.id) }
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                                    ) {
+                                        Surface(
+                                            shape = RoundedCornerShape(6.dp),
+                                            color = colors.skyContainer
+                                        ) {
+                                            Text(
+                                                text = "JLPT ${uiState.currentJlpt} • $completedLessons/$totalLessons",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                fontWeight = FontWeight.ExtraBold,
+                                                color = colors.skyPrimary,
+                                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                                            )
+                                        }
+                                        Surface(
+                                            shape = RoundedCornerShape(6.dp),
+                                            color = colors.matchaContainer,
+                                            modifier = Modifier.clickable { onTogglePlacementTest(true) }
+                                        ) {
+                                            Row(
+                                                verticalAlignment = Alignment.CenterVertically,
+                                                modifier = Modifier.padding(horizontal = 7.dp, vertical = 3.dp)
+                                            ) {
+                                                Icon(
+                                                    imageVector = Icons.Rounded.Quiz,
+                                                    contentDescription = null,
+                                                    tint = colors.matchaPrimary,
+                                                    modifier = Modifier.size(12.dp)
+                                                )
+                                                Spacer(Modifier.width(4.dp))
+                                                Text(
+                                                    text = if (isId) "Tes Level" else "Placement",
+                                                    style = MaterialTheme.typography.labelSmall,
+                                                    fontWeight = FontWeight.Bold,
+                                                    color = colors.matchaPrimary
+                                                )
+                                            }
+                                        }
+                                    }
+                                    Spacer(Modifier.height(8.dp))
+                                    Text(
+                                        text = if (isId) activeLesson.titleId else activeLesson.titleEn,
+                                        style = MaterialTheme.typography.titleMedium,
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = colors.textPrimary,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                    Text(
+                                        text = if (isId) activeUnit.titleId else activeUnit.titleEn,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = colors.textSecondary,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                                Spacer(Modifier.width(12.dp))
+                                FuwaMascot(
+                                    mood = MascotMood.HAPPY,
+                                    size = 52.dp,
+                                    accentColor = colors.skyPrimary
+                                )
+                            }
+
+                            FuwariProgressBar(
+                                progress = trackProgress,
+                                fillColor = colors.skyPrimary,
+                                trackColor = colors.cardBorder,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(6.dp)
+                            )
+
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text(
+                                    text = "+${activeLesson.xpReward} XP",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = colors.goldPrimary
+                                )
+                                Surface(
+                                    shape = RoundedCornerShape(10.dp),
+                                    color = colors.skyPrimary
+                                ) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 7.dp)
+                                    ) {
+                                        Text(
+                                            text = if (isId) "Lanjutkan" else "Continue",
+                                            style = MaterialTheme.typography.labelLarge,
+                                            fontWeight = FontWeight.ExtraBold,
+                                            color = Color.White
+                                        )
+                                        Spacer(Modifier.width(4.dp))
+                                        Icon(
+                                            imageVector = Icons.Rounded.PlayArrow,
+                                            contentDescription = null,
+                                            tint = Color.White,
+                                            modifier = Modifier.size(16.dp)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Section Header
+            item(key = "syllabus_header") {
+                Text(
+                    text = if (isId) "SILABUS BAB JLPT ${uiState.currentJlpt}" else "JLPT ${uiState.currentJlpt} CHAPTER SYLLABUS",
+                    style = MaterialTheme.typography.labelMedium,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = colors.textSecondary,
+                    letterSpacing = 1.1.sp,
+                    modifier = Modifier.padding(top = 2.dp)
+                )
+            }
+
+            // Japanese Chapter Scroll Cards (Clean, Uniform, Non-Duolingo)
+            itemsIndexed(
                 items = uiState.units,
-                key = { it.id },
-                contentType = { "unit_section" }
-            ) { unit ->
-                UnitSection(
+                key = { _, u -> u.id },
+                contentType = { _, _ -> "chapter_card" }
+            ) { index, unit ->
+                ChapterCard(
+                    chapterNumber = index + 1,
                     unit = unit,
-                    isIndonesian = uiState.isIndonesian,
+                    isIndonesian = isId,
                     onGuidebookClick = { onOpenGuidebook(unit) },
                     onStartLesson = onStartLesson
                 )
@@ -123,13 +319,13 @@ fun LearningPathScreen(
                     .padding(horizontal = 20.dp, vertical = 12.dp)
             ) {
                 Text(
-                    text = if (uiState.isIndonesian) "Pilih Level JLPT (100% Gratis)" else "Choose JLPT Track (100% Free)",
+                    text = if (isId) "Pilih Level JLPT (100% Gratis)" else "Choose JLPT Track (100% Free)",
                     style = MaterialTheme.typography.headlineMedium,
                     color = colors.textPrimary
                 )
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    text = if (uiState.isIndonesian) {
+                    text = if (isId) {
                         "Semua level N5–N1 terbuka penuh secara gratis, tanpa paywall atau iklan."
                     } else {
                         "All N5–N1 levels are unlocked 100% free—no paywalls or ads."
@@ -168,7 +364,7 @@ fun LearningPathScreen(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = if (uiState.isIndonesian) "Ikuti Tes Penempatan (10 Soal)" else "Take Placement Test (10 Qs)",
+                        text = if (isId) "Ikuti Tes Penempatan (10 Soal)" else "Take Placement Test (10 Qs)",
                         style = MaterialTheme.typography.labelLarge
                     )
                 }
@@ -190,14 +386,14 @@ fun LearningPathScreen(
                     .padding(horizontal = 24.dp, vertical = 12.dp)
             ) {
                 Text(
-                    text = if (uiState.isIndonesian) guidebook.titleId else guidebook.titleEn,
+                    text = if (isId) guidebook.titleId else guidebook.titleEn,
                     style = MaterialTheme.typography.headlineMedium,
                     color = colors.skyPrimary
                 )
                 Spacer(Modifier.height(12.dp))
                 Fuwari3DCard(modifier = Modifier.fillMaxWidth()) {
                     Text(
-                        text = if (uiState.isIndonesian) guidebook.guidebookId else guidebook.guidebookEn,
+                        text = if (isId) guidebook.guidebookId else guidebook.guidebookEn,
                         style = MaterialTheme.typography.bodyLarge,
                         color = colors.textPrimary,
                         modifier = Modifier.padding(16.dp)
@@ -211,7 +407,7 @@ fun LearningPathScreen(
     if (uiState.showPlacementTest) {
         PlacementTestModal(
             questions = uiState.placementQuestions,
-            isIndonesian = uiState.isIndonesian,
+            isIndonesian = isId,
             onDismiss = { onTogglePlacementTest(false) },
             onComplete = onSubmitPlacementTest
         )
@@ -219,200 +415,229 @@ fun LearningPathScreen(
 }
 
 @Composable
-private fun UnitSection(
+private fun ChapterCard(
+    chapterNumber: Int,
     unit: UnitItem,
     isIndonesian: Boolean,
     onGuidebookClick: () -> Unit,
     onStartLesson: (String) -> Unit
 ) {
     val colors = FuwariTheme.colors
-    val bannerColor = remember(unit.bannerColorHex) {
+    val accent = remember(unit.bannerColorHex) {
         runCatching { Color(android.graphics.Color.parseColor(unit.bannerColorHex)) }
             .getOrDefault(colors.skyPrimary)
     }
+    val doneCount = remember(unit.lessons) {
+        unit.lessons.count { it.status == LessonNodeStatus.COMPLETED || it.status == LessonNodeStatus.LEGENDARY }
+    }
+    val chapterProgress = if (unit.lessons.isNotEmpty()) doneCount.toFloat() / unit.lessons.size.toFloat() else 0f
 
-    Column(modifier = Modifier.fillMaxWidth()) {
-        // Unit Banner
-        Fuwari3DCard(
-            containerColor = bannerColor,
-            borderColor = bannerColor,
-            shadowColor = bannerColor.copy(alpha = 0.72f),
-            modifier = Modifier.fillMaxWidth()
-        ) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = colors.surfaceCard,
+        border = BorderStroke(1.dp, colors.cardBorder),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            // Chapter Header with Japanese Stamp (第N章) & Guidebook Button
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 18.dp, vertical = 16.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                    .padding(start = 16.dp, end = 10.dp, top = 14.dp, bottom = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Column(modifier = Modifier.weight(1f)) {
+                // Japanese Chapter Stamp Badge
+                Surface(
+                    shape = RoundedCornerShape(10.dp),
+                    color = accent.copy(alpha = 0.16f),
+                    border = BorderStroke(1.dp, accent.copy(alpha = 0.5f))
+                ) {
                     Text(
-                        text = if (isIndonesian) unit.titleId else unit.titleEn,
-                        style = MaterialTheme.typography.titleLarge,
-                        color = Color.White,
-                        fontWeight = FontWeight.ExtraBold
+                        text = "第${chapterNumber}章",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = accent,
+                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 6.dp)
                     )
-                    Spacer(Modifier.height(4.dp))
+                }
+
+                Spacer(Modifier.width(12.dp))
+
+                Column(modifier = Modifier.weight(1f)) {
+                    val rawTitle = if (isIndonesian) unit.titleId else unit.titleEn
+                    val cleanTitle = rawTitle.substringAfter(": ", rawTitle)
+                    Text(
+                        text = cleanTitle,
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = colors.textPrimary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
                     Text(
                         text = if (isIndonesian) unit.descriptionId else unit.descriptionEn,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = Color.White.copy(alpha = 0.92f)
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.textSecondary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
-                Spacer(Modifier.width(12.dp))
-                Surface(
-                    shape = RoundedCornerShape(12.dp),
-                    color = Color.White.copy(alpha = 0.22f),
-                    border = BorderStroke(1.dp, Color.White.copy(alpha = 0.45f))
-                ) {
-                    IconButton(onClick = onGuidebookClick) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Rounded.MenuBook,
-                            contentDescription = "Guidebook",
-                            tint = Color.White
-                        )
-                    }
+
+                IconButton(onClick = onGuidebookClick) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Rounded.MenuBook,
+                        contentDescription = "Guidebook",
+                        tint = accent,
+                        modifier = Modifier.size(22.dp)
+                    )
                 }
             }
-        }
 
-        Spacer(Modifier.height(20.dp))
-
-        // Winding Sine-Wave Lesson Nodes
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Column(
-                modifier = Modifier.weight(1f),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(18.dp)
+            // Slim Chapter Progress Bar
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                unit.lessons.forEachIndexed { idx, lesson ->
-                    val waveOffsetDp = remember(idx) { (sin(idx * 1.15) * 58.0).dp }
-                    LessonNodeBubble(
-                        lesson = lesson,
-                        isIndonesian = isIndonesian,
-                        accentColor = bannerColor,
-                        onClick = {
-                            if (lesson.status != LessonNodeStatus.LOCKED) {
-                                onStartLesson(lesson.id)
-                            }
-                        },
-                        modifier = Modifier.graphicsLayer {
-                            translationX = waveOffsetDp.toPx()
-                        }
-                    )
-                }
+                FuwariProgressBar(
+                    progress = chapterProgress,
+                    fillColor = accent,
+                    trackColor = colors.background,
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(5.dp)
+                )
+                Text(
+                    text = "$doneCount/${unit.lessons.size}",
+                    style = MaterialTheme.typography.labelSmall,
+                    fontWeight = FontWeight.Bold,
+                    color = colors.textSecondary
+                )
             }
 
-            if (unit.lessons.size >= 2) {
-                FuwaMascot(
-                    mood = MascotMood.HAPPY,
-                    size = 84.dp,
-                    accentColor = bannerColor,
-                    modifier = Modifier.padding(end = 8.dp)
+            Spacer(Modifier.height(10.dp))
+            HorizontalDivider(color = colors.cardBorder)
+
+            // Uniform Vertical Lesson Rows
+            unit.lessons.forEachIndexed { idx, lesson ->
+                ChapterLessonRow(
+                    index = idx + 1,
+                    lesson = lesson,
+                    isIndonesian = isIndonesian,
+                    accentColor = accent,
+                    onClick = {
+                        if (lesson.status != LessonNodeStatus.LOCKED) {
+                            onStartLesson(lesson.id)
+                        }
+                    }
                 )
+                if (idx < unit.lessons.lastIndex) {
+                    HorizontalDivider(
+                        color = colors.cardBorder,
+                        modifier = Modifier.padding(horizontal = 16.dp)
+                    )
+                }
             }
         }
     }
 }
 
 @Composable
-private fun LessonNodeBubble(
+private fun ChapterLessonRow(
+    index: Int,
     lesson: LessonNode,
     isIndonesian: Boolean,
     accentColor: Color,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    onClick: () -> Unit
 ) {
     val colors = FuwariTheme.colors
-    val infiniteTransition = rememberInfiniteTransition(label = "CurrentNodePulse")
-    val pulseScale by infiniteTransition.animateFloat(
-        initialValue = 1f,
-        targetValue = 1.07f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(900, easing = FastOutSlowInEasing),
-            repeatMode = RepeatMode.Reverse
-        ),
-        label = "NodePulseScale"
-    )
+    val isLocked = lesson.status == LessonNodeStatus.LOCKED
+    val isCurrent = lesson.status == LessonNodeStatus.CURRENT
 
-    val (bgColor, shadowColor, icon) = when (lesson.status) {
-        LessonNodeStatus.CURRENT -> Triple(accentColor, accentColor.copy(alpha = 0.7f), Icons.Rounded.PlayArrow)
-        LessonNodeStatus.COMPLETED -> Triple(colors.matchaPrimary, colors.matchaShadow, Icons.Rounded.Check)
-        LessonNodeStatus.LEGENDARY -> Triple(colors.goldPrimary, colors.goldShadow, Icons.Rounded.Star)
-        LessonNodeStatus.LOCKED -> Triple(colors.cardBorder, colors.textSecondary.copy(alpha = 0.35f), Icons.Rounded.Lock)
+    val badgeBg = when (lesson.status) {
+        LessonNodeStatus.CURRENT -> accentColor
+        LessonNodeStatus.COMPLETED -> colors.matchaContainer
+        LessonNodeStatus.LEGENDARY -> colors.goldPrimary.copy(alpha = 0.2f)
+        LessonNodeStatus.LOCKED -> colors.background
+    }
+    val badgeTint = when (lesson.status) {
+        LessonNodeStatus.CURRENT -> Color.White
+        LessonNodeStatus.COMPLETED -> colors.matchaPrimary
+        LessonNodeStatus.LEGENDARY -> colors.goldPrimary
+        LessonNodeStatus.LOCKED -> colors.textSecondary
     }
 
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = modifier
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = !isLocked, onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 13.dp),
+        verticalAlignment = Alignment.CenterVertically
     ) {
-        if (lesson.status == LessonNodeStatus.CURRENT) {
+        // Uniform Status Circle
+        Surface(
+            shape = CircleShape,
+            color = badgeBg,
+            border = if (isLocked) BorderStroke(1.dp, colors.cardBorder) else null,
+            modifier = Modifier.size(34.dp)
+        ) {
+            Box(contentAlignment = Alignment.Center) {
+                when (lesson.status) {
+                    LessonNodeStatus.COMPLETED -> Icon(Icons.Rounded.Check, contentDescription = null, tint = badgeTint, modifier = Modifier.size(18.dp))
+                    LessonNodeStatus.LEGENDARY -> Icon(Icons.Rounded.Star, contentDescription = null, tint = badgeTint, modifier = Modifier.size(18.dp))
+                    LessonNodeStatus.LOCKED -> Icon(Icons.Rounded.Lock, contentDescription = null, tint = badgeTint, modifier = Modifier.size(15.dp))
+                    LessonNodeStatus.CURRENT -> Text(
+                        text = String.format("%02d", index),
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = badgeTint
+                    )
+                }
+            }
+        }
+
+        Spacer(Modifier.width(12.dp))
+
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = if (isIndonesian) lesson.titleId else lesson.titleEn,
+                style = MaterialTheme.typography.bodyMedium,
+                fontWeight = if (isCurrent) FontWeight.ExtraBold else FontWeight.SemiBold,
+                color = if (isLocked) colors.textSecondary else colors.textPrimary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            Text(
+                text = "+${lesson.xpReward} XP",
+                style = MaterialTheme.typography.labelSmall,
+                color = if (lesson.status == LessonNodeStatus.LEGENDARY) colors.goldPrimary else colors.textSecondary
+            )
+        }
+
+        Spacer(Modifier.width(8.dp))
+
+        if (isCurrent) {
             Surface(
                 shape = RoundedCornerShape(8.dp),
-                color = accentColor,
-                shadowElevation = 2.dp,
-                modifier = Modifier.padding(bottom = 6.dp)
+                color = accentColor
             ) {
                 Text(
                     text = if (isIndonesian) "MULAI" else "START",
                     style = MaterialTheme.typography.labelSmall,
                     fontWeight = FontWeight.ExtraBold,
                     color = Color.White,
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp)
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
                 )
             }
+        } else if (!isLocked) {
+            Icon(
+                imageVector = Icons.Rounded.PlayArrow,
+                contentDescription = "Start Lesson",
+                tint = colors.textSecondary,
+                modifier = Modifier.size(20.dp)
+            )
         }
-
-        Box(
-            contentAlignment = Alignment.Center,
-            modifier = Modifier
-                .graphicsLayer {
-                    if (lesson.status == LessonNodeStatus.CURRENT) {
-                        scaleX = pulseScale
-                        scaleY = pulseScale
-                    }
-                }
-        ) {
-            Surface(
-                shape = CircleShape,
-                color = shadowColor,
-                modifier = Modifier
-                    .size(72.dp)
-                    .graphicsLayer { translationY = 5.dp.toPx() }
-            ) {}
-
-            Surface(
-                shape = CircleShape,
-                color = bgColor,
-                modifier = Modifier
-                    .size(72.dp)
-                    .clickable(enabled = lesson.status != LessonNodeStatus.LOCKED, onClick = onClick)
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = icon,
-                        contentDescription = lesson.titleEn,
-                        tint = if (lesson.status == LessonNodeStatus.LOCKED) colors.textSecondary else Color.White,
-                        modifier = Modifier.size(34.dp)
-                    )
-                }
-            }
-        }
-
-        Spacer(Modifier.height(6.dp))
-
-        Text(
-            text = if (isIndonesian) lesson.titleId else lesson.titleEn,
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = if (lesson.status == LessonNodeStatus.CURRENT) FontWeight.Bold else FontWeight.Medium,
-            color = if (lesson.status == LessonNodeStatus.LOCKED) colors.textSecondary else colors.textPrimary,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            modifier = Modifier.width(130.dp)
-        )
     }
 }

@@ -36,6 +36,8 @@ import io.github.haku47.fuwari.ui.screens.auth.AuthScreen
 import io.github.haku47.fuwari.ui.screens.auth.AuthViewModel
 import io.github.haku47.fuwari.ui.screens.deck.CustomDeckScreen
 import io.github.haku47.fuwari.ui.screens.deck.CustomDeckViewModel
+import io.github.haku47.fuwari.ui.screens.jft.JftSswScreen
+import io.github.haku47.fuwari.ui.screens.jft.JftSswViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
 import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
@@ -44,6 +46,8 @@ import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
 import io.github.haku47.fuwari.ui.screens.practice.PracticeViewModel
 import io.github.haku47.fuwari.ui.screens.profile.ProfileScreen
 import io.github.haku47.fuwari.ui.screens.profile.ProfileViewModel
+import io.github.haku47.fuwari.ui.screens.story.StoryScreen
+import io.github.haku47.fuwari.ui.screens.story.StoryViewModel
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
 private data class BottomTab(
@@ -103,6 +107,22 @@ fun FuwariNavGraph(
     }
     val customDeckViewModel = remember {
         CustomDeckViewModel(
+            customDeckRepository = container.customDeckRepository,
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
+        )
+    }
+    val jftSswViewModel = remember {
+        JftSswViewModel(
+            jftSswRepository = container.jftSswRepository,
+            customDeckRepository = container.customDeckRepository,
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
+        )
+    }
+    val storyViewModel = remember {
+        StoryViewModel(
+            storyRepository = container.storyRepository,
             customDeckRepository = container.customDeckRepository,
             preferencesRepository = container.preferencesRepository,
             ttsManager = container.ttsManager
@@ -236,7 +256,9 @@ fun FuwariNavGraph(
                     onSubmitListeningAnswer = practiceViewModel::submitListeningAnswer,
                     onNextListeningQuestion = practiceViewModel::nextListeningQuestion,
                     onCloseListeningDrill = practiceViewModel::closeListeningDrill,
-                    onOpenCustomDecks = { navController.navigate(FuwariRoutes.CUSTOM_DECKS) }
+                    onOpenCustomDecks = { navController.navigate(FuwariRoutes.CUSTOM_DECKS) },
+                    onOpenJftSsw = { navController.navigate(FuwariRoutes.JFT_SSW) },
+                    onOpenStories = { navController.navigate(FuwariRoutes.STORIES) }
                 )
             }
 
@@ -314,6 +336,33 @@ fun FuwariNavGraph(
                     onExportSuccess = customDeckViewModel::notifyExportSuccess,
                     onClearMessage = customDeckViewModel::clearStatusMessage,
                     onSpeak = customDeckViewModel::speak
+                )
+            }
+
+            composable(FuwariRoutes.JFT_SSW) {
+                val jftState by jftSswViewModel.uiState.collectAsStateWithLifecycle()
+                JftSswScreen(
+                    uiState = jftState,
+                    onBack = { navController.popBackStack() },
+                    onSelectSswField = jftSswViewModel::selectSswField,
+                    onSaveMensetsuNote = jftSswViewModel::saveMensetsuNote,
+                    onSaveTermToDeck = jftSswViewModel::saveSswTermToDeck,
+                    onSpeak = jftSswViewModel::speak,
+                    onClearMessage = jftSswViewModel::clearMessage
+                )
+            }
+
+            composable(FuwariRoutes.STORIES) {
+                val storyState by storyViewModel.uiState.collectAsStateWithLifecycle()
+                StoryScreen(
+                    uiState = storyState,
+                    onBack = { navController.popBackStack() },
+                    onSelectStory = storyViewModel::selectStory,
+                    onOpenLookup = storyViewModel::openVocabLookup,
+                    onToggleFurigana = storyViewModel::toggleFurigana,
+                    onSaveVocabToDeck = storyViewModel::saveVocabToDeck,
+                    onSpeak = storyViewModel::speak,
+                    onClearMessage = storyViewModel::clearMessage
                 )
             }
 

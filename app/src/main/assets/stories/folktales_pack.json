@@ -1,0 +1,190 @@
+{
+  "stories": [
+    {
+      "id": "story_momotaro",
+      "jlptLevel": "N5",
+      "titleJp": "桃太郎",
+      "titleReading": "ももたろう",
+      "titleEn": "Momotaro (The Peach Boy)",
+      "titleId": "Momotaro (Anak Persik)",
+      "summaryEn": "A boy born from a giant peach sets off with three animal friends to stop the ogres.",
+      "summaryId": "Seorang anak yang lahir dari buah persik raksasa berpetualang bersama tiga teman hewan melawan raksasa.",
+      "paragraphs": [
+        {
+          "japanese": "昔々、おじいさんとおばあさんが住んでいました。ある日、おばあさんは川で大きな桃を見つけました。",
+          "furigana": "むかしむかし、おじいさんとおばあさんがすんでいました。あるひ、おばあさんはかわでおおきなももをみつけました。",
+          "translationEn": "Long ago, an old man and an old woman lived together. One day, the old woman found a giant peach in the river.",
+          "translationId": "Dahulu kala, hiduplah seorang kakek dan nenek. Suatu hari, nenek menemukan buah persik besar di sungai.",
+          "vocab": [
+            { "word": "昔々", "reading": "むかしむかし", "meaningEn": "Long, long ago", "meaningId": "Dahulu kala" },
+            { "word": "川", "reading": "かわ", "meaningEn": "River", "meaningId": "Sungai" },
+            { "word": "桃", "reading": "もも", "meaningEn": "Peach", "meaningId": "Buah persik" },
+            { "word": "見つける", "reading": "みつける", "meaningEn": "To find", "meaningId": "Menemukan" }
+          ]
+        },
+        {
+          "japanese": "桃を切ると、中から元気な男の子が生まれました。二人は「桃太郎」と名付けました。",
+          "furigana": "ももをきると、なかからげんきなおとこのこがうまれました。ふたりは「ももたろう」となづけました。",
+          "translationEn": "When they cut the peach, a lively baby boy was born from inside. They named him Momotaro.",
+          "translationId": "Saat persik itu dibelah, lahirlah seorang anak laki-laki yang sehat. Mereka menamainya Momotaro.",
+          "vocab": [
+            { "word": "切る", "reading": "きる", "meaningEn": "To cut", "meaningId": "Memotong / membelah" },
+            { "word": "元気", "reading": "げんき", "meaningEn": "Healthy, energetic", "meaningId": "Sehat, bersemangat" },
+            { "word": "生まれる", "reading": "うまれる", "meaningEn": "To be born", "meaningId": "Lahir" }
+          ]
+        },
+        {
+          "japanese": "大きくなった桃太郎は、犬、猿、キジと一緒に鬼ヶ島へ行き、村の宝を取り戻しました。",
+          "furigana": "おおきくなったももたろうは、いぬ、さる、きじといっしょにおにがしまへいき、むらのたからをとりもどしました。",
+          "translationEn": "When he grew up, Momotaro went to Ogre Island with a dog, a monkey, and a pheasant, and recovered the village's treasure.",
+          "translationId": "Setelah dewasa, Momotaro pergi ke Pulau Raksasa bersama anjing, monyet, dan burung pegar, lalu merebut kembali harta desa.",
+          "vocab": [
+            { "word": "一緒", "reading": "いっしょ", "meaningEn": "Together", "meaningId": "Bersama-sama" },
+            { "word": "村", "reading": "むら", "meaningEn": "Village", "meaningId": "Desa" },
+            { "word": "宝", "reading": "たから", "meaningEn": "Treasure", "meaningId": "Harta karun" }
+          ]
+        }
+      ],
+      "dokkaiQuiz": [
+        {
+          "questionEn": "Where did the old woman find the giant peach?",
+          "questionId": "Di mana nenek menemukan buah persik raksasa?",
+          "options": ["In the river (川)", "On a mountain (山)", "At the market (市場)", "In the forest (森)"],
+          "correctAnswer": "In the river (川)"
+        },
+        {
+          "questionEn": "Which three animals joined Momotaro?",
+          "questionId": "Tiga hewan apa yang menemani Momotaro?",
+          "options": ["Dog, Monkey, Pheasant", "Cat, Rabbit, Turtle", "Fox, Bear, Crane", "Horse, Bird, Fish"],
+          "correctAnswer": "Dog, Monkey, Pheasant"
+        }
+      ]
+    },
+    {
+      "id": "story_kaguyahime",
+      "jlptLevel": "N4",
+      "titleJp": "かぐや姫",
+      "titleReading": "かぐやひめ",
+      "titleEn": "Kaguyahime (The Bamboo Princess)",
+      "titleId": "Kaguyahime (Putri Bambu)",
+      "summaryEn": "A radiant princess discovered inside a glowing bamboo stalk must one day return to the Moon.",
+      "summaryId": "Seorang putri bercahaya yang ditemukan di dalam batang bambu suatu hari harus kembali ke Bulan.",
+      "paragraphs": [
+        {
+          "japanese": "竹取りのおじいさんは、ある日、光っている竹を見つけました。その中に小さな女の子がいました。",
+          "furigana": "たけとりのおじいさんは、あるひ、ひかっているたけをみつけました。そのなかにちいさなおんなのこがいました。",
+          "translationEn": "One day, an old bamboo cutter found a glowing stalk of bamboo. Inside it was a tiny baby girl.",
+          "translationId": "Suatu hari, seorang kakek pemotong bambu menemukan batang bambu yang bersinar. Di dalamnya ada bayi perempuan mungil.",
+          "vocab": [
+            { "word": "竹", "reading": "たけ", "meaningEn": "Bamboo", "meaningId": "Bambu" },
+            { "word": "光る", "reading": "ひかる", "meaningEn": "To shine / glow", "meaningId": "Bersinar" },
+            { "word": "小さい", "reading": "ちいさい", "meaningEn": "Small, tiny", "meaningId": "Kecil, mungil" }
+          ]
+        },
+        {
+          "japanese": "女の子はすぐに美しい「かぐや姫」になりました。しかし、満月の夜、彼女は月へ帰らなければなりませんでした。",
+          "furigana": "おんなのこはすぐにうつくしい「かぐやひめ」になりました。しかし、まんげつのよる、かのじょはつきへかえらなければなりませんでした。",
+          "translationEn": "The girl quickly grew into the beautiful Princess Kaguya. However, on the night of the full moon, she had to return to the Moon.",
+          "translationId": "Gadis itu segera tumbuh menjadi Putri Kaguya yang cantik. Namun, pada malam bulan purnama, ia harus kembali ke Bulan.",
+          "vocab": [
+            { "word": "美しい", "reading": "うつくしい", "meaningEn": "Beautiful", "meaningId": "Indah, cantik" },
+            { "word": "満月", "reading": "まんげつ", "meaningEn": "Full moon", "meaningId": "Bulan purnama" },
+            { "word": "帰る", "reading": "かえる", "meaningEn": "To return home", "meaningId": "Pulang / kembali" }
+          ]
+        }
+      ],
+      "dokkaiQuiz": [
+        {
+          "questionEn": "Where did Princess Kaguya have to return on the full moon night?",
+          "questionId": "Ke mana Putri Kaguya harus kembali pada malam bulan purnama?",
+          "options": ["The Moon (月)", "The Sea (海)", "The Capital (都)", "The Sky Mountain (山)"],
+          "correctAnswer": "The Moon (月)"
+        }
+      ]
+    },
+    {
+      "id": "story_urashima",
+      "jlptLevel": "N4",
+      "titleJp": "浦島太郎",
+      "titleReading": "うらしまたろう",
+      "titleEn": "Urashimatarou (The Dragon Palace)",
+      "titleId": "Urashimatarou (Istana Naga)",
+      "summaryEn": "A kind fisherman saves a sea turtle and visits an underwater palace where time flows differently.",
+      "summaryId": "Seorang nelayan baik hati menolong penyu laut dan mengunjungi istana bawah laut tempat waktu berjalan berbeda.",
+      "paragraphs": [
+        {
+          "japanese": "優しい漁師の浦島太郎は、浜辺でいじめられていた亀を助けました。亀はお礼に竜宮城へ案内しました。",
+          "furigana": "やさしいりょうしのうらしまたろうは、はまべでいじめられていたかめをたすけました。かめはおれいにりゅうぐうじょうへあんないしました。",
+          "translationEn": "Urashimatarou, a kind fisherman, rescued a turtle being teased on the beach. In gratitude, the turtle guided him to the Dragon Palace.",
+          "translationId": "Urashimatarou, nelayan baik hati, menolong penyu yang diganggu di pantai. Sebagai rasa terima kasih, penyu membawanya ke Istana Naga.",
+          "vocab": [
+            { "word": "優しい", "reading": "やさしい", "meaningEn": "Kind, gentle", "meaningId": "Baik hati, lembut" },
+            { "word": "助ける", "reading": "たすける", "meaningEn": "To rescue, save", "meaningId": "Menolong, menyelamatkan" },
+            { "word": "案内", "reading": "あんない", "meaningEn": "Guidance, escort", "meaningId": "Panduan, mengantar" }
+          ]
+        },
+        {
+          "japanese": "楽しい日々を過ごした後、故郷へ帰ると、何百年も経っていました。玉手箱を開けると、白い煙が出てきました。",
+          "furigana": "たのしいひびをすごしたあと、こきょうへかえると、なんびゃくねんもたっていました。たまてばこをあけると、しろいけむりがでてきました。",
+          "translationEn": "After spending joyful days, he returned to his hometown to find hundreds of years had passed. Opening the jewel box released white smoke.",
+          "translationId": "Setelah menghabiskan hari-hari menyenangkan, ia pulang dan mendapati ratusan tahun telah berlalu. Saat membuka kotak pusaka, keluarlah asap putih.",
+          "vocab": [
+            { "word": "故郷", "reading": "こきょう", "meaningEn": "Hometown", "meaningId": "Kampung halaman" },
+            { "word": "開ける", "reading": "あける", "meaningEn": "To open", "meaningId": "Membuka" },
+            { "word": "煙", "reading": "けむり", "meaningEn": "Smoke", "meaningId": "Asap" }
+          ]
+        }
+      ],
+      "dokkaiQuiz": [
+        {
+          "questionEn": "Why did the turtle invite Urashimatarou to the Dragon Palace?",
+          "questionId": "Mengapa penyu mengundang Urashimatarou ke Istana Naga?",
+          "options": ["To thank him for saving it", "To ask for fish", "To race in the ocean", "To find a lost key"],
+          "correctAnswer": "To thank him for saving it"
+        }
+      ]
+    },
+    {
+      "id": "story_tsuru",
+      "jlptLevel": "N3",
+      "titleJp": "鶴の恩返し",
+      "titleReading": "つるのおんがえし",
+      "titleEn": "Tsuru no Ongaeshi (The Crane's Gratitude)",
+      "titleId": "Tsuru no Ongaeshi (Balas Budi Burung Bangau)",
+      "summaryEn": "A rescued crane weaves miraculous cloth in secret, asking only for one promise to be kept.",
+      "summaryId": "Seekor bangau yang ditolong menenun kain ajaib secara rahasia, hanya meminta satu janji untuk dijaga.",
+      "paragraphs": [
+        {
+          "japanese": "雪の降る寒い日、貧しい若者が罠にかかった一羽の鶴を救いました。その夜、美しい女性が家を訪ねてきました。",
+          "furigana": "ゆきのふるさむいひ、まずしいわかものがわなにかかったいちわのつるをすくいました。そのよる、うつくしいじょせいがいえをたずねてきました。",
+          "translationEn": "On a cold snowy day, a poor young man freed a crane caught in a trap. That night, a graceful woman visited his home.",
+          "translationId": "Pada hari bersalju yang dingin, seorang pemuda miskin membebaskan seekor bangau yang terperangkap. Malam itu, seorang wanita anggun berkunjung ke rumahnya.",
+          "vocab": [
+            { "word": "雪", "reading": "ゆき", "meaningEn": "Snow", "meaningId": "Salju" },
+            { "word": "救う", "reading": "すくう", "meaningEn": "To rescue / save", "meaningId": "Menyelamatkan" },
+            { "word": "訪ねる", "reading": "たずねる", "meaningEn": "To visit", "meaningId": "Mengunjungi" }
+          ]
+        },
+        {
+          "japanese": "彼女は「決して部屋を覗かないでください」と約束させ、見事な布を織り続けましたが、約束が破られたとき空へ飛び去りました。",
+          "furigana": "かのじょは「けっしてへやをのぞかないでください」とやくそくさせ、みごとなぬのをおりつづけましたが、やくそくがやぶられたときそらへとびさりました。",
+          "translationEn": "She made him promise never to peek into the weaving room and wove splendid cloth, but when the promise was broken, she flew away into the sky.",
+          "translationId": "Ia memintanya berjanji untuk tidak pernah mengintip ruang tenun sambil menenun kain indah, namun saat janji dilanggar, ia terbang menjauh ke langit.",
+          "vocab": [
+            { "word": "約束", "reading": "やくそく", "meaningEn": "Promise", "meaningId": "Janji" },
+            { "word": "見事", "reading": "みごと", "meaningEn": "Splendid, magnificent", "meaningId": "Luar biasa, menakjubkan" },
+            { "word": "破る", "reading": "やぶる", "meaningEn": "To break (a promise)", "meaningId": "Melanggar (janji)" }
+          ]
+        }
+      ],
+      "dokkaiQuiz": [
+        {
+          "questionEn": "What promise did the woman ask the young man to keep?",
+          "questionId": "Janji apa yang diminta wanita itu untuk dijaga oleh pemuda?",
+          "options": ["Never peek into the weaving room", "Never leave the village", "Sell the house", "Never speak to neighbors"],
+          "correctAnswer": "Never peek into the weaving room"
+        }
+      ]
+    }
+  ]
+}

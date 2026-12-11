@@ -1,0 +1,238 @@
+{
+  "jftTopics": [
+    {
+      "id": "jft_daily",
+      "titleEn": "Daily Life & Neighborhood",
+      "titleId": "Kehidupan Sehari-hari & Lingkungan",
+      "phrases": [
+        {
+          "japanese": "燃えるゴミは火曜日と金曜日です。",
+          "reading": "もえるごみはかようびときんようびです",
+          "romaji": "Moeru gomi wa kayoubi to kinyoubi desu.",
+          "meaningEn": "Burnable trash is on Tuesday and Friday.",
+          "meaningId": "Sampah mudah terbakar dibuang hari Selasa dan Jumat."
+        },
+        {
+          "japanese": "ここに名前と住所を書いてください。",
+          "reading": "ここになまえとじゅうしょをかいてください",
+          "romaji": "Koko ni namae to juusho o kaite kudasai.",
+          "meaningEn": "Please write your name and address here.",
+          "meaningId": "Tolong tulis nama dan alamat di sini."
+        },
+        {
+          "japanese": "次の駅で乗り換えます。",
+          "reading": "つぎのえきでのりかえます",
+          "romaji": "Tsugi no eki de norikaemasu.",
+          "meaningEn": "I will transfer at the next station.",
+          "meaningId": "Saya akan pindah kereta di stasiun berikutnya."
+        },
+        {
+          "japanese": "具合が悪いので、病院へ行きたいです。",
+          "reading": "ぐあいがわるいので、びょういんへいきたいです",
+          "romaji": "Guai ga warui node, byouin e ikitai desu.",
+          "meaningEn": "I feel unwell, so I want to go to the hospital.",
+          "meaningId": "Karena badan kurang sehat, saya ingin pergi ke rumah sakit."
+        }
+      ],
+      "quiz": [
+        {
+          "questionEn": "When do you take out burnable trash (燃えるゴミ) in the sentence above?",
+          "questionId": "Kapan sampah mudah terbakar (燃えるゴミ) dibuang pada kalimat di atas?",
+          "options": ["Tuesday & Friday", "Monday & Thursday", "Wednesday & Saturday", "Every day"],
+          "correctAnswer": "Tuesday & Friday"
+        },
+        {
+          "questionEn": "What does 乗り換えます (norikaemasu) mean?",
+          "questionId": "Apa arti dari 乗り換えます (norikaemasu)?",
+          "options": ["Transfer trains/buses", "Buy a ticket", "Wait outside", "Exit the station"],
+          "correctAnswer": "Transfer trains/buses"
+        }
+      ]
+    },
+    {
+      "id": "jft_work",
+      "titleEn": "Workplace Communication (Hou-Ren-Sou)",
+      "titleId": "Komunikasi Kerja (Hou-Ren-Sou)",
+      "phrases": [
+        {
+          "japanese": "お疲れ様です。作業が終わりました。",
+          "reading": "おつかれさまです。さぎょうがおわりました",
+          "romaji": "Otsukaresama desu. Sagyou ga owarimashita.",
+          "meaningEn": "Good work. The task is finished.",
+          "meaningId": "Terima kasih kerja kerasnya. Pekerjaan sudah selesai."
+        },
+        {
+          "japanese": "すみません、もう一度説明していただけますか。",
+          "reading": "すみません、もういちどせつめいしていただけますか",
+          "romaji": "Sumimasen, mou ichido setsumei shite itadakemasu ka.",
+          "meaningEn": "Excuse me, could you explain that one more time?",
+          "meaningId": "Permisi, bisakah Anda menjelaskannya sekali lagi?"
+        },
+        {
+          "japanese": "少し遅れそうです。申し訳ありません。",
+          "reading": "すこしおくれそうです。もうしわけありません",
+          "romaji": "Sukoshi okuresou desu. Moushiwake arimasen.",
+          "meaningEn": "It looks like I will be slightly late. I sincerely apologize.",
+          "meaningId": "Sepertinya saya akan sedikit terlambat. Mohon maaf sebesar-besarnya."
+        },
+        {
+          "japanese": "確認してから進めます。",
+          "reading": "かくにんしてからすすめます",
+          "romaji": "Kakunin shite kara susumemasu.",
+          "meaningEn": "I will proceed after checking/confirming.",
+          "meaningId": "Saya akan melanjutkannya setelah memastikan."
+        }
+      ],
+      "quiz": [
+        {
+          "questionEn": "Which phrase is best for reporting a finished task?",
+          "questionId": "Ungkapan mana yang tepat untuk melapor tugas selesai?",
+          "options": ["作業が終わりました", "駅で乗り換えます", "病院へ行きたいです", "名前を書いてください"],
+          "correctAnswer": "作業が終わりました"
+        },
+        {
+          "questionEn": "What does 確認 (かくにん) mean in a Japanese workplace?",
+          "questionId": "Apa arti 確認 (かくにん) di tempat kerja Jepang?",
+          "options": ["Confirmation / Check", "Vacation", "Lunch break", "Salary"],
+          "correctAnswer": "Confirmation / Check"
+        }
+      ]
+    }
+  ],
+  "sswFields": [
+    {
+      "id": "kaigo",
+      "nameEn": "Nursing Care (Kaigo)",
+      "nameId": "Perawatan Lansia (Kaigo)",
+      "jpName": "介護",
+      "terms": [
+        { "word": "車椅子", "reading": "くるまいす", "meaningEn": "Wheelchair", "meaningId": "Kursi roda" },
+        { "word": "食事介助", "reading": "しょくじかいじょ", "meaningEn": "Meal assistance", "meaningId": "Bantuan makan" },
+        { "word": "入浴", "reading": "にゅうよく", "meaningEn": "Bathing", "meaningId": "Mandi / berendam" },
+        { "word": "血圧", "reading": "けつあつ", "meaningEn": "Blood pressure", "meaningId": "Tekanan darah" },
+        { "word": "転倒防止", "reading": "てんとうぼうし", "meaningEn": "Fall prevention", "meaningId": "Pencegahan jatuh" },
+        { "word": "体温計", "reading": "たいおんけい", "meaningEn": "Thermometer", "meaningId": "Termometer suhu tubuh" }
+      ]
+    },
+    {
+      "id": "food_mfg",
+      "nameEn": "Food Manufacturing",
+      "nameId": "Pengolahan Makanan",
+      "jpName": "飲食料品製造",
+      "terms": [
+        { "word": "衛生管理", "reading": "えいせいかんり", "meaningEn": "Hygiene management", "meaningId": "Manajemen kebersihan/higienitas" },
+        { "word": "異物混入", "reading": "いぶつこんにゅう", "meaningEn": "Foreign object contamination", "meaningId": "Kontaminasi benda asing" },
+        { "word": "賞味期限", "reading": "しょうみきげん", "meaningEn": "Best-before date", "meaningId": "Tanggal baik digunakan sebelum" },
+        { "word": "消毒", "reading": "しょうどく", "meaningEn": "Disinfection / Sanitization", "meaningId": "Disinfeksi / sterilisasi" },
+        { "word": "冷凍庫", "reading": "れいとうこ", "meaningEn": "Freezer", "meaningId": "Lemari pembeku (freezer)" },
+        { "word": "検品", "reading": "けんぴん", "meaningEn": "Product inspection", "meaningId": "Pemeriksaan kualitas produk" }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "nameEn": "Hospitality / Hotel",
+      "nameId": "Perhotelan",
+      "jpName": "宿泊",
+      "terms": [
+        { "word": "予約確認", "reading": "よやくかくにん", "meaningEn": "Reservation confirmation", "meaningId": "Konfirmasi reservasi" },
+        { "word": "客室清掃", "reading": "きゃくしつせいそう", "meaningEn": "Guest room cleaning", "meaningId": "Pembersihan kamar tamu" },
+        { "word": "受付", "reading": "うけつけ", "meaningEn": "Reception / Front desk", "meaningId": "Resepsionis" },
+        { "word": "ご案内", "reading": "ごあんない", "meaningEn": "Guidance / Escort (polite)", "meaningId": "Panduan / mengantar tamu" },
+        { "word": "荷物預かり", "reading": "にもつあずかり", "meaningEn": "Luggage storage", "meaningId": "Penitipan bagasi" }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "nameEn": "Food Service / Restaurant",
+      "nameId": "Restoran",
+      "jpName": "外食",
+      "terms": [
+        { "word": "いらっしゃいませ", "reading": "いらっしゃいませ", "meaningEn": "Welcome!", "meaningId": "Selamat datang!" },
+        { "word": "お会計", "reading": "おかいけい", "meaningEn": "Bill / Check (polite)", "meaningId": "Pembayaran / tagihan" },
+        { "word": "仕込み", "reading": "しこみ", "meaningEn": "Kitchen prep work", "meaningId": "Persiapan bahan dapur" },
+        { "word": "アレルギー対応", "reading": "あれるぎーたいおう", "meaningEn": "Allergy accommodation", "meaningId": "Penanganan alergi makanan" },
+        { "word": "配膳", "reading": "はいぜん", "meaningEn": "Serving meals", "meaningId": "Menyajikan makanan" }
+      ]
+    },
+    {
+      "id": "agriculture",
+      "nameEn": "Agriculture",
+      "nameId": "Pertanian",
+      "jpName": "農業",
+      "terms": [
+        { "word": "収穫", "reading": "しゅうかく", "meaningEn": "Harvest", "meaningId": "Panen" },
+        { "word": "種まき", "reading": "たねまき", "meaningEn": "Sowing seeds", "meaningId": "Menanam benih" },
+        { "word": "ビニールハウス", "reading": "びにーるはうす", "meaningEn": "Greenhouse", "meaningId": "Rumah kaca / greenhouse" },
+        { "word": "肥料", "reading": "ひりょう", "meaningEn": "Fertilizer", "meaningId": "Pupuk" },
+        { "word": "選別", "reading": "せんべつ", "meaningEn": "Sorting / Grading", "meaningId": "Penyortiran hasil panen" }
+      ]
+    },
+    {
+      "id": "construction",
+      "nameEn": "Construction & Auto",
+      "nameId": "Konstruksi & Otomotif",
+      "jpName": "建設・自動車",
+      "terms": [
+        { "word": "安全第一", "reading": "あんぜんだいいち", "meaningEn": "Safety first", "meaningId": "Keselamatan yang utama" },
+        { "word": "保護帽", "reading": "ほごぼう", "meaningEn": "Safety helmet", "meaningId": "Helm keselamatan" },
+        { "word": "点検", "reading": "てんけん", "meaningEn": "Inspection / Maintenance check", "meaningId": "Pemeriksaan / inspeksi berkala" },
+        { "word": "足場", "reading": "あしば", "meaningEn": "Scaffolding", "meaningId": "Perancah (scaffolding)" },
+        { "word": "工具", "reading": "こうぐ", "meaningEn": "Tools", "meaningId": "Peralatan kerja" }
+      ]
+    }
+  ],
+  "mensetsuQuestions": [
+    {
+      "id": "m_jikoshoukai",
+      "categoryEn": "Self-Introduction",
+      "categoryId": "Perkenalan Diri",
+      "questionJp": "自己紹介をお願いします。",
+      "questionReading": "じこしょうかいをおねがいします",
+      "questionEn": "Please introduce yourself.",
+      "questionId": "Silakan perkenalkan diri Anda.",
+      "modelAnswerJp": "はじめまして。インドネシアから参りました。日本語と仕事を一生懸命頑張ります。よろしくお願いいたします。",
+      "modelAnswerReading": "はじめまして。いんどねしあからまいりました。にほんごとしごとをいっしょうけんめいがんばります。よろしくおねがいいたします。",
+      "modelAnswerEn": "Nice to meet you. I come from Indonesia. I will work hard on both Japanese and my job. Please treat me favorably.",
+      "modelAnswerId": "Salam kenal. Saya berasal dari Indonesia. Saya akan berusaha sungguh-sungguh dalam bahasa Jepang dan pekerjaan. Mohon bimbingannya."
+    },
+    {
+      "id": "m_reason",
+      "categoryEn": "Motivation",
+      "categoryId": "Alasan Melamar",
+      "questionJp": "どうして日本で働きたいですか。",
+      "questionReading": "どうしてにほんではたらきたいですか",
+      "questionEn": "Why do you want to work in Japan?",
+      "questionId": "Mengapa Anda ingin bekerja di Jepang?",
+      "modelAnswerJp": "日本の高い技術とマナーを学び、自分のスキルを伸ばしたいからです。将来は家族を支えたいです。",
+      "modelAnswerReading": "にほんのたかいぎじゅつとまなーをまなび、じぶんのすきるをのばしたいからです。しょうらいはかぞくをささえたいです。",
+      "modelAnswerEn": "Because I want to learn Japan's high standards of technique and etiquette, grow my skills, and support my family.",
+      "modelAnswerId": "Karena saya ingin belajar teknologi dan etika kerja Jepang yang tinggi, mengembangkan keahlian saya, dan mendukung keluarga."
+    },
+    {
+      "id": "m_strength",
+      "categoryEn": "Strengths & Teamwork",
+      "categoryId": "Kelebihan & Kerja Tim",
+      "questionJp": "あなたの長所は何ですか。",
+      "questionReading": "あなたのちょうしょはなんですか",
+      "questionEn": "What is your greatest strength?",
+      "questionId": "Apa kelebihan utama Anda?",
+      "modelAnswerJp": "時間を守ることと、チームで協力して最後まで責任を持ってやり遂げることです。",
+      "modelAnswerReading": "じかんをまもることと、ちーむできょうりょくしてさいごまでせきにんをもってやりとげることです。",
+      "modelAnswerEn": "Being punctual and collaborating responsibly with my team to see tasks through to completion.",
+      "modelAnswerId": "Tepat waktu dan mampu bekerja sama dalam tim dengan penuh tanggung jawab hingga pekerjaan tuntas."
+    },
+    {
+      "id": "m_mistake",
+      "categoryEn": "Handling Mistakes",
+      "categoryId": "Menghadapi Kesalahan",
+      "questionJp": "仕事でミスをしたら、どうしますか。",
+      "questionReading": "しごとでみすをしたら、どうしますか",
+      "questionEn": "What will you do if you make a mistake at work?",
+      "questionId": "Apa yang akan Anda lakukan jika membuat kesalahan saat bekerja?",
+      "modelAnswerJp": "すぐに上司に報告し、謝罪して原因を確認します。同じミスを繰り返さないようメモを取ります。",
+      "modelAnswerReading": "すぐにじょうしにほうこくし、しゃざいしてげんいんをかくにんします。おなじみすをくりかえさないようめもをとります。",
+      "modelAnswerEn": "I will immediately report to my supervisor, apologize, check the cause, and take notes so I do not repeat it.",
+      "modelAnswerId": "Saya akan segera melapor kepada atasan, meminta maaf, memeriksa penyebabnya, dan mencatat agar tidak mengulanginya."
+    }
+  ]
+}

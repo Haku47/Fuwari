@@ -64,14 +64,14 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [x] **Indikator Pitch Accent & Furigana Toggle:** Penambahan pola aksen nada (*Heiban, Atamadaka, Nakadaka, Odaka* via `PitchAccentAnalyzer` & `PitchAccentBadge`) pada *compounds* di `KanjiDetailSheet` & dek pribadi, serta toggle cepat tampilkan/sembunyikan **Furigana** & **Romaji** langsung saat latihan di `LessonScreen`.
 
 ### v1.2.0 — Paket Persiapan JFT-Basic A2 & SSW (*Tokutei Ginou*)
-- [ ] **Jalur Belajar JFT-Basic A2:** Trek khusus JFT A2 (kosakata kehidupan sehari-hari, percakapan praktis, dan kisi-kisi soal JFT) terpisah dari trek JLPT reguler.
-- [ ] **Modul Kosakata Kejuruan SSW:** Paket kosakata & istilah kerja offline per bidang (*Kaigo*, *Pengolahan Makanan*, *Perhotelan*, *Restoran*, *Pertanian*, *Konstruksi/Otomotif*).
-- [ ] **Latihan Mensetsu (Wawancara Kerja):** Simulasi tanya-jawab wawancara kerja Jepang (*Jikoshoukai*, alasan melamar, keigo dasar) dengan pemutar TTS dan catatan jawaban pribadi.
+- [x] **Jalur Belajar JFT-Basic A2:** Modul khusus JFT A2 (`JftSswScreen` & `jft_ssw_pack.json`: kehidupan sehari-hari, *Hou-Ren-Sou* tempat kerja, TTS, dan kuis pemahaman).
+- [x] **Modul Kosakata Kejuruan SSW:** Paket kosakata & istilah kerja offline untuk 6 bidang (*Kaigo*, *Pengolahan Makanan*, *Perhotelan*, *Restoran*, *Pertanian*, *Konstruksi & Otomotif*) lengkap dengan Pitch Accent, TTS, dan simpan 1-ketuk ke Dek Pribadi.
+- [x] **Latihan Mensetsu (Wawancara Kerja):** Simulasi tanya-jawab wawancara kerja Jepang (*Jikoshoukai*, alasan melamar, kelebihan/kerja tim, menangani kesalahan) dengan pemutar TTS, contoh jawaban *Keigo*, dan catatan jawaban pribadi lokal.
 
 ### v1.3.0 — Graded Reading (*Story Telling* & *Dokkai*)
-- [ ] **Mode Baca Cerita Rakyat (*Story Telling*):** Modul bacaan interaktif offline (*Momotaro*, *Kaguyahime*, *Urashimatarou*, *Tsuru no Ongaeshi*) dengan **Furigana interaktif**, terjemahan per kalimat (ID/EN), dan tombol TTS per paragraf.
-- [ ] **Tap-to-Lookup Kamus & Kanji:** Ketuk kata/Kanji di dalam bacaan untuk melihat arti, bacaan, dan langsung menambahkan ke **Bookmark** atau **Custom Deck** SRS.
-- [ ] **Mini-Kuis Pemahaman (*Dokkai*):** Soal pemahaman bacaan di akhir cerita untuk melatih membaca tingkat N5–N3.
+- [x] **Mode Baca Cerita Rakyat (*Story Telling*):** Modul bacaan interaktif offline (`StoryScreen` & `folktales_pack.json`: *Momotaro*, *Kaguyahime*, *Urashimatarou*, *Tsuru no Ongaeshi*) dengan toggle **Furigana** & terjemahan (ID/EN), serta tombol TTS per paragraf.
+- [x] **Tap-to-Lookup Kamus & Kanji:** Ketuk chip kosakata di dalam bacaan untuk melihat bacaan, kontur *Pitch Accent*, arti (EN/ID), TTS, dan langsung simpan ke **Custom Deck**.
+- [x] **Mini-Kuis Pemahaman (*Dokkai*):** Soal pemahaman bacaan di akhir setiap cerita (tingkat N5–N3).
 
 ### v1.4.0 — Audio Native Offline & Referensi Tata Bahasa (*Bunpou*)
 - [ ] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Dukungan audio rekaman native (MP3/OGG terkompresi sebagai paket unduhan opsional agar APK dasar tetap ramping) sebagai pelengkap atau pengganti TTS sistem.

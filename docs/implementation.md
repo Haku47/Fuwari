@@ -45,18 +45,19 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 │   │   ├── converters/           # TypeConverters Room
 │   │   ├── dao/                  # CurriculumDao, KanjiDao, ProgressDao
 │   │   └── entity/               # 9 entity Room (termasuk DailyActivityEntity)
-│   ├── model/                    # DTO serialisasi (CurriculumDto, KanjiDto, LocalBackupDto v2)
-│   └── repository/               # AuthRepository, CurriculumRepository (seed v3), KanjiRepository (seed v6), ProgressRepository, UserPreferencesRepository
+│   ├── model/                    # DTO serialisasi (CurriculumDto, KanjiDto, LocalBackupDto v2, CustomDeckDto, JftSswDto, StoryDto)
+│   └── repository/               # Auth, Curriculum (v3), Kanji (v6), Progress, UserPreferences, CustomDeck, JftSsw, Story
 ├── domain/
 │   ├── model/                    # Domain model (Exercise, KanjiItem, LearningNode)
 │   └── usecase/
+│       ├── PitchAccentAnalyzer.kt# Pemecah mora & kontur Pitch Accent (Heiban/Atamadaka/Nakadaka/Odaka)
 │       ├── PlacementTestEngine.kt# Evaluasi tes penempatan JLPT
 │       ├── Sm2SrsCalculator.kt   # Algoritma Spaced Repetition SM-2
 │       └── StreakAndXpEngine.kt  # Perhitungan streak harian, XP, dan hearts
 ├── ui/
-│   ├── components/               # FuwaMascot, Fuwari3DButton, Fuwari3DCard, FuwariStrokeCanvas, FuwariTopStatsBar
+│   ├── components/               # FuwaMascot, Fuwari3DButton, Fuwari3DCard, FuwariStrokeCanvas, FuwariTopStatsBar, PitchAccentBadge
 │   ├── navigation/               # FuwariRoutes, FuwariNavGraph
-│   ├── screens/                  # splash, auth, path, aksara, practice, profile, lesson, about
+│   ├── screens/                  # splash, auth, path, aksara, practice, deck, jft, story, profile, lesson, about
 │   └── theme/                    # Color (Sumi-Indigo), Theme (fontScale & highContrast), Type
 └── widget/                       # FuwariStreakWidgetProvider (Home Screen Widget)
 ```

@@ -11,8 +11,8 @@
 - **100% Offline & Local Community Auth**
   - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, Mode Tamu, & Logout) dengan isolasi progres per akun.
   - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`, v2 dengan `MIGRATION_1_2` eksplisit) dan *seed versioning* via `DataStore`.
-- **Kurikulum JLPT N5 – N1 Lengkap & Placement Test**
-  - Jalur belajar terstruktur (`LearningPathScreen`) mencakup **47 Unit, 143 Pelajaran & 871 Soal** (`N5` & `N4`: 31 pelajaran/level; `N3`–`N1`: 27 pelajaran/level, minimal 3 pelajaran di setiap Unit 1–9 dan 6 variasi soal termasuk latihan menulis goresan KanjiVG) serta mode **Legendary**.
+- **Kurikulum JLPT N5 – N1 Lengkap & Japanese Chapter Scroll**
+  - Jalur belajar bergaya **Japanese Chapter Scroll** (`LearningPathScreen`: stempel bab `第1章–第10章`, *Quick JLPT Bar* `N5–N1`, kartu *Continue Study*, dan daftar pelajaran vertikal rapi) mencakup **47 Unit, 143 Pelajaran & 871 Soal** (`N5` & `N4`: 31 pelajaran/level; `N3`–`N1`: 27 pelajaran/level, minimal 3 pelajaran di setiap Unit 1–9 dan 6 variasi soal termasuk latihan menulis goresan KanjiVG) serta mode **Legendary**.
   - **Placement Test** (`PlacementTestEngine`) untuk langsung menempatkan pengguna ke level yang sesuai.
 - **Lab Aksara, Pencarian FTS & Kanvas Goresan**
   - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.393 Kanji** (mencakup **100% Jōyō Kanji resmi Jepang** + ekstra JLPT N5–N1) (`AksaraScreen`).
@@ -21,6 +21,8 @@
 - **Dojo Latihan, SRS (SM-2), Custom Flashcard Deck & Mode Listening / Dikte**
   - Penjadwalan ulasan kartu otomatis menggunakan algoritma **SuperMemo-2** (`Sm2SrsCalculator`) dan bank evaluasi kesalahan (`MistakeEntity`).
   - **Custom Flashcard Deck (Lokal):** Buat dek kartu pribadi, review *flip-card*, ekspor JSON, serta impor JSON atau **CSV/TSV (Anki)**, dilengkapi indikator visual **Pitch Accent** (*Heiban, Atamadaka, Nakadaka, Odaka*).
+  - **Persiapan JFT-Basic A2, 6 Bidang SSW (*Tokutei Ginou*) & Simulasi Mensetsu:** Modul frasa JFT A2, kosakata kerja 6 bidang SSW (*Kaigo, Pengolahan Makanan, Perhotelan, Restoran, Pertanian, Konstruksi/Otomotif*), serta latihan wawancara *Mensetsu* dengan catatan pribadi offline.
+  - **Graded Reading (*Story Telling* & *Dokkai*):** 4 cerita rakyat Jepang N5–N3 (*Momotaro, Kaguyahime, Urashimatarou, Tsuru no Ongaeshi*) dengan Furigana & terjemahan interaktif, TTS per paragraf, *Tap-to-Lookup* simpan ke dek, serta mini-kuis *Dokkai*.
   - Filter sesi latihan (`Semua`, `Evaluasi`, `N5`–`N1`), kontrol cepat kecepatan TTS (`0.75x`, `1.0x`, `1.25x`), quick toggle **Furigana & Romaji** saat pelajaran, serta mode **Listening / Dikte** (otomatis beradaptasi menjadi **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif).
 - **Statistik Progres, Heatmap & Widget**
   - Pelacakan progres JLPT aktual per level, **kalender *heatmap* aktivitas 12 minggu** (`DailyActivityEntity`), sistem **XP**, **Streak**, **Hearts**, serta **Home Screen Widget** (`FuwariStreakWidgetProvider`) bertema Sumi-Indigo.
@@ -38,7 +40,7 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.1.0` (`versionCode = 11`) |
+| **Versi** | `1.3.0` (`versionCode = 13`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
 | **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |
@@ -60,12 +62,14 @@ Fuwari/
 │       ├── main/
 │       │   ├── assets/
 │       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5_curriculum.json)
-│       │   │   └── kanji/        # Data 2.393 Kanji (100% Jōyō + JLPT N1–N5) & 92 kana_strokes.json
+│       │   │   ├── jft_ssw/      # Paket JFT-Basic A2, 6 bidang SSW & Mensetsu (jft_ssw_pack.json)
+│       │   │   ├── kanji/        # Data 2.393 Kanji (100% Jōyō + JLPT N1–N5) & 92 kana_strokes.json
+│       │   │   └── stories/      # 4 cerita rakyat N5–N3 & Dokkai (folktales_pack.json)
 │       │   ├── java/io/github/haku47/fuwari/
 │       │   │   ├── core/         # DI, Perf/TTS, Security, Reminder, Stroke parser & validator
-│       │   │   ├── data/         # Room DB (v2), DAO, Entity, DTO, Repository
-│       │   │   ├── domain/       # Model domain & UseCase (SM-2, Streak/XP, PlacementTest)
-│       │   │   ├── ui/           # Theme, Components, Navigation, Screens (splash, auth, path, aksara, practice, profile, lesson, about)
+│       │   │   ├── data/         # Room DB (v2), DAO, Entity, DTO, Repository (termasuk CustomDeck, JftSsw, Story)
+│       │   │   ├── domain/       # Model domain & UseCase (SM-2, Streak/XP, PlacementTest, PitchAccentAnalyzer)
+│       │   │   ├── ui/           # Theme, Components, Navigation, Screens (splash, auth, path, aksara, practice, deck, jft, story, profile, lesson, about)
 │       │   │   └── widget/       # Home Screen Widget (FuwariStreakWidgetProvider)
 │       │   └── res/              # Resource aplikasi (strings, themes, drawable, mipmap-anydpi-v26 adaptive icon, layout, xml)
 │       └── test/                 # Unit test (SM-2, Streak/XP, Placement, Auth Hasher, StrokeValidator, AssetIntegrity)

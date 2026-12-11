@@ -10,6 +10,8 @@ object FuwariRoutes {
     const val ABOUT = "about"
     const val LICENSES = "licenses"
     const val CUSTOM_DECKS = "custom_decks"
+    const val JFT_SSW = "jft_ssw"
+    const val STORIES = "stories"
     const val LESSON = "lesson/{lessonId}?refill={refill}"
 
     fun lesson(lessonId: String, isRefill: Boolean = false): String =

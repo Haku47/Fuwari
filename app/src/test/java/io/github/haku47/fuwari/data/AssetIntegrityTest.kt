@@ -1,7 +1,9 @@
 package io.github.haku47.fuwari.data
 
 import io.github.haku47.fuwari.data.model.CurriculumPackDto
+import io.github.haku47.fuwari.data.model.JftSswPackDto
 import io.github.haku47.fuwari.data.model.KanjiDto
+import io.github.haku47.fuwari.data.model.StoryPackDto
 import kotlinx.serialization.json.Json
 import java.io.File
 import kotlin.test.Test
@@ -116,5 +118,24 @@ class AssetIntegrityTest {
             missingTargets.isEmpty(),
             "Curriculum targetKanji missing from Kanji/Kana dataset: $missingTargets"
         )
+    }
+
+    @Test
+    fun jftSswAndStoryAssetsParseCleanly() {
+        val jftFile = File(assetsDir(), "jft_ssw/jft_ssw_pack.json")
+        assertTrue(jftFile.exists(), "Missing jft_ssw_pack.json")
+        val jftPack = json.decodeFromString<JftSswPackDto>(jftFile.readText())
+        assertTrue(jftPack.jftTopics.size >= 2)
+        assertEquals(6, jftPack.sswFields.size, "Expected 6 SSW vocational fields")
+        assertTrue(jftPack.mensetsuQuestions.size >= 4)
+
+        val storyFile = File(assetsDir(), "stories/folktales_pack.json")
+        assertTrue(storyFile.exists(), "Missing folktales_pack.json")
+        val storyPack = json.decodeFromString<StoryPackDto>(storyFile.readText())
+        assertEquals(4, storyPack.stories.size, "Expected 4 graded folktales")
+        storyPack.stories.forEach { s ->
+            assertTrue(s.paragraphs.isNotEmpty(), "Story ${s.id} has no paragraphs")
+            assertTrue(s.dokkaiQuiz.isNotEmpty(), "Story ${s.id} has no Dokkai quiz")
+        }
     }
 }

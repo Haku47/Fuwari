@@ -378,19 +378,17 @@ fun AboutScreen(
                     )
                     val notes = if (isIndonesian) {
                         listOf(
-                            "• Dek Flashcard Pribadi (buat/edit/review flip-card, ekspor JSON & impor CSV/TSV Anki)",
-                            "• Indikator Pitch Accent (Heiban, Atamadaka, Nakadaka, Odaka) & simpan cepat ke dek",
-                            "• Toggle cepat Furigana & Romaji langsung di sesi pelajaran",
-                            "• 2.393 Kanji (100% Jōyō Kanji) + 92 Kana dengan stroke order KanjiVG lengkap",
-                            "• Kurikulum JLPT Unit 1–9 lengkap (47 Unit, 143 Pelajaran, 871 Soal) & Adaptive Icon Sumi-Indigo"
+                            "• Graded Reading & Cerita Rakyat (Momotaro, Kaguyahime, Urashimatarou, Tsuru no Ongaeshi) + Dokkai & Tap-to-Lookup",
+                            "• Persiapan JFT-Basic A2, 6 bidang Kosakata Kejuruan SSW & Simulasi Wawancara Mensetsu",
+                            "• Dek Flashcard Pribadi (flip-card, JSON & impor CSV/TSV Anki) + Indikator Pitch Accent",
+                            "• Quick toggle Furigana & Romaji langsung di pelajaran + 2.393 Kanji (100% Jōyō) & KanjiVG lengkap"
                         )
                     } else {
                         listOf(
-                            "• Custom Flashcard Decks (create/study flip-cards, export JSON & import Anki CSV/TSV)",
-                            "• Visual Pitch Accent contours (Heiban, Atamadaka, Nakadaka, Odaka) & 1-tap save to deck",
-                            "• Instant Furigana & Romaji quick toggles inside lessons",
-                            "• 2,393 Kanji (100% official Joyo) + 92 Kana with complete KanjiVG stroke order",
-                            "• Enriched JLPT Units 1–9 (47 Units, 143 Lessons, 871 Exercises) & Sumi-Indigo Adaptive Icon"
+                            "• Graded Reading & Folktales (Momotaro, Kaguyahime, Urashimatarou, Tsuru no Ongaeshi) + Dokkai & Tap-to-Lookup",
+                            "• JFT-Basic A2 Prep, 6 SSW Vocational Packs & Mensetsu Job Interview Simulator",
+                            "• Custom Flashcard Decks (flip-card, JSON & Anki CSV/TSV import) + Visual Pitch Accent",
+                            "• Lesson Furigana/Romaji quick toggles + 2,393 Kanji (100% Joyo) with complete KanjiVG strokes"
                         )
                     }
                     notes.forEach { line ->

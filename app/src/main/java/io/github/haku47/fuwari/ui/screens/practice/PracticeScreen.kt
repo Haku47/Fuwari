@@ -21,6 +21,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Brush
 import androidx.compose.material.icons.rounded.Check
@@ -31,6 +32,7 @@ import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Speed
 import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material.icons.rounded.Visibility
+import androidx.compose.material.icons.rounded.WorkOutline
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -46,6 +48,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
@@ -74,6 +77,8 @@ fun PracticeScreen(
     onNextListeningQuestion: (List<KanjiItem>) -> Unit = {},
     onCloseListeningDrill: () -> Unit = {},
     onOpenCustomDecks: () -> Unit = {},
+    onOpenJftSsw: () -> Unit = {},
+    onOpenStories: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -245,36 +250,68 @@ fun PracticeScreen(
                             modifier = Modifier.weight(1f)
                         )
                     }
-                    DojoActionTile(
-                        icon = if (uiState.deafFriendlyMode) Icons.Rounded.Visibility else Icons.Rounded.Headphones,
-                        title = if (uiState.deafFriendlyMode) {
-                            if (isId) "Kuis Bacaan Visual" else "Visual Reading Drill"
-                        } else {
-                            if (isId) "Latihan Listening / Dikte" else "Listening / Dictation Drill"
-                        },
-                        subtitle = if (uiState.deafFriendlyMode) {
-                            if (isId) "Mode ramah tunarungu • Tebak karakter dari bacaan" else "Deaf-friendly mode • Match character from reading"
-                        } else {
-                            if (isId) "Dengarkan audio TTS lalu pilih Kanji & arti yang tepat" else "Listen to Japanese TTS and pick the right Kanji & meaning"
-                        },
-                        actionLabel = if (isId) "Mulai Sesi" else "Start Drill",
-                        accent = colors.matchaPrimary,
-                        accentContainer = colors.matchaContainer,
-                        enabled = availableKanji.size >= 4,
-                        onClick = { onStartListeningDrill(availableKanji) },
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    DojoActionTile(
-                        icon = Icons.Rounded.Style,
-                        title = if (isId) "Dek Flashcard Pribadi" else "Custom Flashcard Decks",
-                        subtitle = if (isId) "Buat dek lokal, review flip-card & impor JSON / CSV Anki" else "Create local decks, flip-card study & import JSON / Anki CSV",
-                        actionLabel = if (isId) "Buka Dek" else "Open Decks",
-                        accent = colors.goldPrimary,
-                        accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
-                        enabled = true,
-                        onClick = onOpenCustomDecks,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        DojoActionTile(
+                            icon = if (uiState.deafFriendlyMode) Icons.Rounded.Visibility else Icons.Rounded.Headphones,
+                            title = if (uiState.deafFriendlyMode) {
+                                if (isId) "Kuis Visual" else "Visual Drill"
+                            } else {
+                                if (isId) "Listening / Dikte" else "Listening Drill"
+                            },
+                            subtitle = if (uiState.deafFriendlyMode) {
+                                if (isId) "Tebak Kanji dari bacaan" else "Match Kanji by reading"
+                            } else {
+                                if (isId) "Audio TTS & tebak arti" else "TTS audio & meaning"
+                            },
+                            actionLabel = if (isId) "Mulai" else "Drill",
+                            accent = colors.matchaPrimary,
+                            accentContainer = colors.matchaContainer,
+                            enabled = availableKanji.size >= 4,
+                            onClick = { onStartListeningDrill(availableKanji) },
+                            modifier = Modifier.weight(1f)
+                        )
+                        DojoActionTile(
+                            icon = Icons.Rounded.Style,
+                            title = if (isId) "Dek Pribadi" else "Custom Decks",
+                            subtitle = if (isId) "Flip-card & impor Anki" else "Flip-cards & Anki CSV",
+                            actionLabel = if (isId) "Buka" else "Open",
+                            accent = colors.goldPrimary,
+                            accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
+                            enabled = true,
+                            onClick = onOpenCustomDecks,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        DojoActionTile(
+                            icon = Icons.Rounded.WorkOutline,
+                            title = "JFT A2 & SSW",
+                            subtitle = if (isId) "6 bidang kerja & Mensetsu" else "6 work fields & Mensetsu",
+                            actionLabel = if (isId) "Pelajari" else "Study",
+                            accent = colors.skyPrimary,
+                            accentContainer = colors.skyContainer,
+                            enabled = true,
+                            onClick = onOpenJftSsw,
+                            modifier = Modifier.weight(1f)
+                        )
+                        DojoActionTile(
+                            icon = Icons.AutoMirrored.Rounded.MenuBook,
+                            title = if (isId) "Cerita & Dokkai" else "Stories & Dokkai",
+                            subtitle = if (isId) "4 cerita rakyat N5–N3" else "4 folktales N5–N3",
+                            actionLabel = if (isId) "Baca" else "Read",
+                            accent = colors.matchaPrimary,
+                            accentContainer = colors.matchaContainer,
+                            enabled = true,
+                            onClick = onOpenStories,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
                 }
             }
 
@@ -654,17 +691,19 @@ private fun DojoActionTile(
         shape = RoundedCornerShape(16.dp),
         color = colors.surfaceCard,
         border = BorderStroke(1.dp, colors.cardBorder),
-        modifier = modifier.clickable(enabled = enabled, onClick = onClick)
+        modifier = modifier
+            .height(164.dp)
+            .clickable(enabled = enabled, onClick = onClick)
     ) {
         Column(
             modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp)
+                .fillMaxSize()
+                .padding(15.dp)
         ) {
             Surface(
                 shape = CircleShape,
                 color = accentContainer,
-                modifier = Modifier.size(40.dp)
+                modifier = Modifier.size(38.dp)
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Icon(
@@ -675,20 +714,24 @@ private fun DojoActionTile(
                     )
                 }
             }
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(10.dp))
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.ExtraBold,
-                color = colors.textPrimary
+                color = colors.textPrimary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
-            Spacer(Modifier.height(2.dp))
+            Spacer(Modifier.height(3.dp))
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.bodySmall,
-                color = colors.textSecondary
+                color = colors.textSecondary,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
             )
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.weight(1f))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = actionLabel,
