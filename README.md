@@ -26,7 +26,7 @@
   - Pengingat belajar harian 100% offline (`StudyReminderScheduler` & `StudyReminderReceiver`) dengan pilihan jam pengingat di `ProfileScreen`.
 - **Aksesibilitas & Transparansi Open-Source**
   - **Mode Ramah Tunarungu (*Deaf-Friendly Mode*):** Menonaktifkan kewajiban audio, mengonversi soal dengar ke mode visual, dan mengaktifkan umpan balik haptik.
-  - **Kustomisasi Tampilan:** Tema gelap Sumi-Indigo / terang / sistem, **skala font aksara Jepang** (`Normal / Besar / XL`), dan **Mode Kontras Tinggi**.
+  - **Kustomisasi Tampilan & Branding:** Tema gelap **Sumi-Indigo** / terang / sistem, **Adaptive Icon Sumi-Indigo** (`@mipmap/ic_launcher` & `@mipmap/ic_launcher_round` dengan maskot awan Fuwa beroutline `#6C7BFF` di atas latar `#0F111A` + dukungan `<monochrome>` Android 13+), **skala font aksara Jepang** (`Normal / Besar / XL`), dan **Mode Kontras Tinggi**.
   - **Backup & Restore Multi-Akun (`LocalBackupDto` v2):** Ekspor dan impor progres belajar ke JSON lokal secara aman per akun.
   - **`AboutScreen` & Source Code Transparency:** Menampilkan versi otomatis dari `BuildConfig`, catatan rilis *What's New*, statistik baris/file kode yang dihitung saat *build time*, serta daftar lisensi open-source (`OpenSourceLicensesScreen`).
 
@@ -66,7 +66,7 @@ Fuwari/
 │       │   │   ├── domain/       # Model domain & UseCase (SM-2, Streak/XP, PlacementTest)
 │       │   │   ├── ui/           # Theme, Components, Navigation, Screens (splash, auth, path, aksara, practice, profile, lesson, about)
 │       │   │   └── widget/       # Home Screen Widget (FuwariStreakWidgetProvider)
-│       │   └── res/              # Resource aplikasi (strings, themes, drawable, layout, xml)
+│       │   └── res/              # Resource aplikasi (strings, themes, drawable, mipmap-anydpi-v26 adaptive icon, layout, xml)
 │       └── test/                 # Unit test (SM-2, Streak/XP, Placement, Auth Hasher, StrokeValidator, AssetIntegrity)
 ├── docs/                         # Dokumentasi proyek
 ├── gradle/                       # Version catalog (libs.versions.toml)

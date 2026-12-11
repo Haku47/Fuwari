@@ -4,7 +4,8 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 
 ## 1. Prinsip Desain
 
-- **100% Offline-First & Local Community Auth:** Tidak menggunakan izin `INTERNET` (`AndroidManifest.xml` hanya mendeklarasikan `<queries>` untuk `android.intent.action.TTS_SERVICE`). Mendukung autentikasi lokal (`LocalAuthRepository` dengan `PBKDF2WithHmacSHA256`) dan mode Tamu melalui kontrak `AuthRepository`.
+- **100% Offline-First & Local Community Auth:** Tidak menggunakan izin `INTERNET` (`AndroidManifest.xml` hanya mendeklarasikan `POST_NOTIFICATIONS` untuk pengingat lokal Android 13+ dan `<queries>` untuk `android.intent.action.TTS_SERVICE`). Mendukung autentikasi lokal (`LocalAuthRepository` dengan `PBKDF2WithHmacSHA256`) dan mode Tamu melalui kontrak `AuthRepository`.
+- **Branding & Adaptive Icon:** Menggunakan Android Adaptive Icon (`mipmap-anydpi-v26/ic_launcher.xml` & `ic_launcher_round.xml`) bertema **Sumi-Indigo** (`ic_launcher_background.xml` berlatar `#0F111A`, `ic_launcher_foreground.xml` berikon awan Fuwa `#F3F4F8` dengan outline `#6C7BFF`, mata `#4B56CC`, pipi `#FF6B8B`, serta layer `<monochrome>` untuk Android 13+).
 - **Manual Dependency Injection:** Menggunakan `AppContainer` (`core/di/AppContainer.kt`) dengan `lazy` initialization untuk menghindari overhead refleksi saat startup.
 - **Performa UI:** Mendukung Baseline Profile (`app/src/main/baseline-prof.txt` + `androidx.profileinstaller`), R8 full mode (`android.enableR8.fullMode=true`), dan `FrameRateHelper` (`core/perf/FrameRateHelper.kt`).
 
@@ -12,7 +13,7 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 
 | Komponen | Teknologi / Versi |
 |---|---|
-| Android Gradle Plugin | `8.7.3` |
+| Android Gradle Plugin | `8.8.2` |
 | Kotlin | `2.0.21` |
 | KSP | `2.0.21-1.0.28` |
 | Jetpack Compose | BOM `2024.12.01` + Material 3 + Material Icons Extended |
@@ -33,41 +34,45 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 │   ├── perf/
 │   │   ├── FrameRateHelper.kt    # Pengaturan refresh rate tampilan
 │   │   └── JapaneseTtsManager.kt # Wrapper Android TextToSpeech bahasa Jepang
+│   ├── reminder/                 # StudyReminderScheduler & StudyReminderReceiver (offline AlarmManager)
+│   ├── security/                 # PasswordHasher (PBKDF2WithHmacSHA256)
 │   └── stroke/
-│       ├── SvgPathParser.kt      # Parser path SVG untuk data urutan goresan
-│       └── StrokeValidator.kt    # Validasi urutan & bentuk goresan pengguna
+│       ├── SvgPathParser.kt      # Parser path SVG 109x109 KanjiVG untuk data urutan goresan
+│       └── StrokeValidator.kt    # Validasi urutan & bentuk goresan (STRICT / NORMAL / RELAXED)
 ├── data/
 │   ├── local/
-│   │   ├── FuwariDatabase.kt     # Room DB ("fuwari_offline.db", version = 1)
+│   │   ├── FuwariDatabase.kt     # Room DB ("fuwari_offline.db", version = 2, MIGRATION_1_2)
 │   │   ├── converters/           # TypeConverters Room
 │   │   ├── dao/                  # CurriculumDao, KanjiDao, ProgressDao
-│   │   └── entity/               # 8 entity Room
-│   ├── model/                    # DTO serialisasi (CurriculumDto, KanjiDto, LocalBackupDto)
-│   └── repository/               # CurriculumRepository, KanjiRepository, ProgressRepository, UserPreferencesRepository
+│   │   └── entity/               # 9 entity Room (termasuk DailyActivityEntity)
+│   ├── model/                    # DTO serialisasi (CurriculumDto, KanjiDto, LocalBackupDto v2)
+│   └── repository/               # AuthRepository, CurriculumRepository (seed v3), KanjiRepository (seed v6), ProgressRepository, UserPreferencesRepository
 ├── domain/
 │   ├── model/                    # Domain model (Exercise, KanjiItem, LearningNode)
 │   └── usecase/
 │       ├── PlacementTestEngine.kt# Evaluasi tes penempatan JLPT
 │       ├── Sm2SrsCalculator.kt   # Algoritma Spaced Repetition SM-2
 │       └── StreakAndXpEngine.kt  # Perhitungan streak harian, XP, dan hearts
-└── ui/
-    ├── components/               # FuwaMascot, Fuwari3DButton, Fuwari3DCard, FuwariStrokeCanvas, FuwariTopStatsBar
-    ├── navigation/               # FuwariRoutes, FuwariNavGraph
-    ├── screens/                  # splash, path, aksara, practice, profile, lesson
-    └── theme/                    # Color, Theme, Type
+├── ui/
+│   ├── components/               # FuwaMascot, Fuwari3DButton, Fuwari3DCard, FuwariStrokeCanvas, FuwariTopStatsBar
+│   ├── navigation/               # FuwariRoutes, FuwariNavGraph
+│   ├── screens/                  # splash, auth, path, aksara, practice, profile, lesson, about
+│   └── theme/                    # Color (Sumi-Indigo), Theme (fontScale & highContrast), Type
+└── widget/                       # FuwariStreakWidgetProvider (Home Screen Widget)
 ```
 
 ## 4. Database Lokal (`FuwariDatabase`)
 
-Database Room bernama `fuwari_offline.db` (versi `1`, `exportSchema = true`) terdiri dari 8 entity:
+Database Room bernama `fuwari_offline.db` (versi `2` dengan `MIGRATION_1_2` eksplisit, `exportSchema = true`) terdiri dari 9 entity:
 1. `UnitEntity` — Unit kurikulum JLPT.
 2. `LessonEntity` — Pelajaran di dalam unit.
 3. `ExerciseEntity` — Soal latihan per pelajaran.
-4. `KanjiEntity` — Data kanji dan metadata bacaannya.
+4. `KanjiEntity` — Data 2.393 Kanji (100% Jōyō + ekstra JLPT) & 92 Kana beserta path SVG KanjiVG.
 5. `KanjiFtsEntity` — Tabel Full-Text Search untuk pencarian kanji cepat.
 6. `UserProgressEntity` — XP, streak, hearts, JLPT aktif, daftar pelajaran selesai/legendary.
 7. `CardMasteryEntity` — Status SRS SM-2 per kartu (`intervalDays`, `easeFactor`, `repetitions`, `nextReviewEpochDay`, `lastScore`).
 8. `MistakeEntity` — Catatan kesalahan untuk sesi latihan ulang.
+9. `DailyActivityEntity` — Log aktivitas belajar harian untuk kalender *heatmap* 12 minggu.
 
 ## 5. Aset Offline (`app/src/main/assets/`)
 
