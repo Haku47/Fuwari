@@ -34,7 +34,7 @@ data class ProfileUiState(
     val streakHistoryEpochDays: ImmutableList<Long> = persistentListOf(),
     val dailyActivityMap: Map<Long, Int> = emptyMap(),
     val themeMode: ThemeMode = ThemeMode.DARK,
-    val language: AppLanguage = AppLanguage.ID,
+    val language: AppLanguage = AppLanguage.EN,
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,

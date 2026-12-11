@@ -31,7 +31,7 @@ data class LearningPathUiState(
     val totalXp: Int = 0,
     val hearts: Int = 5,
     val zenMode: Boolean = false,
-    val isIndonesian: Boolean = true,
+    val isIndonesian: Boolean = false,
     val units: ImmutableList<UnitItem> = persistentListOf(),
     val guidebookUnit: UnitItem? = null,
     val showJlptSwitcher: Boolean = false,

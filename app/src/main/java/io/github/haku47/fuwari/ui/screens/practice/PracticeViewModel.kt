@@ -34,7 +34,7 @@ data class ListeningDrillState(
 
 @Immutable
 data class PracticeUiState(
-    val isIndonesian: Boolean = true,
+    val isIndonesian: Boolean = false,
     val hearts: Int = 5,
     val zenMode: Boolean = false,
     val deafFriendlyMode: Boolean = false,

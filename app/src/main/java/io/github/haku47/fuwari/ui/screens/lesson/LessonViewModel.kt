@@ -30,7 +30,7 @@ data class LessonUiState(
     val lessonId: String = "",
     val lessonTitle: String = "",
     val isLoading: Boolean = true,
-    val isIndonesian: Boolean = true,
+    val isIndonesian: Boolean = false,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
     val zenMode: Boolean = false,

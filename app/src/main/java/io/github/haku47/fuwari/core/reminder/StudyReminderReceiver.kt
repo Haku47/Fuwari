@@ -48,8 +48,8 @@ class StudyReminderReceiver : BroadcastReceiver() {
 
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_fuwari_splash)
-            .setContentTitle("Fuwari • Waktunya Belajar!")
-            .setContentText("Jaga streak harianmu dengan 1 sesi latihan singkat hari ini.")
+            .setContentTitle("Fuwari • Time to Study!")
+            .setContentText("Keep your daily streak alive with a quick practice session today.")
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)
             .setAutoCancel(true)
             .setContentIntent(contentIntent)

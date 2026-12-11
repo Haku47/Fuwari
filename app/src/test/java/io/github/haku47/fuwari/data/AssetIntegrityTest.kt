@@ -64,6 +64,8 @@ class AssetIntegrityTest {
         kanaList.forEach { kana ->
             assertTrue(seenIds.add(kana.id), "Duplicate kana id: ${kana.id}")
             assertTrue(kana.character.isNotBlank(), "Blank kana character for ${kana.id}")
+            assertTrue(kana.strokePathsSvg.isNotEmpty(), "Missing strokePathsSvg for kana ${kana.character}")
+            assertEquals(kana.strokePathsSvg.size, kana.strokeCount, "strokeCount mismatch for kana ${kana.character}")
         }
 
         val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json")
@@ -79,6 +81,8 @@ class AssetIntegrityTest {
             entries.forEach { k ->
                 assertTrue(seenIds.add(k.id), "Duplicate kanji id: ${k.id}")
                 assertTrue(k.character.isNotBlank(), "Blank kanji character for ${k.id}")
+                assertTrue(k.strokePathsSvg.isNotEmpty(), "Missing strokePathsSvg for kanji ${k.character} ($name)")
+                assertEquals(k.strokePathsSvg.size, k.strokeCount, "strokeCount mismatch for kanji ${k.character}")
                 kanjiChars.add(k.character)
             }
         }

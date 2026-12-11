@@ -5,7 +5,6 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Pelengkapan `strokePathsSvg` berbasis KanjiVG untuk seluruh 92 Kana dan 2.225 Kanji N5–N1.
 - Compose UI Test terinstrumentasi untuk alur utama & audit R8 / Baseline Profile menjelang `v1.1.0`.
 
 ---
@@ -16,6 +15,9 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 - **Single Source of Truth Versi:** Mengaktifkan `buildConfig = true` dan menghubungkan `AboutScreen` langsung ke `BuildConfig.VERSION_NAME` (tanpa label versi *hardcoded*).
 - **Kustomisasi Tampilan & Aksesibilitas:** Pengaturan skala font aksara Jepang (`Normal / Besar / XL`) via `LocalDensity` serta **Mode Kontras Tinggi** di `FuwariTheme` & `ProfileScreen`.
 - **CI/CD GitHub Actions:** Penambahan workflow `.github/workflows/android-ci.yml` untuk menjalankan `testDebugUnitTest` dan `assembleDebug` secara otomatis pada setiap push/PR.
+
+### Fixed
+- **Konsistensi Bahasa Default (English):** Menyamakan state awal seluruh ViewModel (`Auth`, `LearningPath`, `Aksara`, `Practice`, `Lesson`, `Profile`), notifikasi pengingat, dan label **JLPT Track** agar konsisten berbahasa Inggris secara default saat pertama dibuka maupun relaunch, serta otomatis mengikuti pilihan bahasa di Settings.
 
 ---
 
@@ -56,7 +58,8 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ### Added
 - **Sensitivitas Validasi Goresan (`StrokeSensitivity`):** Opsi `Ketat`, `Normal`, dan `Santai` pada `StrokeValidator`, `UserPreferencesRepository`, `FuwariStrokeCanvas`, dan `ProfileScreen`.
 - **Umpan Balik Haptik Kanvas Goresan:** Getaran haptik halus di `FuwariStrokeCanvas` untuk goresan benar, salah, maupun saat karakter selesai ditulis.
-- **Unit Test Goresan & Integritas Aset:** Penambahan `StrokeValidatorTest` dan `AssetIntegrityTest` (memvalidasi seluruh file JSON kurikulum N5–N1, 92 Kana, 2.225 Kanji, serta referensi `targetKanji`).
+- **Data Stroke Order KanjiVG 100% Lengkap (`seed v5`):** Penambahan path SVG goresan asli dari **KanjiVG** (`r20260714`, CC BY-SA 3.0) untuk seluruh **92 Kana** dan **2.230 Kanji JLPT N5–N1** (`0` kosong) beserta atribusi di `OpenSourceLicensesScreen` & `README.md`.
+- **Unit Test Goresan & Integritas Aset:** Penambahan `StrokeValidatorTest` dan `AssetIntegrityTest` (memvalidasi seluruh file JSON kurikulum N5–N1, 92 Kana, 2.230 Kanji, kelengkapan 100% `strokePathsSvg`, serta referensi `targetKanji`).
 
 ---
 

@@ -80,12 +80,19 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private val AVATAR_COLORS = listOf("#6C7BFF", "#2EC4B6", "#FF6B8B", "#FFA94D", "#B388FF", "#F4C430")
+private data class JlptTierInfo(
+    val level: String,
+    val hexColor: String,
+    val descEn: String,
+    val descId: String
+)
+
 private val JLPT_TIERS = listOf(
-    Triple("N5", "#6C7BFF", "Dasar / Beginner"),
-    Triple("N4", "#2EC4B6", "Menengah Bawah / Elementary"),
-    Triple("N3", "#FFA94D", "Menengah / Intermediate"),
-    Triple("N2", "#B388FF", "Menengah Atas / Upper-Int"),
-    Triple("N1", "#F4C430", "Tingkat Tinggi / Advanced")
+    JlptTierInfo("N5", "#6C7BFF", "Beginner", "Dasar"),
+    JlptTierInfo("N4", "#2EC4B6", "Elementary", "Menengah Bawah"),
+    JlptTierInfo("N3", "#FFA94D", "Intermediate", "Menengah"),
+    JlptTierInfo("N2", "#B388FF", "Upper-Intermediate", "Menengah Atas"),
+    JlptTierInfo("N1", "#F4C430", "Advanced", "Tingkat Tinggi")
 )
 
 private enum class ProfileSectionTab { OVERVIEW, SETTINGS }
@@ -351,9 +358,9 @@ fun ProfileScreen(
                             modifier = Modifier.padding(16.dp),
                             verticalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
-                            JLPT_TIERS.forEach { (level, hexColor, desc) ->
-                                val barColor = remember(hexColor) { Color(android.graphics.Color.parseColor(hexColor)) }
-                                val isCurrentLevel = level == uiState.currentJlpt
+                            JLPT_TIERS.forEach { tier ->
+                                val barColor = remember(tier.hexColor) { Color(android.graphics.Color.parseColor(tier.hexColor)) }
+                                val isCurrentLevel = tier.level == uiState.currentJlpt
                                 Column(modifier = Modifier.fillMaxWidth()) {
                                     Row(
                                         modifier = Modifier.fillMaxWidth(),
@@ -362,14 +369,14 @@ fun ProfileScreen(
                                     ) {
                                         Row(verticalAlignment = Alignment.CenterVertically) {
                                             Text(
-                                                text = "JLPT $level",
+                                                text = "JLPT ${tier.level}",
                                                 style = MaterialTheme.typography.labelLarge,
                                                 fontWeight = FontWeight.ExtraBold,
                                                 color = barColor
                                             )
                                             Spacer(Modifier.width(8.dp))
                                             Text(
-                                                text = desc,
+                                                text = if (isId) tier.descId else tier.descEn,
                                                 style = MaterialTheme.typography.bodySmall,
                                                 color = colors.textSecondary
                                             )
@@ -384,7 +391,7 @@ fun ProfileScreen(
                                         }
                                     }
                                     Spacer(Modifier.height(6.dp))
-                                    val levelProgress = uiState.jlptProgressMap[level] ?: 0f
+                                    val levelProgress = uiState.jlptProgressMap[tier.level] ?: 0f
                                     FuwariProgressBar(
                                         progress = levelProgress,
                                         fillColor = barColor,

@@ -29,7 +29,7 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
   - Pengaturan **toleransi/sensitivitas validasi goresan** (*Ketat / Normal / Santai*) di `StrokeValidator` dan preferensi pengguna (`ProfileScreen`).
   - Umpan balik **haptik halus** saat goresan benar/salah dan saat karakter selesai ditulis.
 - [x] **Unit Test `StrokeValidatorTest`:** Pengujian akurasi arah, titik awal/akhir, dan mode sensitivitas `STRICT` / `NORMAL` / `RELAXED`.
-- [ ] **Cakupan Penuh Data `strokePathsSvg` (KanjiVG):** Melengkapi path SVG goresan untuk sisa Kana (saat ini 13/92 terisi) serta 2.225 Kanji N5–N1 melalui pipeline KanjiVG ringkas.
+- [x] **Cakupan Penuh Data `strokePathsSvg` (KanjiVG):** Melengkapi path SVG goresan asli berbasis **KanjiVG** (`r20260714`, CC BY-SA 3.0) untuk seluruh **92/92 Kana** dan **2.230/2.230 Kanji JLPT N5–N1** (`seed v5`).
 
 ### v1.0.5 — Peningkatan Lab Aksara & Pencarian FTS
 - [x] **Filter Bookmark di `AksaraScreen`:** Menambahkan filter **Bookmark** di Lab Aksara.
@@ -98,12 +98,14 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [ ] **Laporan Diagnostik Kelulusan:** Penilaian skor terpisah per seksi, estimasi ambang lulus (*pass mark*), grafik kelemahan topik, serta rekomendasi otomatis pelajaran/kartu SRS yang perlu diulang.
 - [ ] **Riwayat Skor Ujian:** Pelacakan perkembangan skor *mock exam* dari waktu ke waktu di `ProfileScreen`.
 
-### v1.9.0 — Ekosistem Komunitas Lokal, Paket Konten Modular & Tema Musiman
+### v1.9.0 — Ekosistem Komunitas Lokal, Papan Peringkat Sehat (Offline), Paket Modular & Tema Musiman
+- [ ] **Healthy Dojo Leaderboard (Tahap 1 — Offline & Study Circle):** Papan peringkat lokal antar akun perangkat + ekspor/impor **Weekly Dojo Card** (JSON/QR) untuk grup belajar kecil, dilengkapi **batas skor harian (*daily XP cap*)** anti-*farming*, **Honor Roll Konsistensi Mingguan** (5–7 hari aktif), tanpa zona degradasi, dan opsi **Opt-In** di Settings.
 - [ ] **Impor/Ekspor Paket Belajar (`.fuwari-pack`):** Format paket konten modular offline agar pengguna/pengajar dapat berbagi kurikulum tambahan, *Custom Deck*, atau cerita *Dokkai* tanpa server pusat.
 - [ ] **Mode Belajar Fokus & Pomodoro Terintegrasi:** Timer sesi belajar bawaan (mis. 25/5 menit) yang otomatis mencatat waktu belajar ke *heatmap* harian.
 - [ ] **Koleksi Tema Musiman Jepang (*Shiki Themes*):** Palet warna tambahan selain Sumi-Indigo (*Sakura Spring*, *Matcha Summer*, *Momiji Autumn*, *Yuki Winter*) dengan tetap menjaga standar kontras aksesibilitas.
 
-### v2.0.0 — Ekosistem Offline Lintas Perangkat & Adaptive SRS
+### v2.0.0 — Ekosistem Lintas Perangkat, Komunitas Sehat (Opt-In) & Adaptive SRS
+- [ ] **Healthy Community Leaderboard (Tahap 2 — Opt-In Open-Source Sync):** Sinkronisasi opsional (*self-hostable*) untuk **Dojo Squad** mingguan dengan metrik konsistensi & akurasi, *daily XP cap*, tanpa zona degradasi, *nickname* anonim, serta tombol apresiasi positif (*Otsukaresama!* / *Ganbatte!*) tanpa kolom komentar toksik (aplikasi inti tetap 100% dapat digunakan offline).
 - [ ] **Sinkronisasi Lokal Peer-to-Peer (Tanpa Server Cloud):** Transfer progres akun lokal atau *Custom Deck* antar perangkat lewat **QR Code / Local Wi-Fi Direct / Nearby Share** tanpa perlu server cloud.
 - [ ] **Adaptive SRS & Analitik Mendalam:** Penyesuaian beban harian otomatis berdasarkan akurasi, waktu respons, dan *retention rate* per kategori (Kanji, Kosakata, Tata Bahasa).
 - [ ] **Tablet & Foldable Adaptive Layout:** Tampilan dua panel (*list-detail*) di layar lebar untuk *Aksara Lab*, *Story Reading*, *Kamus Offline*, dan *Bunpou Reference*.

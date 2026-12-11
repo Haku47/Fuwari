@@ -112,3 +112,4 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 ## Atribusi Data
 
 - Data Kanji JLPT N5–N1 dilengkapi menggunakan dataset [jlpt_kanji_json_msgpack](https://github.com/christianytan/jlpt_kanji_json_msgpack) / [kanjiapi.dev](https://kanjiapi.dev/) yang bersumber dari file kamus **EDICT** & **KANJIDIC** milik *Electronic Dictionary Research and Development Group (EDRDG)* serta daftar JLPT dari Jonathan Waller.
+- Data urutan goresan (*stroke order SVG*) untuk seluruh 92 Kana dan 2.230 Kanji JLPT N5–N1 bersumber dari proyek [KanjiVG](https://kanjivg.tagaini.net/) oleh Ulrich Apel (lisensi **Creative Commons Attribution-ShareAlike 3.0**).

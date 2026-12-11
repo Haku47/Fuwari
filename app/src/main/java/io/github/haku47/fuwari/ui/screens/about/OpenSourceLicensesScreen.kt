@@ -50,7 +50,8 @@ private val OPEN_SOURCE_DEPENDENCIES = listOf(
     OpenSourceDependency("Kotlin & Kotlinx Coroutines", "2.0.21 / 1.9.0", "JetBrains", "Apache License 2.0"),
     OpenSourceDependency("Kotlinx Serialization JSON", "1.7.3", "JetBrains", "Apache License 2.0"),
     OpenSourceDependency("Kotlinx Collections Immutable", "0.3.8", "JetBrains", "Apache License 2.0"),
-    OpenSourceDependency("EDICT & KANJIDIC2 (kanjiapi.dev)", "JLPT N5–N1", "EDRDG / Jonathan Waller", "CC-BY-SA 4.0 / EDRDG")
+    OpenSourceDependency("EDICT & KANJIDIC2 (kanjiapi.dev)", "JLPT N5–N1", "EDRDG / Jonathan Waller", "CC-BY-SA 4.0 / EDRDG"),
+    OpenSourceDependency("KanjiVG Stroke Order Data", "r20260714", "Ulrich Apel & KanjiVG Contributors", "CC-BY-SA 3.0")
 )
 
 @Composable

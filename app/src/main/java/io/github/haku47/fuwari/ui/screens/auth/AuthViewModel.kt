@@ -21,7 +21,7 @@ enum class AuthMode { LOGIN, REGISTER, FORGOT_PASSWORD }
 @Immutable
 data class AuthUiState(
     val mode: AuthMode = AuthMode.LOGIN,
-    val isIndonesian: Boolean = true,
+    val isIndonesian: Boolean = false,
     val isLoading: Boolean = false,
     val errorMessage: String? = null,
     val successMessage: String? = null,

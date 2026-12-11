@@ -32,7 +32,7 @@ data class AksaraUiState(
     val radicalFilter: String? = null,
     val bookmarkedOnly: Boolean = false,
     val searchQuery: String = "",
-    val isIndonesian: Boolean = true,
+    val isIndonesian: Boolean = false,
     val showStrokeGuide: Boolean = true,
     val strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     val isTtsReady: Boolean = true,
