@@ -16,14 +16,20 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Brush
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Favorite
+import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Speed
+import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -48,6 +54,9 @@ import io.github.haku47.fuwari.ui.components.FuwariStrokeCanvas
 import io.github.haku47.fuwari.ui.components.MascotMood
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
+private val SESSION_FILTERS = listOf("ALL", "MISTAKES", "N5", "N4", "N3", "N2", "N1")
+private val TTS_SPEED_OPTIONS = listOf(0.75f, 1.0f, 1.25f)
+
 @Composable
 fun PracticeScreen(
     uiState: PracticeUiState,
@@ -56,6 +65,13 @@ fun PracticeScreen(
     onStartCalligraphyDrill: (List<KanjiItem>) -> Unit,
     onCloseCalligraphyDrill: () -> Unit,
     onDismissMistake: (Long) -> Unit,
+    onSelectSessionFilter: (String) -> Unit = {},
+    onSelectTtsSpeed: (Float) -> Unit = {},
+    onStartListeningDrill: (List<KanjiItem>) -> Unit = {},
+    onSpeakListeningPrompt: (Boolean) -> Unit = {},
+    onSubmitListeningAnswer: (String) -> Unit = {},
+    onNextListeningQuestion: (List<KanjiItem>) -> Unit = {},
+    onCloseListeningDrill: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -108,9 +124,91 @@ fun PracticeScreen(
             contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
+            // Session Filter & TTS Speed Controls (v1.0.6)
+            item(key = "session_filters") {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        items(SESSION_FILTERS) { filter ->
+                            val selected = uiState.sessionFilter == filter
+                            val label = when (filter) {
+                                "ALL" -> if (isId) "Semua" else "All"
+                                "MISTAKES" -> if (isId) "Evaluasi" else "Mistakes"
+                                else -> filter
+                            }
+                            Surface(
+                                shape = RoundedCornerShape(10.dp),
+                                color = if (selected) colors.skyPrimary else colors.surfaceCard,
+                                border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                modifier = Modifier.clickable { onSelectSessionFilter(filter) }
+                            ) {
+                                Text(
+                                    text = label,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (selected) Color.White else colors.textSecondary,
+                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)
+                                )
+                            }
+                        }
+                    }
+
+                    if (!uiState.deafFriendlyMode) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = colors.surfaceCard,
+                            border = BorderStroke(1.dp, colors.cardBorder),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 14.dp, vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Speed,
+                                        contentDescription = null,
+                                        tint = colors.skyPrimary,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                    Spacer(Modifier.width(8.dp))
+                                    Text(
+                                        text = if (isId) "Kecepatan TTS" else "TTS Speed",
+                                        style = MaterialTheme.typography.labelLarge,
+                                        fontWeight = FontWeight.Bold,
+                                        color = colors.textPrimary
+                                    )
+                                }
+                                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    TTS_SPEED_OPTIONS.forEach { speed ->
+                                        val selected = kotlin.math.abs(uiState.ttsSpeed - speed) < 0.05f
+                                        Surface(
+                                            shape = RoundedCornerShape(8.dp),
+                                            color = if (selected) colors.skyPrimary else colors.background,
+                                            border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                            modifier = Modifier.clickable { onSelectTtsSpeed(speed) }
+                                        ) {
+                                            Text(
+                                                text = "${speed}x",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                fontWeight = FontWeight.Bold,
+                                                color = if (selected) Color.White else colors.textSecondary,
+                                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
             // 2-Column Japanese Study Desk Actions
             item(key = "dojo_actions") {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(
                         text = if (isId) "SESI LATIHAN CEPAT" else "QUICK DRILL SESSIONS",
                         style = MaterialTheme.typography.labelMedium,
@@ -145,6 +243,25 @@ fun PracticeScreen(
                             modifier = Modifier.weight(1f)
                         )
                     }
+                    DojoActionTile(
+                        icon = if (uiState.deafFriendlyMode) Icons.Rounded.Visibility else Icons.Rounded.Headphones,
+                        title = if (uiState.deafFriendlyMode) {
+                            if (isId) "Kuis Bacaan Visual" else "Visual Reading Drill"
+                        } else {
+                            if (isId) "Latihan Listening / Dikte" else "Listening / Dictation Drill"
+                        },
+                        subtitle = if (uiState.deafFriendlyMode) {
+                            if (isId) "Mode ramah tunarungu • Tebak karakter dari bacaan" else "Deaf-friendly mode • Match character from reading"
+                        } else {
+                            if (isId) "Dengarkan audio TTS lalu pilih Kanji & arti yang tepat" else "Listen to Japanese TTS and pick the right Kanji & meaning"
+                        },
+                        actionLabel = if (isId) "Mulai Sesi" else "Start Drill",
+                        accent = colors.matchaPrimary,
+                        accentContainer = colors.matchaContainer,
+                        enabled = availableKanji.size >= 4,
+                        onClick = { onStartListeningDrill(availableKanji) },
+                        modifier = Modifier.fillMaxWidth()
+                    )
                 }
             }
 
@@ -330,6 +447,7 @@ fun PracticeScreen(
                     FuwariStrokeCanvas(
                         strokePathsSvg = drillKanji.strokePathsSvg,
                         showGuide = true,
+                        sensitivity = uiState.strokeSensitivity,
                         modifier = Modifier.fillMaxWidth()
                     )
 
@@ -346,6 +464,159 @@ fun PracticeScreen(
                             text = if (isId) "SELESAI MENULIS" else "DONE WRITING",
                             fontWeight = FontWeight.Bold
                         )
+                    }
+                }
+            }
+        }
+    }
+
+    // Listening / Dictation Drill Dialog (v1.0.6)
+    val listening = uiState.listeningDrill
+    if (listening != null) {
+        Dialog(onDismissRequest = onCloseListeningDrill) {
+            Surface(
+                shape = RoundedCornerShape(24.dp),
+                color = colors.background,
+                border = BorderStroke(1.dp, colors.cardBorder)
+            ) {
+                Column(
+                    modifier = Modifier.padding(22.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = if (uiState.deafFriendlyMode) {
+                                if (isId) "Kuis Visual" else "Visual Quiz"
+                            } else {
+                                if (isId) "Listening / Dikte" else "Listening Drill"
+                            },
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = colors.textPrimary
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = colors.matchaContainer
+                        ) {
+                            Text(
+                                text = "${listening.score}/${listening.totalAnswered}",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = colors.matchaPrimary,
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                            )
+                        }
+                    }
+
+                    if (uiState.deafFriendlyMode) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = colors.skyContainer,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(16.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally
+                            ) {
+                                Text(
+                                    text = listening.speakText,
+                                    style = MaterialTheme.typography.headlineMedium,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = colors.skyPrimary
+                                )
+                                if (listening.target.romaji.isNotBlank()) {
+                                    Text(
+                                        text = listening.target.romaji,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = colors.textSecondary
+                                    )
+                                }
+                            }
+                        }
+                    } else {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            OutlinedButton(
+                                onClick = { onSpeakListeningPrompt(false) },
+                                shape = RoundedCornerShape(12.dp),
+                                border = BorderStroke(1.2.dp, colors.skyPrimary),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Icon(Icons.AutoMirrored.Rounded.VolumeUp, contentDescription = null, tint = colors.skyPrimary)
+                                Spacer(Modifier.width(6.dp))
+                                Text(if (isId) "Putar" else "Play", color = colors.skyPrimary, fontWeight = FontWeight.Bold)
+                            }
+                            OutlinedButton(
+                                onClick = { onSpeakListeningPrompt(true) },
+                                shape = RoundedCornerShape(12.dp),
+                                border = BorderStroke(1.2.dp, colors.cardBorder),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text(if (isId) "Pelan" else "Slow", color = colors.textPrimary, fontWeight = FontWeight.Bold)
+                            }
+                        }
+                    }
+
+                    listening.options.forEach { option ->
+                        val isAnswered = listening.selectedOption != null
+                        val isCorrect = option == listening.correctOption
+                        val isSelected = option == listening.selectedOption
+                        val borderColor = when {
+                            isAnswered && isCorrect -> colors.matchaPrimary
+                            isAnswered && isSelected && !isCorrect -> colors.coralPrimary
+                            else -> colors.cardBorder
+                        }
+                        val bgColor = when {
+                            isAnswered && isCorrect -> colors.matchaContainer
+                            isAnswered && isSelected && !isCorrect -> colors.coralContainer
+                            else -> colors.surfaceCard
+                        }
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = bgColor,
+                            border = BorderStroke(1.5.dp, borderColor),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable(enabled = !isAnswered) { onSubmitListeningAnswer(option) }
+                        ) {
+                            Text(
+                                text = option,
+                                style = MaterialTheme.typography.bodyLarge,
+                                fontWeight = FontWeight.Bold,
+                                color = colors.textPrimary,
+                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)
+                            )
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        OutlinedButton(
+                            onClick = onCloseListeningDrill,
+                            shape = RoundedCornerShape(12.dp),
+                            border = BorderStroke(1.dp, colors.cardBorder),
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Text(if (isId) "Tutup" else "Close", color = colors.textSecondary, fontWeight = FontWeight.Bold)
+                        }
+                        if (listening.selectedOption != null) {
+                            OutlinedButton(
+                                onClick = { onNextListeningQuestion(availableKanji) },
+                                shape = RoundedCornerShape(12.dp),
+                                border = BorderStroke(1.5.dp, colors.skyPrimary),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text(if (isId) "Lanjut" else "Next", color = colors.skyPrimary, fontWeight = FontWeight.Bold)
+                            }
+                        }
                     }
                 }
             }

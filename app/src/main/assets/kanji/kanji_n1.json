@@ -27675,5 +27675,106 @@
     "radicals": [],
     "strokePathsSvg": [],
     "compounds": []
+  },
+  {
+    "id": "kanji_n1_53ef",
+    "character": "可",
+    "category": "KANJI",
+    "jlptLevel": "N1",
+    "strokeCount": 5,
+    "onyomi": [
+      "カ",
+      "コク"
+    ],
+    "kunyomi": [
+      "-べ.き",
+      "-べ.し"
+    ],
+    "romaji": "ka / beki",
+    "meaningEn": "Can, Passable, Mustn't, Should not",
+    "meaningId": "Dapat, Memungkinkan, Layak",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kanji_n1_9375",
+    "character": "鍵",
+    "category": "KANJI",
+    "jlptLevel": "N1",
+    "strokeCount": 17,
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "かぎ"
+    ],
+    "romaji": "ken / kagi",
+    "meaningEn": "Key",
+    "meaningId": "Kunci",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kanji_n1_63c3",
+    "character": "揃",
+    "category": "KANJI",
+    "jlptLevel": "N1",
+    "strokeCount": 12,
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "そろ.う",
+      "そろ.える"
+    ],
+    "romaji": "sen / sorou",
+    "meaningEn": "Be complete, Uniform, All present",
+    "meaningId": "Lengkap, Seragam, Berkumpul",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kanji_n1_7729",
+    "character": "眩",
+    "category": "KANJI",
+    "jlptLevel": "N1",
+    "strokeCount": 10,
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "まぶ.しい",
+      "くら.む"
+    ],
+    "romaji": "gen / mabushii",
+    "meaningEn": "Dazzling, Faint, Dizzy",
+    "meaningId": "Silau, Pusing",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": []
+  },
+  {
+    "id": "kanji_n1_71a8",
+    "character": "熨",
+    "category": "KANJI",
+    "jlptLevel": "N1",
+    "strokeCount": 15,
+    "onyomi": [
+      "ウツ",
+      "イ"
+    ],
+    "kunyomi": [
+      "の.す",
+      "のし"
+    ],
+    "romaji": "utsu / noshi",
+    "meaningEn": "Smoothing iron, Ceremonial gift ornament",
+    "meaningId": "Setrika, Ornamen hadiah tradisional (noshi)",
+    "radicals": [],
+    "strokePathsSvg": [],
+    "compounds": []
   }
 ]

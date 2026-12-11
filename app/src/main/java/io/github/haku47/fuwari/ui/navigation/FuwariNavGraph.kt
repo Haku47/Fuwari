@@ -17,6 +17,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
@@ -26,6 +27,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import io.github.haku47.fuwari.core.di.AppContainer
+import io.github.haku47.fuwari.core.reminder.StudyReminderScheduler
 import io.github.haku47.fuwari.ui.screens.about.AboutScreen
 import io.github.haku47.fuwari.ui.screens.about.OpenSourceLicensesScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
@@ -84,7 +86,8 @@ fun FuwariNavGraph(
         PracticeViewModel(
             progressRepository = container.progressRepository,
             kanjiRepository = container.kanjiRepository,
-            preferencesRepository = container.preferencesRepository
+            preferencesRepository = container.preferencesRepository,
+            ttsManager = container.ttsManager
         )
     }
     val profileViewModel = remember {
@@ -214,12 +217,20 @@ fun FuwariNavGraph(
                     },
                     onStartCalligraphyDrill = practiceViewModel::startCalligraphyDrill,
                     onCloseCalligraphyDrill = practiceViewModel::closeCalligraphyDrill,
-                    onDismissMistake = practiceViewModel::dismissMistake
+                    onDismissMistake = practiceViewModel::dismissMistake,
+                    onSelectSessionFilter = practiceViewModel::setSessionFilter,
+                    onSelectTtsSpeed = practiceViewModel::setTtsSpeed,
+                    onStartListeningDrill = practiceViewModel::startListeningDrill,
+                    onSpeakListeningPrompt = practiceViewModel::speakListeningPrompt,
+                    onSubmitListeningAnswer = practiceViewModel::submitListeningAnswer,
+                    onNextListeningQuestion = practiceViewModel::nextListeningQuestion,
+                    onCloseListeningDrill = practiceViewModel::closeListeningDrill
                 )
             }
 
             composable(FuwariRoutes.PROFILE) {
                 val state by profileViewModel.uiState.collectAsStateWithLifecycle()
+                val context = LocalContext.current
                 ProfileScreen(
                     uiState = state,
                     onUpdateProfile = profileViewModel::updateProfile,
@@ -228,9 +239,24 @@ fun FuwariNavGraph(
                     onSetShowFurigana = profileViewModel::setShowFurigana,
                     onSetShowRomaji = profileViewModel::setShowRomaji,
                     onSetShowStrokeGuide = profileViewModel::setShowStrokeGuide,
+                    onSetStrokeSensitivity = profileViewModel::setStrokeSensitivity,
                     onSetZenMode = profileViewModel::setZenMode,
                     onSetDeafFriendlyMode = profileViewModel::setDeafFriendlyMode,
                     onSetTtsSpeed = profileViewModel::setTtsSpeed,
+                    onSetReminder = { enabled, hour, minute ->
+                        profileViewModel.setReminder(enabled, hour, minute)
+                        if (enabled) {
+                            StudyReminderScheduler.scheduleDaily(
+                                context = context,
+                                hour = hour ?: state.reminderHour,
+                                minute = minute ?: state.reminderMinute
+                            )
+                        } else {
+                            StudyReminderScheduler.cancel(context)
+                        }
+                    },
+                    onSetFontScale = profileViewModel::setFontScale,
+                    onSetHighContrast = profileViewModel::setHighContrast,
                     onGenerateBackupJson = profileViewModel::generateBackupJson,
                     onImportBackupJson = profileViewModel::importBackupJson,
                     onExportSuccess = profileViewModel::notifyExportSuccess,

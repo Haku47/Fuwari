@@ -3,6 +3,8 @@ package io.github.haku47.fuwari.ui.screens.practice
 import androidx.compose.runtime.Immutable
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.local.entity.MistakeEntity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.KanjiRepository
@@ -20,43 +22,96 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 @Immutable
+data class ListeningDrillState(
+    val target: KanjiItem,
+    val speakText: String,
+    val options: ImmutableList<String>,
+    val correctOption: String,
+    val selectedOption: String? = null,
+    val score: Int = 0,
+    val totalAnswered: Int = 0
+)
+
+@Immutable
 data class PracticeUiState(
     val isIndonesian: Boolean = true,
     val hearts: Int = 5,
     val zenMode: Boolean = false,
+    val deafFriendlyMode: Boolean = false,
+    val ttsSpeed: Float = 1.0f,
+    val strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
+    val sessionFilter: String = "ALL",
     val dueCardsCount: Int = 0,
     val mistakes: ImmutableList<MistakeEntity> = persistentListOf(),
-    val drillKanji: KanjiItem? = null
+    val drillKanji: KanjiItem? = null,
+    val listeningDrill: ListeningDrillState? = null
 )
 
 class PracticeViewModel(
     private val progressRepository: ProgressRepository,
     private val kanjiRepository: KanjiRepository,
-    private val preferencesRepository: UserPreferencesRepository
+    private val preferencesRepository: UserPreferencesRepository,
+    private val ttsManager: JapaneseTtsManager
 ) : ViewModel() {
 
     private val drillKanjiFlow = MutableStateFlow<KanjiItem?>(null)
+    private val sessionFilterFlow = MutableStateFlow("ALL")
+    private val listeningDrillFlow = MutableStateFlow<ListeningDrillState?>(null)
 
     val uiState: StateFlow<PracticeUiState> = combine(
         progressRepository.observeProgress(),
         progressRepository.observeMistakes(),
         progressRepository.observeDueCardCount(),
         preferencesRepository.preferencesFlow,
-        drillKanjiFlow
-    ) { progress, mistakes, dueCount, prefs, drillKanji ->
+        drillKanjiFlow,
+        sessionFilterFlow,
+        listeningDrillFlow
+    ) { values ->
+        val progress = values[0] as io.github.haku47.fuwari.data.local.entity.UserProgressEntity
+        @Suppress("UNCHECKED_CAST")
+        val mistakes = values[1] as List<MistakeEntity>
+        val dueCount = values[2] as Int
+        val prefs = values[3] as io.github.haku47.fuwari.data.repository.UserPreferences
+        val drillKanji = values[4] as KanjiItem?
+        val filter = values[5] as String
+        val listening = values[6] as ListeningDrillState?
+
+        ttsManager.setSpeechRate(prefs.ttsSpeed)
+
+        val filteredMistakes = when (filter) {
+            "ALL", "MISTAKES" -> mistakes
+            else -> mistakes.filter { it.lessonId.startsWith(filter.lowercase()) }
+        }
+
         PracticeUiState(
             isIndonesian = prefs.language == AppLanguage.ID,
             hearts = progress.hearts,
             zenMode = prefs.zenMode,
+            deafFriendlyMode = prefs.deafFriendlyMode,
+            ttsSpeed = prefs.ttsSpeed,
+            strokeSensitivity = prefs.strokeSensitivity,
+            sessionFilter = filter,
             dueCardsCount = dueCount,
-            mistakes = mistakes.toImmutableList(),
-            drillKanji = drillKanji
+            mistakes = filteredMistakes.toImmutableList(),
+            drillKanji = drillKanji,
+            listeningDrill = listening
         )
     }.stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5000),
         initialValue = PracticeUiState()
     )
+
+    fun setSessionFilter(filter: String) {
+        sessionFilterFlow.value = filter
+    }
+
+    fun setTtsSpeed(speed: Float) {
+        viewModelScope.launch {
+            preferencesRepository.setTtsSpeed(speed)
+            ttsManager.setSpeechRate(speed)
+        }
+    }
 
     fun dismissMistake(id: Long) {
         viewModelScope.launch {
@@ -65,11 +120,83 @@ class PracticeViewModel(
     }
 
     fun startCalligraphyDrill(kanjiList: List<KanjiItem>) {
-        val candidate = kanjiList.filter { it.strokePathsSvg.isNotEmpty() }.randomOrNull()
+        val filter = sessionFilterFlow.value
+        val scoped = if (filter in listOf("N5", "N4", "N3", "N2", "N1")) {
+            kanjiList.filter { it.jlptLevel == filter }
+        } else {
+            kanjiList
+        }
+        val candidate = scoped.filter { it.strokePathsSvg.isNotEmpty() }.randomOrNull()
+            ?: kanjiList.filter { it.strokePathsSvg.isNotEmpty() }.randomOrNull()
         drillKanjiFlow.value = candidate
     }
 
     fun closeCalligraphyDrill() {
         drillKanjiFlow.value = null
+    }
+
+    fun startListeningDrill(kanjiList: List<KanjiItem>) {
+        nextListeningQuestion(kanjiList, resetScore = true)
+    }
+
+    fun nextListeningQuestion(kanjiList: List<KanjiItem>, resetScore: Boolean = false) {
+        val filter = sessionFilterFlow.value
+        val scoped = if (filter in listOf("N5", "N4", "N3", "N2", "N1")) {
+            kanjiList.filter { it.jlptLevel == filter }
+        } else {
+            kanjiList
+        }
+        val pool = if (scoped.size >= 4) scoped else kanjiList
+        if (pool.size < 4) return
+
+        val isId = uiState.value.isIndonesian
+        val target = pool.random()
+        val labelOf: (KanjiItem) -> String = { item ->
+            val meaning = if (isId) item.meaningId else item.meaningEn
+            "${item.character} — $meaning"
+        }
+        val correct = labelOf(target)
+        val distractors = pool.filter { it.id != target.id }.shuffled().take(3).map(labelOf)
+        val options = (distractors + correct).shuffled().toImmutableList()
+        val speakText = target.kunyomi.firstOrNull()?.replace(".", "")
+            ?: target.onyomi.firstOrNull()
+            ?: target.character
+
+        val prev = if (resetScore) null else listeningDrillFlow.value
+        listeningDrillFlow.value = ListeningDrillState(
+            target = target,
+            speakText = speakText,
+            options = options,
+            correctOption = correct,
+            selectedOption = null,
+            score = prev?.score ?: 0,
+            totalAnswered = prev?.totalAnswered ?: 0
+        )
+        if (!uiState.value.deafFriendlyMode) {
+            ttsManager.speak(speakText)
+        }
+    }
+
+    fun speakListeningPrompt(slow: Boolean = false) {
+        val current = listeningDrillFlow.value ?: return
+        if (!uiState.value.deafFriendlyMode) {
+            ttsManager.speak(current.speakText, slow = slow)
+        }
+    }
+
+    fun submitListeningAnswer(choice: String) {
+        val current = listeningDrillFlow.value ?: return
+        if (current.selectedOption != null) return
+        val isCorrect = choice == current.correctOption
+        listeningDrillFlow.value = current.copy(
+            selectedOption = choice,
+            score = current.score + if (isCorrect) 1 else 0,
+            totalAnswered = current.totalAnswered + 1
+        )
+    }
+
+    fun closeListeningDrill() {
+        ttsManager.stop()
+        listeningDrillFlow.value = null
     }
 }

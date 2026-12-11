@@ -5,11 +5,14 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import io.github.haku47.fuwari.data.local.converters.FuwariConverters
 import io.github.haku47.fuwari.data.local.dao.CurriculumDao
 import io.github.haku47.fuwari.data.local.dao.KanjiDao
 import io.github.haku47.fuwari.data.local.dao.ProgressDao
 import io.github.haku47.fuwari.data.local.entity.CardMasteryEntity
+import io.github.haku47.fuwari.data.local.entity.DailyActivityEntity
 import io.github.haku47.fuwari.data.local.entity.ExerciseEntity
 import io.github.haku47.fuwari.data.local.entity.KanjiEntity
 import io.github.haku47.fuwari.data.local.entity.KanjiFtsEntity
@@ -27,9 +30,10 @@ import io.github.haku47.fuwari.data.local.entity.UserProgressEntity
         KanjiFtsEntity::class,
         UserProgressEntity::class,
         CardMasteryEntity::class,
-        MistakeEntity::class
+        MistakeEntity::class,
+        DailyActivityEntity::class
     ],
-    version = 1,
+    version = 2,
     exportSchema = true
 )
 @TypeConverters(FuwariConverters::class)
@@ -42,6 +46,22 @@ abstract class FuwariDatabase : RoomDatabase() {
         @Volatile
         private var INSTANCE: FuwariDatabase? = null
 
+        val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS `daily_activity` (
+                        `epochDay` INTEGER NOT NULL,
+                        `xpEarned` INTEGER NOT NULL,
+                        `lessonsCompleted` INTEGER NOT NULL,
+                        `reviewsCompleted` INTEGER NOT NULL,
+                        PRIMARY KEY(`epochDay`)
+                    )
+                    """.trimIndent()
+                )
+            }
+        }
+
         fun getInstance(context: Context): FuwariDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -49,7 +69,7 @@ abstract class FuwariDatabase : RoomDatabase() {
                     FuwariDatabase::class.java,
                     "fuwari_offline.db"
                 )
-                    .fallbackToDestructiveMigration()
+                    .addMigrations(MIGRATION_1_2)
                     .build()
                     .also { INSTANCE = it }
             }

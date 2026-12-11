@@ -17,7 +17,8 @@ data class CardMasteryBackupDto(
 @Immutable
 @Serializable
 data class LocalBackupDto(
-    val schemaVersion: Int = 1,
+    val schemaVersion: Int = 2,
+    val accountId: String? = null,
     val exportedAtMillis: Long,
     val displayName: String,
     val avatarColorHex: String,

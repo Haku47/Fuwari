@@ -1,11 +1,121 @@
 # Changelog
 
-Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini.
+Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti format [Keep a Changelog](https://keepachangelog.com/id/1.1.0/) dan [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Planned
+- Pelengkapan `strokePathsSvg` berbasis KanjiVG untuk seluruh 92 Kana dan 2.225 Kanji N5–N1.
+- Compose UI Test terinstrumentasi untuk alur utama & audit R8 / Baseline Profile menjelang `v1.1.0`.
+
+---
+
+## [1.0.9] - 2026-12-11
+
+### Added
+- **Single Source of Truth Versi:** Mengaktifkan `buildConfig = true` dan menghubungkan `AboutScreen` langsung ke `BuildConfig.VERSION_NAME` (tanpa label versi *hardcoded*).
+- **Kustomisasi Tampilan & Aksesibilitas:** Pengaturan skala font aksara Jepang (`Normal / Besar / XL`) via `LocalDensity` serta **Mode Kontras Tinggi** di `FuwariTheme` & `ProfileScreen`.
+- **CI/CD GitHub Actions:** Penambahan workflow `.github/workflows/android-ci.yml` untuk menjalankan `testDebugUnitTest` dan `assembleDebug` secara otomatis pada setiap push/PR.
+
+---
+
+## [1.0.8] - 2026-12-11
+
+### Added
+- **Pengingat Belajar Harian Offline:** Penjadwalan notifikasi lokal menggunakan `AlarmManager` (`StudyReminderScheduler` & `StudyReminderReceiver`) dengan pengaturan saklar & pilihan jam (`08:00`, `19:00`, `20:00`, `21:00`) di `ProfileScreen` serta dukungan izin `POST_NOTIFICATIONS` Android 13+.
+- **Home Screen Widget Sumi-Indigo (`FuwariStreakWidgetProvider`):** Widget layar utama Android yang menampilkan badge JLPT aktif, streak harian, total XP, dan jumlah kartu SRS jatuh tempo.
+
+---
+
+## [1.0.7] - 2026-12-11
+
+### Added
+- **Room Migration Eksplisit (`FuwariDatabase` v1 → v2):** Penggantian `fallbackToDestructiveMigration()` menjadi `MIGRATION_1_2` eksplisit dengan penambahan tabel `daily_activity` (`DailyActivityEntity`).
+- **Kalender Heatmap Aktivitas (12 Minggu):** Visualisasi 84 hari aktivitas belajar harian pada tab Ringkasan di `ProfileScreen`.
+- **Backup Multi-Akun (`LocalBackupDto` v2):** Penambahan metadata `accountId` dan `schemaVersion = 2` (tetap kompatibel mundur dengan backup v1).
+
+---
+
+## [1.0.6] - 2026-12-11
+
+### Added
+- **Mode Listening / Dikte di `PracticeScreen`:** Dialog latihan dengar 4 pilihan dengan tombol putar normal & pelan, yang otomatis beradaptasi menjadi **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif.
+- **Filter Sesi Latihan & Kontrol Cepat TTS:** Chip filter sesi (`Semua`, `Evaluasi`, `N5`–`N1`) serta pengatur cepat kecepatan bicara TTS (`0.75x`, `1.0x`, `1.25x`) di `PracticeScreen`.
+
+---
+
+## [1.0.5] - 2026-12-11
+
+### Changed
+- **Filter Tab & Level JLPT pada Pencarian FTS:** Hasil pencarian Room FTS di `AksaraViewModel` kini otomatis mengikuti tab aktif (`Hiragana` / `Katakana` / `Kanji`) dan filter level JLPT yang dipilih.
+
+---
+
+## [1.0.4] - 2026-12-11
+
+### Added
+- **Sensitivitas Validasi Goresan (`StrokeSensitivity`):** Opsi `Ketat`, `Normal`, dan `Santai` pada `StrokeValidator`, `UserPreferencesRepository`, `FuwariStrokeCanvas`, dan `ProfileScreen`.
+- **Umpan Balik Haptik Kanvas Goresan:** Getaran haptik halus di `FuwariStrokeCanvas` untuk goresan benar, salah, maupun saat karakter selesai ditulis.
+- **Unit Test Goresan & Integritas Aset:** Penambahan `StrokeValidatorTest` dan `AssetIntegrityTest` (memvalidasi seluruh file JSON kurikulum N5–N1, 92 Kana, 2.225 Kanji, serta referensi `targetKanji`).
+
+---
+
+## [1.0.3] - 2026-12-02
+
+### Added
+- **Ekspansi Kurikulum JLPT N3, N2 & N1 (`seed v2`):** Penambahan konten kurikulum penuh masing-masing 26 pelajaran untuk N3, N2, dan N1 (total **47 Unit & 134 Pelajaran** untuk N5–N1).
+- **Layar Tentang (`AboutScreen`) & Transparansi Kode:**
+  - Kartu identitas aplikasi, info versi dengan tombol salin cepat, dan dialog **What's New**.
+  - **Source Code Transparency:** Task Gradle `generateSourceTransparency` yang menghitung jumlah baris & file Kotlin serta total proyek secara dinamis saat *build time*.
+  - **`OpenSourceLicensesScreen`:** Daftar lisensi open-source termasuk atribusi dataset **EDRDG**.
+- **Peningkatan TTS di Lab Aksara:** Prompt instalasi data suara bahasa Jepang (`ja-JP`) jika belum terpasang di perangkat, serta tombol speaker per bacaan (*Onyomi* & *Kunyomi*) di `KanjiDetailSheet`.
+- **Filter Bookmark di `AksaraScreen`:** Penyaringan cepat karakter yang ditandai (*bookmarked*) dan default filter level N5.
+
+### Changed
+- **Redesign `PracticeScreen`:** Pembaruan tampilan ruang latihan ke gaya **Sumi-Indigo Dojo**.
+- **Redesign `AksaraScreen`:** Perombakan tata letak Lab Aksara dengan fokus keterbacaan dan navigasi filter.
+- **Copywriting Autentikasi Lokal:** Pembaruan teks UI yang sebelumnya menyebut *zero-login* menjadi pesan **Local Community Auth** (akun lokal + mode tamu).
+
+### Fixed
+- **TopBar Transparan saat Scroll:** Menjadikan `topBar` di `PracticeScreen` dan `ProfileScreen` bersifat *opaque* dan tersemat (*pinned*) agar konten tidak tumpang tindih di bawah *status bar*.
+
+### Performance
+- **Optimasi `LazyVerticalGrid` di `AksaraScreen`:** Pengoptimalan rendering tile karakter agar tetap mulus saat menampung 2.225 Kanji dan 92 Kana.
+
+---
+
+## [1.0.2] - 2026-12-02
+
+### Added
+- **Ekspansi Kurikulum JLPT N5 & N4:** Perluasan `n5_curriculum.json` dan `n4_curriculum.json` menjadi masing-masing 28 pelajaran dengan mekanisme *seed versioning*.
+- **Dataset Penuh 2.225 Kanji JLPT N5–N1 (`seed v3` → `seed v4`):** Perluasan bertahap dari 580 → 953 → **2.225 Kanji** lengkap dengan atribusi **EDRDG**.
+- **Autentikasi Lokal & Mode Tamu (`AuthScreen` & `AuthRepository`):**
+  - Alur hybrid **Masuk (Login)**, **Daftar (Register)**, **Lupa Password**, **Mode Tamu (Guest Mode)**, dan **Keluar (Logout)** sepenuhnya offline.
+  - Hashing kata sandi lokal teruji dengan `PasswordHasherTest`.
+
+### Changed
+- **Redesign `ProfileScreen`:** Penambahan *unified stats strip* serta pemisahan konten menjadi tab **Overview** dan **Settings**.
+
+### Fixed
+- **Akurasi JLPT Tracker & Isolasi Progres:** Perhitungan progres JLPT tracker berbasis data nyata serta isolasi/reset progres secara aman untuk setiap akun lokal dan mode tamu.
+
+---
+
+## [1.0.1] - 2026-12-02
+
+### Added
+- **Seed Versioning Eksplisit:** Penggantian pengecekan seed berbasis jumlah baris di repository menjadi versi seed eksplisit via `DataStore` agar pembaruan aset JSON selalu terpicu dengan aman.
+- **Unit Test Inti:** Penambahan unit test untuk `Sm2SrsCalculatorTest`, `StreakAndXpEngineTest`, dan `PlacementTestEngineTest`.
+- **Dataset 580 Kanji JLPT N5–N1:** Ekspansi awal daftar Kanji lintas level N5–N1.
+- **Mode Ramah Tunarungu (*Deaf-Friendly Mode*):** Preferensi tanpa audio di `UserPreferencesRepository` & `ProfileScreen`, konversi otomatis soal audio `KanaOrKanjiListen` ke tampilan visual, serta umpan balik visual & haptik di sesi belajar.
+- **Tema Gelap Sumi-Indigo:** Palet tema gelap khusus yang terinspirasi tinta *sumi* dan nila Jepang.
+
+---
 
 ## [1.0.0] - 2026-11-30
 
 ### Added
-- Rilis awal aplikasi **Fuwari** (`io.github.haku47.fuwari`), aplikasi belajar bahasa Jepang 100% offline-first dan zero-login.
+- Rilis awal aplikasi **Fuwari** (`io.github.haku47.fuwari`), aplikasi belajar bahasa Jepang 100% offline-first.
 - **Kurikulum JLPT N5–N1:** Data unit, pelajaran, dan latihan offline di `app/src/main/assets/curriculum/`.
 - **Aksara & Kanji:** Data Kanji N5–N1, Kana strokes, pencarian cepat berbasis Room FTS (`KanjiFtsEntity`), detail kanji (`KanjiDetailSheet`), dan kanvas latihan goresan (`FuwariStrokeCanvas` + `StrokeValidator`).
 - **Spaced Repetition (SM-2):** Penjadwalan ulasan kartu dengan `Sm2SrsCalculator` dan mode latihan (`PracticeScreen`).

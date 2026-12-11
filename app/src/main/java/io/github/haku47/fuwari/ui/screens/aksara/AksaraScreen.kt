@@ -256,6 +256,7 @@ fun AksaraScreen(
             item = selected,
             isIndonesian = uiState.isIndonesian,
             showStrokeGuide = uiState.showStrokeGuide,
+            strokeSensitivity = uiState.strokeSensitivity,
             isTtsReady = uiState.isTtsReady,
             deafFriendlyMode = uiState.deafFriendlyMode,
             onDismiss = { onOpenDetail(null) },

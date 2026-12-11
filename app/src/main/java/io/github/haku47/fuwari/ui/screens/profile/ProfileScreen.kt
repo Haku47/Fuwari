@@ -65,8 +65,11 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
+import io.github.haku47.fuwari.data.repository.JapaneseFontScale
 import io.github.haku47.fuwari.data.repository.ThemeMode
+import java.time.LocalDate
 import io.github.haku47.fuwari.ui.components.FuwaMascot
 import io.github.haku47.fuwari.ui.components.Fuwari3DButton
 import io.github.haku47.fuwari.ui.components.MascotMood
@@ -96,9 +99,13 @@ fun ProfileScreen(
     onSetShowFurigana: (Boolean) -> Unit,
     onSetShowRomaji: (Boolean) -> Unit,
     onSetShowStrokeGuide: (Boolean) -> Unit,
+    onSetStrokeSensitivity: (StrokeSensitivity) -> Unit = {},
     onSetZenMode: (Boolean) -> Unit,
     onSetDeafFriendlyMode: (Boolean) -> Unit,
     onSetTtsSpeed: (Float) -> Unit,
+    onSetReminder: (Boolean, Int?, Int?) -> Unit = { _, _, _ -> },
+    onSetFontScale: (JapaneseFontScale) -> Unit = {},
+    onSetHighContrast: (Boolean) -> Unit = {},
     onGenerateBackupJson: suspend () -> String,
     onImportBackupJson: (String) -> Unit,
     onExportSuccess: () -> Unit,
@@ -392,6 +399,17 @@ fun ProfileScreen(
                     }
                 }
 
+                // Activity Streak Heatmap (12 Weeks / 84 Days) - v1.0.7
+                item(key = "activity_heatmap") {
+                    SectionLabel(if (isId) "KALENDER AKTIVITAS (12 MINGGU)" else "ACTIVITY HEATMAP (12 WEEKS)")
+                    Spacer(Modifier.height(8.dp))
+                    ActivityHeatmapCard(
+                        streakHistoryEpochDays = uiState.streakHistoryEpochDays,
+                        dailyActivityMap = uiState.dailyActivityMap,
+                        isIndonesian = isId
+                    )
+                }
+
                 // Local Backup & Restore (Clean Outlined Row)
                 item(key = "backup_section") {
                     SectionLabel(if (isId) "DATA & BACKUP LOKAL" else "LOCAL DATA & BACKUP")
@@ -462,6 +480,137 @@ fun ProfileScreen(
                                 title = if (isId) "Panduan Goresan Kanji" else "Kanji Stroke Guide",
                                 checked = uiState.showStrokeGuide,
                                 onCheckedChange = onSetShowStrokeGuide
+                            )
+                            HorizontalDivider(color = colors.cardBorder)
+
+                            // Stroke Sensitivity Selector (v1.0.4)
+                            Column(
+                                modifier = Modifier.padding(vertical = 10.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Text(
+                                    text = if (isId) "Sensitivitas Validasi Goresan" else "Stroke Validation Sensitivity",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = colors.textPrimary
+                                )
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                ) {
+                                    listOf(
+                                        StrokeSensitivity.STRICT to (if (isId) "Ketat" else "Strict"),
+                                        StrokeSensitivity.NORMAL to "Normal",
+                                        StrokeSensitivity.RELAXED to (if (isId) "Santai" else "Relaxed")
+                                    ).forEach { (mode, label) ->
+                                        val selected = uiState.strokeSensitivity == mode
+                                        Surface(
+                                            shape = RoundedCornerShape(10.dp),
+                                            color = if (selected) colors.skyPrimary else colors.background,
+                                            border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .clickable { onSetStrokeSensitivity(mode) }
+                                        ) {
+                                            Text(
+                                                text = label,
+                                                style = MaterialTheme.typography.labelMedium,
+                                                fontWeight = FontWeight.Bold,
+                                                color = if (selected) Color.White else colors.textSecondary,
+                                                textAlign = TextAlign.Center,
+                                                modifier = Modifier.padding(vertical = 8.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                            HorizontalDivider(color = colors.cardBorder)
+
+                            // Offline Daily Study Reminder (v1.0.8)
+                            SettingToggleRow(
+                                title = if (isId) "Pengingat Belajar Harian (Offline)" else "Daily Study Reminder (Offline)",
+                                checked = uiState.reminderEnabled,
+                                onCheckedChange = { enabled ->
+                                    onSetReminder(enabled, uiState.reminderHour, uiState.reminderMinute)
+                                }
+                            )
+                            if (uiState.reminderEnabled) {
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .padding(bottom = 10.dp),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                ) {
+                                    listOf(8, 19, 20, 21).forEach { hour ->
+                                        val selected = uiState.reminderHour == hour
+                                        Surface(
+                                            shape = RoundedCornerShape(10.dp),
+                                            color = if (selected) colors.skyPrimary else colors.background,
+                                            border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .clickable { onSetReminder(true, hour, 0) }
+                                        ) {
+                                            Text(
+                                                text = String.format("%02d:00", hour),
+                                                style = MaterialTheme.typography.labelMedium,
+                                                fontWeight = FontWeight.Bold,
+                                                color = if (selected) Color.White else colors.textSecondary,
+                                                textAlign = TextAlign.Center,
+                                                modifier = Modifier.padding(vertical = 7.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                            HorizontalDivider(color = colors.cardBorder)
+
+                            // Japanese Font Scale & High Contrast (v1.0.9)
+                            Column(
+                                modifier = Modifier.padding(vertical = 10.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Text(
+                                    text = if (isId) "Ukuran Font Aksara Jepang" else "Japanese Font Size",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = colors.textPrimary
+                                )
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                ) {
+                                    listOf(
+                                        JapaneseFontScale.NORMAL to "Normal",
+                                        JapaneseFontScale.LARGE to (if (isId) "Besar" else "Large"),
+                                        JapaneseFontScale.EXTRA_LARGE to "XL"
+                                    ).forEach { (scale, label) ->
+                                        val selected = uiState.fontScale == scale
+                                        Surface(
+                                            shape = RoundedCornerShape(10.dp),
+                                            color = if (selected) colors.skyPrimary else colors.background,
+                                            border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .clickable { onSetFontScale(scale) }
+                                        ) {
+                                            Text(
+                                                text = label,
+                                                style = MaterialTheme.typography.labelMedium,
+                                                fontWeight = FontWeight.Bold,
+                                                color = if (selected) Color.White else colors.textSecondary,
+                                                textAlign = TextAlign.Center,
+                                                modifier = Modifier.padding(vertical = 8.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                            HorizontalDivider(color = colors.cardBorder)
+                            SettingToggleRow(
+                                title = if (isId) "Mode Kontras Tinggi" else "High Contrast Mode",
+                                checked = uiState.highContrast,
+                                onCheckedChange = onSetHighContrast
                             )
                             HorizontalDivider(color = colors.cardBorder)
 
@@ -766,5 +915,87 @@ private fun SettingToggleRow(
                 uncheckedTrackColor = colors.background
             )
         )
+    }
+}
+
+@Composable
+private fun ActivityHeatmapCard(
+    streakHistoryEpochDays: List<Long>,
+    dailyActivityMap: Map<Long, Int>,
+    isIndonesian: Boolean
+) {
+    val colors = FuwariTheme.colors
+    val today = remember { LocalDate.now().toEpochDay() }
+    val activeDays = remember(streakHistoryEpochDays, dailyActivityMap) {
+        val merged = dailyActivityMap.toMutableMap()
+        streakHistoryEpochDays.forEach { day ->
+            if (!merged.containsKey(day)) merged[day] = 20
+        }
+        merged
+    }
+    val weeks = 12
+    val totalDays = weeks * 7
+    val startDay = today - (totalDays - 1)
+    val activeCount = remember(activeDays, startDay, today) {
+        (startDay..today).count { (activeDays[it] ?: 0) > 0 }
+    }
+
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = colors.surfaceCard,
+        border = BorderStroke(1.dp, colors.cardBorder),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (isIndonesian) "$activeCount hari aktif" else "$activeCount active days",
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = colors.textPrimary
+                )
+                Text(
+                    text = if (isIndonesian) "84 hari terakhir" else "Last 84 days",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = colors.textSecondary
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                for (week in 0 until weeks) {
+                    Column(
+                        modifier = Modifier.weight(1f),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        for (dayOfWeek in 0 until 7) {
+                            val epochDay = startDay + (week * 7 + dayOfWeek)
+                            val xp = activeDays[epochDay] ?: 0
+                            val cellColor = when {
+                                xp <= 0 -> colors.background
+                                xp < 30 -> colors.matchaPrimary.copy(alpha = 0.35f)
+                                xp < 80 -> colors.matchaPrimary.copy(alpha = 0.65f)
+                                else -> colors.matchaPrimary
+                            }
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(14.dp)
+                                    .background(cellColor, RoundedCornerShape(3.dp))
+                            )
+                        }
+                    }
+                }
+            }
+        }
     }
 }

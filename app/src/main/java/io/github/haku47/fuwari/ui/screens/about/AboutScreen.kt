@@ -55,6 +55,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import io.github.haku47.fuwari.BuildConfig
 import io.github.haku47.fuwari.generated.SourceTransparencyStats
 import io.github.haku47.fuwari.ui.components.FuwaMascot
 import io.github.haku47.fuwari.ui.components.MascotMood
@@ -62,7 +63,7 @@ import io.github.haku47.fuwari.ui.theme.FuwariTheme
 import kotlinx.coroutines.launch
 
 private const val REPO_URL = "https://github.com/Haku47/Fuwari"
-private const val VERSION_LABEL = "Stable v1.0.3 (2026-12-02)"
+private val VERSION_LABEL: String get() = "Stable v${BuildConfig.VERSION_NAME} (2026-12-11)"
 
 @Composable
 fun AboutScreen(
@@ -170,7 +171,7 @@ fun AboutScreen(
                                 color = colors.textPrimary
                             )
                             Text(
-                                text = "ふわり • v1.0.3",
+                                text = "ふわり • v${BuildConfig.VERSION_NAME}",
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = colors.textSecondary
                             )
@@ -255,7 +256,7 @@ fun AboutScreen(
                                 color = colors.textPrimary
                             )
                             Text(
-                                text = if (isIndonesian) "Catatan rilis v1.0.1 – v1.0.3" else "Release notes v1.0.1 – v1.0.3",
+                                text = if (isIndonesian) "Catatan rilis v1.0.1 – v${BuildConfig.VERSION_NAME}" else "Release notes v1.0.1 – v${BuildConfig.VERSION_NAME}",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = colors.textSecondary
                             )
@@ -370,26 +371,26 @@ fun AboutScreen(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
-                        text = if (isIndonesian) "Pembaruan Terbaru (v1.0.3)" else "What's New (v1.0.3)",
+                        text = if (isIndonesian) "Pembaruan Terbaru (v${BuildConfig.VERSION_NAME})" else "What's New (v${BuildConfig.VERSION_NAME})",
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.ExtraBold,
                         color = colors.textPrimary
                     )
                     val notes = if (isIndonesian) {
                         listOf(
-                            "• 2.225 Kanji JLPT N5–N1 + 92 Kana lengkap",
-                            "• 47 Unit & 134 Pelajaran Kurikulum N5–N1",
-                            "• Mode Ramah Tunarungu (Tanpa Audio + Haptik)",
-                            "• Autentikasi Komunitas Lokal (Masuk, Daftar, Lupa Password, Tamu)",
-                            "• Tema Sumi-Indigo Dark Mode & Redesign Lab Aksara"
+                            "• Sensitivitas & haptik kanvas goresan + validasi integritas JSON",
+                            "• Filter tab & level JLPT pada pencarian FTS Lab Aksara",
+                            "• Kontrol kecepatan TTS, filter sesi & Listening/Dikte di Dojo Latihan",
+                            "• Kalender heatmap 12 minggu, Room Migration v1→v2 & Backup multi-akun",
+                            "• Pengingat belajar offline, Widget Sumi-Indigo, skala font & kontras tinggi"
                         )
                     } else {
                         listOf(
-                            "• 2,225 JLPT N5–N1 Kanji + 92 Kana",
-                            "• 47 Units & 134 Lessons across N5–N1",
-                            "• Deaf-Friendly Mode (Visual + Haptics)",
-                            "• Local Community Auth (Login, Register, Recovery, Guest)",
-                            "• Sumi-Indigo Dark Theme & Script Lab Redesign"
+                            "• Stroke sensitivity & haptics + automated JSON asset integrity tests",
+                            "• Tab & JLPT level filtering for Script Lab FTS search",
+                            "• TTS speed control, session filters & Listening/Dictation drill",
+                            "• 12-week activity heatmap, explicit Room Migration v1→v2 & multi-account backup",
+                            "• Offline daily reminder, Sumi-Indigo Home Widget, font scale & high contrast"
                         )
                     }
                     notes.forEach { line ->

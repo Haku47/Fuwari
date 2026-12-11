@@ -57,7 +57,11 @@ class MainActivity : ComponentActivity() {
                 } else {
                     io.github.haku47.fuwari.ui.navigation.FuwariRoutes.AUTH
                 }
-                FuwariTheme(darkTheme = isDark) {
+                FuwariTheme(
+                    darkTheme = isDark,
+                    fontScaleMultiplier = prefs.fontScale.multiplier,
+                    highContrast = prefs.highContrast
+                ) {
                     FuwariNavGraph(container = container, startDestination = startDest)
                 }
             }

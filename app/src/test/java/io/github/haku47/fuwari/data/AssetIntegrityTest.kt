@@ -1,0 +1,108 @@
+package io.github.haku47.fuwari.data
+
+import io.github.haku47.fuwari.data.model.CurriculumPackDto
+import io.github.haku47.fuwari.data.model.KanjiDto
+import kotlinx.serialization.json.Json
+import java.io.File
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+
+class AssetIntegrityTest {
+
+    private val json = Json { ignoreUnknownKeys = true }
+
+    private fun assetsDir(): File {
+        val candidates = listOf(
+            File("src/main/assets"),
+            File("app/src/main/assets")
+        )
+        return candidates.firstOrNull { it.exists() && it.isDirectory }
+            ?: error("Could not locate assets directory from ${File(".").absolutePath}")
+    }
+
+    @Test
+    fun allCurriculumJsonFilesParseWithUniqueIds() {
+        val dir = File(assetsDir(), "curriculum")
+        val levels = listOf("n5", "n4", "n3", "n2", "n1")
+        val allUnitIds = mutableSetOf<String>()
+        val allLessonIds = mutableSetOf<String>()
+        val allExerciseIds = mutableSetOf<String>()
+
+        for (level in levels) {
+            val file = File(dir, "${level}_curriculum.json")
+            assertTrue(file.exists(), "Missing ${file.name}")
+            val pack = json.decodeFromString<CurriculumPackDto>(file.readText())
+            assertEquals(level.uppercase(), pack.jlptLevel)
+            assertTrue(pack.units.isNotEmpty(), "${file.name} has no units")
+
+            for (unit in pack.units) {
+                assertTrue(allUnitIds.add(unit.id), "Duplicate unit id: ${unit.id}")
+                assertTrue(unit.lessons.isNotEmpty(), "Unit ${unit.id} has no lessons")
+                for (lesson in unit.lessons) {
+                    assertTrue(allLessonIds.add(lesson.id), "Duplicate lesson id: ${lesson.id}")
+                    assertTrue(lesson.exercises.isNotEmpty(), "Lesson ${lesson.id} has no exercises")
+                    for (ex in lesson.exercises) {
+                        assertTrue(allExerciseIds.add(ex.id), "Duplicate exercise id: ${ex.id}")
+                        assertTrue(ex.type.isNotBlank(), "Exercise ${ex.id} has blank type")
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun kanaAndKanjiDatasetsParseWithExpectedCountsAndUniqueIds() {
+        val dir = File(assetsDir(), "kanji")
+        val kanaFile = File(dir, "kana_strokes.json")
+        assertTrue(kanaFile.exists(), "Missing kana_strokes.json")
+
+        val kanaList = json.decodeFromString<List<KanjiDto>>(kanaFile.readText())
+        assertEquals(92, kanaList.size, "Expected 92 Kana entries")
+
+        val seenIds = mutableSetOf<String>()
+        kanaList.forEach { kana ->
+            assertTrue(seenIds.add(kana.id), "Duplicate kana id: ${kana.id}")
+            assertTrue(kana.character.isNotBlank(), "Blank kana character for ${kana.id}")
+        }
+
+        val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json")
+        var totalKanji = 0
+        val kanjiChars = mutableSetOf<String>()
+
+        for (name in kanjiFiles) {
+            val file = File(dir, name)
+            assertTrue(file.exists(), "Missing $name")
+            val entries = json.decodeFromString<List<KanjiDto>>(file.readText())
+            assertTrue(entries.isNotEmpty(), "$name is empty")
+            totalKanji += entries.size
+            entries.forEach { k ->
+                assertTrue(seenIds.add(k.id), "Duplicate kanji id: ${k.id}")
+                assertTrue(k.character.isNotBlank(), "Blank kanji character for ${k.id}")
+                kanjiChars.add(k.character)
+            }
+        }
+
+        assertTrue(totalKanji >= 2000, "Expected full JLPT kanji dataset (>=2000), got $totalKanji")
+
+        // Verify targetKanji referenced in curriculum exercises exist in Kana/Kanji datasets
+        val allChars = kanjiChars + kanaList.map { it.character }
+        val curriculumDir = File(assetsDir(), "curriculum")
+        val missingTargets = mutableSetOf<String>()
+        listOf("n5", "n4", "n3", "n2", "n1").forEach { level ->
+            val pack = json.decodeFromString<CurriculumPackDto>(
+                File(curriculumDir, "${level}_curriculum.json").readText()
+            )
+            pack.units.flatMap { it.lessons }.flatMap { it.exercises }
+                .map { it.targetKanji.trim() }
+                .filter { it.isNotEmpty() && it.length == 1 }
+                .forEach { ch ->
+                    if (ch !in allChars) missingTargets.add(ch)
+                }
+        }
+        assertTrue(
+            missingTargets.isEmpty(),
+            "Curriculum targetKanji missing from Kanji/Kana dataset: $missingTargets"
+        )
+    }
+}

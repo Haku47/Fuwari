@@ -47,10 +47,13 @@ import androidx.compose.ui.graphics.PathMeasure
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.core.stroke.StrokeValidator
 import io.github.haku47.fuwari.core.stroke.SvgPathParser
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
@@ -65,9 +68,11 @@ fun FuwariStrokeCanvas(
     strokePathsSvg: ImmutableList<String>,
     modifier: Modifier = Modifier,
     showGuide: Boolean = true,
+    sensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     onCompleted: () -> Unit = {}
 ) {
     val colors = FuwariTheme.colors
+    val haptic = LocalHapticFeedback.current
     var canvasSizePx by remember { mutableIntStateOf(0) }
     var currentStrokeIndex by remember(strokePathsSvg) { mutableIntStateOf(0) }
     var isAnimatingOrder by remember(strokePathsSvg) { mutableStateOf(false) }
@@ -127,7 +132,7 @@ fun FuwariStrokeCanvas(
                 Canvas(
                     modifier = Modifier
                         .fillMaxSize()
-                        .pointerInput(parsedStrokes, currentStrokeIndex) {
+                        .pointerInput(parsedStrokes, currentStrokeIndex, sensitivity) {
                             awaitEachGesture {
                                 val down = awaitFirstDown(requireUnconsumed = false)
                                 if (currentStrokeIndex >= parsedStrokes.size) return@awaitEachGesture
@@ -152,15 +157,20 @@ fun FuwariStrokeCanvas(
                                     val valid = StrokeValidator.validateStroke(
                                         userPoints = activePoints,
                                         target = target,
-                                        canvasSizePx = size.width.toFloat()
+                                        canvasSizePx = size.width.toFloat(),
+                                        sensitivity = sensitivity
                                     )
                                     if (valid) {
                                         val next = currentStrokeIndex + 1
                                         currentStrokeIndex = next
                                         if (next >= parsedStrokes.size) {
+                                            haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                                             onCompleted()
+                                        } else {
+                                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                         }
                                     } else {
+                                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                                         errorFlash = true
                                     }
                                 }

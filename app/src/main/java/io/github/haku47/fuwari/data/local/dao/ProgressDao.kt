@@ -5,6 +5,7 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import io.github.haku47.fuwari.data.local.entity.CardMasteryEntity
+import io.github.haku47.fuwari.data.local.entity.DailyActivityEntity
 import io.github.haku47.fuwari.data.local.entity.MistakeEntity
 import io.github.haku47.fuwari.data.local.entity.UserProgressEntity
 import kotlinx.coroutines.flow.Flow
@@ -53,4 +54,16 @@ interface ProgressDao {
 
     @Query("DELETE FROM card_mastery")
     suspend fun clearAllMastery()
+
+    @Query("SELECT * FROM daily_activity WHERE epochDay >= :sinceEpochDay ORDER BY epochDay ASC")
+    fun observeDailyActivitySince(sinceEpochDay: Long): Flow<List<DailyActivityEntity>>
+
+    @Query("SELECT * FROM daily_activity WHERE epochDay = :epochDay LIMIT 1")
+    suspend fun getDailyActivity(epochDay: Long): DailyActivityEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertDailyActivity(activity: DailyActivityEntity)
+
+    @Query("DELETE FROM daily_activity")
+    suspend fun clearAllDailyActivity()
 }

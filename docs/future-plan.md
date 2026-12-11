@@ -1,80 +1,121 @@
 # Future Plan & Roadmap
 
-Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** sebelum rilis **v1.1.0**.
+Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase stabilisasi & kelengkapan fitur inti) serta peta jalan jangka panjang **v1.1.0 – v2.0.0**.
+
+---
 
 ## Milestone v1.0.1 – v1.0.9
 
-### v1.0.1 — Stabilitas Seed & Unit Test Inti
+### v1.0.1 — Stabilitas Seed, Mode Ramah Tunarungu & Unit Test Inti
 - [x] **Gradle Wrapper (`gradlew` / `gradlew.bat`):** Menambahkan Gradle Wrapper ke repositori agar proyek dapat di-build langsung melalui CLI maupun CI/CD.
-- [ ] **Seed Versioning Eksplisit:** Mengganti pengecekan seed berbasis jumlah baris di `KanjiRepository` dan `CurriculumRepository` menjadi versi seed eksplisit (via `DataStore`) agar pembaruan aset JSON di versi berikutnya selalu aman.
-- [ ] **Unit Test Inti & Validasi JSON:** Menambahkan unit test untuk `Sm2SrsCalculator`, `StreakAndXpEngine`, `PlacementTestEngine`, `StrokeValidator`, serta validasi otomatis integritas JSON aset.
+- [x] **Seed Versioning Eksplisit:** Mengganti pengecekan seed berbasis jumlah baris di `KanjiRepository` dan `CurriculumRepository` menjadi versi seed eksplisit (via `DataStore`) agar pembaruan aset JSON di versi berikutnya selalu aman.
+- [x] **Unit Test Inti (Domain & Keamanan):** Menambahkan unit test untuk `Sm2SrsCalculator`, `StreakAndXpEngine`, `PlacementTestEngine`, dan `PasswordHasher`.
+- [x] **Tema Sumi-Indigo Dark & Mode Ramah Tunarungu (Dasar):** Palet gelap Sumi-Indigo dan saklar mode tanpa audio dengan konversi visual untuk `KanaOrKanjiListen`.
 
-### v1.0.2 — Ekspansi Kurikulum JLPT N5 & N4
-- [ ] **Konten N5 & N4 Lengkap:** Memperkaya `n5_curriculum.json` dan `n4_curriculum.json` (kosakata & tata bahasa dari materi `Minna no Nihongo Bab 1–50` dan `90 bunpou N4`).
-- [ ] **Variasi Soal Seimbang:** Memperbanyak variasi `MultipleChoiceMeaning`, `FillInTheBlank`, `SentenceBuilder`, `PairMatching`, dan `KanjiReadingAndCompound`.
+### v1.0.2 — Ekspansi Kurikulum JLPT N5–N4, Dataset Kanji Penuh & Auth Lokal
+- [x] **Konten N5 & N4 Lengkap:** Memperkaya `n5_curriculum.json` dan `n4_curriculum.json` (28 pelajaran per level dengan variasi soal seimbang).
+- [x] **Dataset Penuh 2.225 Kanji JLPT N5–N1 (`seed v4`):** Menggabungkan dataset 2.225 Kanji N5–N1 beserta atribusi **EDRDG**.
+- [x] **Autentikasi Komunitas Lokal & Mode Tamu:** Login, Register, Forgot Password, Guest Mode, Logout, serta isolasi progres per akun & kalkulasi JLPT tracker aktual.
 
-### v1.0.3 — Ekspansi Kurikulum JLPT N3 – N1
-- [ ] **Konten N3 – N1 Lengkap:** Memperkaya `n3_curriculum.json`, `n2_curriculum.json`, dan `n1_curriculum.json` agar jalur belajar N5–N1 seimbang dan tidak sekadar *starter pack*.
-- [ ] **Sinkronisasi `targetKanji`:** Menyelaraskan seluruh `targetKanji` pada latihan dengan 580 Kanji yang tersedia di `kanji_n5`–`kanji_n1.json`.
+### v1.0.3 — Ekspansi Kurikulum JLPT N3–N1, Redesign UI & Transparansi Kode
+- [x] **Konten N3 – N1 Lengkap (`seed v2`):** Memperkaya `n3_curriculum.json`, `n2_curriculum.json`, dan `n1_curriculum.json` (masing-masing 26 pelajaran; total 47 unit & 134 pelajaran).
+- [x] **Redesign UI Sumi-Indigo:** Pembaruan `ProfileScreen`, `PracticeScreen` (Dojo), dan `AksaraScreen` (optimasi `LazyVerticalGrid`, default filter N5, filter Bookmark).
+- [x] **`AboutScreen` & Source Code Transparency:** Layar tentang aplikasi, dialog *What's New*, `OpenSourceLicensesScreen`, serta penghitung baris/file dinamis saat *build time*.
 
-### v1.0.4 — Stroke Order Lengkap (KanjiVG) & Kanvas Goresan
-- [ ] **Lengkapi `strokePathsSvg` Asli:** Menambahkan data path SVG asli (berbasis KanjiVG) untuk seluruh 92 Kana dan 580 Kanji N5–N1 yang saat ini masih kosong (`[]`).
-- [ ] **Animasi & Toleransi Goresan:** Menambahkan *stroke animation playback* serta pengaturan sensitivitas di `StrokeValidator`.
+### v1.0.4 — Stroke Order Lengkap, Kanvas Goresan & Validasi Integritas Aset
+- [x] **Validasi Integritas JSON & `targetKanji` (`AssetIntegrityTest`):** Unit test otomatis untuk memverifikasi seluruh file `n5`–`n1_curriculum.json`, `kana_strokes.json`, dan `kanji_n5`–`kanji_n1.json` (struktur valid, ID unik, serta kecocokan `targetKanji` dengan dataset 2.225 Kanji).
+- [x] **Kanvas Goresan Interaktif (`FuwariStrokeCanvas`):**
+  - Animasi urutan goresan (*stroke animation playback*) dengan kontrol Putar/Ulang.
+  - Pengaturan **toleransi/sensitivitas validasi goresan** (*Ketat / Normal / Santai*) di `StrokeValidator` dan preferensi pengguna (`ProfileScreen`).
+  - Umpan balik **haptik halus** saat goresan benar/salah dan saat karakter selesai ditulis.
+- [x] **Unit Test `StrokeValidatorTest`:** Pengujian akurasi arah, titik awal/akhir, dan mode sensitivitas `STRICT` / `NORMAL` / `RELAXED`.
+- [ ] **Cakupan Penuh Data `strokePathsSvg` (KanjiVG):** Melengkapi path SVG goresan untuk sisa Kana (saat ini 13/92 terisi) serta 2.225 Kanji N5–N1 melalui pipeline KanjiVG ringkas.
 
 ### v1.0.5 — Peningkatan Lab Aksara & Pencarian FTS
-- [ ] **Filter Bookmark & Level di Pencarian:** Menambahkan filter **Bookmark** di `AksaraScreen` dan opsi penyaringan hasil pencarian FTS per tab/level JLPT.
-- [ ] **TTS per Contoh Kata:** Menambahkan tombol suara TTS langsung pada setiap contoh kata (*compounds*) di `KanjiDetailSheet`.
+- [x] **Filter Bookmark di `AksaraScreen`:** Menambahkan filter **Bookmark** di Lab Aksara.
+- [x] **TTS per Bacaan & Kata Majemuk di `KanjiDetailSheet`:** Prompt instalasi suara `ja-JP`, tombol speaker per bacaan (*Onyomi*/*Kunyomi*), dan pemutaran suara saat mengetuk kartu contoh kata (*compounds*).
+- [x] **Filter Tab & Level JLPT pada Pencarian FTS:** Menerapkan penyaringan hasil pencarian Room FTS sesuai tab aktif (Hiragana / Katakana / Kanji) dan level JLPT yang dipilih.
 
 ### v1.0.6 — Mode Latihan SRS & Kontrol Listening (TTS)
-- [ ] **Kontrol Kecepatan TTS:** Menambahkan pengaturan kecepatan bicara (`0.75x`, `1.0x`, `1.25x`) di `JapaneseTtsManager`.
-- [ ] **Mode Listening / Dikte & Filter Sesi:** Menambahkan mode latihan mendengar/dikte serta filter sesi di `PracticeScreen` (khusus *Mistake Review* atau per level JLPT).
+- [x] **Kontrol Kecepatan TTS (`0.75x`, `1.0x`, `1.25x`):** Pengaturan `ttsSpeechRate` di `UserPreferencesRepository`, `JapaneseTtsManager`, serta kontrol cepat di `ProfileScreen` (Settings) dan `PracticeScreen`.
+- [x] **Filter Sesi Latihan di `PracticeScreen`:** Pilihan filter sesi (*Semua*, *Evaluasi*, atau per level **JLPT N5–N1**) agar pengguna bisa memfokuskan latihan.
+- [x] **Mode Listening / Dikte di `PracticeScreen`:** Mode latihan dengar untuk menebak bacaan/arti dari audio TTS (otomatis dikonversi ke **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif).
 
-### v1.0.7 — Statistik Progres & Migrasi Database Aman
-- [ ] **Statistik Penguasaan & Heatmap:** Menampilkan ringkasan penguasaan Kanji/Pelajaran per level (N5–N1) dan kalender *heatmap* streak tahunan di `ProfileScreen`.
-- [ ] **Room Migration Eksplisit:** Mengganti `fallbackToDestructiveMigration()` di `FuwariDatabase` dengan `Migration(1, 2)` eksplisit agar data progres pengguna tetap aman saat skema database berubah.
+### v1.0.7 — Statistik Progres, Backup Multi-Akun & Migrasi Database Aman
+- [x] **Statistik Penguasaan & Heatmap Streak:** Ringkasan penguasaan per level (N5–N1) dan **kalender *heatmap* aktivitas belajar 12 minggu** di tab Ringkasan `ProfileScreen`.
+- [x] **Room Migration Eksplisit (`FuwariDatabase`):** Mengganti `fallbackToDestructiveMigration()` dengan `MIGRATION_1_2` eksplisit (`version = 2`, tabel `daily_activity`) agar data progres pengguna tetap aman saat pembaruan aplikasi.
+- [x] **Backup & Restore Multi-Akun (`LocalBackupDto`):** Metadata `accountId` dan `schemaVersion = 2` pada ekspor JSON agar tetap terisolasi per akun lokal dan kompatibel mundur dengan backup v1.
 
-### v1.0.8 — Pengingat Belajar Offline & Widget
-- [ ] **Notifikasi Pengingat Lokal:** Pengingat belajar harian offline via `WorkManager` tanpa layanan push server.
-- [ ] **Home Screen Widget:** Widget Android (*Jetpack Glance*) untuk menampilkan streak harian dan jumlah kartu SRS yang jatuh tempo hari ini.
+### v1.0.8 — Pengingat Belajar Offline & Home Screen Widget
+- [x] **Notifikasi Pengingat Belajar Lokal:** Penjadwalan pengingat harian offline via `AlarmManager` (`StudyReminderScheduler` & `StudyReminderReceiver`), pengaturan jam pengingat & saklar di `ProfileScreen`, serta dukungan izin `POST_NOTIFICATIONS` (Android 13+).
+- [x] **Home Screen Widget (`FuwariStreakWidgetProvider`):** Widget layar utama Android bertema Sumi-Indigo yang menampilkan **JLPT aktif**, **streak harian**, **XP**, dan **jumlah kartu SRS jatuh tempo** hari ini.
 
-### v1.0.9 — Polish UI, Aksesibilitas & Persiapan v1.1.0
-- [ ] **Kustomisasi Tampilan:** Pengaturan ukuran font aksara Jepang, tema kontras tinggi, atau palet warna musiman.
-- [ ] **Compose UI Test & Audit Rilis:** Menambahkan Compose UI test untuk alur utama (`Path → Lesson → Feedback → Profile Backup/Restore`) serta audit R8 & Baseline Profile sebelum rilis **v1.1.0**.
+### v1.0.9 — Polish UI, CI/CD, Aksesibilitas & Persiapan v1.1.0
+- [x] **Single Source of Truth Versi & CI/CD:** Mengaktifkan `buildConfig = true` agar `AboutScreen` membaca `BuildConfig.VERSION_NAME` otomatis, serta menambahkan workflow **GitHub Actions** (`.github/workflows/android-ci.yml`) untuk `testDebugUnitTest` & `assembleDebug`.
+- [x] **Kustomisasi Tampilan & Aksesibilitas:** Pengaturan **skala font aksara Jepang** (`Normal / Besar / XL`) dan opsi **kontras tinggi** di `FuwariTheme` & `ProfileScreen` (Settings).
+- [ ] **Compose UI Test & Audit Rilis:** Menambahkan Compose UI test terinstrumentasi untuk alur utama (`Auth/Guest → Path → Lesson → Feedback → Profile Backup/Restore`) serta audit R8 & Baseline Profile sebelum rilis **v1.1.0**.
 
 ---
 
 ## Rencana Jangka Panjang (v1.1.0 – v2.0.0)
 
 ### v1.1.0 — Custom Flashcard Deck & Pitch Accent
-- [ ] **Custom Flashcard Deck (Lokal JSON):** Membuat, mengedit, dan menghapus dek kartu pribadi langsung di aplikasi, lengkap dengan ekspor/impor JSON (serta kompatibilitas impor dasar CSV/TSV seperti ekspor Anki).
+- [ ] **Custom Flashcard Deck (Lokal JSON):** Membuat, mengedit, dan menghapus dek kartu pribadi langsung di aplikasi, lengkap dengan ekspor/impor JSON serta kompatibilitas impor dasar CSV/TSV (format ekspor Anki).
 - [ ] **Indikator Pitch Accent & Furigana Toggle:** Penambahan pola aksen nada (*Heiban, Atamadaka, Nakadaka, Odaka*) pada kosakata dan *compounds* di `KanjiDetailSheet`, serta toggle cepat tampilkan/sembunyikan **Furigana** & **Romaji** saat latihan.
 
 ### v1.2.0 — Paket Persiapan JFT-Basic A2 & SSW (*Tokutei Ginou*)
 - [ ] **Jalur Belajar JFT-Basic A2:** Trek khusus JFT A2 (kosakata kehidupan sehari-hari, percakapan praktis, dan kisi-kisi soal JFT) terpisah dari trek JLPT reguler.
 - [ ] **Modul Kosakata Kejuruan SSW:** Paket kosakata & istilah kerja offline per bidang (*Kaigo*, *Pengolahan Makanan*, *Perhotelan*, *Restoran*, *Pertanian*, *Konstruksi/Otomotif*).
-- [ ] **Latihan Mensetsu (Wawancara Kerja):** Simulasi tanya-jawab wawancara kerja Jepang (*Jikoshoukai*, alasan melamar, keigo dasar) dengan pemutar TTS dan catatan jawaban.
+- [ ] **Latihan Mensetsu (Wawancara Kerja):** Simulasi tanya-jawab wawancara kerja Jepang (*Jikoshoukai*, alasan melamar, keigo dasar) dengan pemutar TTS dan catatan jawaban pribadi.
 
 ### v1.3.0 — Graded Reading (*Story Telling* & *Dokkai*)
-- [ ] **Mode Baca Cerita Rakyat (*Story Telling*):** Modul bacaan interaktif offline (seperti *Momotaro*, *Kaguyahime*, *Urashimatarou*, *Tsuru no Ongaeshi*) dengan **Furigana interaktif**, terjemahan per kalimat (ID/EN), dan tombol TTS per paragraf.
+- [ ] **Mode Baca Cerita Rakyat (*Story Telling*):** Modul bacaan interaktif offline (*Momotaro*, *Kaguyahime*, *Urashimatarou*, *Tsuru no Ongaeshi*) dengan **Furigana interaktif**, terjemahan per kalimat (ID/EN), dan tombol TTS per paragraf.
 - [ ] **Tap-to-Lookup Kamus & Kanji:** Ketuk kata/Kanji di dalam bacaan untuk melihat arti, bacaan, dan langsung menambahkan ke **Bookmark** atau **Custom Deck** SRS.
 - [ ] **Mini-Kuis Pemahaman (*Dokkai*):** Soal pemahaman bacaan di akhir cerita untuk melatih membaca tingkat N5–N3.
 
 ### v1.4.0 — Audio Native Offline & Referensi Tata Bahasa (*Bunpou*)
-- [ ] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Dukungan audio rekaman native (MP3/OGG terkompresi lokal) sebagai pelengkap atau pengganti TTS sistem.
+- [ ] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Dukungan audio rekaman native (MP3/OGG terkompresi sebagai paket unduhan opsional agar APK dasar tetap ramping) sebagai pelengkap atau pengganti TTS sistem.
 - [ ] **Bank Referensi Tata Bahasa (*Bunpou Reference*):** Referensi cepat partikel (`は, が, を, に, で, へ, と, から, まで`) dan pola kalimat per level JLPT, lengkap dengan aturan sambungan dan contoh kontras.
-- [ ] **Simulasi Mini-Moshi:** Mode ujian berwaktu (*timer*) tanpa *hearts* untuk mengukur kesiapan per level JLPT/JFT.
+- [ ] **Simulasi Mini-Moshi:** Mode ujian berwaktu (*timer*) tanpa *hearts* untuk mengukur kesiapan per level JLPT/JFT (termasuk opsi *Reading & Vocabulary Only* untuk *Deaf-Friendly Mode*).
+
+### v1.5.0 — Kamus Offline Terpadu (JMdict / Tatoeba) & Analisis Kalimat
+- [ ] **Kamus Offline Cepat (FTS5):** Pencarian kosakata Jepang–Indonesia–Inggris secara 100% offline dengan filter kelas kata (kata kerja *Ichidan/Godan*, kata sifat *i/na*, partikel, ekspresi).
+- [ ] **Bank Kalimat Contoh & Dekomposisi Kata:** Tampilan kalimat contoh bertingkat (N5–N1) lengkap dengan pemecahan kata, bentuk dasar (*dictionary form*), dan tombol simpan ke *Custom Deck*.
+- [ ] **Pencarian Multi-Input:** Dukungan pencarian menggunakan Kanji, Kana, Romaji, arti, maupun jumlah goresan dan radikal secara gabungan.
+
+### v1.6.0 — Latihan Konjugasi Kata Kerja, Kata Sifat & Keigo Lab
+- [ ] **Drill Konjugasi Interaktif:** Latihan khusus perubahan bentuk kata kerja (*Masu*, *Te*, *Ta*, *Nai*, *Potensial*, *Pasif*, *Kausatif*, *Volitional*, *Kondisional*) dan kata sifat (*i* & *na*) dengan umpan balik pola perubahan secara instan.
+- [ ] **Keigo Lab (*Sonkeigo*, *Kenjougo*, *Teineigo*):** Modul perbandingan bahasa sopan, hormat, dan merendah untuk konteks dunia kerja Jepang (mendukung jalur N3–N1 dan SSW).
+- [ ] **Mode Cepat *Time Attack* Konjugasi:** Sesi latihan singkat 60 detik untuk membangun refleks konjugasi sehari-hari.
+
+### v1.7.0 — Skenario Percakapan & Shadowing Interaktif
+- [ ] **Roleplay Dialog Situasional (Offline):** Percakapan interaktif sehari-hari (*Konbini*, stasiun kereta, rumah sakit, kantor pos, apartemen, tempat kerja) dengan cabang respons pilihan ganda.
+- [ ] **Mode *Shadowing* & Rekaman Suara Lokal:** Pemutaran dialog per kalimat dengan jeda otomatis dan perekaman suara lokal sementara untuk membandingkan pelafalan sendiri (seluruh data audio tetap di perangkat).
+- [ ] **Latihan *Mora* & Ritme Pengucapan:** Visualisasi pemecahan suku kata (*mora*, konsonan ganda `っ`, vokal panjang `ー`/`う`) untuk membantu akurasi bacaan maupun pengguna tunarungu.
+
+### v1.8.0 — Simulasi Ujian Penuh (Full JLPT N5–N1 & JFT-Basic Mock Exam)
+- [ ] **Ujian Lengkap Berbatas Waktu per Seksi:** Simulasi penuh *Mojigoi* (Kanji & Kosakata), *Bunpou* (Tata Bahasa), *Dokkai* (Membaca), dan *Choukai* (Mendengar — opsional di *Deaf-Friendly Mode*) dengan pembagian waktu resmi.
+- [ ] **Laporan Diagnostik Kelulusan:** Penilaian skor terpisah per seksi, estimasi ambang lulus (*pass mark*), grafik kelemahan topik, serta rekomendasi otomatis pelajaran/kartu SRS yang perlu diulang.
+- [ ] **Riwayat Skor Ujian:** Pelacakan perkembangan skor *mock exam* dari waktu ke waktu di `ProfileScreen`.
+
+### v1.9.0 — Ekosistem Komunitas Lokal, Paket Konten Modular & Tema Musiman
+- [ ] **Impor/Ekspor Paket Belajar (`.fuwari-pack`):** Format paket konten modular offline agar pengguna/pengajar dapat berbagi kurikulum tambahan, *Custom Deck*, atau cerita *Dokkai* tanpa server pusat.
+- [ ] **Mode Belajar Fokus & Pomodoro Terintegrasi:** Timer sesi belajar bawaan (mis. 25/5 menit) yang otomatis mencatat waktu belajar ke *heatmap* harian.
+- [ ] **Koleksi Tema Musiman Jepang (*Shiki Themes*):** Palet warna tambahan selain Sumi-Indigo (*Sakura Spring*, *Matcha Summer*, *Momiji Autumn*, *Yuki Winter*) dengan tetap menjaga standar kontras aksesibilitas.
 
 ### v2.0.0 — Ekosistem Offline Lintas Perangkat & Adaptive SRS
-- [ ] **Sinkronisasi Lokal Peer-to-Peer (Tanpa Server):** Transfer progres atau *Custom Deck* antar perangkat lewat **QR Code / Local Wi-Fi Direct / Nearby Share** tanpa perlu akun atau cloud server.
+- [ ] **Sinkronisasi Lokal Peer-to-Peer (Tanpa Server Cloud):** Transfer progres akun lokal atau *Custom Deck* antar perangkat lewat **QR Code / Local Wi-Fi Direct / Nearby Share** tanpa perlu server cloud.
 - [ ] **Adaptive SRS & Analitik Mendalam:** Penyesuaian beban harian otomatis berdasarkan akurasi, waktu respons, dan *retention rate* per kategori (Kanji, Kosakata, Tata Bahasa).
-- [ ] **Tablet & Foldable Adaptive Layout:** Tampilan dua panel (*list-detail*) di layar lebar untuk *Aksara Lab*, *Story Reading*, dan *Bunpou Reference*.
+- [ ] **Tablet & Foldable Adaptive Layout:** Tampilan dua panel (*list-detail*) di layar lebar untuk *Aksara Lab*, *Story Reading*, *Kamus Offline*, dan *Bunpou Reference*.
 
 ---
 
 ## Aksesibilitas (Mode Ramah Tunarungu / Deaf-Friendly)
 Agar **Fuwari** tetap 100% dapat digunakan tanpa ketergantungan pada audio:
-- [ ] **Saklar "Mode Tanpa Audio (Ramah Tunarungu)":** Preferensi aksesibilitas di `UserPreferencesRepository` & `ProfileScreen` untuk menonaktifkan kewajiban audio di seluruh sesi belajar.
-- [ ] **Konversi / Skip Otomatis Soal Audio (`KanaOrKanjiListen`):** Saat mode aktif, soal berbasis dengar otomatis dikonversi menjadi soal visual (berbasis **Romaji / Arti**) atau dilewati tanpa penalti *Hearts* maupun *XP*, termasuk opsi *Reading & Vocabulary Only* pada simulasi ujian (v1.4.0).
-- [ ] **Visualisasi Pelafalan & Mora:** Pemecahan suku kata (*mora*, mis. `き・っ・て`), penanda visual konsonan ganda (`っ`) dan vokal panjang (`ー`/`う`), serta grafik tinggi-rendah *pitch accent*.
-- [ ] **Umpan Balik Visual & Haptik:** Memastikan seluruh feedback benar/salah (`LessonFeedbackSheet`) dan validasi goresan (`FuwariStrokeCanvas`) mengandalkan animasi, warna kontras, serta getaran haptik halus (`HapticFeedback`).
-- [ ] **Transkrip & Furigana Wajib:** Seluruh fitur audio di masa depan (*Story Telling* v1.3.0 & *Audio Native* v1.4.0) wajib disertai teks lengkap, Furigana, dan terjemahan.
+- [x] **Saklar "Mode Tanpa Audio (Ramah Tunarungu)":** Preferensi aksesibilitas di `UserPreferencesRepository` & `ProfileScreen` untuk menonaktifkan kewajiban audio di seluruh sesi belajar.
+- [x] **Konversi Otomatis Soal Audio (`KanaOrKanjiListen`):** Saat mode aktif, soal berbasis dengar otomatis dikonversi menjadi soal visual tanpa penalti *Hearts* maupun *XP*.
+- [ ] **Opsi *Reading & Vocabulary Only* pada Simulasi Ujian:** Opsi bebas audio khusus untuk mode simulasi ujian Mini-Moshi (`v1.4.0`) dan Full Mock Exam (`v1.8.0`).
+- [ ] **Visualisasi Pelafalan & Mora:** Pemecahan suku kata (*mora*, mis. `き・っ・て`), penanda visual konsonan ganda (`っ`) dan vokal panjang (`ー`/`う`), serta grafik tinggi-rendah *pitch accent* (`v1.1.0` & `v1.7.0`).
+- [x] **Umpan Balik Visual & Haptik di Sesi Pelajaran:** Feedback benar/salah di `LessonScreen` telah mendukung umpan balik visual dan haptik saat mode ramah tunarungu aktif.
+- [x] **Umpan Balik Haptik pada Validasi Goresan (`FuwariStrokeCanvas`):** Melengkapi getaran haptik halus saat validasi goresan di kanvas aksara (`v1.0.4`).
+- [ ] **Transkrip & Furigana Wajib:** Seluruh fitur audio di masa depan (*Story Telling* `v1.3.0`, *Audio Native* `v1.4.0`, *Shadowing* `v1.7.0`) wajib disertai teks lengkap, Furigana, dan terjemahan.

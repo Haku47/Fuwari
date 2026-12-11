@@ -2,31 +2,33 @@
 
 > **Weightless Japanese Learning • 100% Free & Offline**
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline, dengan seluruh materi kurikulum JLPT N5–N1, kamus Kanji/Kana, jadwal ulasan Spaced Repetition, hingga backup progres tersimpan lokal di perangkat.
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline dengan isolasi progres per akun, lengkap dengan kurikulum JLPT N5–N1, 2.230 Kanji & 92 Kana, SRS SM-2, pengingat lokal, serta Home Screen Widget.
 
 ---
 
 ## Fitur Utama
 
-- **100% Offline & Open-Source Community**
-  - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, & Mode Tamu) yang siap disambungkan ke backend komunitas.
-  - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`).
-- **Kurikulum JLPT N5 – N1 & Placement Test**
-  - Jalur belajar terstruktur (`LearningPathScreen`) dari level `N5` hingga `N1` dengan unit, pelajaran, dan mode **Legendary**.
+- **100% Offline & Local Community Auth**
+  - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, Mode Tamu, & Logout) dengan isolasi progres per akun.
+  - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`, v2 dengan `MIGRATION_1_2` eksplisit) dan *seed versioning* via `DataStore`.
+- **Kurikulum JLPT N5 – N1 Lengkap & Placement Test**
+  - Jalur belajar terstruktur (`LearningPathScreen`) mencakup **47 Unit & 134 Pelajaran** (`N5` & `N4`: 28 pelajaran/level; `N3`–`N1`: 26 pelajaran/level) serta mode **Legendary**.
   - **Placement Test** (`PlacementTestEngine`) untuk langsung menempatkan pengguna ke level yang sesuai.
-- **Kamus Aksara & Latihan Goresan (Stroke Practice)**
-  - Eksplorasi Hiragana, Katakana, dan Kanji N5–N1 (`AksaraScreen`).
-  - Pencarian cepat menggunakan **Room Full-Text Search (FTS)** (`KanjiFtsEntity`).
-  - Detail karakter (`KanjiDetailSheet`) lengkap dengan kanvas latihan menulis (`FuwariStrokeCanvas`), parser SVG path (`SvgPathParser`), dan validasi goresan (`StrokeValidator`).
-- **Spaced Repetition System (SM-2) & Review Kesalahan**
-  - Penjadwalan ulasan kartu otomatis menggunakan algoritma **SuperMemo-2** (`Sm2SrsCalculator`) dengan skor kualitas `Again (0)`, `Hard (3)`, `Good (4)`, dan `Easy (5)`.
-  - Pelacakan kesalahan (`MistakeEntity`) untuk latihan ulang terarah di `PracticeScreen`.
-- **Gamifikasi Ringan**
-  - Sistem **XP**, **Streak** harian, dan **Hearts** (`StreakAndXpEngine`), lengkap dengan mode latihan **Refill Hearts** secara gratis dan offline.
-- **Text-to-Speech (TTS) Bahasa Jepang**
-  - Dukungan pelafalan bahasa Jepang menggunakan engine TTS sistem Android (`JapaneseTtsManager`).
-- **Backup & Restore Lokal (JSON)**
-  - Ekspor dan impor progres belajar (profil, XP, streak, hearts, bookmark kanji, status SM-2, pelajaran selesai) ke file JSON lokal melalui `LocalBackupDto`.
+- **Lab Aksara, Pencarian FTS & Kanvas Goresan**
+  - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.230 Kanji JLPT N5–N1** (`AksaraScreen`).
+  - Pencarian cepat menggunakan **Room Full-Text Search (FTS)** (`KanjiFtsEntity`) dengan filter tab aktif, level JLPT, radikal, dan **Bookmark**.
+  - Detail karakter (`KanjiDetailSheet`) dilengkapi kanvas latihan menulis (`FuwariStrokeCanvas`), parser SVG (`SvgPathParser`), pengaturan sensitivitas goresan (*Ketat / Normal / Santai*) di `StrokeValidator`, umpan balik haptik, serta tombol speaker TTS per bacaan (*Onyomi*/*Kunyomi*) & contoh kata (*compounds*).
+- **Dojo Latihan, SRS (SM-2) & Mode Listening / Dikte**
+  - Penjadwalan ulasan kartu otomatis menggunakan algoritma **SuperMemo-2** (`Sm2SrsCalculator`) dan bank evaluasi kesalahan (`MistakeEntity`).
+  - Filter sesi latihan (`Semua`, `Evaluasi`, `N5`–`N1`), kontrol cepat kecepatan TTS (`0.75x`, `1.0x`, `1.25x`), serta mode **Listening / Dikte** (otomatis beradaptasi menjadi **Kuis Bacaan Visual** saat *Deaf-Friendly Mode* aktif).
+- **Statistik Progres, Heatmap & Widget**
+  - Pelacakan progres JLPT aktual per level, **kalender *heatmap* aktivitas 12 minggu** (`DailyActivityEntity`), sistem **XP**, **Streak**, **Hearts**, serta **Home Screen Widget** (`FuwariStreakWidgetProvider`) bertema Sumi-Indigo.
+  - Pengingat belajar harian 100% offline (`StudyReminderScheduler` & `StudyReminderReceiver`) dengan pilihan jam pengingat di `ProfileScreen`.
+- **Aksesibilitas & Transparansi Open-Source**
+  - **Mode Ramah Tunarungu (*Deaf-Friendly Mode*):** Menonaktifkan kewajiban audio, mengonversi soal dengar ke mode visual, dan mengaktifkan umpan balik haptik.
+  - **Kustomisasi Tampilan:** Tema gelap Sumi-Indigo / terang / sistem, **skala font aksara Jepang** (`Normal / Besar / XL`), dan **Mode Kontras Tinggi**.
+  - **Backup & Restore Multi-Akun (`LocalBackupDto` v2):** Ekspor dan impor progres belajar ke JSON lokal secara aman per akun.
+  - **`AboutScreen` & Source Code Transparency:** Menampilkan versi otomatis dari `BuildConfig`, catatan rilis *What's New*, statistik baris/file kode yang dihitung saat *build time*, serta daftar lisensi open-source (`OpenSourceLicensesScreen`).
 
 ---
 
@@ -35,12 +37,12 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.0.0` (`versionCode = 1`) |
+| **Versi** | `1.0.9` (`versionCode = 10`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
-| **Build System** | Android Gradle Plugin `8.7.3`, KSP `2.0.21-1.0.28`, R8 Full Mode |
+| **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |
 | **UI Framework** | Jetpack Compose (BOM `2024.12.01`), Material 3, Navigation Compose `2.8.5` |
-| **Database & Storage** | Room `2.6.1` (+ FTS & Schema Export), DataStore Preferences `1.1.1` |
+| **Database & Storage** | Room `2.6.1` (v2 + `MIGRATION_1_2` + FTS + Schema Export), DataStore Preferences `1.1.1` |
 | **Async & Serialization** | Kotlinx Coroutines `1.9.0`, Kotlinx Serialization JSON `1.7.3`, Immutable Collections `0.3.8` |
 | **Arsitektur** | Single-Activity (`MainActivity`), Manual DI (`AppContainer`), Baseline Profile (`ProfileInstaller 1.4.1`) |
 
@@ -50,18 +52,22 @@
 
 ```text
 Fuwari/
+├── .github/workflows/            # CI GitHub Actions (unit test & assembleDebug)
 ├── app/
-│   ├── schemas/                  # Ekspor skema Room database (v1)
-│   └── src/main/
-│       ├── assets/
-│       │   ├── curriculum/       # Kurikulum offline JLPT (n1..n5_curriculum.json)
-│       │   └── kanji/            # Data Kanji N1–N5 & kana_strokes.json
-│       ├── java/io/github/haku47/fuwari/
-│       │   ├── core/             # DI (AppContainer), Perf (FrameRateHelper, JapaneseTtsManager), Stroke parser & validator
-│       │   ├── data/             # Room DB, DAO, Entity, DTO, Repository
-│       │   ├── domain/           # Model domain & UseCase (SM-2, Streak/XP, PlacementTest)
-│       │   └── ui/               # Theme, Components, Navigation, Screens (splash, path, aksara, practice, profile, lesson)
-│       └── res/                  # Resource aplikasi (strings, themes, drawable)
+│   ├── schemas/                  # Ekspor skema Room database (v1 & v2)
+│   └── src/
+│       ├── main/
+│       │   ├── assets/
+│       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5_curriculum.json)
+│       │   │   └── kanji/        # Data 2.230 Kanji N1–N5 & 92 kana_strokes.json
+│       │   ├── java/io/github/haku47/fuwari/
+│       │   │   ├── core/         # DI, Perf/TTS, Security, Reminder, Stroke parser & validator
+│       │   │   ├── data/         # Room DB (v2), DAO, Entity, DTO, Repository
+│       │   │   ├── domain/       # Model domain & UseCase (SM-2, Streak/XP, PlacementTest)
+│       │   │   ├── ui/           # Theme, Components, Navigation, Screens (splash, auth, path, aksara, practice, profile, lesson, about)
+│       │   │   └── widget/       # Home Screen Widget (FuwariStreakWidgetProvider)
+│       │   └── res/              # Resource aplikasi (strings, themes, drawable, layout, xml)
+│       └── test/                 # Unit test (SM-2, Streak/XP, Placement, Auth Hasher, StrokeValidator, AssetIntegrity)
 ├── docs/                         # Dokumentasi proyek
 ├── gradle/                       # Version catalog (libs.versions.toml)
 ├── build.gradle.kts
@@ -74,20 +80,21 @@ Fuwari/
 ## Cara Menjalankan & Build
 
 ### Prasyarat
-- **Android Studio** (mendukung AGP `8.7.3` & Kotlin `2.0.21`)
+- **Android Studio** (mendukung AGP `8.8.2` & Kotlin `2.0.21`)
 - **JDK 17**
 - **Android SDK** (Platform API 36 / target API 35)
 
-### Langkah Build
+### Langkah Build & Test
 1. Clone repositori ini:
    ```bash
    git clone https://github.com/Haku47/Fuwari.git
    ```
-2. Buka folder `Fuwari` di **Android Studio**.
-3. Pastikan file `local.properties` memiliki `sdk.dir` yang sesuai dengan lokasi Android SDK di komputer Anda.
-4. Lakukan **Sync Project with Gradle Files**, lalu jalankan ke emulator/perangkat (**Run**) atau build APK melalui **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-
-> **Catatan:** Anda juga dapat melakukan build langsung dari terminal menggunakan Gradle Wrapper (`./gradlew assembleDebug` atau `gradlew.bat assembleDebug`).
+2. Buka folder `Fuwari` di **Android Studio** (atau pastikan `ANDROID_HOME` / `local.properties` mengarah ke Android SDK).
+3. Jalankan unit test & build debug APK melalui Gradle Wrapper:
+   ```bash
+   ./gradlew testDebugUnitTest assembleDebug
+   ```
+   *(Di Windows gunakan `.\gradlew.bat testDebugUnitTest assembleDebug`)*
 
 ---
 
@@ -96,8 +103,8 @@ Fuwari/
 Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 
 - [Implementation Guide](./docs/implementation.md) — Detail arsitektur, database Room, algoritma SM-2, dan struktur modul.
-- [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur & peningkatan teknis.
-- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi.
+- [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur (`v1.0.1`–`v2.0.0`, termasuk rencana detail `v1.5.0`–`v1.9.0`).
+- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.0.9`).
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
 
 ---

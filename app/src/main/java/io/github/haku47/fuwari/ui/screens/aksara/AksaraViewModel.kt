@@ -4,6 +4,7 @@ import androidx.compose.runtime.Immutable
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
@@ -33,6 +34,7 @@ data class AksaraUiState(
     val searchQuery: String = "",
     val isIndonesian: Boolean = true,
     val showStrokeGuide: Boolean = true,
+    val strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     val isTtsReady: Boolean = true,
     val deafFriendlyMode: Boolean = false,
     val items: ImmutableList<KanjiItem> = persistentListOf(),
@@ -93,6 +95,14 @@ class AksaraViewModel(
         val bookmarkedOnly = values[8] as Boolean
 
         val filtered = rawItems.asSequence()
+            .filter {
+                if (query.isBlank()) true
+                else {
+                    val matchesTab = it.category.equals(tab.name, ignoreCase = true)
+                    val matchesJlpt = tab != AksaraTab.KANJI || jlpt == "ALL" || it.jlptLevel == jlpt
+                    matchesTab && matchesJlpt
+                }
+            }
             .filter { radical == null || radical in it.radicals }
             .filter { !bookmarkedOnly || it.isBookmarked }
             .toList()
@@ -106,6 +116,7 @@ class AksaraViewModel(
             searchQuery = query,
             isIndonesian = prefs.language == AppLanguage.ID,
             showStrokeGuide = prefs.showStrokeGuide,
+            strokeSensitivity = prefs.strokeSensitivity,
             isTtsReady = ttsReady,
             deafFriendlyMode = prefs.deafFriendlyMode,
             items = filtered,

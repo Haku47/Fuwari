@@ -4,8 +4,10 @@ import androidx.compose.runtime.Immutable
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.AuthRepository
+import io.github.haku47.fuwari.data.repository.JapaneseFontScale
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.ThemeMode
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
@@ -30,14 +32,21 @@ data class ProfileUiState(
     val kanjiMasteredCount: Int = 0,
     val jlptProgressMap: Map<String, Float> = emptyMap(),
     val streakHistoryEpochDays: ImmutableList<Long> = persistentListOf(),
+    val dailyActivityMap: Map<Long, Int> = emptyMap(),
     val themeMode: ThemeMode = ThemeMode.DARK,
     val language: AppLanguage = AppLanguage.ID,
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
+    val strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     val zenMode: Boolean = false,
     val deafFriendlyMode: Boolean = false,
     val ttsSpeed: Float = 1.0f,
+    val reminderEnabled: Boolean = false,
+    val reminderHour: Int = 20,
+    val reminderMinute: Int = 0,
+    val fontScale: JapaneseFontScale = JapaneseFontScale.NORMAL,
+    val highContrast: Boolean = false,
     val backupMessage: String? = null
 )
 
@@ -53,9 +62,10 @@ class ProfileViewModel(
     val uiState: StateFlow<ProfileUiState> = combine(
         progressRepository.observeProgress(),
         progressRepository.observeMasteryCount(),
+        progressRepository.observeDailyActivityMap(days = 84),
         preferencesRepository.preferencesFlow,
         backupMessageFlow
-    ) { progress, masteryCount, prefs, message ->
+    ) { progress, masteryCount, activityMap, prefs, message ->
         ProfileUiState(
             displayName = progress.displayName,
             avatarColorHex = progress.avatarColorHex,
@@ -66,14 +76,21 @@ class ProfileViewModel(
             kanjiMasteredCount = masteryCount,
             jlptProgressMap = computeJlptProgress(progress.completedLessonIds),
             streakHistoryEpochDays = progress.streakHistoryEpochDays.toImmutableList(),
+            dailyActivityMap = activityMap,
             themeMode = prefs.themeMode,
             language = prefs.language,
             showFurigana = prefs.showFurigana,
             showRomaji = prefs.showRomaji,
             showStrokeGuide = prefs.showStrokeGuide,
+            strokeSensitivity = prefs.strokeSensitivity,
             zenMode = prefs.zenMode,
             deafFriendlyMode = prefs.deafFriendlyMode,
             ttsSpeed = prefs.ttsSpeed,
+            reminderEnabled = prefs.reminderEnabled,
+            reminderHour = prefs.reminderHour,
+            reminderMinute = prefs.reminderMinute,
+            fontScale = prefs.fontScale,
+            highContrast = prefs.highContrast,
             backupMessage = message
         )
     }.stateIn(
@@ -108,6 +125,10 @@ class ProfileViewModel(
         viewModelScope.launch { preferencesRepository.setShowStrokeGuide(enabled) }
     }
 
+    fun setStrokeSensitivity(sensitivity: StrokeSensitivity) {
+        viewModelScope.launch { preferencesRepository.setStrokeSensitivity(sensitivity) }
+    }
+
     fun setZenMode(enabled: Boolean) {
         viewModelScope.launch { preferencesRepository.setZenMode(enabled) }
     }
@@ -121,7 +142,24 @@ class ProfileViewModel(
         viewModelScope.launch { preferencesRepository.setTtsSpeed(speed) }
     }
 
-    suspend fun generateBackupJson(): String = progressRepository.exportBackupJson()
+    fun setReminder(enabled: Boolean, hour: Int? = null, minute: Int? = null) {
+        viewModelScope.launch {
+            preferencesRepository.setReminder(enabled, hour, minute)
+        }
+    }
+
+    fun setFontScale(scale: JapaneseFontScale) {
+        viewModelScope.launch { preferencesRepository.setFontScale(scale) }
+    }
+
+    fun setHighContrast(enabled: Boolean) {
+        viewModelScope.launch { preferencesRepository.setHighContrast(enabled) }
+    }
+
+    suspend fun generateBackupJson(): String {
+        val accountId = authRepository.getCurrentUserSnapshot()?.id
+        return progressRepository.exportBackupJson(accountId = accountId)
+    }
 
     fun importBackupJson(rawJson: String) {
         viewModelScope.launch {
@@ -148,7 +186,7 @@ class ProfileViewModel(
         viewModelScope.launch {
             val user = authRepository.getCurrentUserSnapshot()
             if (user != null && !user.isGuest) {
-                val snapshot = progressRepository.exportBackupJson()
+                val snapshot = progressRepository.exportBackupJson(accountId = user.id)
                 preferencesRepository.saveAccountSnapshot(user.id, snapshot)
             }
             progressRepository.resetProgress()

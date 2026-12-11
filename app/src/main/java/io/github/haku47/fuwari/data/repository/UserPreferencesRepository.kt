@@ -10,6 +10,7 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
@@ -18,6 +19,11 @@ private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(na
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 enum class AppLanguage { EN, ID }
+enum class JapaneseFontScale(val multiplier: Float) {
+    NORMAL(1.0f),
+    LARGE(1.15f),
+    EXTRA_LARGE(1.30f)
+}
 
 @Immutable
 data class UserPreferences(
@@ -26,9 +32,15 @@ data class UserPreferences(
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
+    val strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     val ttsSpeed: Float = 1.0f,
     val zenMode: Boolean = false,
-    val deafFriendlyMode: Boolean = false
+    val deafFriendlyMode: Boolean = false,
+    val reminderEnabled: Boolean = false,
+    val reminderHour: Int = 20,
+    val reminderMinute: Int = 0,
+    val fontScale: JapaneseFontScale = JapaneseFontScale.NORMAL,
+    val highContrast: Boolean = false
 )
 
 class UserPreferencesRepository(private val context: Context) {
@@ -41,9 +53,15 @@ class UserPreferencesRepository(private val context: Context) {
         val SHOW_FURIGANA = booleanPreferencesKey("show_furigana")
         val SHOW_ROMAJI = booleanPreferencesKey("show_romaji")
         val SHOW_STROKE_GUIDE = booleanPreferencesKey("show_stroke_guide")
+        val STROKE_SENSITIVITY = stringPreferencesKey("stroke_sensitivity")
         val TTS_SPEED = floatPreferencesKey("tts_speed")
         val ZEN_MODE = booleanPreferencesKey("zen_mode")
         val DEAF_FRIENDLY_MODE = booleanPreferencesKey("deaf_friendly_mode")
+        val REMINDER_ENABLED = booleanPreferencesKey("reminder_enabled")
+        val REMINDER_HOUR = intPreferencesKey("reminder_hour")
+        val REMINDER_MINUTE = intPreferencesKey("reminder_minute")
+        val FONT_SCALE = stringPreferencesKey("japanese_font_scale")
+        val HIGH_CONTRAST = booleanPreferencesKey("high_contrast")
         val KANJI_SEED_VERSION = intPreferencesKey("kanji_seed_version")
     }
 
@@ -54,9 +72,19 @@ class UserPreferencesRepository(private val context: Context) {
             showFurigana = prefs[Keys.SHOW_FURIGANA] ?: true,
             showRomaji = prefs[Keys.SHOW_ROMAJI] ?: true,
             showStrokeGuide = prefs[Keys.SHOW_STROKE_GUIDE] ?: true,
+            strokeSensitivity = prefs[Keys.STROKE_SENSITIVITY]?.let {
+                runCatching { StrokeSensitivity.valueOf(it) }.getOrNull()
+            } ?: StrokeSensitivity.NORMAL,
             ttsSpeed = prefs[Keys.TTS_SPEED] ?: 1.0f,
             zenMode = prefs[Keys.ZEN_MODE] ?: false,
-            deafFriendlyMode = prefs[Keys.DEAF_FRIENDLY_MODE] ?: false
+            deafFriendlyMode = prefs[Keys.DEAF_FRIENDLY_MODE] ?: false,
+            reminderEnabled = prefs[Keys.REMINDER_ENABLED] ?: false,
+            reminderHour = (prefs[Keys.REMINDER_HOUR] ?: 20).coerceIn(0, 23),
+            reminderMinute = (prefs[Keys.REMINDER_MINUTE] ?: 0).coerceIn(0, 59),
+            fontScale = prefs[Keys.FONT_SCALE]?.let {
+                runCatching { JapaneseFontScale.valueOf(it) }.getOrNull()
+            } ?: JapaneseFontScale.NORMAL,
+            highContrast = prefs[Keys.HIGH_CONTRAST] ?: false
         )
     }
 
@@ -80,6 +108,10 @@ class UserPreferencesRepository(private val context: Context) {
         context.dataStore.edit { it[Keys.SHOW_STROKE_GUIDE] = enabled }
     }
 
+    suspend fun setStrokeSensitivity(sensitivity: StrokeSensitivity) {
+        context.dataStore.edit { it[Keys.STROKE_SENSITIVITY] = sensitivity.name }
+    }
+
     suspend fun setTtsSpeed(speed: Float) {
         context.dataStore.edit { it[Keys.TTS_SPEED] = speed.coerceIn(0.6f, 1.4f) }
     }
@@ -90,6 +122,22 @@ class UserPreferencesRepository(private val context: Context) {
 
     suspend fun setDeafFriendlyMode(enabled: Boolean) {
         context.dataStore.edit { it[Keys.DEAF_FRIENDLY_MODE] = enabled }
+    }
+
+    suspend fun setReminder(enabled: Boolean, hour: Int? = null, minute: Int? = null) {
+        context.dataStore.edit { prefs ->
+            prefs[Keys.REMINDER_ENABLED] = enabled
+            if (hour != null) prefs[Keys.REMINDER_HOUR] = hour.coerceIn(0, 23)
+            if (minute != null) prefs[Keys.REMINDER_MINUTE] = minute.coerceIn(0, 59)
+        }
+    }
+
+    suspend fun setFontScale(scale: JapaneseFontScale) {
+        context.dataStore.edit { it[Keys.FONT_SCALE] = scale.name }
+    }
+
+    suspend fun setHighContrast(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.HIGH_CONTRAST] = enabled }
     }
 
     suspend fun getKanjiSeedVersion(): Int =

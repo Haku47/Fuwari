@@ -2,6 +2,7 @@ package io.github.haku47.fuwari.data.repository
 
 import io.github.haku47.fuwari.data.local.dao.ProgressDao
 import io.github.haku47.fuwari.data.local.entity.CardMasteryEntity
+import io.github.haku47.fuwari.data.local.entity.DailyActivityEntity
 import io.github.haku47.fuwari.data.local.entity.MistakeEntity
 import io.github.haku47.fuwari.data.local.entity.UserProgressEntity
 import io.github.haku47.fuwari.data.model.CardMasteryBackupDto
@@ -32,6 +33,13 @@ class ProgressRepository(
     fun observeMasteryCount(): Flow<Int> =
         progressDao.observeAllMastery().map { list -> list.count { it.repetitions >= 1 } }
 
+    fun observeDailyActivityMap(days: Int = 84): Flow<Map<Long, Int>> {
+        val since = LocalDate.now().toEpochDay() - days.toLong()
+        return progressDao.observeDailyActivitySince(since).map { list ->
+            list.associate { it.epochDay to (it.xpEarned.coerceAtLeast(if (it.lessonsCompleted > 0 || it.reviewsCompleted > 0) 10 else 0)) }
+        }
+    }
+
     suspend fun ensureLocalProfile() = withContext(Dispatchers.IO) {
         if (progressDao.getUserProgress() == null) {
             progressDao.upsertUserProgress(UserProgressEntity(avatarColorHex = "#6C7BFF"))
@@ -57,6 +65,7 @@ class ProgressRepository(
         )
         progressDao.clearAllMistakes()
         progressDao.clearAllMastery()
+        progressDao.clearAllDailyActivity()
     }
 
     suspend fun validateDailyStreak() = withContext(Dispatchers.IO) {
@@ -129,6 +138,15 @@ class ProgressRepository(
                 streakHistoryEpochDays = updatedHistory
             )
         )
+        val existingDay = progressDao.getDailyActivity(today)
+        progressDao.upsertDailyActivity(
+            DailyActivityEntity(
+                epochDay = today,
+                xpEarned = (existingDay?.xpEarned ?: 0) + earnedXp,
+                lessonsCompleted = (existingDay?.lessonsCompleted ?: 0) + 1,
+                reviewsCompleted = existingDay?.reviewsCompleted ?: 0
+            )
+        )
         earnedXp
     }
 
@@ -159,7 +177,10 @@ class ProgressRepository(
         progressDao.deleteMistakeById(id)
     }
 
-    suspend fun exportBackupJson(bookmarkedIds: List<String> = emptyList()): String =
+    suspend fun exportBackupJson(
+        bookmarkedIds: List<String> = emptyList(),
+        accountId: String? = null
+    ): String =
         withContext(Dispatchers.IO) {
             val current = progressDao.getUserProgress() ?: UserProgressEntity()
             val masteries = progressDao.getAllMastery().map {
@@ -173,6 +194,8 @@ class ProgressRepository(
                 )
             }
             val backup = LocalBackupDto(
+                schemaVersion = 2,
+                accountId = accountId,
                 exportedAtMillis = System.currentTimeMillis(),
                 displayName = current.displayName,
                 avatarColorHex = current.avatarColorHex,

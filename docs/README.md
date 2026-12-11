@@ -7,14 +7,14 @@
 | Dokumen | Deskripsi |
 |---|---|
 | [implementation.md](./implementation.md) | Arsitektur teknis, stack teknologi, skema database Room, SRS SM-2, validasi stroke, dan struktur modul. |
-| [future-plan.md](./future-plan.md) | Rencana pengembangan dan peningkatan fitur ke depan. |
-| [changelog.md](./changelog.md) | Catatan perubahan tiap versi aplikasi. |
+| [future-plan.md](./future-plan.md) | Rencana pengembangan bertahap dari `v1.0.1`–`v1.0.9` hingga jangka panjang `v1.1.0`–`v2.0.0`. |
+| [changelog.md](./changelog.md) | Catatan perubahan tiap versi aplikasi (`v1.0.0`–`v1.0.9`). |
 | [help.md](./help.md) | Panduan penggunaan aplikasi serta panduan build dan troubleshooting untuk developer. |
 
 ## Ringkasan Proyek
 
 - **Package / Application ID:** `io.github.haku47.fuwari`
-- **Versi:** `1.0.0` (`versionCode = 1`)
+- **Versi:** `1.0.9` (`versionCode = 10`)
 - **Min / Target / Compile SDK:** `26` / `35` / `36`
-- **Bahasa & UI:** Kotlin `2.0.21`, Jetpack Compose (BOM `2024.12.01`), Material 3
-- **Penyimpanan Lokal:** Room (`2.6.1`) + DataStore Preferences (`1.1.1`)
+- **Bahasa & UI:** Kotlin `2.0.21`, Jetpack Compose (BOM `2024.12.01`), Material 3 (Sumi-Indigo)
+- **Penyimpanan Lokal:** Room `2.6.1` (v2 + `MIGRATION_1_2` + FTS) + DataStore Preferences `1.1.1`

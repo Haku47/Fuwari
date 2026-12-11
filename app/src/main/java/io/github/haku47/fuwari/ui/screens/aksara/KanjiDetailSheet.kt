@@ -37,6 +37,7 @@ import androidx.compose.ui.unit.sp
 import android.content.Intent
 import android.speech.tts.TextToSpeech
 import androidx.compose.ui.platform.LocalContext
+import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import io.github.haku47.fuwari.ui.components.Fuwari3DButton
 import io.github.haku47.fuwari.ui.components.Fuwari3DCard
@@ -49,6 +50,7 @@ fun KanjiDetailSheet(
     item: KanjiItem,
     isIndonesian: Boolean,
     showStrokeGuide: Boolean,
+    strokeSensitivity: StrokeSensitivity = StrokeSensitivity.NORMAL,
     isTtsReady: Boolean = true,
     deafFriendlyMode: Boolean = false,
     onDismiss: () -> Unit,
@@ -212,6 +214,7 @@ fun KanjiDetailSheet(
                 FuwariStrokeCanvas(
                     strokePathsSvg = item.strokePathsSvg,
                     showGuide = showStrokeGuide,
+                    sensitivity = strokeSensitivity,
                     modifier = Modifier.fillMaxWidth()
                 )
                 Spacer(Modifier.height(16.dp))
