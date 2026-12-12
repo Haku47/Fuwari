@@ -8,6 +8,7 @@ import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.local.entity.MistakeEntity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.KanjiRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.model.KanjiItem
@@ -34,6 +35,7 @@ data class ListeningDrillState(
 
 @Immutable
 data class PracticeUiState(
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val isIndonesian: Boolean = false,
     val hearts: Int = 5,
     val zenMode: Boolean = false,
@@ -78,19 +80,39 @@ class PracticeViewModel(
 
         ttsManager.setSpeechRate(prefs.ttsSpeed)
 
-        val filteredMistakes = when (filter) {
-            "ALL", "MISTAKES" -> mistakes
-            else -> mistakes.filter { it.lessonId.startsWith(filter.lowercase()) }
+        val validFilters = when (prefs.activeCourse) {
+            LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> setOf("ALL", "MISTAKES", "N5", "N4", "N3", "N2", "N1")
+            LearningCourse.ENGLISH -> setOf("ALL", "MISTAKES", "EN_A1", "EN_A2", "EN_B1")
+            LearningCourse.JAVANESE -> setOf("ALL", "MISTAKES", "JV_NGOKO", "JV_KRAMA", "JV_AKSARA")
+            LearningCourse.KOREAN -> setOf("ALL", "MISTAKES", "KO_HANGUL", "KO_TOPIK1", "KO_TOPIK2")
+        }
+        val effectiveFilter = if (filter in validFilters) filter else "ALL"
+
+        val courseMistakes = mistakes.filter { m ->
+            when (prefs.activeCourse) {
+                LearningCourse.ENGLISH -> m.lessonId.startsWith("en_", ignoreCase = true)
+                LearningCourse.JAVANESE -> m.lessonId.startsWith("jv_", ignoreCase = true)
+                LearningCourse.KOREAN -> m.lessonId.startsWith("ko_", ignoreCase = true)
+                LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID ->
+                    !m.lessonId.startsWith("en_", ignoreCase = true) &&
+                        !m.lessonId.startsWith("jv_", ignoreCase = true) &&
+                        !m.lessonId.startsWith("ko_", ignoreCase = true)
+            }
+        }
+        val filteredMistakes = when (effectiveFilter) {
+            "ALL", "MISTAKES" -> courseMistakes
+            else -> courseMistakes.filter { it.lessonId.startsWith(effectiveFilter.lowercase()) }
         }
 
         PracticeUiState(
-            isIndonesian = prefs.language == AppLanguage.ID,
+            activeCourse = prefs.activeCourse,
+            isIndonesian = prefs.activeCourse.isIndonesianUi,
             hearts = progress.hearts,
             zenMode = prefs.zenMode,
             deafFriendlyMode = prefs.deafFriendlyMode,
             ttsSpeed = prefs.ttsSpeed,
             strokeSensitivity = prefs.strokeSensitivity,
-            sessionFilter = filter,
+            sessionFilter = effectiveFilter,
             dueCardsCount = dueCount,
             mistakes = filteredMistakes.toImmutableList(),
             drillKanji = drillKanji,
@@ -98,7 +120,7 @@ class PracticeViewModel(
         )
     }.stateIn(
         scope = viewModelScope,
-        started = SharingStarted.WhileSubscribed(5000),
+        started = SharingStarted.Eagerly,
         initialValue = PracticeUiState()
     )
 

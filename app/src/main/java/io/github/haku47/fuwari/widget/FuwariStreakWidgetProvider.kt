@@ -40,6 +40,15 @@ class FuwariStreakWidgetProvider : AppWidgetProvider() {
                 val streak = progress?.streakDays ?: 0
                 val xp = progress?.totalXp ?: 0
                 val jlpt = progress?.currentJlpt ?: "N5"
+                val trackBadge = when (jlpt) {
+                    "EN_A1" -> "EN A1"
+                    "EN_A2" -> "EN A2"
+                    "EN_B1" -> "EN B1"
+                    "JV_NGOKO" -> "JV Ngoko"
+                    "JV_KRAMA" -> "JV Krama"
+                    "JV_AKSARA" -> "JV Aksara"
+                    else -> "JLPT $jlpt"
+                }
 
                 val openIntent = Intent(context, MainActivity::class.java).apply {
                     flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
@@ -53,7 +62,7 @@ class FuwariStreakWidgetProvider : AppWidgetProvider() {
 
                 for (widgetId in appWidgetIds) {
                     val views = RemoteViews(context.packageName, R.layout.widget_fuwari_streak).apply {
-                        setTextViewText(R.id.widget_jlpt_badge, "JLPT $jlpt")
+                        setTextViewText(R.id.widget_jlpt_badge, trackBadge)
                         setTextViewText(R.id.widget_streak_value, "${streak}d")
                         setTextViewText(R.id.widget_xp_value, "$xp XP")
                         setTextViewText(R.id.widget_due_value, "$dueCount due")

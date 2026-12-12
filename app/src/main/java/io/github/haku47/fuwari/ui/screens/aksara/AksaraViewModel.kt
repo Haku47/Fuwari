@@ -8,6 +8,7 @@ import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.CustomDeckRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import kotlinx.collections.immutable.ImmutableList
@@ -28,6 +29,7 @@ enum class AksaraTab { HIRAGANA, KATAKANA, KANJI }
 
 @Immutable
 data class AksaraUiState(
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val selectedTab: AksaraTab = AksaraTab.KANJI,
     val jlptFilter: String = "N5",
     val radicalFilter: String? = null,
@@ -111,12 +113,13 @@ class AksaraViewModel(
             .toImmutableList()
 
         AksaraUiState(
+            activeCourse = prefs.activeCourse,
             selectedTab = tab,
             jlptFilter = jlpt,
             radicalFilter = radical,
             bookmarkedOnly = bookmarkedOnly,
             searchQuery = query,
-            isIndonesian = prefs.language == AppLanguage.ID,
+            isIndonesian = prefs.activeCourse.isIndonesianUi,
             showStrokeGuide = prefs.showStrokeGuide,
             strokeSensitivity = prefs.strokeSensitivity,
             isTtsReady = ttsReady,
@@ -126,7 +129,7 @@ class AksaraViewModel(
         )
     }.stateIn(
         scope = viewModelScope,
-        started = SharingStarted.WhileSubscribed(5000),
+        started = SharingStarted.Eagerly,
         initialValue = AksaraUiState()
     )
 
@@ -175,6 +178,13 @@ class AksaraViewModel(
                 reading = reading,
                 back = meaning
             )
+        }
+    }
+
+    fun saveQuickCard(front: String, reading: String, back: String) {
+        val repo = customDeckRepository ?: return
+        viewModelScope.launch {
+            repo.quickSaveKanjiCard(front = front, reading = reading, back = back)
         }
     }
 

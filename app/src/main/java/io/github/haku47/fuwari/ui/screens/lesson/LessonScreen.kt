@@ -12,10 +12,12 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -38,11 +40,13 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.domain.model.Exercise
 import io.github.haku47.fuwari.ui.components.FuwaMascot
 import io.github.haku47.fuwari.ui.components.Fuwari3DButton
@@ -188,42 +192,48 @@ fun LessonScreen(
                 }
                 else -> {
                     val exercise = uiState.exercises[uiState.currentIndex]
+                    val isJapaneseLesson = uiState.activeCourse.isJapaneseTrack &&
+                        !uiState.lessonId.startsWith("en_") &&
+                        !uiState.lessonId.startsWith("jv_") &&
+                        !uiState.lessonId.startsWith("ko_")
                     Column(modifier = Modifier.fillMaxSize()) {
-                        // Quick Furigana & Romaji Toggle Strip (v1.1.0)
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(horizontal = 20.dp, vertical = 4.dp),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Surface(
-                                shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
-                                color = if (uiState.showFurigana) colors.skyContainer else colors.surfaceCard,
-                                border = BorderStroke(1.dp, if (uiState.showFurigana) colors.skyPrimary else colors.cardBorder),
-                                modifier = Modifier.clickable(onClick = onToggleFurigana)
+                        // Quick Furigana & Romaji Toggle Strip (Japanese lessons only)
+                        if (isJapaneseLesson) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 20.dp, vertical = 4.dp),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalAlignment = Alignment.CenterVertically
                             ) {
-                                Text(
-                                    text = if (uiState.showFurigana) "ふりがな ON" else "ふりがな OFF",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    fontWeight = FontWeight.Bold,
-                                    color = if (uiState.showFurigana) colors.skyPrimary else colors.textSecondary,
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
-                                )
-                            }
-                            Surface(
-                                shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
-                                color = if (uiState.showRomaji) colors.matchaContainer else colors.surfaceCard,
-                                border = BorderStroke(1.dp, if (uiState.showRomaji) colors.matchaPrimary else colors.cardBorder),
-                                modifier = Modifier.clickable(onClick = onToggleRomaji)
-                            ) {
-                                Text(
-                                    text = if (uiState.showRomaji) "Romaji ON" else "Romaji OFF",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    fontWeight = FontWeight.Bold,
-                                    color = if (uiState.showRomaji) colors.matchaPrimary else colors.textSecondary,
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
-                                )
+                                Surface(
+                                    shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
+                                    color = if (uiState.showFurigana) colors.skyContainer else colors.surfaceCard,
+                                    border = BorderStroke(1.dp, if (uiState.showFurigana) colors.skyPrimary else colors.cardBorder),
+                                    modifier = Modifier.clickable(onClick = onToggleFurigana)
+                                ) {
+                                    Text(
+                                        text = if (uiState.showFurigana) "ふりがな ON" else "ふりがな OFF",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        color = if (uiState.showFurigana) colors.skyPrimary else colors.textSecondary,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                    )
+                                }
+                                Surface(
+                                    shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
+                                    color = if (uiState.showRomaji) colors.matchaContainer else colors.surfaceCard,
+                                    border = BorderStroke(1.dp, if (uiState.showRomaji) colors.matchaPrimary else colors.cardBorder),
+                                    modifier = Modifier.clickable(onClick = onToggleRomaji)
+                                ) {
+                                    Text(
+                                        text = if (uiState.showRomaji) "Romaji ON" else "Romaji OFF",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        color = if (uiState.showRomaji) colors.matchaPrimary else colors.textSecondary,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                                    )
+                                }
                             }
                         }
 
@@ -430,11 +440,15 @@ private fun ExerciseBody(
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(vertical = 5.dp)
+                            .heightIn(min = 56.dp)
                     ) {
                         Text(
                             text = option,
                             style = MaterialTheme.typography.bodyLarge,
-                            fontWeight = FontWeight.Bold
+                            fontWeight = FontWeight.Bold,
+                            textAlign = TextAlign.Center,
+                            maxLines = 2,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
                         )
                     }
                 }
@@ -486,9 +500,17 @@ private fun ExerciseBody(
                                     shadowColor = colors.skyPrimary,
                                     borderColor = colors.skyPrimary,
                                     contentColor = colors.skyPrimary,
-                                    modifier = Modifier.width(120.dp)
+                                    modifier = Modifier
+                                        .widthIn(min = 96.dp)
+                                        .height(48.dp)
                                 ) {
-                                    Text(word, fontWeight = FontWeight.Bold)
+                                    Text(
+                                        text = word,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        fontWeight = FontWeight.Bold,
+                                        maxLines = 1,
+                                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                                    )
                                 }
                             }
                         }
@@ -509,9 +531,17 @@ private fun ExerciseBody(
                             shadowColor = colors.cardBorder,
                             borderColor = colors.cardBorder,
                             contentColor = colors.textPrimary,
-                            modifier = Modifier.width(130.dp)
+                            modifier = Modifier
+                                .widthIn(min = 96.dp)
+                                .height(48.dp)
                         ) {
-                            Text(word, fontWeight = FontWeight.Bold)
+                            Text(
+                                text = word,
+                                style = MaterialTheme.typography.bodyMedium,
+                                fontWeight = FontWeight.Bold,
+                                maxLines = 1,
+                                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                            )
                         }
                     }
                 }
@@ -537,58 +567,84 @@ private fun ExerciseBody(
                 var selectedLeft by remember(exercise.id) { mutableStateOf<String?>(null) }
                 val matchedKeys = remember(exercise.id) { mutableStateListOf<String>() }
 
-                Row(
+                Column(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    Column(
-                        modifier = Modifier.weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        leftKeys.forEach { key ->
-                            val isMatched = key in matchedKeys
-                            val isSelected = selectedLeft == key
-                            Fuwari3DButton(
-                                onClick = { if (!isMatched && !isLocked) selectedLeft = key },
-                                enabled = !isMatched,
-                                containerColor = if (isSelected) colors.skyContainer else colors.surfaceCard,
-                                shadowColor = if (isSelected) colors.skyPrimary else colors.cardBorder,
-                                borderColor = if (isSelected) colors.skyPrimary else colors.cardBorder,
-                                contentColor = if (isSelected) colors.skyPrimary else colors.textPrimary
-                            ) {
-                                Text(key, fontWeight = FontWeight.Bold)
+                    val rowCount = maxOf(leftKeys.size, rightValues.size)
+                    for (idx in 0 until rowCount) {
+                        val key = leftKeys.getOrNull(idx)
+                        val value = rightValues.getOrNull(idx)
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            if (key != null) {
+                                val isMatched = key in matchedKeys
+                                val isSelected = selectedLeft == key
+                                Fuwari3DButton(
+                                    onClick = { if (!isMatched && !isLocked) selectedLeft = key },
+                                    enabled = !isMatched,
+                                    containerColor = if (isSelected) colors.skyContainer else colors.surfaceCard,
+                                    shadowColor = if (isSelected) colors.skyPrimary else colors.cardBorder,
+                                    borderColor = if (isSelected) colors.skyPrimary else colors.cardBorder,
+                                    contentColor = if (isSelected) colors.skyPrimary else colors.textPrimary,
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .height(62.dp)
+                                ) {
+                                    Text(
+                                        text = key,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        fontWeight = FontWeight.Bold,
+                                        textAlign = TextAlign.Center,
+                                        maxLines = 2,
+                                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                                    )
+                                }
+                            } else {
+                                Spacer(Modifier.weight(1f))
                             }
-                        }
-                    }
-                    Column(
-                        modifier = Modifier.weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        rightValues.forEach { value ->
-                            val isMatched = matchedKeys.any { exercise.pairs[it] == value }
-                            Fuwari3DButton(
-                                onClick = {
-                                    val left = selectedLeft
-                                    if (left != null && !isMatched && !isLocked) {
-                                        if (exercise.pairs[left] == value) {
-                                            matchedKeys.add(left)
-                                            selectedLeft = null
-                                            if (matchedKeys.size == leftKeys.size) {
-                                                onSubmit(true, "Matched all pairs!")
+
+                            if (value != null) {
+                                val isMatched = matchedKeys.any { exercise.pairs[it] == value }
+                                Fuwari3DButton(
+                                    onClick = {
+                                        val left = selectedLeft
+                                        if (left != null && !isMatched && !isLocked) {
+                                            if (exercise.pairs[left] == value) {
+                                                matchedKeys.add(left)
+                                                selectedLeft = null
+                                                if (matchedKeys.size == leftKeys.size) {
+                                                    onSubmit(true, "Matched all pairs!")
+                                                }
+                                            } else {
+                                                selectedLeft = null
+                                                onSubmit(false, "$left → ${exercise.pairs[left]}")
                                             }
-                                        } else {
-                                            selectedLeft = null
-                                            onSubmit(false, "$left → ${exercise.pairs[left]}")
                                         }
-                                    }
-                                },
-                                enabled = !isMatched,
-                                containerColor = colors.surfaceCard,
-                                shadowColor = colors.cardBorder,
-                                borderColor = colors.cardBorder,
-                                contentColor = colors.textPrimary
-                            ) {
-                                Text(value, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
+                                    },
+                                    enabled = !isMatched,
+                                    containerColor = colors.surfaceCard,
+                                    shadowColor = colors.cardBorder,
+                                    borderColor = colors.cardBorder,
+                                    contentColor = colors.textPrimary,
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .height(62.dp)
+                                ) {
+                                    Text(
+                                        text = value,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        fontWeight = FontWeight.Bold,
+                                        textAlign = TextAlign.Center,
+                                        maxLines = 2,
+                                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                                    )
+                                }
+                            } else {
+                                Spacer(Modifier.weight(1f))
                             }
                         }
                     }

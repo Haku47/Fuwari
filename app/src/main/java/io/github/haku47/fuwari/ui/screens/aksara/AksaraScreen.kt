@@ -27,7 +27,13 @@ import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.BookmarkBorder
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.LibraryAdd
 import androidx.compose.material.icons.rounded.Search
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -63,9 +69,35 @@ fun AksaraScreen(
     onSpeak: (String) -> Unit,
     onToggleBookmark: (KanjiItem) -> Unit,
     onSaveToDeck: (KanjiItem) -> Unit = {},
+    onSaveQuickCard: (String, String, String) -> Unit = { _, _, _ -> },
     onSrsRate: (String, Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    if (uiState.activeCourse == LearningCourse.JAVANESE) {
+        JavaneseScriptLabScreen(
+            isIndonesian = uiState.isIndonesian,
+            onSaveQuickCard = onSaveQuickCard,
+            modifier = modifier
+        )
+        return
+    }
+    if (uiState.activeCourse == LearningCourse.ENGLISH) {
+        EnglishPhraseLabScreen(
+            isIndonesian = uiState.isIndonesian,
+            onSaveQuickCard = onSaveQuickCard,
+            modifier = modifier
+        )
+        return
+    }
+    if (uiState.activeCourse == LearningCourse.KOREAN) {
+        KoreanHangulLabScreen(
+            isIndonesian = uiState.isIndonesian,
+            onSaveQuickCard = onSaveQuickCard,
+            modifier = modifier
+        )
+        return
+    }
+
     val colors = FuwariTheme.colors
     val isId = uiState.isIndonesian
 

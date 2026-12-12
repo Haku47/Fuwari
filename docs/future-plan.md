@@ -73,7 +73,12 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [x] **Tap-to-Lookup Kamus & Kanji:** Ketuk chip kosakata di dalam bacaan untuk melihat bacaan, kontur *Pitch Accent*, arti (EN/ID), TTS, dan langsung simpan ke **Custom Deck**.
 - [x] **Mini-Kuis Pemahaman (*Dokkai*):** Soal pemahaman bacaan di akhir setiap cerita (tingkat N5–N3).
 
-### v1.4.0 — Audio Native Offline & Referensi Tata Bahasa (*Bunpou*)
+### v1.4.0 — Multi-Bahasa Penuh (`JP EN`, `JP ID`, `EN`, `JV`, `KR`), Dojo Crests Leaderboard & Dojo Shop
+- [x] **Ekspansi 5 Kursus Multi-Bahasa Offline:** Memisahkan **Japanese (from English — 100% EN)** dan **Japanese (from Indonesian — 100% ID)**, serta menambahkan **English (CEFR A1–B1)**, **Basa Jawa (Ngoko, Krama Inggil & Aksara Jawa)**, dan **Korean (Hangul, TOPIK I & TOPIK II)** dengan total 101 Unit, 305 Pelajaran, & 1.843 Soal.
+- [x] **Top Slide-Down Switcher, Course Catalog & Onboarding 3-Tahap:** Splash animasi → Social Status (`FREE`/`ZEN`/`FREEZE`) → Welcome Course Picker sebelum Login/Register, plus bahasa antarmuka dinamis mengikuti kursus aktif.
+- [x] **Remake Healthy Dojo Leaderboard & Open-Source Dojo Shop:** 8 lencana vektor custom *Fuwari Dojo Crests* dengan carousel horizontal (tanpa degradasi, cap 150 XP/hari) serta Dojo Shop bebas paywall via tap 💎 XP.
+
+### v1.4.5 — Audio Native Offline & Referensi Tata Bahasa (*Bunpou*)
 - [ ] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Dukungan audio rekaman native (MP3/OGG terkompresi sebagai paket unduhan opsional agar APK dasar tetap ramping) sebagai pelengkap atau pengganti TTS sistem.
 - [ ] **Bank Referensi Tata Bahasa (*Bunpou Reference*):** Referensi cepat partikel (`は, が, を, に, で, へ, と, から, まで`) dan pola kalimat per level JLPT, lengkap dengan aturan sambungan dan contoh kontras.
 - [ ] **Simulasi Mini-Moshi:** Mode ujian berwaktu (*timer*) tanpa *hearts* untuk mengukur kesiapan per level JLPT/JFT (termasuk opsi *Reading & Vocabulary Only* untuk *Deaf-Friendly Mode*).
@@ -98,13 +103,14 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [ ] **Laporan Diagnostik Kelulusan:** Penilaian skor terpisah per seksi, estimasi ambang lulus (*pass mark*), grafik kelemahan topik, serta rekomendasi otomatis pelajaran/kartu SRS yang perlu diulang.
 - [ ] **Riwayat Skor Ujian:** Pelacakan perkembangan skor *mock exam* dari waktu ke waktu di `ProfileScreen`.
 
-### v1.9.0 — Ekosistem Komunitas Lokal, Papan Peringkat Sehat (Offline), Paket Modular & Tema Musiman
-- [ ] **Healthy Dojo Leaderboard (Tahap 1 — Offline & Study Circle):** Papan peringkat lokal antar akun perangkat + ekspor/impor **Weekly Dojo Card** (JSON/QR) untuk grup belajar kecil, dilengkapi **batas skor harian (*daily XP cap*)** anti-*farming*, **Honor Roll Konsistensi Mingguan** (5–7 hari aktif), tanpa zona degradasi, dan opsi **Opt-In** di Settings.
+### v1.9.0 — Ekosistem Komunitas Lokal, Paket Modular & Tema Musiman
+- [x] **Healthy Dojo Leaderboard (Tahap 1 — Offline & Study Circle):** Papan peringkat lokal dengan 8 *Dojo Crests*, **batas skor harian 150 XP/hari** anti-*farming*, **Honor Roll Konsistensi Mingguan**, tanpa zona degradasi, serta salin **Weekly Dojo Card**.
 - [ ] **Impor/Ekspor Paket Belajar (`.fuwari-pack`):** Format paket konten modular offline agar pengguna/pengajar dapat berbagi kurikulum tambahan, *Custom Deck*, atau cerita *Dokkai* tanpa server pusat.
 - [ ] **Mode Belajar Fokus & Pomodoro Terintegrasi:** Timer sesi belajar bawaan (mis. 25/5 menit) yang otomatis mencatat waktu belajar ke *heatmap* harian.
 - [ ] **Koleksi Tema Musiman Jepang (*Shiki Themes*):** Palet warna tambahan selain Sumi-Indigo (*Sakura Spring*, *Matcha Summer*, *Momiji Autumn*, *Yuki Winter*) dengan tetap menjaga standar kontras aksesibilitas.
 
-### v2.0.0 — Ekosistem Lintas Perangkat, Komunitas Sehat (Opt-In) & Adaptive SRS
+### v2.0.0 — Ekosistem Lintas Perangkat, Komunitas Sehat Sync & Adaptive SRS
+- [x] **Ekspansi Kursus Multi-Bahasa (`JP EN` • `JP ID` • `EN` • `JV` • `KR`):** Switcher kursus top dropdown & katalog penuh dengan Lab Aksara Jawa (Hanacaraka), Lab Hangul Korea, & Lab Fonetik Inggris (dirilis lebih awal di `v1.4.0`).
 - [ ] **Healthy Community Leaderboard (Tahap 2 — Opt-In Open-Source Sync):** Sinkronisasi opsional (*self-hostable*) untuk **Dojo Squad** mingguan dengan metrik konsistensi & akurasi, *daily XP cap*, tanpa zona degradasi, *nickname* anonim, serta tombol apresiasi positif (*Otsukaresama!* / *Ganbatte!*) tanpa kolom komentar toksik (aplikasi inti tetap 100% dapat digunakan offline).
 - [ ] **Sinkronisasi Lokal Peer-to-Peer (Tanpa Server Cloud):** Transfer progres akun lokal atau *Custom Deck* antar perangkat lewat **QR Code / Local Wi-Fi Direct / Nearby Share** tanpa perlu server cloud.
 - [ ] **Adaptive SRS & Analitik Mendalam:** Penyesuaian beban harian otomatis berdasarkan akurasi, waktu respons, dan *retention rate* per kategori (Kanji, Kosakata, Tata Bahasa).

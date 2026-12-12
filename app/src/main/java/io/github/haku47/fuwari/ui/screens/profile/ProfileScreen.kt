@@ -68,6 +68,7 @@ import androidx.compose.ui.window.Dialog
 import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.JapaneseFontScale
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.ThemeMode
 import java.time.LocalDate
 import io.github.haku47.fuwari.ui.components.FuwaMascot
@@ -80,19 +81,38 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private val AVATAR_COLORS = listOf("#6C7BFF", "#2EC4B6", "#FF6B8B", "#FFA94D", "#B388FF", "#F4C430")
-private data class JlptTierInfo(
-    val level: String,
+private data class CourseTierInfo(
+    val trackId: String,
+    val label: String,
     val hexColor: String,
     val descEn: String,
     val descId: String
 )
 
-private val JLPT_TIERS = listOf(
-    JlptTierInfo("N5", "#6C7BFF", "Beginner", "Dasar"),
-    JlptTierInfo("N4", "#2EC4B6", "Elementary", "Menengah Bawah"),
-    JlptTierInfo("N3", "#FFA94D", "Intermediate", "Menengah"),
-    JlptTierInfo("N2", "#B388FF", "Upper-Intermediate", "Menengah Atas"),
-    JlptTierInfo("N1", "#F4C430", "Advanced", "Tingkat Tinggi")
+private val JP_TIERS = listOf(
+    CourseTierInfo("N5", "JLPT N5", "#6C7BFF", "Beginner", "Dasar"),
+    CourseTierInfo("N4", "JLPT N4", "#2EC4B6", "Elementary", "Menengah Bawah"),
+    CourseTierInfo("N3", "JLPT N3", "#FFA94D", "Intermediate", "Menengah"),
+    CourseTierInfo("N2", "JLPT N2", "#B388FF", "Upper-Intermediate", "Menengah Atas"),
+    CourseTierInfo("N1", "JLPT N1", "#F4C430", "Advanced", "Tingkat Tinggi")
+)
+
+private val EN_TIERS = listOf(
+    CourseTierInfo("EN_A1", "CEFR A1", "#6C7BFF", "Beginner", "Dasar"),
+    CourseTierInfo("EN_A2", "CEFR A2", "#2EC4B6", "Elementary", "Menengah Bawah"),
+    CourseTierInfo("EN_B1", "CEFR B1", "#B388FF", "Intermediate", "Menengah")
+)
+
+private val JV_TIERS = listOf(
+    CourseTierInfo("JV_NGOKO", "Ngoko", "#F4C430", "Everyday Casual", "Percakapan Akrab"),
+    CourseTierInfo("JV_KRAMA", "Krama Inggil", "#6C7BFF", "Polite Honorifics", "Unggah-Ungguh Halus"),
+    CourseTierInfo("JV_AKSARA", "Aksara Jawa", "#2EC4B6", "Hanacaraka Script", "Hanacaraka & Sandhangan")
+)
+
+private val KO_TIERS = listOf(
+    CourseTierInfo("KO_HANGUL", "Hangul (한글)", "#FB7185", "Alphabet & Batchim", "Abjad & Batchim"),
+    CourseTierInfo("KO_TOPIK1", "TOPIK I", "#38BDF8", "Beginner Daily", "Dasar Sehari-hari"),
+    CourseTierInfo("KO_TOPIK2", "TOPIK II", "#B388FF", "Intermediate & Work", "Menengah & Kerja")
 )
 
 private enum class ProfileSectionTab { OVERVIEW, SETTINGS }
@@ -124,7 +144,7 @@ fun ProfileScreen(
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
-    val isId = uiState.language == AppLanguage.ID
+    val isId = uiState.activeCourse.isIndonesianUi
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -308,7 +328,12 @@ fun ProfileScreen(
                         StatStripItem(
                             icon = Icons.Rounded.Translate,
                             value = "${uiState.kanjiMasteredCount}",
-                            label = "Kanji",
+                            label = when (uiState.activeCourse) {
+                                LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> "Kanji"
+                                LearningCourse.ENGLISH -> if (isId) "Kata" else "Words"
+                                LearningCourse.JAVANESE -> "Aksara"
+                                LearningCourse.KOREAN -> "Hangul"
+                            },
                             tint = colors.matchaPrimary,
                             modifier = Modifier.weight(1f)
                         )
@@ -352,9 +377,21 @@ fun ProfileScreen(
             }
 
             if (activeTab == ProfileSectionTab.OVERVIEW) {
-                // JLPT Track Progress List (Flat & Breathable)
+                // Dynamic Course Track Progress List (JLPT / CEFR English / Basa Jawa)
                 item(key = "jlpt_track_progress") {
-                    SectionLabel(if (isId) "JALUR JLPT" else "JLPT TRACK")
+                    val trackTitle = when (uiState.activeCourse) {
+                        LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> if (isId) "JALUR JLPT (BAHASA JEPANG)" else "JLPT TRACK (JAPANESE)"
+                        LearningCourse.ENGLISH -> if (isId) "JALUR CEFR (BAHASA INGGRIS)" else "ENGLISH CEFR TRACK"
+                        LearningCourse.JAVANESE -> if (isId) "JALUR BASA JAWA" else "JAVANESE TRACK (BASA JAWA)"
+                        LearningCourse.KOREAN -> if (isId) "JALUR TOPIK (BAHASA KOREA)" else "TOPIK TRACK (KOREAN)"
+                    }
+                    val activeTiers = when (uiState.activeCourse) {
+                        LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> JP_TIERS
+                        LearningCourse.ENGLISH -> EN_TIERS
+                        LearningCourse.JAVANESE -> JV_TIERS
+                        LearningCourse.KOREAN -> KO_TIERS
+                    }
+                    SectionLabel(trackTitle)
                     Spacer(Modifier.height(8.dp))
                     Surface(
                         shape = RoundedCornerShape(16.dp),
@@ -366,9 +403,9 @@ fun ProfileScreen(
                             modifier = Modifier.padding(16.dp),
                             verticalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
-                            JLPT_TIERS.forEach { tier ->
+                            activeTiers.forEach { tier ->
                                 val barColor = remember(tier.hexColor) { Color(android.graphics.Color.parseColor(tier.hexColor)) }
-                                val isCurrentLevel = tier.level == uiState.currentJlpt
+                                val isCurrentLevel = tier.trackId == uiState.currentJlpt
                                 Column(modifier = Modifier.fillMaxWidth()) {
                                     Row(
                                         modifier = Modifier.fillMaxWidth(),
@@ -377,7 +414,7 @@ fun ProfileScreen(
                                     ) {
                                         Row(verticalAlignment = Alignment.CenterVertically) {
                                             Text(
-                                                text = "JLPT ${tier.level}",
+                                                text = tier.label,
                                                 style = MaterialTheme.typography.labelLarge,
                                                 fontWeight = FontWeight.ExtraBold,
                                                 color = barColor
@@ -399,7 +436,7 @@ fun ProfileScreen(
                                         }
                                     }
                                     Spacer(Modifier.height(6.dp))
-                                    val levelProgress = uiState.jlptProgressMap[tier.level] ?: 0f
+                                    val levelProgress = uiState.jlptProgressMap[tier.trackId] ?: 0f
                                     FuwariProgressBar(
                                         progress = levelProgress,
                                         fillColor = barColor,
@@ -479,67 +516,69 @@ fun ProfileScreen(
                                 onCheckedChange = onSetDeafFriendlyMode
                             )
                             HorizontalDivider(color = colors.cardBorder)
-                            SettingToggleRow(
-                                title = if (isId) "Tampilkan Furigana" else "Show Furigana",
-                                checked = uiState.showFurigana,
-                                onCheckedChange = onSetShowFurigana
-                            )
-                            HorizontalDivider(color = colors.cardBorder)
-                            SettingToggleRow(
-                                title = if (isId) "Tampilkan Romaji" else "Show Romaji",
-                                checked = uiState.showRomaji,
-                                onCheckedChange = onSetShowRomaji
-                            )
-                            HorizontalDivider(color = colors.cardBorder)
-                            SettingToggleRow(
-                                title = if (isId) "Panduan Goresan Kanji" else "Kanji Stroke Guide",
-                                checked = uiState.showStrokeGuide,
-                                onCheckedChange = onSetShowStrokeGuide
-                            )
-                            HorizontalDivider(color = colors.cardBorder)
-
-                            // Stroke Sensitivity Selector (v1.0.4)
-                            Column(
-                                modifier = Modifier.padding(vertical = 10.dp),
-                                verticalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                Text(
-                                    text = if (isId) "Sensitivitas Validasi Goresan" else "Stroke Validation Sensitivity",
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = colors.textPrimary
+                            if (uiState.activeCourse.isJapaneseTrack) {
+                                SettingToggleRow(
+                                    title = if (isId) "Tampilkan Furigana" else "Show Furigana",
+                                    checked = uiState.showFurigana,
+                                    onCheckedChange = onSetShowFurigana
                                 )
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                HorizontalDivider(color = colors.cardBorder)
+                                SettingToggleRow(
+                                    title = if (isId) "Tampilkan Romaji" else "Show Romaji",
+                                    checked = uiState.showRomaji,
+                                    onCheckedChange = onSetShowRomaji
+                                )
+                                HorizontalDivider(color = colors.cardBorder)
+                                SettingToggleRow(
+                                    title = if (isId) "Panduan Goresan Kanji" else "Kanji Stroke Guide",
+                                    checked = uiState.showStrokeGuide,
+                                    onCheckedChange = onSetShowStrokeGuide
+                                )
+                                HorizontalDivider(color = colors.cardBorder)
+
+                                // Stroke Sensitivity Selector (v1.0.4)
+                                Column(
+                                    modifier = Modifier.padding(vertical = 10.dp),
+                                    verticalArrangement = Arrangement.spacedBy(8.dp)
                                 ) {
-                                    listOf(
-                                        StrokeSensitivity.STRICT to (if (isId) "Ketat" else "Strict"),
-                                        StrokeSensitivity.NORMAL to "Normal",
-                                        StrokeSensitivity.RELAXED to (if (isId) "Santai" else "Relaxed")
-                                    ).forEach { (mode, label) ->
-                                        val selected = uiState.strokeSensitivity == mode
-                                        Surface(
-                                            shape = RoundedCornerShape(10.dp),
-                                            color = if (selected) colors.skyPrimary else colors.background,
-                                            border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
-                                            modifier = Modifier
-                                                .weight(1f)
-                                                .clickable { onSetStrokeSensitivity(mode) }
-                                        ) {
-                                            Text(
-                                                text = label,
-                                                style = MaterialTheme.typography.labelMedium,
-                                                fontWeight = FontWeight.Bold,
-                                                color = if (selected) Color.White else colors.textSecondary,
-                                                textAlign = TextAlign.Center,
-                                                modifier = Modifier.padding(vertical = 8.dp)
-                                            )
+                                    Text(
+                                        text = if (isId) "Sensitivitas Validasi Goresan" else "Stroke Validation Sensitivity",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = colors.textPrimary
+                                    )
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        listOf(
+                                            StrokeSensitivity.STRICT to (if (isId) "Ketat" else "Strict"),
+                                            StrokeSensitivity.NORMAL to "Normal",
+                                            StrokeSensitivity.RELAXED to (if (isId) "Santai" else "Relaxed")
+                                        ).forEach { (mode, label) ->
+                                            val selected = uiState.strokeSensitivity == mode
+                                            Surface(
+                                                shape = RoundedCornerShape(10.dp),
+                                                color = if (selected) colors.skyPrimary else colors.background,
+                                                border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .clickable { onSetStrokeSensitivity(mode) }
+                                            ) {
+                                                Text(
+                                                    text = label,
+                                                    style = MaterialTheme.typography.labelMedium,
+                                                    fontWeight = FontWeight.Bold,
+                                                    color = if (selected) Color.White else colors.textSecondary,
+                                                    textAlign = TextAlign.Center,
+                                                    modifier = Modifier.padding(vertical = 8.dp)
+                                                )
+                                            }
                                         }
                                     }
                                 }
+                                HorizontalDivider(color = colors.cardBorder)
                             }
-                            HorizontalDivider(color = colors.cardBorder)
 
                             // Offline Daily Study Reminder (v1.0.8)
                             SettingToggleRow(
@@ -586,7 +625,7 @@ fun ProfileScreen(
                                 verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 Text(
-                                    text = if (isId) "Ukuran Font Aksara Jepang" else "Japanese Font Size",
+                                    text = if (isId) "Ukuran Font Teks & Aksara" else "Text & Script Font Size",
                                     style = MaterialTheme.typography.bodyMedium,
                                     fontWeight = FontWeight.SemiBold,
                                     color = colors.textPrimary
@@ -660,7 +699,7 @@ fun ProfileScreen(
                 }
 
                 item(key = "settings_appearance") {
-                    SectionLabel(if (isId) "TAMPILAN & BAHASA" else "APPEARANCE & LANGUAGE")
+                    SectionLabel(if (isId) "TAMPILAN" else "APPEARANCE")
                     Spacer(Modifier.height(8.dp))
                     Surface(
                         shape = RoundedCornerShape(16.dp),
@@ -672,40 +711,6 @@ fun ProfileScreen(
                             modifier = Modifier.padding(16.dp),
                             verticalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
-                            Text(
-                                text = if (isId) "Bahasa Antarmuka" else "Interface Language",
-                                style = MaterialTheme.typography.labelLarge,
-                                fontWeight = FontWeight.Bold,
-                                color = colors.textPrimary
-                            )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                AppLanguage.entries.forEach { lang ->
-                                    val selected = uiState.language == lang
-                                    Surface(
-                                        shape = RoundedCornerShape(10.dp),
-                                        color = if (selected) colors.skyPrimary else colors.background,
-                                        border = BorderStroke(1.dp, if (selected) colors.skyPrimary else colors.cardBorder),
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .clickable { onSetLanguage(lang) }
-                                    ) {
-                                        Text(
-                                            text = if (lang == AppLanguage.ID) "🇮🇩 Indonesia" else "🇬🇧 English",
-                                            color = if (selected) Color.White else colors.textPrimary,
-                                            style = MaterialTheme.typography.labelMedium,
-                                            fontWeight = FontWeight.Bold,
-                                            modifier = Modifier.padding(vertical = 10.dp),
-                                            textAlign = TextAlign.Center
-                                        )
-                                    }
-                                }
-                            }
-
-                            HorizontalDivider(color = colors.cardBorder)
-
                             Text(
                                 text = if (isId) "Tema Tampilan" else "Theme Mode",
                                 style = MaterialTheme.typography.labelLarge,

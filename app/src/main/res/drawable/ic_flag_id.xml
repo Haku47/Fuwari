@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="26dp"
+    android:viewportWidth="36"
+    android:viewportHeight="26">
+    <!-- Top Red Half (Indonesia Merah-Putih) -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M4,0 L32,0 C34.2,0 36,1.8 36,4 L36,13 L0,13 L0,4 C0,1.8 1.8,0 4,0 Z" />
+    <!-- Bottom White Half -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M0,13 L36,13 L36,22 C36,24.2 34.2,26 32,26 L4,26 C1.8,26 0,24.2 0,22 Z" />
+    <!-- Subtle Border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1"
+        android:strokeColor="#330F172A"
+        android:pathData="M4,0.5 L32,0.5 C33.9,0.5 35.5,2.1 35.5,4 L35.5,22 C35.5,23.9 33.9,25.5 32,25.5 L4,25.5 C2.1,25.5 0.5,23.9 0.5,22 L0.5,4 C0.5,2.1 2.1,0.5 4,0.5 Z" />
+</vector>

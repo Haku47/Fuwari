@@ -52,6 +52,7 @@ import androidx.navigation.navArgument
 import io.github.haku47.fuwari.R
 import io.github.haku47.fuwari.core.di.AppContainer
 import io.github.haku47.fuwari.core.reminder.StudyReminderScheduler
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.ui.screens.about.AboutScreen
 import io.github.haku47.fuwari.ui.screens.about.OpenSourceLicensesScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
@@ -66,12 +67,15 @@ import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardScreen
 import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
 import io.github.haku47.fuwari.ui.screens.lesson.LessonViewModel
+import io.github.haku47.fuwari.ui.screens.path.CourseCatalogFullScreenDialog
+import io.github.haku47.fuwari.ui.screens.path.DojoShopDialog
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
 import io.github.haku47.fuwari.ui.screens.path.LearningPathViewModel
 import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
 import io.github.haku47.fuwari.ui.screens.practice.PracticeViewModel
 import io.github.haku47.fuwari.ui.screens.profile.ProfileScreen
 import io.github.haku47.fuwari.ui.screens.profile.ProfileViewModel
+import io.github.haku47.fuwari.ui.screens.splash.WelcomeCourseScreen
 import io.github.haku47.fuwari.ui.screens.story.StoryScreen
 import io.github.haku47.fuwari.ui.screens.story.StoryViewModel
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
@@ -208,8 +212,25 @@ fun FuwariNavGraph(
                         ) {
                             BOTTOM_TABS.forEach { tab ->
                                 val isProfileMenuTab = tab.route == FuwariRoutes.PROFILE
+                                val isScriptLabTab = tab.route == FuwariRoutes.AKSARA
                                 val selected = currentRoute == tab.route || (isProfileMenuTab && showProfileMenu)
-                                val accent = Color(tab.accentHex)
+                                val resolvedIconRes = if (isScriptLabTab) {
+                                    when (pathState.activeCourse) {
+                                        LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> R.drawable.ic_nav_kana
+                                        LearningCourse.ENGLISH -> R.drawable.ic_nav_en_lab
+                                        LearningCourse.JAVANESE -> R.drawable.ic_nav_jv_lab
+                                        LearningCourse.KOREAN -> R.drawable.ic_nav_kr_lab
+                                    }
+                                } else tab.iconRes
+                                val resolvedAccentHex = if (isScriptLabTab) {
+                                    when (pathState.activeCourse) {
+                                        LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> 0xFF6C7BFF
+                                        LearningCourse.ENGLISH -> 0xFF3B82F6
+                                        LearningCourse.JAVANESE -> 0xFFF4C430
+                                        LearningCourse.KOREAN -> 0xFFE11D48
+                                    }
+                                } else tab.accentHex
+                                val accent = Color(resolvedAccentHex)
                                 Box {
                                     Surface(
                                         shape = RoundedCornerShape(14.dp),
@@ -234,7 +255,7 @@ fun FuwariNavGraph(
                                     ) {
                                         Box(contentAlignment = Alignment.Center) {
                                             Image(
-                                                painter = painterResource(id = tab.iconRes),
+                                                painter = painterResource(id = resolvedIconRes),
                                                 contentDescription = tab.contentDesc,
                                                 modifier = Modifier
                                                     .size(if (selected) 32.dp else 28.dp)
@@ -324,7 +345,7 @@ fun FuwariNavGraph(
                                                 onClick = {
                                                     showProfileMenu = false
                                                     profileViewModel.logout {
-                                                        navController.navigate(FuwariRoutes.AUTH) {
+                                                        navController.navigate(FuwariRoutes.WELCOME) {
                                                             popUpTo(0) { inclusive = true }
                                                         }
                                                     }
@@ -345,6 +366,17 @@ fun FuwariNavGraph(
             startDestination = startDestination,
             modifier = Modifier.padding(bottom = if (showBottomBar) innerPadding.calculateBottomPadding() else innerPadding.calculateTopPadding() * 0f)
         ) {
+            composable(FuwariRoutes.WELCOME) {
+                WelcomeCourseScreen(
+                    initialCourse = pathState.activeCourse,
+                    isIndonesian = pathState.isIndonesian,
+                    onContinueToAuth = { chosenCourse ->
+                        pathViewModel.switchCourse(chosenCourse)
+                        navController.navigate(FuwariRoutes.AUTH)
+                    }
+                )
+            }
+
             composable(FuwariRoutes.AUTH) {
                 val authViewModel = remember {
                     AuthViewModel(
@@ -376,6 +408,8 @@ fun FuwariNavGraph(
                 val state by pathViewModel.uiState.collectAsStateWithLifecycle()
                 LearningPathScreen(
                     uiState = state,
+                    onSwitchCourse = pathViewModel::switchCourse,
+                    onToggleCourseSwitcher = pathViewModel::setShowCourseSwitcher,
                     onSwitchJlpt = pathViewModel::switchJlptLevel,
                     onToggleJlptSwitcher = pathViewModel::setShowJlptSwitcher,
                     onOpenGuidebook = pathViewModel::openGuidebook,
@@ -383,14 +417,45 @@ fun FuwariNavGraph(
                     onSubmitPlacementTest = pathViewModel::submitPlacementTest,
                     onStartLesson = { lessonId ->
                         navController.navigate(FuwariRoutes.lesson(lessonId, isRefill = false))
-                    }
+                    },
+                    onOpenCourseCatalog = { navController.navigate(FuwariRoutes.COURSE_CATALOG) },
+                    onOpenDojoShop = { navController.navigate(FuwariRoutes.DOJO_SHOP) }
+                )
+            }
+
+            composable(FuwariRoutes.COURSE_CATALOG) {
+                CourseCatalogFullScreenDialog(
+                    activeCourse = pathState.activeCourse,
+                    isIndonesian = pathState.isIndonesian,
+                    onConfirmCourse = { course ->
+                        pathViewModel.switchCourse(course)
+                        navController.popBackStack()
+                    },
+                    onDismiss = { navController.popBackStack() }
+                )
+            }
+
+            composable(FuwariRoutes.DOJO_SHOP) {
+                DojoShopDialog(
+                    totalXp = pathState.totalXp,
+                    streakDays = pathState.streakDays,
+                    zenMode = pathState.zenMode,
+                    isIndonesian = pathState.isIndonesian,
+                    onOpenFreezeInfo = {
+                        navController.popBackStack()
+                        pathViewModel.setShowJlptSwitcher(true)
+                    },
+                    onDismiss = { navController.popBackStack() }
                 )
             }
 
             composable(FuwariRoutes.AKSARA) {
                 val state by aksaraViewModel.uiState.collectAsStateWithLifecycle()
                 AksaraScreen(
-                    uiState = state,
+                    uiState = state.copy(
+                        activeCourse = pathState.activeCourse,
+                        isIndonesian = pathState.isIndonesian
+                    ),
                     onSelectTab = aksaraViewModel::selectTab,
                     onSelectJlptFilter = aksaraViewModel::selectJlptFilter,
                     onToggleRadicalFilter = aksaraViewModel::toggleRadicalFilter,
@@ -400,6 +465,7 @@ fun FuwariNavGraph(
                     onSpeak = aksaraViewModel::speak,
                     onToggleBookmark = aksaraViewModel::toggleBookmark,
                     onSaveToDeck = aksaraViewModel::saveToCustomDeck,
+                    onSaveQuickCard = aksaraViewModel::saveQuickCard,
                     onSrsRate = aksaraViewModel::recordSrs
                 )
             }
@@ -408,7 +474,10 @@ fun FuwariNavGraph(
                 val state by practiceViewModel.uiState.collectAsStateWithLifecycle()
                 val aksaraState by aksaraViewModel.uiState.collectAsStateWithLifecycle()
                 PracticeScreen(
-                    uiState = state,
+                    uiState = state.copy(
+                        activeCourse = pathState.activeCourse,
+                        isIndonesian = pathState.isIndonesian
+                    ),
                     availableKanji = aksaraState.items,
                     onStartFreeHeartRefill = {
                         navController.navigate(FuwariRoutes.lesson("refill", isRefill = true))
@@ -432,7 +501,10 @@ fun FuwariNavGraph(
             composable(FuwariRoutes.LEADERBOARD) {
                 val lbState by leaderboardViewModel.uiState.collectAsStateWithLifecycle()
                 LeaderboardScreen(
-                    uiState = lbState,
+                    uiState = lbState.copy(
+                        activeCourse = pathState.activeCourse,
+                        isIndonesian = pathState.isIndonesian
+                    ),
                     onToggleCheer = leaderboardViewModel::toggleCheer
                 )
             }
@@ -441,7 +513,7 @@ fun FuwariNavGraph(
                 val state by profileViewModel.uiState.collectAsStateWithLifecycle()
                 val context = LocalContext.current
                 ProfileScreen(
-                    uiState = state,
+                    uiState = state.copy(activeCourse = pathState.activeCourse),
                     onUpdateProfile = profileViewModel::updateProfile,
                     onSetThemeMode = profileViewModel::setThemeMode,
                     onSetLanguage = profileViewModel::setLanguage,
@@ -473,7 +545,7 @@ fun FuwariNavGraph(
                     onOpenAbout = { navController.navigate(FuwariRoutes.ABOUT) },
                     onLogout = {
                         profileViewModel.logout {
-                            navController.navigate(FuwariRoutes.AUTH) {
+                            navController.navigate(FuwariRoutes.WELCOME) {
                                 popUpTo(0) { inclusive = true }
                             }
                         }

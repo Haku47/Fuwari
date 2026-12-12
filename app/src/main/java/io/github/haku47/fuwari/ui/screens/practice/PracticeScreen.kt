@@ -52,6 +52,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import io.github.haku47.fuwari.ui.components.FuwaMascot
 import io.github.haku47.fuwari.ui.components.FuwariStrokeCanvas
@@ -101,13 +102,23 @@ fun PracticeScreen(
                     ) {
                         Column {
                             Text(
-                                text = if (isId) "Dojo Latihan" else "Practice Dojo",
+                                text = when (uiState.activeCourse) {
+                                    LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> if (isId) "Dojo Latihan" else "Practice Dojo"
+                                    LearningCourse.ENGLISH -> if (isId) "Dojo Bahasa Inggris" else "English Practice Dojo"
+                                    LearningCourse.JAVANESE -> if (isId) "Dojo Basa Jawa" else "Javanese Practice Dojo"
+                                    LearningCourse.KOREAN -> if (isId) "Dojo Bahasa Korea" else "Korean Practice Dojo"
+                                },
                                 style = MaterialTheme.typography.headlineMedium,
                                 fontWeight = FontWeight.ExtraBold,
                                 color = colors.textPrimary
                             )
                             Text(
-                                text = if (isId) "Asah Kanji, goresan & evaluasi diri" else "Sharpen Kanji, strokes & self-review",
+                                text = when (uiState.activeCourse) {
+                                    LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> if (isId) "Asah Kanji, goresan & evaluasi diri" else "Sharpen Kanji, strokes & self-review"
+                                    LearningCourse.ENGLISH -> if (isId) "Latih kosakata A1–B1, dek pribadi & evaluasi" else "Sharpen A1–B1 vocabulary, decks & review"
+                                    LearningCourse.JAVANESE -> if (isId) "Asah Ngoko, Krama Inggil & Aksara Jawa" else "Sharpen Ngoko, Krama & Javanese Script"
+                                    LearningCourse.KOREAN -> if (isId) "Asah Hangul, TOPIK I–II & dek pribadi" else "Sharpen Hangul, TOPIK I–II & decks"
+                                },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = colors.textSecondary
                             )
@@ -131,15 +142,30 @@ fun PracticeScreen(
             contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            // Session Filter & TTS Speed Controls (v1.0.6)
+            // Session Filter & TTS Speed Controls (Adapts to Active Course: JP / EN / JV)
             item(key = "session_filters") {
+                val courseFilters = when (uiState.activeCourse) {
+                    LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> SESSION_FILTERS
+                    LearningCourse.ENGLISH -> listOf("ALL", "MISTAKES", "EN_A1", "EN_A2", "EN_B1")
+                    LearningCourse.JAVANESE -> listOf("ALL", "MISTAKES", "JV_NGOKO", "JV_KRAMA", "JV_AKSARA")
+                    LearningCourse.KOREAN -> listOf("ALL", "MISTAKES", "KO_HANGUL", "KO_TOPIK1", "KO_TOPIK2")
+                }
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        items(SESSION_FILTERS) { filter ->
+                        items(courseFilters) { filter ->
                             val selected = uiState.sessionFilter == filter
                             val label = when (filter) {
                                 "ALL" -> if (isId) "Semua" else "All"
                                 "MISTAKES" -> if (isId) "Evaluasi" else "Mistakes"
+                                "EN_A1" -> "A1"
+                                "EN_A2" -> "A2"
+                                "EN_B1" -> "B1"
+                                "JV_NGOKO" -> "Ngoko"
+                                "JV_KRAMA" -> "Krama"
+                                "JV_AKSARA" -> "Aksara"
+                                "KO_HANGUL" -> "Hangul"
+                                "KO_TOPIK1" -> "TOPIK I"
+                                "KO_TOPIK2" -> "TOPIK II"
                                 else -> filter
                             }
                             Surface(
@@ -159,7 +185,7 @@ fun PracticeScreen(
                         }
                     }
 
-                    if (!uiState.deafFriendlyMode) {
+                    if (!uiState.deafFriendlyMode && uiState.activeCourse.isJapaneseTrack) {
                         Surface(
                             shape = RoundedCornerShape(14.dp),
                             color = colors.surfaceCard,
@@ -223,94 +249,129 @@ fun PracticeScreen(
                         color = colors.textSecondary,
                         letterSpacing = 1.1.sp
                     )
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        DojoActionTile(
-                            icon = Icons.Rounded.Favorite,
-                            title = if (isId) "Isi Nyawa" else "Heart Refill",
-                            subtitle = if (isId) "5 soal kilat gratis" else "5 quick free drills",
-                            actionLabel = if (isId) "Mulai" else "Start",
-                            accent = colors.coralPrimary,
-                            accentContainer = colors.coralContainer,
-                            enabled = true,
-                            onClick = onStartFreeHeartRefill,
-                            modifier = Modifier.weight(1f)
-                        )
-                        DojoActionTile(
-                            icon = Icons.Rounded.Brush,
-                            title = if (isId) "Kanvas Goresan" else "Stroke Dojo",
-                            subtitle = if (isId) "${availableKanji.size} karakter siap" else "${availableKanji.size} chars ready",
-                            actionLabel = if (isId) "Tulis" else "Write",
-                            accent = colors.skyPrimary,
-                            accentContainer = colors.skyContainer,
-                            enabled = availableKanji.isNotEmpty(),
-                            onClick = { onStartCalligraphyDrill(availableKanji) },
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        DojoActionTile(
-                            icon = if (uiState.deafFriendlyMode) Icons.Rounded.Visibility else Icons.Rounded.Headphones,
-                            title = if (uiState.deafFriendlyMode) {
-                                if (isId) "Kuis Visual" else "Visual Drill"
-                            } else {
-                                if (isId) "Listening / Dikte" else "Listening Drill"
-                            },
-                            subtitle = if (uiState.deafFriendlyMode) {
-                                if (isId) "Tebak Kanji dari bacaan" else "Match Kanji by reading"
-                            } else {
-                                if (isId) "Audio TTS & tebak arti" else "TTS audio & meaning"
-                            },
-                            actionLabel = if (isId) "Mulai" else "Drill",
-                            accent = colors.matchaPrimary,
-                            accentContainer = colors.matchaContainer,
-                            enabled = availableKanji.size >= 4,
-                            onClick = { onStartListeningDrill(availableKanji) },
-                            modifier = Modifier.weight(1f)
-                        )
-                        DojoActionTile(
-                            icon = Icons.Rounded.Style,
-                            title = if (isId) "Dek Pribadi" else "Custom Decks",
-                            subtitle = if (isId) "Flip-card & impor Anki" else "Flip-cards & Anki CSV",
-                            actionLabel = if (isId) "Buka" else "Open",
-                            accent = colors.goldPrimary,
-                            accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
-                            enabled = true,
-                            onClick = onOpenCustomDecks,
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        DojoActionTile(
-                            icon = Icons.Rounded.WorkOutline,
-                            title = "JFT A2 & SSW",
-                            subtitle = if (isId) "6 bidang kerja & Mensetsu" else "6 work fields & Mensetsu",
-                            actionLabel = if (isId) "Pelajari" else "Study",
-                            accent = colors.skyPrimary,
-                            accentContainer = colors.skyContainer,
-                            enabled = true,
-                            onClick = onOpenJftSsw,
-                            modifier = Modifier.weight(1f)
-                        )
-                        DojoActionTile(
-                            icon = Icons.AutoMirrored.Rounded.MenuBook,
-                            title = if (isId) "Cerita & Dokkai" else "Stories & Dokkai",
-                            subtitle = if (isId) "4 cerita rakyat N5–N3" else "4 folktales N5–N3",
-                            actionLabel = if (isId) "Baca" else "Read",
-                            accent = colors.matchaPrimary,
-                            accentContainer = colors.matchaContainer,
-                            enabled = true,
-                            onClick = onOpenStories,
-                            modifier = Modifier.weight(1f)
-                        )
+                    if (uiState.activeCourse.isJapaneseTrack) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.Favorite,
+                                title = if (isId) "Isi Nyawa" else "Heart Refill",
+                                subtitle = if (isId) "5 soal kilat gratis" else "5 quick free drills",
+                                actionLabel = if (isId) "Mulai" else "Start",
+                                accent = colors.coralPrimary,
+                                accentContainer = colors.coralContainer,
+                                enabled = true,
+                                onClick = onStartFreeHeartRefill,
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.Rounded.Brush,
+                                title = if (isId) "Kanvas Goresan" else "Stroke Dojo",
+                                subtitle = if (isId) "${availableKanji.size} karakter siap" else "${availableKanji.size} chars ready",
+                                actionLabel = if (isId) "Tulis" else "Write",
+                                accent = colors.skyPrimary,
+                                accentContainer = colors.skyContainer,
+                                enabled = availableKanji.isNotEmpty(),
+                                onClick = { onStartCalligraphyDrill(availableKanji) },
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = if (uiState.deafFriendlyMode) Icons.Rounded.Visibility else Icons.Rounded.Headphones,
+                                title = if (uiState.deafFriendlyMode) {
+                                    if (isId) "Kuis Visual" else "Visual Drill"
+                                } else {
+                                    if (isId) "Listening / Dikte" else "Listening Drill"
+                                },
+                                subtitle = if (uiState.deafFriendlyMode) {
+                                    if (isId) "Tebak Kanji dari bacaan" else "Match Kanji by reading"
+                                } else {
+                                    if (isId) "Audio TTS & tebak arti" else "TTS audio & meaning"
+                                },
+                                actionLabel = if (isId) "Mulai" else "Drill",
+                                accent = colors.matchaPrimary,
+                                accentContainer = colors.matchaContainer,
+                                enabled = availableKanji.size >= 4,
+                                onClick = { onStartListeningDrill(availableKanji) },
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.Rounded.Style,
+                                title = if (isId) "Dek Pribadi" else "Custom Decks",
+                                subtitle = if (isId) "Flip-card & impor Anki" else "Flip-cards & Anki CSV",
+                                actionLabel = if (isId) "Buka" else "Open",
+                                accent = colors.goldPrimary,
+                                accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
+                                enabled = true,
+                                onClick = onOpenCustomDecks,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.WorkOutline,
+                                title = "JFT A2 & SSW",
+                                subtitle = if (isId) "6 bidang kerja & Mensetsu" else "6 work fields & Mensetsu",
+                                actionLabel = if (isId) "Pelajari" else "Study",
+                                accent = colors.skyPrimary,
+                                accentContainer = colors.skyContainer,
+                                enabled = true,
+                                onClick = onOpenJftSsw,
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.AutoMirrored.Rounded.MenuBook,
+                                title = if (isId) "Cerita & Dokkai" else "Stories & Dokkai",
+                                subtitle = if (isId) "4 cerita rakyat N5–N3" else "4 folktales N5–N3",
+                                actionLabel = if (isId) "Baca" else "Read",
+                                accent = colors.matchaPrimary,
+                                accentContainer = colors.matchaContainer,
+                                enabled = true,
+                                onClick = onOpenStories,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                    } else {
+                        // English (EN) & Javanese (JV) Course Practice Bento (Uniform 2x1)
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.Favorite,
+                                title = if (isId) "Latihan Kilat" else "Quick Refill Drill",
+                                subtitle = when (uiState.activeCourse) {
+                                    LearningCourse.ENGLISH -> if (isId) "5 soal Bahasa Inggris gratis" else "5 free English drills"
+                                    LearningCourse.KOREAN -> if (isId) "5 soal Bahasa Korea gratis" else "5 free Korean drills"
+                                    else -> if (isId) "5 soal Basa Jawa gratis" else "5 free Javanese drills"
+                                },
+                                actionLabel = if (isId) "Mulai" else "Start",
+                                accent = colors.coralPrimary,
+                                accentContainer = colors.coralContainer,
+                                enabled = true,
+                                onClick = onStartFreeHeartRefill,
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.Rounded.Style,
+                                title = if (isId) "Dek Pribadi" else "Custom Decks",
+                                subtitle = if (isId) "Flip-card & impor Anki" else "Flip-cards & Anki CSV",
+                                actionLabel = if (isId) "Buka" else "Open",
+                                accent = colors.goldPrimary,
+                                accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
+                                enabled = true,
+                                onClick = onOpenCustomDecks,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
                     }
                 }
             }

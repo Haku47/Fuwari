@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Pedestal Shadow -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M22,60 L50,60 C52,60 53,61.5 53,63.5 L53,65 C53,66.5 51.5,68 49.5,68 L22.5,68 C20.5,68 19,66.5 19,65 L19,63.5 C19,61.5 20,60 22,60 Z" />
+    <!-- Pedestal Top -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M24,57 L48,57 C50,57 51,58.2 51,60 L51,62 C51,63.2 49.5,64 48,64 L24,64 C22.5,64 21,63.2 21,62 L21,60 C21,58.2 22,57 24,57 Z" />
+    <!-- Stem -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M31,49 L41,49 L43,58 L29,58 Z" />
+    <!-- Outer Crest Shield (Octagonal Dojo Kamon) -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M36,6 L54,13 L59,30 L50,47 L36,53 L22,47 L13,30 L18,13 Z" />
+    <!-- Inner Crest Body -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M36,10 L50,16 L54,30 L47,44 L36,49 L25,44 L18,30 L22,16 Z" />
+    <!-- Left Facet Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,10 L22,16 L18,30 L25,44 L36,49 Z" />
+    <!-- Center Fuwari Cloud Emblem -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M28,36 L44,36 C47.3,36 49.5,33.7 49.5,30.8 C49.5,28.1 47.6,25.9 44.9,25.5 C44,22.2 41,19.8 37.3,19.8 C33.8,19.8 30.8,22.1 29.8,25.2 C26.6,25.6 24,28.2 24,31.3 C24,34 25.8,36 28,36 Z" />
+</vector>

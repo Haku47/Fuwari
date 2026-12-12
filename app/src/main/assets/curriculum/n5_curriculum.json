@@ -30,9 +30,9 @@
               "correctAnswer": "Good afternoon / Hello",
               "options": [
                 "Good afternoon / Hello",
-                "Good morning",
-                "Good night",
-                "Goodbye"
+                "Good morning / Selamat pagi",
+                "Good night / Selamat tidur",
+                "Goodbye / Sampai jumpa"
               ]
             },
             {
@@ -79,12 +79,12 @@
               "furiganaText": "なな",
               "romajiText": "shichi / nana",
               "audioText": "なな",
-              "correctAnswer": "Seven",
+              "correctAnswer": "Seven / Tujuh",
               "options": [
-                "Day",
-                "Person",
-                "One",
-                "Seven"
+                "Day / Hari",
+                "Person / Orang",
+                "One / Satu",
+                "Seven / Tujuh"
               ],
               "targetKanji": "七"
             },
@@ -176,9 +176,9 @@
               "promptEn": "Match words with their meanings:",
               "promptId": "Jodohkan kata dengan artinya:",
               "pairs": {
-                "わたし": "Saya",
-                "学生": "Siswa",
-                "先生": "Guru",
+                "わたし": "I / Me / Saya",
+                "学生": "Student / Siswa",
+                "先生": "Teacher / Guru",
                 "日本人": "Orang Jepang"
               }
             },
@@ -192,12 +192,12 @@
               "furiganaText": "マン",
               "romajiText": "man",
               "audioText": "マン",
-              "correctAnswer": "Ten thousand",
+              "correctAnswer": "Ten thousand / Sepuluh ribu",
               "options": [
-                "Six",
-                "Ten thousand",
-                "Nine",
-                "Seven"
+                "Six / Enam",
+                "Ten thousand / Sepuluh ribu",
+                "Nine / Sembilan",
+                "Seven / Tujuh"
               ],
               "targetKanji": "万"
             },
@@ -298,12 +298,12 @@
               "furiganaText": "ひ",
               "romajiText": "ka / hi",
               "audioText": "ひ",
-              "correctAnswer": "Fire",
+              "correctAnswer": "Fire / Api",
               "options": [
-                "Nine",
-                "After",
-                "Hundred",
-                "Fire"
+                "Nine / Sembilan",
+                "After / Sesudah",
+                "Hundred / Seratus",
+                "Fire / Api"
               ],
               "targetKanji": "火"
             },
@@ -378,10 +378,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "本": "Book",
-                "前": "Before",
-                "耳": "Ear",
-                "東": "East"
+                "本": "Book / Buku",
+                "前": "Before / Sebelum",
+                "耳": "Ear / Telinga",
+                "東": "East / Timur"
               }
             },
             {
@@ -465,12 +465,12 @@
               "furiganaText": "した",
               "romajiText": "ka / shita",
               "audioText": "した",
-              "correctAnswer": "Below",
+              "correctAnswer": "Below / Bawah",
               "options": [
-                "Below",
-                "Soil",
-                "Tree",
-                "Book"
+                "Below / Bawah",
+                "Soil / Tanah",
+                "Tree / Pohon",
+                "Book / Buku"
               ],
               "targetKanji": "下"
             },
@@ -571,12 +571,12 @@
               "furiganaText": "おおきい",
               "romajiText": "dai / ookii",
               "audioText": "おおきい",
-              "correctAnswer": "Big",
+              "correctAnswer": "Big / Besar",
               "options": [
-                "South",
-                "Big",
-                "See",
-                "Cheap"
+                "South / Selatan",
+                "Big / Besar",
+                "See / Melihat",
+                "Cheap / Murah"
               ],
               "targetKanji": "大"
             },
@@ -651,10 +651,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "見": "See",
-                "長": "Long",
-                "金": "Gold",
-                "百": "Hundred"
+                "見": "See / Melihat",
+                "長": "Long / Panjang",
+                "金": "Gold / Emas",
+                "百": "Hundred / Seratus"
               }
             },
             {
@@ -697,12 +697,12 @@
               "furiganaText": "ひと",
               "romajiText": "jin / hito",
               "audioText": "ひと",
-              "correctAnswer": "Person",
+              "correctAnswer": "Person / Orang",
               "options": [
-                "Before",
-                "Sky",
-                "Person",
-                "Nine"
+                "Before / Sebelum",
+                "Sky / Langit",
+                "Person / Orang",
+                "Nine / Sembilan"
               ],
               "targetKanji": "人"
             },
@@ -777,10 +777,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "水": "Water",
-                "山": "Mountain",
-                "西": "West",
-                "男": "Male"
+                "水": "Water / Air",
+                "山": "Mountain / Gunung",
+                "西": "West / Barat",
+                "男": "Male / Laki-laki"
               }
             },
             {
@@ -842,7 +842,7 @@
               "correctAnswer": "Pegawai perusahaan",
               "options": [
                 "PIN",
-                "Maaf saya mau pamit dulu",
+                "Excuse me, I'll take my leave / Maaf saya mau pamit dulu",
                 "Penarikan uang",
                 "Pegawai perusahaan"
               ]
@@ -875,7 +875,7 @@
               "pairs": {
                 "ちゃん": "Panggilan untuk anak laki/perempuan",
                 "アメリカ": "Amerika",
-                "中国": "China",
+                "中国": "China / Tiongkok",
                 "おいくつ": "Umur berapa?(sopan)"
               }
             },
@@ -959,12 +959,12 @@
               "furiganaText": "かぎ",
               "romajiText": "kagi",
               "audioText": "かぎ",
-              "correctAnswer": "Kunci",
+              "correctAnswer": "Key / Kunci",
               "options": [
                 "Super ekspres",
-                "Kunci",
+                "Key / Kunci",
                 "Mungkin, barangkali",
-                "Sekolah tinggi keahlian, sekolah"
+                "Vocational college / Sekolah tinggi keahlian, sekolah"
               ]
             },
             {
@@ -995,7 +995,7 @@
               "pairs": {
                 "英語": "Bahasa inggris",
                 "お土産": "Oleh-oleh",
-                "手帳": "Buku agenda",
+                "手帳": "Planner / Notebook / Buku agenda",
                 "チョコレート": "Coklat"
               }
             },
@@ -1031,8 +1031,8 @@
               "correctAnswer": "Coklat",
               "options": [
                 "Coklat",
-                "Silakan",
-                "Kereta listrik",
+                "Please / Go ahead / Silakan",
+                "Electric train / Kereta listrik",
                 "Ikan gabus"
               ]
             },
@@ -1082,7 +1082,7 @@
                 "Ya",
                 "Yang paling",
                 "Restoran",
-                "Besok lusa"
+                "The day after tomorrow / Besok lusa"
               ]
             },
             {
@@ -1111,10 +1111,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "食堂": "Ruang makan, Kantin",
+                "食堂": "Dining hall, cafeteria / Ruang makan, Kantin",
                 "フランス": "Perancis",
-                "会社": "Perusahaan",
-                "イタリア": "Italia"
+                "会社": "Company, Shrine / Perusahaan",
+                "イタリア": "Italy, That one / Italia"
               }
             },
             {
@@ -1146,12 +1146,12 @@
               "furiganaText": "イタリア",
               "romajiText": "itaria",
               "audioText": "イタリア",
-              "correctAnswer": "Italia",
+              "correctAnswer": "Italy, That one / Italia",
               "options": [
                 "Suami orang lain",
-                "Italia",
+                "Italy, That one / Italia",
                 "Memanjat",
-                "Kereta bawah tanah"
+                "Subway / Kereta bawah tanah"
               ]
             },
             {
@@ -1243,10 +1243,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "昼": "Siang",
-                "朝": "Pagi",
+                "昼": "Noon / Siang",
+                "朝": "Morning / Pagi",
                 "ロンドン": "London",
-                "一昨日": "2 hari yang lalu , kemarin lusa"
+                "一昨日": "Two days ago / 2 hari yang lalu , kemarin lusa"
               }
             },
             {
@@ -1278,12 +1278,12 @@
               "furiganaText": "おととい",
               "romajiText": "ototoi",
               "audioText": "おととい",
-              "correctAnswer": "2 hari yang lalu , kemarin lusa",
+              "correctAnswer": "Two days ago / 2 hari yang lalu , kemarin lusa",
               "options": [
-                "Setengah",
+                "Half / Setengah",
                 "Doa",
                 "Mie jepang ukuran besar",
-                "2 hari yang lalu , kemarin lusa"
+                "Two days ago / 2 hari yang lalu , kemarin lusa"
               ]
             },
             {
@@ -1359,7 +1359,7 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "人": "Orang",
+                "人": "Person / Orang",
                 "秋分の日": "Hari equinox pada musim gugur",
                 "先週": "Minggu lalu",
                 "自転車": "Sepeda"
@@ -1447,7 +1447,7 @@
                 "Celana panjang",
                 "Bayam",
                 "Orang tua (orang lain)",
-                "Tidak, belum memuaskan"
+                "No, not yet satisfactory / Tidak, belum memuaskan"
               ]
             },
             {
@@ -1476,10 +1476,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "いいですね": "Bagus ya / baik ya",
-                "庭": "Halaman",
-                "レポート": "Laporan",
-                "宿題": "Pekerjaan rumah / PR"
+                "いいですね": "That's great / Bagus ya, baik ya",
+                "庭": "Garden, Yard / Halaman",
+                "レポート": "Report / Laporan",
+                "宿題": "Homework / Pekerjaan rumah (PR)"
               }
             },
             {
@@ -1511,12 +1511,12 @@
               "furiganaText": "しゅくだい",
               "romajiText": "shukudai",
               "audioText": "しゅくだい",
-              "correctAnswer": "Pekerjaan rumah / PR",
+              "correctAnswer": "Homework / Pekerjaan rumah (PR)",
               "options": [
-                "AM (waktu sebelum jam 12 siang)",
-                "Atas",
-                "Pekerjaan rumah / PR",
-                "Badan"
+                "A.M. (morning) / AM (pagi)",
+                "Above, Up / Atas",
+                "Homework / Pekerjaan rumah (PR)",
+                "Body / Badan"
               ]
             },
             {
@@ -1578,10 +1578,10 @@
               "furiganaText": "おっと",
               "romajiText": "otto",
               "audioText": "おっと",
-              "correctAnswer": "Suami",
+              "correctAnswer": "Husband / Suami",
               "options": [
                 "Mulai dari sekarang",
-                "Suami",
+                "Husband / Suami",
                 "浴びます Mandi",
                 "Kaki"
               ]
@@ -1613,9 +1613,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "これから": "Mulai dari sekarang",
-                "母": "Ibu",
+                "母": "Mother / Ibu",
                 "ごきょうだい": "Saudara kandung (orang lain)",
-                "いらっしゃい": "Selamat datang"
+                "いらっしゃい": "Welcome / Selamat datang"
               }
             },
             {
@@ -1647,10 +1647,10 @@
               "furiganaText": "いらっしゃい",
               "romajiText": "irasshai",
               "audioText": "いらっしゃい",
-              "correctAnswer": "Selamat datang",
+              "correctAnswer": "Welcome / Selamat datang",
               "options": [
                 "Kepala perawat",
-                "Selamat datang",
+                "Welcome / Selamat datang",
                 "Pintu masuk",
                 "Pakaian anak"
               ]
@@ -1694,12 +1694,12 @@
               "furiganaText": "さむい",
               "romajiText": "samui",
               "audioText": "さむい",
-              "correctAnswer": "Dingin suhu",
+              "correctAnswer": "Cold (temperature) / Dingin suhu",
               "options": [
                 "Tempat naik",
-                "Dingin suhu",
+                "Cold (temperature) / Dingin suhu",
                 "Piano",
-                "4 buah"
+                "4 pieces / 4 buah"
               ]
             },
             {
@@ -1728,10 +1728,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "古い": "Lama / tua",
-                "小さい": "Kecil",
-                "元気（な）": "Sehat",
-                "おいしい": "Enak"
+                "古い": "Old / Lama, tua",
+                "小さい": "Small, Little / Kecil",
+                "元気（な）": "Healthy / Sehat",
+                "おいしい": "Delicious / Enak"
               }
             },
             {
@@ -1763,10 +1763,10 @@
               "furiganaText": "おいしい",
               "romajiText": "oishii",
               "audioText": "おいしい",
-              "correctAnswer": "Enak",
+              "correctAnswer": "Delicious / Enak",
               "options": [
                 "Tempat naik",
-                "Enak",
+                "Delicious / Enak",
                 "Semangkuk Nasi dan tempura",
                 "Maple"
               ]
@@ -1812,11 +1812,11 @@
               "furiganaText": "ちょっと。。。。",
               "romajiText": "chotto",
               "audioText": "ちょっと。。。。",
-              "correctAnswer": "Maaf, saya tidak bisa",
+              "correctAnswer": "Sorry, I can't / Maaf, saya tidak bisa",
               "options": [
                 "Suka , gemar",
                 "Melambaikan",
-                "Maaf, saya tidak bisa",
+                "Sorry, I can't / Maaf, saya tidak bisa",
                 "Hari rabo"
               ]
             },
@@ -1849,7 +1849,7 @@
                 "約束": "Janji",
                 "ローマじ": "Huruf latin",
                 "チケット": "Tiket",
-                "下手な": "Tidak pandai , tidak pintar , bodoh"
+                "下手な": "Not clever, unskilled / Tidak pandai , tidak pintar , bodoh"
               }
             },
             {
@@ -1881,12 +1881,12 @@
               "furiganaText": "へたな",
               "romajiText": "hetana",
               "audioText": "へたな",
-              "correctAnswer": "Tidak pandai , tidak pintar , bodoh",
+              "correctAnswer": "Not clever, unskilled / Tidak pandai , tidak pintar , bodoh",
               "options": [
-                "Sedikit",
+                "Few, Little / Sedikit",
                 "Melambaikan",
                 "Kapal laut",
-                "Tidak pandai , tidak pintar , bodoh"
+                "Not clever, unskilled / Tidak pandai , tidak pintar , bodoh"
               ]
             },
             {
@@ -1947,7 +1947,7 @@
               "options": [
                 "Saudara~",
                 "Lemari",
-                "Bulan apa?",
+                "What month? / Bulan apa?",
                 "Masuk"
               ]
             },
@@ -2063,7 +2063,7 @@
               "audioText": "サラダ",
               "correctAnswer": "Salad",
               "options": [
-                "Dalam",
+                "Inside, Within / Dalam",
                 "Salad",
                 "Lemari dinding ala jepang",
                 "Komik"
@@ -2096,7 +2096,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "みそ汁": "Sup miso",
-                "いつつ": "5 buah",
+                "いつつ": "5 pieces / 5 buah",
                 "全部で": "Semuanya",
                 "カレーライス": "Nasi kare"
               }
@@ -2134,7 +2134,7 @@
               "options": [
                 "Atas berkat ( doa ) anda",
                 "Menyelam",
-                "Tidak pandai , tidak pintar , bodoh",
+                "Not clever, unskilled / Tidak pandai , tidak pintar , bodoh",
                 "Nasi kare"
               ]
             },
@@ -2181,7 +2181,7 @@
               "correctAnswer": "Hotel",
               "options": [
                 "Bangkok",
-                "Pembaharuan buku catatan bank",
+                "Updating a bank passbook / Pembaharuan buku catatan bank",
                 "Berenang",
                 "Hotel"
               ]
@@ -2214,7 +2214,7 @@
               "pairs": {
                 "曇り": "Mendung",
                 "レモン": "Lemon",
-                "軽い": "Ringan",
+                "軽い": "Light (weight) / Ringan",
                 "ホンコン": "Hongkong"
               }
             },
@@ -2249,9 +2249,9 @@
               "audioText": "ホンコン",
               "correctAnswer": "Hongkong",
               "options": [
-                "Tidak bisa ya / tidak boleh ya",
-                "Mudah, gampang",
-                "Ruang makan, Kantin",
+                "Not allowed, no good / Tidak bisa ya",
+                "Easy, simple / Mudah, gampang",
+                "Dining hall, cafeteria / Ruang makan, Kantin",
                 "Hongkong"
               ]
             },
@@ -2312,8 +2312,8 @@
               "correctAnswer": "Ingin",
               "options": [
                 "Pakaian dalam",
-                "Kemarin",
-                "Putih",
+                "Yesterday / Kemarin",
+                "White / Putih",
                 "Ingin"
               ]
             },
@@ -2346,7 +2346,7 @@
                 "（を）": "散歩します Jalan-jalan",
                 "釣り": "Pancing , memancing",
                 "体育館": "Kedutaan besar",
-                "ご注文は": "Mau pesan apa?"
+                "ご注文は": "What would you like to order? / Mau pesan apa?"
               }
             },
             {
@@ -2378,12 +2378,12 @@
               "furiganaText": "ごちゅうもんは",
               "romajiText": "gochuumonha",
               "audioText": "ごちゅうもんは",
-              "correctAnswer": "Mau pesan apa?",
+              "correctAnswer": "What would you like to order? / Mau pesan apa?",
               "options": [
                 "Huruf",
-                "Memberitahu",
+                "Inform, Announce / Memberitahu",
                 "Kepala kantor polisi",
-                "Mau pesan apa?"
+                "What would you like to order? / Mau pesan apa?"
               ]
             },
             {
@@ -2430,7 +2430,7 @@
               "audioText": "かいさつぐち",
               "correctAnswer": "Pintu pemeriksaan karcis",
               "options": [
-                "Mimpi",
+                "Dream, Vision / Mimpi",
                 "Pintu pemeriksaan karcis",
                 "Desa, kampung halaman",
                 "Kursi"
@@ -2465,7 +2465,7 @@
                 "出口": "Pintu keluar",
                 "コピーします": "Memfotocopy",
                 "コインロッカー": "Loker",
-                "これでお願いします": "Minta dengan ini"
+                "これでお願いします": "This one, please / Minta yang ini"
               }
             },
             {
@@ -2497,12 +2497,12 @@
               "furiganaText": "これでおねがいします",
               "romajiText": "koredeonegaishimasu",
               "audioText": "これでおねがいします",
-              "correctAnswer": "Minta dengan ini",
+              "correctAnswer": "This one, please / Minta yang ini",
               "options": [
-                "Datang",
-                "Minta dengan ini",
-                "Mahal / tinggi",
-                "Sering , dengan baik"
+                "Come / Datang",
+                "This one, please / Minta yang ini",
+                "Expensive, tall / Mahal, tinggi",
+                "Often, well / Sering, dengan baik"
               ]
             },
             {
@@ -2588,7 +2588,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "製品": "Produk",
-                "売ります": "Menjual",
+                "売ります": "Sell / Menjual",
                 "研究します": "Meneliti",
                 "電子辞書": "Kamus elektronik"
               }
@@ -2719,7 +2719,7 @@
               "pairs": {
                 "入れます": "Memasukkan",
                 "鼻": "Hidung",
-                "体": "Badan",
+                "体": "Body / Badan",
                 "乗り換えます": "Ganti, pindah kendaraan"
               }
             },
@@ -2804,7 +2804,7 @@
                 "Perut",
                 "Mengingat",
                 "Hari showa",
-                "Obat"
+                "Medicine / Obat"
               ]
             },
             {
@@ -2833,8 +2833,8 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "なくします": "Kehilangan, hilang",
-                "出かけます": "Keluar rumah",
+                "なくします": "Lost, missing / Kehilangan, hilang",
+                "出かけます": "Leave the house / Keluar rumah",
                 "のど": "Tenggorokan",
                 "病気": "Sakit"
               }
@@ -2920,7 +2920,7 @@
               "audioText": "まげる",
               "correctAnswer": "Membengkokkan",
               "options": [
-                "Lupa",
+                "Forget / Lupa",
                 "Lahir",
                 "Membengkokkan",
                 "Gunting"
@@ -2954,8 +2954,8 @@
               "pairs": {
                 "ける": "Menendang",
                 "お祈り": "Doa",
-                "換えます": "Menukar, mengganti",
-                "走る": "Berlari"
+                "換えます": "Exchange, Convert / Menukar, mengganti",
+                "走る": "Run / Berlari"
               }
             },
             {
@@ -2987,11 +2987,11 @@
               "furiganaText": "はしる",
               "romajiText": "hashiru",
               "audioText": "はしる",
-              "correctAnswer": "Berlari",
+              "correctAnswer": "Run / Berlari",
               "options": [
-                "Pindah rumah",
+                "Move house / Pindah rumah",
                 "Ruang kelas",
-                "Berlari",
+                "Run / Berlari",
                 "Gambar"
               ]
             },
@@ -3044,12 +3044,12 @@
               "furiganaText": "さどう",
               "romajiText": "sadou",
               "audioText": "さどう",
-              "correctAnswer": "Upacara minum teh",
+              "correctAnswer": "Tea ceremony / Upacara minum teh",
               "options": [
                 "Masuk",
                 "Dinas",
                 "Tangga",
-                "Upacara minum teh"
+                "Tea ceremony / Upacara minum teh"
               ]
             },
             {
@@ -3115,7 +3115,7 @@
               "audioText": "かぶき",
               "correctAnswer": "Kabuki (Drama tradisional jepang)",
               "options": [
-                "Pembaharuan buku catatan bank",
+                "Updating a bank passbook / Pembaharuan buku catatan bank",
                 "Kabuki (Drama tradisional jepang)",
                 "Sup miso",
                 "Pintu"
@@ -3162,7 +3162,7 @@
               "audioText": "よかったら",
               "correctAnswer": "Kalau mau, kalau suka",
               "options": [
-                "1 buah",
+                "1 piece / 1 buah",
                 "Tempat naik",
                 "Salad",
                 "Kalau mau, kalau suka"
@@ -3233,8 +3233,8 @@
               "options": [
                 "Nomer berapa?",
                 "Akhir",
-                "Baru",
-                "Italia"
+                "New / Baru",
+                "Italy, That one / Italia"
               ]
             },
             {
@@ -3277,12 +3277,12 @@
               "furiganaText": "じどうしゃ",
               "romajiText": "jidousha",
               "audioText": "じどうしゃ",
-              "correctAnswer": "Mobil",
+              "correctAnswer": "Car / Mobil",
               "options": [
-                "Mobil",
+                "Car / Mobil",
                 "Pakaian pria",
                 "Susah, berat",
-                "Gelap"
+                "Dark / Gelap"
               ]
             },
             {
@@ -3458,7 +3458,7 @@
               "audioText": "ぞうり",
               "correctAnswer": "Sandal tradisional jepang",
               "options": [
-                "Berdiri",
+                "Stand / Berdiri",
                 "Sandal tradisional jepang",
                 "Mantel",
                 "Catatan harian"
@@ -3474,12 +3474,12 @@
               "furiganaText": "つき",
               "romajiText": "getsu / tsuki",
               "audioText": "つき",
-              "correctAnswer": "Month",
+              "correctAnswer": "Month / Bulan",
               "options": [
-                "Below",
-                "Fire",
-                "Month",
-                "Above"
+                "Below / Bawah",
+                "Fire / Api",
+                "Month / Bulan",
+                "Above / Atas"
               ],
               "targetKanji": "月"
             },
@@ -3544,9 +3544,9 @@
               "correctAnswer": "Memutar",
               "options": [
                 "Memutar",
-                "Mengambil",
+                "Take / Mengambil",
                 "Spageti",
-                "Bunga"
+                "Flower / Bunga"
               ]
             },
             {
@@ -3576,7 +3576,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "横断歩道": "Tempat menyeberang, zebra cros",
-                "お湯": "Air panas",
+                "お湯": "Hot water / Air panas",
                 "歩きます": "Berjalan kaki",
                 "信号": "Lampu lalu lintas"
               }
@@ -3612,7 +3612,7 @@
               "audioText": "しんごう",
               "correctAnswer": "Lampu lalu lintas",
               "options": [
-                "Memberikan",
+                "Bestow, Give / Memberikan",
                 "Itu (dekat)",
                 "Melepas pakaian",
                 "Lampu lalu lintas"
@@ -3655,12 +3655,12 @@
               "furiganaText": "のしぶくろ",
               "romajiText": "noshibukuro",
               "audioText": "のしぶくろ",
-              "correctAnswer": "Amplop khusus untuk hadiah uang",
+              "correctAnswer": "Special money gift envelope / Amplop khusus untuk hadiah uang",
               "options": [
                 "Meminjamkan / menyewakan",
                 "Keseleo",
                 "Peron",
-                "Amplop khusus untuk hadiah uang"
+                "Special money gift envelope / Amplop khusus untuk hadiah uang"
               ]
             },
             {
@@ -3689,7 +3689,7 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "結婚祝い": "Hadiah perkawinan",
+                "結婚祝い": "Wedding gift / Hadiah perkawinan",
                 "お菓子": "Kue, snack, makanan ringan",
                 "全部": "Semua",
                 "ホームステイ": "Homestay"
@@ -3770,12 +3770,12 @@
               "furiganaText": "さいこんします",
               "romajiText": "saikonshimasu",
               "audioText": "さいこんします",
-              "correctAnswer": "Menikah lagi",
+              "correctAnswer": "Remarry / Menikah lagi",
               "options": [
-                "Jam berapa?",
-                "Menikah lagi",
-                "Tidak",
-                "Bagus ya / baik ya"
+                "What time is it? / Jam berapa?",
+                "Remarry / Menikah lagi",
+                "No / Tidak",
+                "That's great / Bagus ya, baik ya"
               ]
             },
             {

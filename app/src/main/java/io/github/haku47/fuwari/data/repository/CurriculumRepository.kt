@@ -30,7 +30,8 @@ class CurriculumRepository(
     private val json: Json
 ) {
     private fun targetSeedVersion(jlptLevel: String): Int = when (jlptLevel.uppercase()) {
-        "N5", "N4", "N3", "N2", "N1" -> 3
+        "N5", "N4", "N3", "N2", "N1" -> 6
+        "EN_A1", "EN_A2", "EN_B1", "JV_NGOKO", "JV_KRAMA", "JV_AKSARA", "KO_HANGUL", "KO_TOPIK1", "KO_TOPIK2" -> 2
         else -> 1
     }
 
@@ -169,18 +170,25 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun getExercisesForLesson(lessonId: String): ImmutableList<Exercise> =
+    suspend fun getExercisesForLesson(
+        lessonId: String,
+        preferIndonesian: Boolean? = null
+    ): ImmutableList<Exercise> =
         withContext(Dispatchers.IO) {
             curriculumDao.getExercisesForLesson(lessonId).mapNotNull { entity ->
-                parseExerciseEntity(entity)
+                parseExerciseEntity(entity, preferIndonesian)
             }.toImmutableList()
         }
 
-    suspend fun getRefillDrillExercises(jlptLevel: String, count: Int = 5): ImmutableList<Exercise> =
+    suspend fun getRefillDrillExercises(
+        jlptLevel: String,
+        count: Int = 5,
+        preferIndonesian: Boolean? = null
+    ): ImmutableList<Exercise> =
         withContext(Dispatchers.IO) {
             ensureLevelLoaded(jlptLevel)
             curriculumDao.getRandomExercisesByLevel(jlptLevel.lowercase(), count).mapNotNull {
-                parseExerciseEntity(it)
+                parseExerciseEntity(it, preferIndonesian)
             }.toImmutableList()
         }
 
@@ -190,7 +198,20 @@ class CurriculumRepository(
             if (lesson == null) "Lesson" else if (isIndonesian) lesson.titleId else lesson.titleEn
         }
 
-    fun parseExerciseDto(dto: ExerciseDto): Exercise {
+    private fun resolveBilingual(text: String, preferIndonesian: Boolean?): String {
+        if (preferIndonesian == null || !text.contains(" / ")) return text
+        return if (preferIndonesian) {
+            text.substringAfter(" / ").trim()
+        } else {
+            text.substringBefore(" / ").trim()
+        }
+    }
+
+    fun parseExerciseDto(dto: ExerciseDto, preferIndonesian: Boolean? = null): Exercise {
+        val resolvedAnswer = resolveBilingual(dto.correctAnswer, preferIndonesian)
+        val resolvedOptions = dto.options.map { resolveBilingual(it, preferIndonesian) }.toImmutableList()
+        val resolvedPairs = dto.pairs.mapValues { (_, v) -> resolveBilingual(v, preferIndonesian) }.toImmutableMap()
+
         return when (dto.type) {
             "SentenceBuilder" -> Exercise.SentenceBuilder(
                 id = dto.id,
@@ -200,7 +221,7 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.japaneseText },
-                correctAnswer = dto.correctAnswer,
+                correctAnswer = resolvedAnswer,
                 wordBank = dto.wordBank.toImmutableList()
             )
             "PairMatching" -> Exercise.PairMatching(
@@ -211,8 +232,8 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText,
-                correctAnswer = dto.correctAnswer,
-                pairs = dto.pairs.toImmutableMap()
+                correctAnswer = resolvedAnswer,
+                pairs = resolvedPairs
             )
             "KanaOrKanjiListen" -> Exercise.KanaOrKanjiListen(
                 id = dto.id,
@@ -222,8 +243,8 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.japaneseText },
-                correctAnswer = dto.correctAnswer,
-                options = dto.options.toImmutableList()
+                correctAnswer = resolvedAnswer,
+                options = resolvedOptions
             )
             "FillInTheBlank" -> Exercise.FillInTheBlank(
                 id = dto.id,
@@ -233,8 +254,8 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.japaneseText },
-                correctAnswer = dto.correctAnswer,
-                options = dto.options.toImmutableList(),
+                correctAnswer = resolvedAnswer,
+                options = resolvedOptions,
                 hintEn = dto.hintEn,
                 hintId = dto.hintId
             )
@@ -246,9 +267,9 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.japaneseText },
-                correctAnswer = dto.correctAnswer,
+                correctAnswer = resolvedAnswer,
                 targetKanji = dto.targetKanji,
-                options = dto.options.toImmutableList()
+                options = resolvedOptions
             )
             "KanjiOrKanaWriting" -> Exercise.KanjiOrKanaWriting(
                 id = dto.id,
@@ -258,7 +279,7 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.targetKanji },
-                correctAnswer = dto.correctAnswer.ifBlank { dto.targetKanji },
+                correctAnswer = resolvedAnswer.ifBlank { dto.targetKanji },
                 targetKanji = dto.targetKanji,
                 strokePathsSvg = dto.strokePathsSvg.toImmutableList()
             )
@@ -270,16 +291,16 @@ class CurriculumRepository(
                 furiganaText = dto.furiganaText,
                 romajiText = dto.romajiText,
                 audioText = dto.audioText.ifBlank { dto.japaneseText },
-                correctAnswer = dto.correctAnswer,
-                options = dto.options.toImmutableList()
+                correctAnswer = resolvedAnswer,
+                options = resolvedOptions
             )
         }
     }
 
-    private fun parseExerciseEntity(entity: ExerciseEntity): Exercise? {
+    private fun parseExerciseEntity(entity: ExerciseEntity, preferIndonesian: Boolean? = null): Exercise? {
         return runCatching {
             val dto = json.decodeFromString<ExerciseDto>(entity.payloadJson)
-            parseExerciseDto(dto)
+            parseExerciseDto(dto, preferIndonesian)
         }.getOrNull()
     }
 }

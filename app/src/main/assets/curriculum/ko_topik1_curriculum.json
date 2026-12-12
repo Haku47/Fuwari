@@ -1,0 +1,2255 @@
+{
+  "jlptLevel": "KO_TOPIK1",
+  "units": [
+    {
+      "id": "ko_topik1_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Introductions & Particles",
+      "titleId": "Unit 1: Perkenalan & Partikel",
+      "descriptionEn": "Use 은/는, 이/가, and 이에요/예요 to introduce yourself.",
+      "descriptionId": "Gunakan partikel 은/는, 이/가, dan 이에요/예요 untuk memperkenalkan diri.",
+      "guidebookEn": "Topic particle 은/는 marks what you are talking about: 저는 (jeoneun = as for me).",
+      "guidebookId": "Partikel topik 은/는 menandai pokok kalimat: 저는 (jeoneun = saya).",
+      "bannerColorHex": "#38BDF8",
+      "lessons": [
+        {
+          "id": "ko_topik1_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Who Are You?",
+          "titleId": "Siapa Namamu?",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u1_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "저는",
+              "furiganaText": "jeoneun",
+              "romajiText": "jeoneun",
+              "audioText": "저는",
+              "correctAnswer": "Saya (sopan + topik)",
+              "options": [
+                "Saya (sopan + topik)",
+                "Nama",
+                "Indonesia",
+                "Orang"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "이름",
+              "furiganaText": "ireum",
+              "romajiText": "ireum",
+              "audioText": "이름",
+              "correctAnswer": "Nama",
+              "options": [
+                "Nama",
+                "Indonesia",
+                "Orang",
+                "Saya (sopan + topik)"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "저는": "Saya (sopan + topik)",
+                "이름": "Nama",
+                "인도네시아": "Indonesia",
+                "사람": "Orang"
+              }
+            },
+            {
+              "id": "ko_topik1_u1_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Indonesia':",
+              "promptId": "Pilih kata Korea yang berarti 'Indonesia':",
+              "japaneseText": "___ (Indonesia)",
+              "furiganaText": "",
+              "romajiText": "indonesia",
+              "audioText": "인도네시아",
+              "correctAnswer": "인도네시아",
+              "options": [
+                "인도네시아",
+                "저는",
+                "사람",
+                "이름"
+              ],
+              "hintEn": "Romanization: indonesia",
+              "hintId": "Pelafalan: indonesia"
+            },
+            {
+              "id": "ko_topik1_u1_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Orang yang baik\"",
+              "promptId": "Susun kalimat Korea untuk: \"Orang yang baik\"",
+              "japaneseText": "Orang yang baik",
+              "furiganaText": "",
+              "romajiText": "saram",
+              "audioText": "좋은 사람 이에요",
+              "correctAnswer": "좋은 사람 이에요",
+              "wordBank": [
+                "좋은",
+                "사람",
+                "이에요",
+                "이름",
+                "인도네시아"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "사람",
+              "furiganaText": "saram",
+              "romajiText": "saram",
+              "audioText": "사람",
+              "correctAnswer": "Orang",
+              "options": [
+                "Orang",
+                "Saya (sopan + topik)",
+                "Nama",
+                "Indonesia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Jobs & Roles",
+          "titleId": "Pekerjaan & Peran",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u1_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "회사원",
+              "furiganaText": "hoesawon",
+              "romajiText": "hoesawon",
+              "audioText": "회사원",
+              "correctAnswer": "Karyawan perusahaan",
+              "options": [
+                "Karyawan perusahaan",
+                "Dokter",
+                "Koki / Juru masak",
+                "Developer / Pengembang"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "의사",
+              "furiganaText": "uisa",
+              "romajiText": "uisa",
+              "audioText": "의사",
+              "correctAnswer": "Dokter",
+              "options": [
+                "Dokter",
+                "Koki / Juru masak",
+                "Developer / Pengembang",
+                "Karyawan perusahaan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "회사원": "Karyawan perusahaan",
+                "의사": "Dokter",
+                "요리사": "Koki / Juru masak",
+                "개발자": "Developer / Pengembang"
+              }
+            },
+            {
+              "id": "ko_topik1_u1_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Koki / Juru masak':",
+              "promptId": "Pilih kata Korea yang berarti 'Koki / Juru masak':",
+              "japaneseText": "___ (Koki / Juru masak)",
+              "furiganaText": "",
+              "romajiText": "yorisa",
+              "audioText": "요리사",
+              "correctAnswer": "요리사",
+              "options": [
+                "요리사",
+                "회사원",
+                "개발자",
+                "의사"
+              ],
+              "hintEn": "Romanization: yorisa",
+              "hintId": "Pelafalan: yorisa"
+            },
+            {
+              "id": "ko_topik1_u1_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Saya seorang developer\"",
+              "promptId": "Susun kalimat Korea untuk: \"Saya seorang developer\"",
+              "japaneseText": "Saya seorang developer",
+              "furiganaText": "",
+              "romajiText": "gaebalja",
+              "audioText": "저는 개발자 예요",
+              "correctAnswer": "저는 개발자 예요",
+              "wordBank": [
+                "저는",
+                "개발자",
+                "예요",
+                "의사",
+                "요리사"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "개발자",
+              "furiganaText": "gaebalja",
+              "romajiText": "gaebalja",
+              "audioText": "개발자",
+              "correctAnswer": "Developer / Pengembang",
+              "options": [
+                "Developer / Pengembang",
+                "Karyawan perusahaan",
+                "Dokter",
+                "Koki / Juru masak"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u1_l3",
+          "orderIndex": 3,
+          "titleEn": "This, That & Here",
+          "titleId": "Ini, Itu & Di Sini",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u1_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "이것",
+              "furiganaText": "igeot",
+              "romajiText": "igeot",
+              "audioText": "이것",
+              "correctAnswer": "Ini (benda)",
+              "options": [
+                "Ini (benda)",
+                "Itu (dekat lawan bicara)",
+                "Di sini",
+                "Di mana"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "그것",
+              "furiganaText": "geugeot",
+              "romajiText": "geugeot",
+              "audioText": "그것",
+              "correctAnswer": "Itu (dekat lawan bicara)",
+              "options": [
+                "Itu (dekat lawan bicara)",
+                "Di sini",
+                "Di mana",
+                "Ini (benda)"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "이것": "Ini (benda)",
+                "그것": "Itu (dekat lawan bicara)",
+                "여기": "Di sini",
+                "어디": "Di mana"
+              }
+            },
+            {
+              "id": "ko_topik1_u1_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Di sini':",
+              "promptId": "Pilih kata Korea yang berarti 'Di sini':",
+              "japaneseText": "___ (Di sini)",
+              "furiganaText": "",
+              "romajiText": "yeogi",
+              "audioText": "여기",
+              "correctAnswer": "여기",
+              "options": [
+                "여기",
+                "이것",
+                "어디",
+                "그것"
+              ],
+              "hintEn": "Romanization: yeogi",
+              "hintId": "Pelafalan: yeogi"
+            },
+            {
+              "id": "ko_topik1_u1_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Toiletnya di mana?\"",
+              "promptId": "Susun kalimat Korea untuk: \"Toiletnya di mana?\"",
+              "japaneseText": "Toiletnya di mana?",
+              "furiganaText": "",
+              "romajiText": "eodi",
+              "audioText": "화장실이 어디 예요",
+              "correctAnswer": "화장실이 어디 예요",
+              "wordBank": [
+                "화장실이",
+                "어디",
+                "예요",
+                "그것",
+                "여기"
+              ]
+            },
+            {
+              "id": "ko_topik1_u1_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "어디",
+              "furiganaText": "eodi",
+              "romajiText": "eodi",
+              "audioText": "어디",
+              "correctAnswer": "Di mana",
+              "options": [
+                "Di mana",
+                "Ini (benda)",
+                "Itu (dekat lawan bicara)",
+                "Di sini"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u2",
+      "orderIndex": 2,
+      "titleEn": "Unit 2: Daily Verbs (-아요/어요)",
+      "titleId": "Unit 2: Kata Kerja Harian (-아요/어요)",
+      "descriptionEn": "Conjugate core Korean verbs in polite present tense.",
+      "descriptionId": "Konjugasikan kata kerja inti Korea dalam bentuk sopan masa kini.",
+      "guidebookEn": "Stems with ㅏ/ㅗ take -아요 (가요, 와요); other stems take -어요 (먹어요, 읽어요); 하다 becomes 해요.",
+      "guidebookId": "Akar kata bervokal ㅏ/ㅗ memakai -아요 (가요, 와요); lainnya memakai -어요 (먹어요, 읽어요); 하다 menjadi 해요.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "ko_topik1_u2_l1",
+          "orderIndex": 1,
+          "titleEn": "Go, Come & Eat",
+          "titleId": "Pergi, Datang & Makan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u2_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "가요",
+              "furiganaText": "gayo",
+              "romajiText": "gayo",
+              "audioText": "가요",
+              "correctAnswer": "Pergi",
+              "options": [
+                "Pergi",
+                "Datang",
+                "Makan",
+                "Minum"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "와요",
+              "furiganaText": "wayo",
+              "romajiText": "wayo",
+              "audioText": "와요",
+              "correctAnswer": "Datang",
+              "options": [
+                "Datang",
+                "Makan",
+                "Minum",
+                "Pergi"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "가요": "Pergi",
+                "와요": "Datang",
+                "먹어요": "Makan",
+                "마셔요": "Minum"
+              }
+            },
+            {
+              "id": "ko_topik1_u2_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Makan':",
+              "promptId": "Pilih kata Korea yang berarti 'Makan':",
+              "japaneseText": "___ (Makan)",
+              "furiganaText": "",
+              "romajiText": "meogeoyo",
+              "audioText": "먹어요",
+              "correctAnswer": "먹어요",
+              "options": [
+                "먹어요",
+                "가요",
+                "마셔요",
+                "와요"
+              ],
+              "hintEn": "Romanization: meogeoyo",
+              "hintId": "Pelafalan: meogeoyo"
+            },
+            {
+              "id": "ko_topik1_u2_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Minum air\"",
+              "promptId": "Susun kalimat Korea untuk: \"Minum air\"",
+              "japaneseText": "Minum air",
+              "furiganaText": "",
+              "romajiText": "masyeoyo",
+              "audioText": "물을 마셔요",
+              "correctAnswer": "물을 마셔요",
+              "wordBank": [
+                "물을",
+                "마셔요",
+                "와요",
+                "먹어요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "마셔요",
+              "furiganaText": "masyeoyo",
+              "romajiText": "masyeoyo",
+              "audioText": "마셔요",
+              "correctAnswer": "Minum",
+              "options": [
+                "Minum",
+                "Pergi",
+                "Datang",
+                "Makan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u2_l2",
+          "orderIndex": 2,
+          "titleEn": "Study, Read & Write",
+          "titleId": "Belajar, Membaca & Menulis",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u2_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "공부해요",
+              "furiganaText": "gongbuhaeyo",
+              "romajiText": "gongbuhaeyo",
+              "audioText": "공부해요",
+              "correctAnswer": "Belajar",
+              "options": [
+                "Belajar",
+                "Membaca",
+                "Menulis",
+                "Mendengarkan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "읽어요",
+              "furiganaText": "ilgeoyo",
+              "romajiText": "ilgeoyo",
+              "audioText": "읽어요",
+              "correctAnswer": "Membaca",
+              "options": [
+                "Membaca",
+                "Menulis",
+                "Mendengarkan",
+                "Belajar"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "공부해요": "Belajar",
+                "읽어요": "Membaca",
+                "써요": "Menulis",
+                "들어요": "Mendengarkan"
+              }
+            },
+            {
+              "id": "ko_topik1_u2_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Menulis':",
+              "promptId": "Pilih kata Korea yang berarti 'Menulis':",
+              "japaneseText": "___ (Menulis)",
+              "furiganaText": "",
+              "romajiText": "sseoyo",
+              "audioText": "써요",
+              "correctAnswer": "써요",
+              "options": [
+                "써요",
+                "공부해요",
+                "들어요",
+                "읽어요"
+              ],
+              "hintEn": "Romanization: sseoyo",
+              "hintId": "Pelafalan: sseoyo"
+            },
+            {
+              "id": "ko_topik1_u2_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Mendengarkan musik\"",
+              "promptId": "Susun kalimat Korea untuk: \"Mendengarkan musik\"",
+              "japaneseText": "Mendengarkan musik",
+              "furiganaText": "",
+              "romajiText": "deureoyo",
+              "audioText": "음악을 들어요",
+              "correctAnswer": "음악을 들어요",
+              "wordBank": [
+                "음악을",
+                "들어요",
+                "읽어요",
+                "써요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "들어요",
+              "furiganaText": "deureoyo",
+              "romajiText": "deureoyo",
+              "audioText": "들어요",
+              "correctAnswer": "Mendengarkan",
+              "options": [
+                "Mendengarkan",
+                "Belajar",
+                "Membaca",
+                "Menulis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u2_l3",
+          "orderIndex": 3,
+          "titleEn": "Work, Rest & Sleep",
+          "titleId": "Bekerja, Istirahat & Tidur",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u2_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "일해요",
+              "furiganaText": "ilhaeyo",
+              "romajiText": "ilhaeyo",
+              "audioText": "일해요",
+              "correctAnswer": "Bekerja",
+              "options": [
+                "Bekerja",
+                "Beristirahat",
+                "Tidur",
+                "Berolahraga"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "쉬어요",
+              "furiganaText": "swieoyo",
+              "romajiText": "swieoyo",
+              "audioText": "쉬어요",
+              "correctAnswer": "Beristirahat",
+              "options": [
+                "Beristirahat",
+                "Tidur",
+                "Berolahraga",
+                "Bekerja"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "일해요": "Bekerja",
+                "쉬어요": "Beristirahat",
+                "자요": "Tidur",
+                "운동해요": "Berolahraga"
+              }
+            },
+            {
+              "id": "ko_topik1_u2_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Tidur':",
+              "promptId": "Pilih kata Korea yang berarti 'Tidur':",
+              "japaneseText": "___ (Tidur)",
+              "furiganaText": "",
+              "romajiText": "jayo",
+              "audioText": "자요",
+              "correctAnswer": "자요",
+              "options": [
+                "자요",
+                "일해요",
+                "운동해요",
+                "쉬어요"
+              ],
+              "hintEn": "Romanization: jayo",
+              "hintId": "Pelafalan: jayo"
+            },
+            {
+              "id": "ko_topik1_u2_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Berolahraga di taman\"",
+              "promptId": "Susun kalimat Korea untuk: \"Berolahraga di taman\"",
+              "japaneseText": "Berolahraga di taman",
+              "furiganaText": "",
+              "romajiText": "undonghaeyo",
+              "audioText": "공원에서 운동해요",
+              "correctAnswer": "공원에서 운동해요",
+              "wordBank": [
+                "공원에서",
+                "운동해요",
+                "쉬어요",
+                "자요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u2_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "운동해요",
+              "furiganaText": "undonghaeyo",
+              "romajiText": "undonghaeyo",
+              "audioText": "운동해요",
+              "correctAnswer": "Berolahraga",
+              "options": [
+                "Berolahraga",
+                "Bekerja",
+                "Beristirahat",
+                "Tidur"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u3",
+      "orderIndex": 3,
+      "titleEn": "Unit 3: Food & Café Korean",
+      "titleId": "Unit 3: Kuliner & Kafe Korea",
+      "descriptionEn": "Order dishes, ask prices, and describe flavors.",
+      "descriptionId": "Pesan makanan, tanyakan harga, dan jelaskan rasa makanan.",
+      "guidebookEn": "Use '[item] 주세요' (juseyo) to politely ask for anything at a restaurant or café.",
+      "guidebookId": "Gunakan '[barang] 주세요' (juseyo) untuk memesan dengan sopan di restoran atau kafe.",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "ko_topik1_u3_l1",
+          "orderIndex": 1,
+          "titleEn": "Ordering Politely",
+          "titleId": "Memesan dengan Sopan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u3_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "주세요",
+              "furiganaText": "juseyo",
+              "romajiText": "juseyo",
+              "audioText": "주세요",
+              "correctAnswer": "Tolong berikan / Minta",
+              "options": [
+                "Tolong berikan / Minta",
+                "Menu",
+                "Berapa harganya?",
+                "Struk / Tagihan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "메뉴",
+              "furiganaText": "menyu",
+              "romajiText": "menyu",
+              "audioText": "메뉴",
+              "correctAnswer": "Menu",
+              "options": [
+                "Menu",
+                "Berapa harganya?",
+                "Struk / Tagihan",
+                "Tolong berikan / Minta"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "주세요": "Tolong berikan / Minta",
+                "메뉴": "Menu",
+                "얼마예요": "Berapa harganya?",
+                "계산서": "Struk / Tagihan"
+              }
+            },
+            {
+              "id": "ko_topik1_u3_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Berapa harganya?':",
+              "promptId": "Pilih kata Korea yang berarti 'Berapa harganya?':",
+              "japaneseText": "___ (Berapa harganya?)",
+              "furiganaText": "",
+              "romajiText": "eolmayeyo",
+              "audioText": "얼마예요",
+              "correctAnswer": "얼마예요",
+              "options": [
+                "얼마예요",
+                "주세요",
+                "계산서",
+                "메뉴"
+              ],
+              "hintEn": "Romanization: eolmayeyo",
+              "hintId": "Pelafalan: eolmayeyo"
+            },
+            {
+              "id": "ko_topik1_u3_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Tolong minta tagihannya\"",
+              "promptId": "Susun kalimat Korea untuk: \"Tolong minta tagihannya\"",
+              "japaneseText": "Tolong minta tagihannya",
+              "furiganaText": "",
+              "romajiText": "gyesanseo",
+              "audioText": "계산서 주세요",
+              "correctAnswer": "계산서 주세요",
+              "wordBank": [
+                "계산서",
+                "주세요",
+                "메뉴",
+                "얼마예요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "계산서",
+              "furiganaText": "gyesanseo",
+              "romajiText": "gyesanseo",
+              "audioText": "계산서",
+              "correctAnswer": "Struk / Tagihan",
+              "options": [
+                "Struk / Tagihan",
+                "Tolong berikan / Minta",
+                "Menu",
+                "Berapa harganya?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u3_l2",
+          "orderIndex": 2,
+          "titleEn": "Tastes & Flavors",
+          "titleId": "Rasa Makanan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u3_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "맛있어요",
+              "furiganaText": "masisseoyo",
+              "romajiText": "masisseoyo",
+              "audioText": "맛있어요",
+              "correctAnswer": "Enak / Lezat",
+              "options": [
+                "Enak / Lezat",
+                "Pedas",
+                "Manis",
+                "Asin"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "매워요",
+              "furiganaText": "maewoyo",
+              "romajiText": "maewoyo",
+              "audioText": "매워요",
+              "correctAnswer": "Pedas",
+              "options": [
+                "Pedas",
+                "Manis",
+                "Asin",
+                "Enak / Lezat"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "맛있어요": "Enak / Lezat",
+                "매워요": "Pedas",
+                "달아요": "Manis",
+                "짜요": "Asin"
+              }
+            },
+            {
+              "id": "ko_topik1_u3_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Manis':",
+              "promptId": "Pilih kata Korea yang berarti 'Manis':",
+              "japaneseText": "___ (Manis)",
+              "furiganaText": "",
+              "romajiText": "darayo",
+              "audioText": "달아요",
+              "correctAnswer": "달아요",
+              "options": [
+                "달아요",
+                "맛있어요",
+                "짜요",
+                "매워요"
+              ],
+              "hintEn": "Romanization: darayo",
+              "hintId": "Pelafalan: darayo"
+            },
+            {
+              "id": "ko_topik1_u3_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Supnya agak asin\"",
+              "promptId": "Susun kalimat Korea untuk: \"Supnya agak asin\"",
+              "japaneseText": "Supnya agak asin",
+              "furiganaText": "",
+              "romajiText": "jjayo",
+              "audioText": "국이 조금 짜요",
+              "correctAnswer": "국이 조금 짜요",
+              "wordBank": [
+                "국이",
+                "조금",
+                "짜요",
+                "매워요",
+                "달아요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "짜요",
+              "furiganaText": "jjayo",
+              "romajiText": "jjayo",
+              "audioText": "짜요",
+              "correctAnswer": "Asin",
+              "options": [
+                "Asin",
+                "Enak / Lezat",
+                "Pedas",
+                "Manis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u3_l3",
+          "orderIndex": 3,
+          "titleEn": "At the Café",
+          "titleId": "Di Kafe",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u3_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "아이스 아메리카노",
+              "furiganaText": "aiseu amerikano",
+              "romajiText": "aiseu amerikano",
+              "audioText": "아이스 아메리카노",
+              "correctAnswer": "Es Americano",
+              "options": [
+                "Es Americano",
+                "Teh hijau",
+                "Bungkus / Bawa pulang",
+                "Kuitansi / Struk"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "녹차",
+              "furiganaText": "nokcha",
+              "romajiText": "nokcha",
+              "audioText": "녹차",
+              "correctAnswer": "Teh hijau",
+              "options": [
+                "Teh hijau",
+                "Bungkus / Bawa pulang",
+                "Kuitansi / Struk",
+                "Es Americano"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "아이스 아메리카노": "Es Americano",
+                "녹차": "Teh hijau",
+                "포장": "Bungkus / Bawa pulang",
+                "영수증": "Kuitansi / Struk"
+              }
+            },
+            {
+              "id": "ko_topik1_u3_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Bungkus / Bawa pulang':",
+              "promptId": "Pilih kata Korea yang berarti 'Bungkus / Bawa pulang':",
+              "japaneseText": "___ (Bungkus / Bawa pulang)",
+              "furiganaText": "",
+              "romajiText": "pojang",
+              "audioText": "포장",
+              "correctAnswer": "포장",
+              "options": [
+                "포장",
+                "아이스 아메리카노",
+                "영수증",
+                "녹차"
+              ],
+              "hintEn": "Romanization: pojang",
+              "hintId": "Pelafalan: pojang"
+            },
+            {
+              "id": "ko_topik1_u3_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Tolong minta struknya\"",
+              "promptId": "Susun kalimat Korea untuk: \"Tolong minta struknya\"",
+              "japaneseText": "Tolong minta struknya",
+              "furiganaText": "",
+              "romajiText": "yeongsujeung",
+              "audioText": "영수증 주세요",
+              "correctAnswer": "영수증 주세요",
+              "wordBank": [
+                "영수증",
+                "주세요",
+                "녹차",
+                "포장"
+              ]
+            },
+            {
+              "id": "ko_topik1_u3_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "영수증",
+              "furiganaText": "yeongsujeung",
+              "romajiText": "yeongsujeung",
+              "audioText": "영수증",
+              "correctAnswer": "Kuitansi / Struk",
+              "options": [
+                "Kuitansi / Struk",
+                "Es Americano",
+                "Teh hijau",
+                "Bungkus / Bawa pulang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u4",
+      "orderIndex": 4,
+      "titleEn": "Unit 4: City & Subway Directions",
+      "titleId": "Unit 4: Kota & Arah Kereta Bawah Tanah",
+      "descriptionEn": "Navigate Seoul subways, buses, and city landmarks.",
+      "descriptionId": "Navigasi kereta bawah tanah Seoul, bus, dan tempat umum.",
+      "guidebookEn": "Use 에 (e) for destination (역에 가요) and 에서 (eseo) for action location (역에서 내려요).",
+      "guidebookId": "Gunakan 에 (e) untuk tujuan (역에 가요) dan 에서 (eseo) untuk lokasi aktivitas (역에서 내려요).",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "ko_topik1_u4_l1",
+          "orderIndex": 1,
+          "titleEn": "Public Transport",
+          "titleId": "Transportasi Umum",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u4_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "지하철",
+              "furiganaText": "jihacheol",
+              "romajiText": "jihacheol",
+              "audioText": "지하철",
+              "correctAnswer": "Kereta bawah tanah (Subway)",
+              "options": [
+                "Kereta bawah tanah (Subway)",
+                "Bus",
+                "Stasiun",
+                "Pintu keluar"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "버스",
+              "furiganaText": "beoseu",
+              "romajiText": "beoseu",
+              "audioText": "버스",
+              "correctAnswer": "Bus",
+              "options": [
+                "Bus",
+                "Stasiun",
+                "Pintu keluar",
+                "Kereta bawah tanah (Subway)"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "지하철": "Kereta bawah tanah (Subway)",
+                "버스": "Bus",
+                "역": "Stasiun",
+                "출구": "Pintu keluar"
+              }
+            },
+            {
+              "id": "ko_topik1_u4_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Stasiun':",
+              "promptId": "Pilih kata Korea yang berarti 'Stasiun':",
+              "japaneseText": "___ (Stasiun)",
+              "furiganaText": "",
+              "romajiText": "yeok",
+              "audioText": "역",
+              "correctAnswer": "역",
+              "options": [
+                "역",
+                "지하철",
+                "출구",
+                "버스"
+              ],
+              "hintEn": "Romanization: yeok",
+              "hintId": "Pelafalan: yeok"
+            },
+            {
+              "id": "ko_topik1_u4_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Pintu keluar nomor tiga\"",
+              "promptId": "Susun kalimat Korea untuk: \"Pintu keluar nomor tiga\"",
+              "japaneseText": "Pintu keluar nomor tiga",
+              "furiganaText": "",
+              "romajiText": "chulgu",
+              "audioText": "삼 번 출구 예요",
+              "correctAnswer": "삼 번 출구 예요",
+              "wordBank": [
+                "삼",
+                "번",
+                "출구",
+                "예요",
+                "버스",
+                "역"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "출구",
+              "furiganaText": "chulgu",
+              "romajiText": "chulgu",
+              "audioText": "출구",
+              "correctAnswer": "Pintu keluar",
+              "options": [
+                "Pintu keluar",
+                "Kereta bawah tanah (Subway)",
+                "Bus",
+                "Stasiun"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u4_l2",
+          "orderIndex": 2,
+          "titleEn": "Directions",
+          "titleId": "Penunjuk Arah",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u4_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "오른쪽",
+              "furiganaText": "oreunjjok",
+              "romajiText": "oreunjjok",
+              "audioText": "오른쪽",
+              "correctAnswer": "Sebelah kanan",
+              "options": [
+                "Sebelah kanan",
+                "Sebelah kiri",
+                "Jalan lurus",
+                "Dekat / Sekitar"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "왼쪽",
+              "furiganaText": "oenjjok",
+              "romajiText": "oenjjok",
+              "audioText": "왼쪽",
+              "correctAnswer": "Sebelah kiri",
+              "options": [
+                "Sebelah kiri",
+                "Jalan lurus",
+                "Dekat / Sekitar",
+                "Sebelah kanan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "오른쪽": "Sebelah kanan",
+                "왼쪽": "Sebelah kiri",
+                "직진": "Jalan lurus",
+                "근처": "Dekat / Sekitar"
+              }
+            },
+            {
+              "id": "ko_topik1_u4_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Jalan lurus':",
+              "promptId": "Pilih kata Korea yang berarti 'Jalan lurus':",
+              "japaneseText": "___ (Jalan lurus)",
+              "furiganaText": "",
+              "romajiText": "jikjin",
+              "audioText": "직진",
+              "correctAnswer": "직진",
+              "options": [
+                "직진",
+                "오른쪽",
+                "근처",
+                "왼쪽"
+              ],
+              "hintEn": "Romanization: jikjin",
+              "hintId": "Pelafalan: jikjin"
+            },
+            {
+              "id": "ko_topik1_u4_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Ada di dekat stasiun\"",
+              "promptId": "Susun kalimat Korea untuk: \"Ada di dekat stasiun\"",
+              "japaneseText": "Ada di dekat stasiun",
+              "furiganaText": "",
+              "romajiText": "geuncheo",
+              "audioText": "역 근처 에 있어요",
+              "correctAnswer": "역 근처 에 있어요",
+              "wordBank": [
+                "역",
+                "근처",
+                "에",
+                "있어요",
+                "왼쪽",
+                "직진"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "근처",
+              "furiganaText": "geuncheo",
+              "romajiText": "geuncheo",
+              "audioText": "근처",
+              "correctAnswer": "Dekat / Sekitar",
+              "options": [
+                "Dekat / Sekitar",
+                "Sebelah kanan",
+                "Sebelah kiri",
+                "Jalan lurus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u4_l3",
+          "orderIndex": 3,
+          "titleEn": "City Places",
+          "titleId": "Tempat di Kota",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u4_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "병원",
+              "furiganaText": "byeongwon",
+              "romajiText": "byeongwon",
+              "audioText": "병원",
+              "correctAnswer": "Rumah sakit",
+              "options": [
+                "Rumah sakit",
+                "Apotek",
+                "Bank",
+                "Bandara"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "약국",
+              "furiganaText": "yakguk",
+              "romajiText": "yakguk",
+              "audioText": "약국",
+              "correctAnswer": "Apotek",
+              "options": [
+                "Apotek",
+                "Bank",
+                "Bandara",
+                "Rumah sakit"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "병원": "Rumah sakit",
+                "약국": "Apotek",
+                "은행": "Bank",
+                "공항": "Bandara"
+              }
+            },
+            {
+              "id": "ko_topik1_u4_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Bank':",
+              "promptId": "Pilih kata Korea yang berarti 'Bank':",
+              "japaneseText": "___ (Bank)",
+              "furiganaText": "",
+              "romajiText": "eunhaeng",
+              "audioText": "은행",
+              "correctAnswer": "은행",
+              "options": [
+                "은행",
+                "병원",
+                "공항",
+                "약국"
+              ],
+              "hintEn": "Romanization: eunhaeng",
+              "hintId": "Pelafalan: eunhaeng"
+            },
+            {
+              "id": "ko_topik1_u4_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Pergi ke Bandara Incheon\"",
+              "promptId": "Susun kalimat Korea untuk: \"Pergi ke Bandara Incheon\"",
+              "japaneseText": "Pergi ke Bandara Incheon",
+              "furiganaText": "",
+              "romajiText": "gonghang",
+              "audioText": "인천 공항에 가요",
+              "correctAnswer": "인천 공항에 가요",
+              "wordBank": [
+                "인천",
+                "공항에",
+                "가요",
+                "약국",
+                "은행"
+              ]
+            },
+            {
+              "id": "ko_topik1_u4_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "공항",
+              "furiganaText": "gonghang",
+              "romajiText": "gonghang",
+              "audioText": "공항",
+              "correctAnswer": "Bandara",
+              "options": [
+                "Bandara",
+                "Rumah sakit",
+                "Apotek",
+                "Bank"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u5",
+      "orderIndex": 5,
+      "titleEn": "Unit 5: Past Tense & Weekends",
+      "titleId": "Unit 5: Masa Lampau & Akhir Pekan",
+      "descriptionEn": "Talk about what you did yesterday using -았/었어요.",
+      "descriptionId": "Ceritakan kegiatan kemarin menggunakan akhiran lampau -았/었어요.",
+      "guidebookEn": "Past tense adds -았어요 (갔어요 = went) or -었어요 (먹었어요 = ate); 하다 becomes 했어요.",
+      "guidebookId": "Bentuk lampau menambahkan -았어요 (갔어요 = pergi) atau -었어요 (먹었어요 = makan); 하다 menjadi 했어요.",
+      "bannerColorHex": "#FFA94D",
+      "lessons": [
+        {
+          "id": "ko_topik1_u5_l1",
+          "orderIndex": 1,
+          "titleEn": "Yesterday's Activities",
+          "titleId": "Aktivitas Kemarin",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u5_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "갔어요",
+              "furiganaText": "gasseoyo",
+              "romajiText": "gasseoyo",
+              "audioText": "갔어요",
+              "correctAnswer": "Telah pergi",
+              "options": [
+                "Telah pergi",
+                "Telah makan",
+                "Telah menonton / melihat",
+                "Telah melakukan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "먹었어요",
+              "furiganaText": "meogeosseoyo",
+              "romajiText": "meogeosseoyo",
+              "audioText": "먹었어요",
+              "correctAnswer": "Telah makan",
+              "options": [
+                "Telah makan",
+                "Telah menonton / melihat",
+                "Telah melakukan",
+                "Telah pergi"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "갔어요": "Telah pergi",
+                "먹었어요": "Telah makan",
+                "봤어요": "Telah menonton / melihat",
+                "했어요": "Telah melakukan"
+              }
+            },
+            {
+              "id": "ko_topik1_u5_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Telah menonton / melihat':",
+              "promptId": "Pilih kata Korea yang berarti 'Telah menonton / melihat':",
+              "japaneseText": "___ (Telah menonton / melihat)",
+              "furiganaText": "",
+              "romajiText": "bwasseoyo",
+              "audioText": "봤어요",
+              "correctAnswer": "봤어요",
+              "options": [
+                "봤어요",
+                "갔어요",
+                "했어요",
+                "먹었어요"
+              ],
+              "hintEn": "Romanization: bwasseoyo",
+              "hintId": "Pelafalan: bwasseoyo"
+            },
+            {
+              "id": "ko_topik1_u5_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Sudah berolahraga\"",
+              "promptId": "Susun kalimat Korea untuk: \"Sudah berolahraga\"",
+              "japaneseText": "Sudah berolahraga",
+              "furiganaText": "",
+              "romajiText": "haesseoyo",
+              "audioText": "운동을 했어요",
+              "correctAnswer": "운동을 했어요",
+              "wordBank": [
+                "운동을",
+                "했어요",
+                "먹었어요",
+                "봤어요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "했어요",
+              "furiganaText": "haesseoyo",
+              "romajiText": "haesseoyo",
+              "audioText": "했어요",
+              "correctAnswer": "Telah melakukan",
+              "options": [
+                "Telah melakukan",
+                "Telah pergi",
+                "Telah makan",
+                "Telah menonton / melihat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u5_l2",
+          "orderIndex": 2,
+          "titleEn": "Weekend Plans",
+          "titleId": "Rencana Akhir Pekan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u5_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "주말",
+              "furiganaText": "jumal",
+              "romajiText": "jumal",
+              "audioText": "주말",
+              "correctAnswer": "Akhir pekan",
+              "options": [
+                "Akhir pekan",
+                "Film",
+                "Wisata / Perjalanan",
+                "Foto"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "영화",
+              "furiganaText": "yeonghwa",
+              "romajiText": "yeonghwa",
+              "audioText": "영화",
+              "correctAnswer": "Film",
+              "options": [
+                "Film",
+                "Wisata / Perjalanan",
+                "Foto",
+                "Akhir pekan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "주말": "Akhir pekan",
+                "영화": "Film",
+                "여행": "Wisata / Perjalanan",
+                "사진": "Foto"
+              }
+            },
+            {
+              "id": "ko_topik1_u5_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Wisata / Perjalanan':",
+              "promptId": "Pilih kata Korea yang berarti 'Wisata / Perjalanan':",
+              "japaneseText": "___ (Wisata / Perjalanan)",
+              "furiganaText": "",
+              "romajiText": "yeohaeng",
+              "audioText": "여행",
+              "correctAnswer": "여행",
+              "options": [
+                "여행",
+                "주말",
+                "사진",
+                "영화"
+              ],
+              "hintEn": "Romanization: yeohaeng",
+              "hintId": "Pelafalan: yeohaeng"
+            },
+            {
+              "id": "ko_topik1_u5_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Mengambil foto\"",
+              "promptId": "Susun kalimat Korea untuk: \"Mengambil foto\"",
+              "japaneseText": "Mengambil foto",
+              "furiganaText": "",
+              "romajiText": "sajin",
+              "audioText": "사진을 찍어요",
+              "correctAnswer": "사진을 찍어요",
+              "wordBank": [
+                "사진을",
+                "찍어요",
+                "영화",
+                "여행"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "사진",
+              "furiganaText": "sajin",
+              "romajiText": "sajin",
+              "audioText": "사진",
+              "correctAnswer": "Foto",
+              "options": [
+                "Foto",
+                "Akhir pekan",
+                "Film",
+                "Wisata / Perjalanan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u5_l3",
+          "orderIndex": 3,
+          "titleEn": "Hobbies & Likes",
+          "titleId": "Hobi & Kesukaan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u5_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "좋아해요",
+              "furiganaText": "joahaeyo",
+              "romajiText": "joahaeyo",
+              "audioText": "좋아해요",
+              "correctAnswer": "Suka",
+              "options": [
+                "Suka",
+                "Hobi",
+                "Lagu",
+                "Memasak / Masakan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "취미",
+              "furiganaText": "chwimi",
+              "romajiText": "chwimi",
+              "audioText": "취미",
+              "correctAnswer": "Hobi",
+              "options": [
+                "Hobi",
+                "Lagu",
+                "Memasak / Masakan",
+                "Suka"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "좋아해요": "Suka",
+                "취미": "Hobi",
+                "노래": "Lagu",
+                "요리": "Memasak / Masakan"
+              }
+            },
+            {
+              "id": "ko_topik1_u5_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Lagu':",
+              "promptId": "Pilih kata Korea yang berarti 'Lagu':",
+              "japaneseText": "___ (Lagu)",
+              "furiganaText": "",
+              "romajiText": "norae",
+              "audioText": "노래",
+              "correctAnswer": "노래",
+              "options": [
+                "노래",
+                "좋아해요",
+                "요리",
+                "취미"
+              ],
+              "hintEn": "Romanization: norae",
+              "hintId": "Pelafalan: norae"
+            },
+            {
+              "id": "ko_topik1_u5_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Belajar memasak\"",
+              "promptId": "Susun kalimat Korea untuk: \"Belajar memasak\"",
+              "japaneseText": "Belajar memasak",
+              "furiganaText": "",
+              "romajiText": "yori",
+              "audioText": "요리를 배워요",
+              "correctAnswer": "요리를 배워요",
+              "wordBank": [
+                "요리를",
+                "배워요",
+                "취미",
+                "노래"
+              ]
+            },
+            {
+              "id": "ko_topik1_u5_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "요리",
+              "furiganaText": "yori",
+              "romajiText": "yori",
+              "audioText": "요리",
+              "correctAnswer": "Memasak / Masakan",
+              "options": [
+                "Memasak / Masakan",
+                "Suka",
+                "Hobi",
+                "Lagu"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u6",
+      "orderIndex": 6,
+      "titleEn": "Unit 6: Shopping & Weather",
+      "titleId": "Unit 6: Belanja & Cuaca",
+      "descriptionEn": "Describe weather, seasons, and shop confidently.",
+      "descriptionId": "Deskripsikan cuaca, musim, dan berbelanja dengan percaya diri.",
+      "guidebookEn": "Korean has four distinct seasons: 봄 (spring), 여름 (summer), 가을 (autumn), 겨울 (winter).",
+      "guidebookId": "Korea punya empat musim: 봄 (semi), 여름 (panas), 가을 (gugur), 겨울 (dingin).",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "ko_topik1_u6_l1",
+          "orderIndex": 1,
+          "titleEn": "Weather Talk",
+          "titleId": "Membicarakan Cuaca",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u6_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "날씨",
+              "furiganaText": "nalssi",
+              "romajiText": "nalssi",
+              "audioText": "날씨",
+              "correctAnswer": "Cuaca",
+              "options": [
+                "Cuaca",
+                "Panas (cuaca)",
+                "Dingin (cuaca)",
+                "Turun hujan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "더워요",
+              "furiganaText": "deowoyo",
+              "romajiText": "deowoyo",
+              "audioText": "더워요",
+              "correctAnswer": "Panas (cuaca)",
+              "options": [
+                "Panas (cuaca)",
+                "Dingin (cuaca)",
+                "Turun hujan",
+                "Cuaca"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "날씨": "Cuaca",
+                "더워요": "Panas (cuaca)",
+                "추워요": "Dingin (cuaca)",
+                "비가 와요": "Turun hujan"
+              }
+            },
+            {
+              "id": "ko_topik1_u6_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Dingin (cuaca)':",
+              "promptId": "Pilih kata Korea yang berarti 'Dingin (cuaca)':",
+              "japaneseText": "___ (Dingin (cuaca))",
+              "furiganaText": "",
+              "romajiText": "chuwoyo",
+              "audioText": "추워요",
+              "correctAnswer": "추워요",
+              "options": [
+                "추워요",
+                "날씨",
+                "비가 와요",
+                "더워요"
+              ],
+              "hintEn": "Romanization: chuwoyo",
+              "hintId": "Pelafalan: chuwoyo"
+            },
+            {
+              "id": "ko_topik1_u6_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Sekarang sedang hujan\"",
+              "promptId": "Susun kalimat Korea untuk: \"Sekarang sedang hujan\"",
+              "japaneseText": "Sekarang sedang hujan",
+              "furiganaText": "",
+              "romajiText": "biga wayo",
+              "audioText": "지금 비가 와요",
+              "correctAnswer": "지금 비가 와요",
+              "wordBank": [
+                "지금",
+                "비가",
+                "와요",
+                "더워요",
+                "추워요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "비가 와요",
+              "furiganaText": "biga wayo",
+              "romajiText": "biga wayo",
+              "audioText": "비가 와요",
+              "correctAnswer": "Turun hujan",
+              "options": [
+                "Turun hujan",
+                "Cuaca",
+                "Panas (cuaca)",
+                "Dingin (cuaca)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u6_l2",
+          "orderIndex": 2,
+          "titleEn": "Four Seasons",
+          "titleId": "Empat Musim",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u6_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "봄",
+              "furiganaText": "bom",
+              "romajiText": "bom",
+              "audioText": "봄",
+              "correctAnswer": "Musim semi",
+              "options": [
+                "Musim semi",
+                "Musim panas",
+                "Musim gugur",
+                "Musim dingin"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "여름",
+              "furiganaText": "yeoreum",
+              "romajiText": "yeoreum",
+              "audioText": "여름",
+              "correctAnswer": "Musim panas",
+              "options": [
+                "Musim panas",
+                "Musim gugur",
+                "Musim dingin",
+                "Musim semi"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "봄": "Musim semi",
+                "여름": "Musim panas",
+                "가을": "Musim gugur",
+                "겨울": "Musim dingin"
+              }
+            },
+            {
+              "id": "ko_topik1_u6_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Musim gugur':",
+              "promptId": "Pilih kata Korea yang berarti 'Musim gugur':",
+              "japaneseText": "___ (Musim gugur)",
+              "furiganaText": "",
+              "romajiText": "gaeul",
+              "audioText": "가을",
+              "correctAnswer": "가을",
+              "options": [
+                "가을",
+                "봄",
+                "겨울",
+                "여름"
+              ],
+              "hintEn": "Romanization: gaeul",
+              "hintId": "Pelafalan: gaeul"
+            },
+            {
+              "id": "ko_topik1_u6_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Di musim dingin turun salju\"",
+              "promptId": "Susun kalimat Korea untuk: \"Di musim dingin turun salju\"",
+              "japaneseText": "Di musim dingin turun salju",
+              "furiganaText": "",
+              "romajiText": "gyeoul",
+              "audioText": "겨울에 눈이 와요",
+              "correctAnswer": "겨울에 눈이 와요",
+              "wordBank": [
+                "겨울에",
+                "눈이",
+                "와요",
+                "여름",
+                "가을"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "겨울",
+              "furiganaText": "gyeoul",
+              "romajiText": "gyeoul",
+              "audioText": "겨울",
+              "correctAnswer": "Musim dingin",
+              "options": [
+                "Musim dingin",
+                "Musim semi",
+                "Musim panas",
+                "Musim gugur"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u6_l3",
+          "orderIndex": 3,
+          "titleEn": "At the Store",
+          "titleId": "Di Toko",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u6_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What is the Indonesian meaning of this Korean expression?",
+              "promptId": "Apa arti bahasa Indonesia dari ungkapan Korea ini?",
+              "japaneseText": "비싸요",
+              "furiganaText": "bissayo",
+              "romajiText": "bissayo",
+              "audioText": "비싸요",
+              "correctAnswer": "Mahal",
+              "options": [
+                "Mahal",
+                "Murah",
+                "Kartu (pembayaran)",
+                "Boleh kurang harganya?"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the best Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia yang paling tepat:",
+              "japaneseText": "싸요",
+              "furiganaText": "ssayo",
+              "romajiText": "ssayo",
+              "audioText": "싸요",
+              "correctAnswer": "Murah",
+              "options": [
+                "Murah",
+                "Kartu (pembayaran)",
+                "Boleh kurang harganya?",
+                "Mahal"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "비싸요": "Mahal",
+                "싸요": "Murah",
+                "카드": "Kartu (pembayaran)",
+                "깎아 주세요": "Boleh kurang harganya?"
+              }
+            },
+            {
+              "id": "ko_topik1_u6_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the Korean word meaning 'Kartu (pembayaran)':",
+              "promptId": "Pilih kata Korea yang berarti 'Kartu (pembayaran)':",
+              "japaneseText": "___ (Kartu (pembayaran))",
+              "furiganaText": "",
+              "romajiText": "kadeu",
+              "audioText": "카드",
+              "correctAnswer": "카드",
+              "options": [
+                "카드",
+                "비싸요",
+                "깎아 주세요",
+                "싸요"
+              ],
+              "hintEn": "Romanization: kadeu",
+              "hintId": "Pelafalan: kadeu"
+            },
+            {
+              "id": "ko_topik1_u6_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the Korean sentence for: \"Boleh kurang sedikit?\"",
+              "promptId": "Susun kalimat Korea untuk: \"Boleh kurang sedikit?\"",
+              "japaneseText": "Boleh kurang sedikit?",
+              "furiganaText": "",
+              "romajiText": "kkakka juseyo",
+              "audioText": "조금만 깎아 주세요",
+              "correctAnswer": "조금만 깎아 주세요",
+              "wordBank": [
+                "조금만",
+                "깎아",
+                "주세요",
+                "싸요",
+                "카드"
+              ]
+            },
+            {
+              "id": "ko_topik1_u6_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Final check! What does this Korean word mean?",
+              "promptId": "Evaluasi akhir! Apa arti kata Korea ini?",
+              "japaneseText": "깎아 주세요",
+              "furiganaText": "kkakka juseyo",
+              "romajiText": "kkakka juseyo",
+              "audioText": "깎아 주세요",
+              "correctAnswer": "Boleh kurang harganya?",
+              "options": [
+                "Boleh kurang harganya?",
+                "Mahal",
+                "Murah",
+                "Kartu (pembayaran)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

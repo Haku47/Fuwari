@@ -47,12 +47,12 @@
               "furiganaText": "かつ",
               "romajiText": "shou / katsu",
               "audioText": "かつ",
-              "correctAnswer": "Win",
+              "correctAnswer": "Win / Menang",
               "options": [
-                "Win",
-                "Explain",
-                "Throw",
-                "Person in charge"
+                "Win / Menang",
+                "Explain / Menjelaskan",
+                "Throw / Melempar",
+                "Person in charge / Petugas"
               ],
               "targetKanji": "勝"
             },
@@ -127,10 +127,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "説": "Explain",
-                "報": "Report",
-                "連": "Connect",
-                "任": "Responsibility"
+                "説": "Explain / Menjelaskan",
+                "報": "Report / Laporan",
+                "連": "Connect / Menghubungkan",
+                "任": "Responsibility / Tugas"
               }
             },
             {
@@ -197,12 +197,12 @@
               "furiganaText": "あらわれる",
               "romajiText": "gen / arawareru",
               "audioText": "あらわれる",
-              "correctAnswer": "Present",
+              "correctAnswer": "Present / Sekarang",
               "options": [
-                "Discuss",
-                "Lively",
-                "Present",
-                "Blame"
+                "Discuss / Berdiskusi",
+                "Lively / Hidup",
+                "Present / Sekarang",
+                "Blame / Tanggung Jawab"
               ],
               "targetKanji": "現"
             },
@@ -277,10 +277,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "投": "Throw",
-                "説": "Explain",
-                "責": "Blame",
-                "義": "Righteousness"
+                "投": "Throw / Melempar",
+                "説": "Explain / Menjelaskan",
+                "責": "Blame / Tanggung Jawab",
+                "義": "Righteousness / Keadilan"
               }
             },
             {
@@ -332,12 +332,12 @@
               "furiganaText": "こわい",
               "romajiText": "fu / kowai",
               "audioText": "こわい",
-              "correctAnswer": "Scary",
+              "correctAnswer": "Scary / Takut",
               "options": [
-                "Reside",
-                "Scary",
+                "Reside / Tinggal",
+                "Scary / Takut",
                 "King",
-                "Accustomed"
+                "Accustomed / Terbiasa"
               ],
               "targetKanji": "怖"
             },
@@ -413,8 +413,8 @@
               "correctAnswer": "",
               "pairs": {
                 "易": "Divination",
-                "極": "Poles",
-                "責": "Blame",
+                "極": "Poles / Kutub",
+                "責": "Blame / Tanggung Jawab",
                 "王": "King"
               }
             },
@@ -638,7 +638,7 @@
                 "終わり": "akhir",
                 "覚悟": "kesiapan",
                 "解釈": "interpretasi",
-                "火災": "kebakaran besar, lautan api"
+                "火災": "Conflagration, huge fire / kebakaran besar, lautan api"
               }
             },
             {
@@ -670,12 +670,12 @@
               "furiganaText": "火災",
               "romajiText": "kazai",
               "audioText": "火災",
-              "correctAnswer": "kebakaran besar, lautan api",
+              "correctAnswer": "Conflagration, huge fire / kebakaran besar, lautan api",
               "options": [
                 "berdiam, bungkam",
                 "ngotot, membandel, keras kepala",
-                "kebakaran besar, lautan api",
-                "sungai"
+                "Conflagration, huge fire / kebakaran besar, lautan api",
+                "River / sungai"
               ]
             },
             {
@@ -758,7 +758,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "観光": "melihat pemandangan",
-                "完成": "selesai",
+                "完成": "Complete, Finish / selesai",
                 "逆": "kebalikan",
                 "救助": "berbentuk globe"
               }
@@ -794,7 +794,7 @@
               "audioText": "救助",
               "correctAnswer": "berbentuk globe",
               "options": [
-                "hilang, menjadi tidak ada",
+                "Disappear, vanish / hilang, menjadi tidak ada",
                 "Assurance, Clear, Confirm",
                 "Horse",
                 "berbentuk globe"
@@ -895,7 +895,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "欠点": "kelemahan",
-                "言語": "bahasa",
+                "言語": "Language, Word / bahasa",
                 "軍隊": "tentara militer",
                 "見解": "opini"
               }
@@ -933,7 +933,7 @@
               "options": [
                 "lemah lembut, halus",
                 "mendekatkan",
-                "suara",
+                "Voice / suara",
                 "opini"
               ]
             },
@@ -988,7 +988,7 @@
               "options": [
                 "Menghilangkan noda",
                 "kulit",
-                "Jari, Menunjuk",
+                "Finger, Point to / Jari, Menunjuk",
                 "pekerjaan (industri)"
               ]
             },
@@ -1021,7 +1021,7 @@
                 "参考": "referensi, konsultasi",
                 "効果": "efek",
                 "酒": "arak",
-                "校舎": "bangunan sekolah"
+                "校舎": "School building / bangunan sekolah"
               }
             },
             {
@@ -1053,12 +1053,12 @@
               "furiganaText": "校舎",
               "romajiText": "kousha",
               "audioText": "校舎",
-              "correctAnswer": "bangunan sekolah",
+              "correctAnswer": "School building / bangunan sekolah",
               "options": [
                 "Hari peringatan konstitusi",
-                "bangunan sekolah",
+                "School building / bangunan sekolah",
                 "memakai (untuk di kepala)",
-                "Sempurna, Lengkap"
+                "Perfect, Complete / Sempurna, Lengkap"
               ]
             },
             {
@@ -1108,7 +1108,7 @@
               "audioText": "実験",
               "correctAnswer": "percobaan",
               "options": [
-                "Menabung, Menyimpan",
+                "Savings, Store / Menabung, Menyimpan",
                 "percobaan",
                 "mengambil dan menukarnya",
                 "dasar"
@@ -1180,7 +1180,7 @@
                 "patah tulang",
                 "bidikan",
                 "beasiswa",
-                "Bersaing, Bertengkar"
+                "Contend, Dispute / Bersaing, Bertengkar"
               ]
             },
             {
@@ -1246,11 +1246,11 @@
               "furiganaText": "外出する",
               "romajiText": "gaishutsu",
               "audioText": "外出する",
-              "correctAnswer": "suru pergi keluar",
+              "correctAnswer": "Go out / suru pergi keluar",
               "options": [
                 "mengukur",
-                "suru pergi keluar",
-                "menarik",
+                "Go out / suru pergi keluar",
+                "Pull / menarik",
                 "percobaan"
               ]
             },
@@ -1401,7 +1401,7 @@
               "pairs": {
                 "嫌がる": "merasa tak suka",
                 "がっかりする": "suru mengecewakan, berkecil hati",
-                "減る": "berkurang",
+                "減る": "Decrease / berkurang",
                 "生やす": "menumbuhkan, memelihara"
               }
             },
@@ -1437,9 +1437,9 @@
               "correctAnswer": "menumbuhkan, memelihara",
               "options": [
                 "performas, eksekusi",
-                "Doktor, Luas",
+                "Doctor, Extensive / Doktor, Luas",
                 "menumbuhkan, memelihara",
-                "Batu"
+                "Stone / Batu"
               ]
             },
             {
@@ -1485,7 +1485,7 @@
               "correctAnswer": "suru menyambut",
               "options": [
                 "salam",
-                "menutup",
+                "Close, Shut / menutup",
                 "berbahagia, bahagia",
                 "suru menyambut"
               ]
@@ -1688,7 +1688,7 @@
               "options": [
                 "meruntuhkan, merobohkan",
                 "Injustice, Mistake, Negative",
-                "payah, tidak bagus",
+                "Poor, no good / payah, tidak bagus",
                 "Account, Narrative, Scribe"
               ]
             },
@@ -1734,7 +1734,7 @@
               "correctAnswer": "1.      melihat ke bawa, 2. merendahkan",
               "options": [
                 "1.      melihat ke bawa, 2. merendahkan",
-                "Kamu",
+                "You, Ruler / Kamu",
                 "Number in a series, Turn",
                 "kedai kecil"
               ]
@@ -1765,7 +1765,7 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "学ぶ": "belajar",
+                "学ぶ": "Study, Learn / belajar",
                 "巻く": "melilit, menggulung, membalut",
                 "鳴る": "berbunyi, berdering",
                 "撫でる": "menelus, membelai"
@@ -1886,7 +1886,7 @@
               "pairs": {
                 "乗せる": "menaikkan (ke dalam kendaraan)",
                 "降ろす": "menurunkan (dari kendaraan)",
-                "乗り換える": "berganti/bertukar (kereta/kendaraan)",
+                "乗り換える": "Transfer (trains/vehicles) / berganti/bertukar (kereta/kendaraan)",
                 "散歩する": "suru jalan-jalan"
               }
             },
@@ -1986,7 +1986,7 @@
               "audioText": "制限する",
               "correctAnswer": "suru membatasi",
               "options": [
-                "Bintang",
+                "Star / Bintang",
                 "membusuk",
                 "suru membatasi",
                 "menyesakkan"
@@ -2019,7 +2019,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "しめる": "mengencangkan, memasang",
-                "進学する": "suru melanjutkan sekolah",
+                "進学する": "Advance to higher education / suru melanjutkan sekolah",
                 "揃える": "1.      menyetarakan, 2",
                 "承認する": "suru menyetujui, mengaprove"
               }
@@ -2107,7 +2107,7 @@
                 "suru berlatih",
                 "Acreage, Amass, Contents",
                 "menabuk, mengetuk",
-                "sehat"
+                "Healthy / sehat"
               ]
             },
             {
@@ -2137,8 +2137,8 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "対する": "suru terhadap",
-                "取り上げる": "mengambil",
-                "立つ": "berdiri",
+                "取り上げる": "Take / mengambil",
+                "立つ": "Stand / berdiri",
                 "高まる": "meninggi, naik, bertambah"
               }
             },
@@ -2222,11 +2222,11 @@
               "furiganaText": "包む",
               "romajiText": "tutsumu",
               "audioText": "包む",
-              "correctAnswer": "membungkus",
+              "correctAnswer": "Wrap, Pack / membungkus",
               "options": [
                 "suru mengadopsi, menggunakan (mesin)",
-                "membungkus",
-                "suka",
+                "Wrap, Pack / membungkus",
+                "Like, Fond / suka",
                 "suru memilih"
               ]
             },
@@ -2362,7 +2362,7 @@
               "options": [
                 "out, keluar",
                 "coklat",
-                "Bersaing, Bertengkar",
+                "Contend, Dispute / Bersaing, Bertengkar",
                 "posisi"
               ]
             },
@@ -2512,7 +2512,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "丸い": "bulat",
-                "下らない": "membosankan, tidak bermutu",
+                "下らない": "Boring, trivial / membosankan, tidak bermutu",
                 "眩しい": "menyilaukan",
                 "憎らしい": "penuh kebencian, menjijikan"
               }
@@ -2549,8 +2549,8 @@
               "correctAnswer": "penuh kebencian, menjijikan",
               "options": [
                 "penuh kebencian, menjijikan",
-                "hitam",
-                "Menggantung, Menelepon",
+                "Black / hitam",
+                "Hang, Call / Menggantung, Menelepon",
                 "kena"
               ]
             },
@@ -2600,7 +2600,7 @@
                 "mudah",
                 "mengalirkan",
                 "siang hari",
-                "Seluruh, Semua"
+                "Whole, All / Seluruh, Semua"
               ]
             },
             {
@@ -2631,7 +2631,7 @@
               "pairs": {
                 "切ない": "menyesakkan",
                 "豊か": "kaya, berlimpah",
-                "美しい": "elok, cantik, indah",
+                "美しい": "Graceful, beautiful / elok, cantik, indah",
                 "凄い": "hebat"
               }
             },
@@ -2769,7 +2769,7 @@
               "pairs": {
                 "下手": "payah",
                 "必要": "perlu",
-                "不自由": "tidak bebas",
+                "不自由": "Restricted, inconvenient / tidak bebas",
                 "不正": "ketidakadilan"
               }
             },
@@ -2857,7 +2857,7 @@
               "correctAnswer": "mungkin",
               "options": [
                 "mungkin",
-                "suru menentang, tidak setuju",
+                "Oppose, disagree / suru menentang, tidak setuju",
                 "suru bertepuk tangan",
                 "Quiet"
               ]
@@ -2978,7 +2978,7 @@
               "audioText": "適切",
               "correctAnswer": "relevan",
               "options": [
-                "Berbeda, Salah",
+                "Differ, Wrong / Berbeda, Salah",
                 "relevan",
                 "cuti",
                 "cara baca kunyomi"
@@ -3112,7 +3112,7 @@
               "audioText": "展覧会",
               "correctAnswer": "Pameran",
               "options": [
-                "Kerja Sama",
+                "Cooperate / Kerja Sama",
                 "percobaan",
                 "Bahagia",
                 "Pameran"
@@ -3144,10 +3144,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "光": "Cahaya, Bersinar",
-                "相": "Saling, Penampilan",
+                "光": "Light, Shine / Cahaya, Bersinar",
+                "相": "Mutual, Appearance / Saling, Penampilan",
                 "思想": "ideologi",
-                "満": "Penuh"
+                "満": "Full / Penuh"
               }
             },
             {
@@ -3179,11 +3179,11 @@
               "furiganaText": "みちる",
               "romajiText": "man / michiru",
               "audioText": "満",
-              "correctAnswer": "Penuh",
+              "correctAnswer": "Full / Penuh",
               "options": [
                 "menyatu, terkumpul, terangkum",
-                "Sekitar, Keliling",
-                "Penuh",
+                "Circumference, Surroundings / Sekitar, Keliling",
+                "Full / Penuh",
                 "suru menekankan, menegaskan"
               ]
             },
@@ -3234,11 +3234,11 @@
               "furiganaText": "ケン",
               "romajiText": "ken",
               "audioText": "件",
-              "correctAnswer": "Kasus, Perkara",
+              "correctAnswer": "Affair, Case / Kasus, Perkara",
               "options": [
-                "Kasus, Perkara",
+                "Affair, Case / Kasus, Perkara",
                 "menyisakan",
-                "Hukum, Metode",
+                "Law, Method / Hukum, Metode",
                 "betul, baik"
               ]
             },
@@ -3268,10 +3268,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "宿": "Penginapan",
-                "内": "Dalam",
+                "宿": "Inn, Lodging / Penginapan",
+                "内": "Inside, Within / Dalam",
                 "丸い": "Bulat",
-                "整": "Merapikan, Mengatur"
+                "整": "Organize, Arrange / Merapikan, Mengatur"
               }
             },
             {
@@ -3303,11 +3303,11 @@
               "furiganaText": "ととのえる",
               "romajiText": "sei / totonoeru",
               "audioText": "整",
-              "correctAnswer": "Merapikan, Mengatur",
+              "correctAnswer": "Organize, Arrange / Merapikan, Mengatur",
               "options": [
                 "hancur",
                 "suru melampirkan",
-                "Merapikan, Mengatur",
+                "Organize, Arrange / Merapikan, Mengatur",
                 "mengendurkan, melepas"
               ]
             },
@@ -3364,9 +3364,9 @@
               "correctAnswer": "Mesin jual otomatis",
               "options": [
                 "Mesin jual otomatis",
-                "Paling",
+                "Utmost, Most / Paling",
                 "suru rugi",
-                "Mencegah, Melindungi"
+                "Prevent, Defend / Mencegah, Melindungi"
               ]
             },
             {
@@ -3435,7 +3435,7 @@
                 "mengedit",
                 "Banish, Emit, Fire",
                 "suru melintasi",
-                "Menunjukkan"
+                "Show, Indicate / Menunjukkan"
               ]
             },
             {

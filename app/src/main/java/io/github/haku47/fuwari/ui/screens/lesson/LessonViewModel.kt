@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.model.Exercise
@@ -27,6 +28,7 @@ data class LessonFeedback(
 
 @Immutable
 data class LessonUiState(
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val lessonId: String = "",
     val lessonTitle: String = "",
     val isLoading: Boolean = true,
@@ -71,12 +73,23 @@ class LessonViewModel(
         viewModelScope.launch {
             val prefs = preferencesRepository.preferencesFlow.first()
             val progress = progressRepository.observeProgress().first()
-            val isId = prefs.language == AppLanguage.ID
+            val isId = prefs.activeCourse.isIndonesianUi
+            val preferIdContent: Boolean? = when (prefs.activeCourse) {
+                LearningCourse.JAPANESE -> false
+                LearningCourse.JAPANESE_ID -> true
+                else -> null
+            }
+
+            val resolvedRefillTrack = if (prefs.activeCourse.tracks.any { it.first == progress.currentJlpt }) {
+                progress.currentJlpt
+            } else {
+                prefs.activeCourse.tracks.first().first
+            }
 
             val exercises = if (isRefillDrill) {
-                curriculumRepository.getRefillDrillExercises(progress.currentJlpt, 5)
+                curriculumRepository.getRefillDrillExercises(resolvedRefillTrack, 5, preferIdContent)
             } else {
-                curriculumRepository.getExercisesForLesson(lessonId)
+                curriculumRepository.getExercisesForLesson(lessonId, preferIdContent)
             }
 
             val title = if (isRefillDrill) {
@@ -87,6 +100,7 @@ class LessonViewModel(
 
             _uiState.update {
                 it.copy(
+                    activeCourse = prefs.activeCourse,
                     lessonTitle = title,
                     isLoading = false,
                     isIndonesian = isId,

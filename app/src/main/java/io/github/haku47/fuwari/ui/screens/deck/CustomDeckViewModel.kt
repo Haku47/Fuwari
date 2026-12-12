@@ -7,6 +7,7 @@ import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
 import io.github.haku47.fuwari.data.model.CustomDeckDto
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.CustomDeckRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.persistentListOf
@@ -46,7 +47,7 @@ class CustomDeckViewModel(
         statusMessageFlow
     ) { decks, prefs, selectedId, message ->
         CustomDeckUiState(
-            isIndonesian = prefs.language == AppLanguage.ID,
+            isIndonesian = prefs.activeCourse.isIndonesianUi,
             deafFriendlyMode = prefs.deafFriendlyMode,
             decks = decks.toImmutableList(),
             selectedDeckId = selectedId,

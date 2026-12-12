@@ -138,4 +138,30 @@ class AssetIntegrityTest {
             assertTrue(s.dokkaiQuiz.isNotEmpty(), "Story ${s.id} has no Dokkai quiz")
         }
     }
+
+    @Test
+    fun englishJavaneseAndKoreanCourseDatasetsParseCleanly() {
+        val dir = File(assetsDir(), "curriculum")
+        val tracks = listOf(
+            "en_a1", "en_a2", "en_b1",
+            "jv_ngoko", "jv_krama", "jv_aksara",
+            "ko_hangul", "ko_topik1", "ko_topik2"
+        )
+        val seenIds = mutableSetOf<String>()
+        for (track in tracks) {
+            val file = File(dir, "${track}_curriculum.json")
+            assertTrue(file.exists(), "Missing ${file.name}")
+            val pack = json.decodeFromString<CurriculumPackDto>(file.readText())
+            assertEquals(track.uppercase(), pack.jlptLevel)
+            assertTrue(pack.units.size >= 6, "${file.name} should have at least 6 units")
+            pack.units.forEach { u ->
+                assertTrue(seenIds.add(u.id), "Duplicate unit id: ${u.id}")
+                assertTrue(u.lessons.size >= 3, "Unit ${u.id} should have at least 3 lessons")
+                u.lessons.forEach { l ->
+                    assertTrue(seenIds.add(l.id), "Duplicate lesson id: ${l.id}")
+                    assertTrue(l.exercises.size >= 6, "Lesson ${l.id} should have at least 6 exercises")
+                }
+            }
+        }
+    }
 }

@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Pedestal Shadow -->
+    <path
+        android:fillColor="#831843"
+        android:pathData="M22,60 L50,60 C52,60 53,61.5 53,63.5 L53,65 C53,66.5 51.5,68 49.5,68 L22.5,68 C20.5,68 19,66.5 19,65 L19,63.5 C19,61.5 20,60 22,60 Z" />
+    <!-- Pedestal Top -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M24,57 L48,57 C50,57 51,58.2 51,60 L51,62 C51,63.2 49.5,64 48,64 L24,64 C22.5,64 21,63.2 21,62 L21,60 C21,58.2 22,57 24,57 Z" />
+    <!-- Stem -->
+    <path
+        android:fillColor="#BE185D"
+        android:pathData="M31,49 L41,49 L43,58 L29,58 Z" />
+    <!-- Outer Crest -->
+    <path
+        android:fillColor="#DB2777"
+        android:pathData="M36,6 L54,13 L59,30 L50,47 L36,53 L22,47 L13,30 L18,13 Z" />
+    <!-- Inner Crest -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M36,10 L50,16 L54,30 L47,44 L36,49 L25,44 L18,30 L22,16 Z" />
+    <!-- Highlight Facet -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M36,10 L22,16 L18,30 L25,44 L36,49 Z" />
+    <!-- Sakura 5-Petal Motif -->
+    <path
+        android:fillColor="#FFF1F2"
+        android:pathData="M36,18 C39,18 40.5,22 38,25 C42,23.5 46,26 44.5,29.5 C43.5,31.8 40,32 38,30 C41,33 39.5,38 36,37 C32.5,38 31,33 34,30 C32,32 28.5,31.8 27.5,29.5 C26,26 30,23.5 34,25 C31.5,22 33,18 36,18 Z" />
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M36,26.5 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+</vector>

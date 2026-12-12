@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import io.github.haku47.fuwari.domain.model.UnitItem
@@ -26,6 +27,7 @@ import kotlinx.coroutines.launch
 
 @Immutable
 data class LearningPathUiState(
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val currentJlpt: String = "N5",
     val streakDays: Int = 0,
     val totalXp: Int = 0,
@@ -34,6 +36,7 @@ data class LearningPathUiState(
     val isIndonesian: Boolean = false,
     val units: ImmutableList<UnitItem> = persistentListOf(),
     val guidebookUnit: UnitItem? = null,
+    val showCourseSwitcher: Boolean = false,
     val showJlptSwitcher: Boolean = false,
     val showPlacementTest: Boolean = false,
     val placementQuestions: ImmutableList<PlacementQuestion> = persistentListOf()
@@ -48,6 +51,7 @@ class LearningPathViewModel(
 
     private val progressFlow = progressRepository.observeProgress()
     private val guidebookUnitFlow = MutableStateFlow<UnitItem?>(null)
+    private val showCourseSwitcherFlow = MutableStateFlow(false)
     private val showJlptSwitcherFlow = MutableStateFlow(false)
     private val showPlacementTestFlow = MutableStateFlow(false)
 
@@ -69,6 +73,7 @@ class LearningPathViewModel(
         preferencesRepository.preferencesFlow,
         unitsFlow,
         guidebookUnitFlow,
+        showCourseSwitcherFlow,
         showJlptSwitcherFlow,
         showPlacementTestFlow
     ) { values ->
@@ -77,18 +82,21 @@ class LearningPathViewModel(
         @Suppress("UNCHECKED_CAST")
         val units = values[2] as ImmutableList<UnitItem>
         val guidebookUnit = values[3] as UnitItem?
-        val showSwitcher = values[4] as Boolean
-        val showPlacement = values[5] as Boolean
+        val showCourse = values[4] as Boolean
+        val showSwitcher = values[5] as Boolean
+        val showPlacement = values[6] as Boolean
 
         LearningPathUiState(
+            activeCourse = prefs.activeCourse,
             currentJlpt = progress.currentJlpt,
             streakDays = progress.streakDays,
             totalXp = progress.totalXp,
             hearts = progress.hearts,
             zenMode = prefs.zenMode,
-            isIndonesian = prefs.language == AppLanguage.ID,
+            isIndonesian = prefs.activeCourse.isIndonesianUi,
             units = units,
             guidebookUnit = guidebookUnit,
+            showCourseSwitcher = showCourse,
             showJlptSwitcher = showSwitcher,
             showPlacementTest = showPlacement,
             placementQuestions = placementTestEngine.getQuestions().toImmutableList()
@@ -98,6 +106,19 @@ class LearningPathViewModel(
         started = SharingStarted.WhileSubscribed(5000),
         initialValue = LearningPathUiState()
     )
+
+    fun switchCourse(course: LearningCourse) {
+        viewModelScope.launch {
+            preferencesRepository.setActiveCourse(course)
+            curriculumRepository.ensureLevelLoaded(course.defaultTrack)
+            progressRepository.switchJlptLevel(course.defaultTrack)
+            showCourseSwitcherFlow.value = false
+        }
+    }
+
+    fun setShowCourseSwitcher(show: Boolean) {
+        showCourseSwitcherFlow.value = show
+    }
 
     fun switchJlptLevel(level: String) {
         viewModelScope.launch {

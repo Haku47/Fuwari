@@ -23,6 +23,7 @@ import kotlinx.coroutines.launch
 data class SplashUiState(
     val isAppReady: Boolean = false,
     val isLoggedIn: Boolean = false,
+    val streakDays: Int = 0,
     val progress: Float = 0.15f,
     val statusLabel: String = "Preparing Fuwari..."
 )
@@ -63,7 +64,15 @@ class SplashViewModel(
 
             val loggedIn = authRepository.getCurrentUserSnapshot() != null
             awaitAll(taskA, taskB, taskC)
-            _uiState.update { it.copy(progress = 1.0f, isLoggedIn = loggedIn, isAppReady = true) }
+            val currentStreak = progressRepository.observeProgress().first().streakDays
+            _uiState.update {
+                it.copy(
+                    progress = 1.0f,
+                    isLoggedIn = loggedIn,
+                    streakDays = currentStreak,
+                    isAppReady = true
+                )
+            }
         }
     }
 }

@@ -8,6 +8,7 @@ import io.github.haku47.fuwari.core.stroke.StrokeSensitivity
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.AuthRepository
 import io.github.haku47.fuwari.data.repository.JapaneseFontScale
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.ThemeMode
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
@@ -23,6 +24,7 @@ import kotlinx.coroutines.launch
 
 @Immutable
 data class ProfileUiState(
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val displayName: String = "Fuwari Learner",
     val avatarColorHex: String = "#1CB0F6",
     val currentJlpt: String = "N5",
@@ -67,6 +69,7 @@ class ProfileViewModel(
         backupMessageFlow
     ) { progress, masteryCount, activityMap, prefs, message ->
         ProfileUiState(
+            activeCourse = prefs.activeCourse,
             displayName = progress.displayName,
             avatarColorHex = progress.avatarColorHex,
             currentJlpt = progress.currentJlpt,
@@ -74,7 +77,7 @@ class ProfileViewModel(
             streakDays = progress.streakDays,
             completedLessonsCount = progress.completedLessonIds.size,
             kanjiMasteredCount = masteryCount,
-            jlptProgressMap = computeJlptProgress(progress.completedLessonIds),
+            jlptProgressMap = computeCourseProgress(prefs.activeCourse, progress.completedLessonIds),
             streakHistoryEpochDays = progress.streakHistoryEpochDays.toImmutableList(),
             dailyActivityMap = activityMap,
             themeMode = prefs.themeMode,
@@ -95,7 +98,7 @@ class ProfileViewModel(
         )
     }.stateIn(
         scope = viewModelScope,
-        started = SharingStarted.WhileSubscribed(5000),
+        started = SharingStarted.Eagerly,
         initialValue = ProfileUiState()
     )
 
@@ -195,10 +198,33 @@ class ProfileViewModel(
         }
     }
 
-    private fun computeJlptProgress(completedLessonIds: List<String>): Map<String, Float> {
-        val totals = mapOf("N5" to 31, "N4" to 31, "N3" to 27, "N2" to 27, "N1" to 27)
-        return totals.mapValues { (level, total) ->
-            val prefix = "${level.lowercase()}_"
+    private fun computeCourseProgress(course: LearningCourse, completedLessonIds: List<String>): Map<String, Float> {
+        val totals: Map<String, Pair<String, Int>> = when (course) {
+            LearningCourse.JAPANESE, LearningCourse.JAPANESE_ID -> mapOf(
+                "N5" to ("n5_" to 31),
+                "N4" to ("n4_" to 31),
+                "N3" to ("n3_" to 27),
+                "N2" to ("n2_" to 27),
+                "N1" to ("n1_" to 27)
+            )
+            LearningCourse.ENGLISH -> mapOf(
+                "EN_A1" to ("en_a1_" to 18),
+                "EN_A2" to ("en_a2_" to 18),
+                "EN_B1" to ("en_b1_" to 18)
+            )
+            LearningCourse.JAVANESE -> mapOf(
+                "JV_NGOKO" to ("jv_ng_" to 18),
+                "JV_KRAMA" to ("jv_kr_" to 18),
+                "JV_AKSARA" to ("jv_ak_" to 18)
+            )
+            LearningCourse.KOREAN -> mapOf(
+                "KO_HANGUL" to ("ko_hangul_" to 18),
+                "KO_TOPIK1" to ("ko_topik1_" to 18),
+                "KO_TOPIK2" to ("ko_topik2_" to 18)
+            )
+        }
+        return totals.mapValues { (_, pair) ->
+            val (prefix, total) = pair
             val done = completedLessonIds.count { it.startsWith(prefix) }
             (done.toFloat() / total.toFloat()).coerceIn(0f, 1f)
         }

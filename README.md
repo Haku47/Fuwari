@@ -1,8 +1,8 @@
 # Fuwari
 
-> **Weightless Japanese Learning • 100% Free & Offline**
+> **Weightless Multi-Language Learning • 100% Free & Offline**
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar bahasa Jepang bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung akun komunitas lokal (Login, Daftar, Lupa Password) maupun mode Tamu offline dengan isolasi progres per akun, lengkap dengan kurikulum JLPT N5–N1, 2.393 Kanji (100% Jōyō Kanji) & 92 Kana, SRS SM-2, pengingat lokal, serta Home Screen Widget.
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar multi-bahasa bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung **5 kursus bahasa offline** (**Japanese from English**, **Japanese from Indonesian**, **English from Indonesian**, **Basa Jawa from Indonesian**, dan **Korean from Indonesian** — total **101 Unit, 305 Pelajaran, & 1.843 Soal**), 2.393 Kanji (100% Jōyō Kanji) & 92 Kana dengan goresan KanjiVG, Lab Aksara Jawa (Hanacaraka), Lab Hangul Korea, Lab Fonetik Inggris, Healthy Dojo Leaderboard, Dojo Shop open-source, SRS SM-2, pengingat lokal, serta Home Screen Widget.
 
 ---
 
@@ -11,13 +11,20 @@
 - **100% Offline & Local Community Auth**
   - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, Mode Tamu, & Logout) dengan isolasi progres per akun.
   - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`, v2 dengan `MIGRATION_1_2` eksplisit) dan *seed versioning* via `DataStore`.
-- **Kurikulum JLPT N5 – N1 Lengkap & Japanese Chapter Scroll**
-  - Jalur belajar bergaya **Japanese Chapter Scroll** (`LearningPathScreen`: stempel bab `第1章–第10章`, *Quick JLPT Bar* `N5–N1`, kartu *Continue Study*, dan daftar pelajaran vertikal rapi) mencakup **47 Unit, 143 Pelajaran & 871 Soal** (`N5` & `N4`: 31 pelajaran/level; `N3`–`N1`: 27 pelajaran/level, minimal 3 pelajaran di setiap Unit 1–9 dan 6 variasi soal termasuk latihan menulis goresan KanjiVG) serta mode **Legendary**.
-  - **Placement Test** (`PlacementTestEngine`) untuk langsung menempatkan pengguna ke level yang sesuai.
-- **Lab Aksara, Pencarian FTS & Kanvas Goresan**
-  - Eksplorasi **92 Kana** (Hiragana & Katakana) dan **2.393 Kanji** (mencakup **100% Jōyō Kanji resmi Jepang** + ekstra JLPT N5–N1) (`AksaraScreen`).
-  - Pencarian cepat menggunakan **Room Full-Text Search (FTS)** (`KanjiFtsEntity`) dengan filter tab aktif, level JLPT, radikal, dan **Bookmark**.
-  - Detail karakter (`KanjiDetailSheet`) dilengkapi kanvas latihan menulis (`FuwariStrokeCanvas`), parser SVG (`SvgPathParser`), pengaturan sensitivitas goresan (*Ketat / Normal / Santai*) di `StrokeValidator`, umpan balik haptik, serta tombol speaker TTS per bacaan (*Onyomi*/*Kunyomi*) & contoh kata (*compounds*).
+- **Multi-Language Course Switcher (5 Kursus Offline) & Jalur *Tobi-ishi* (飛び石)**
+  - **5 Kursus Bebas Pilih:** **Japanese (from English — 100% EN)**, **Japanese (from Indonesian — 100% ID)**, **English (CEFR A1–B1 dari Indonesia)**, **Basa Jawa (Ngoko, Krama Inggil & Aksara Jawa)**, dan **Korean (Hangul, TOPIK I & TOPIK II)** — total **101 Unit, 305 Pelajaran, & 1.843 Soal** offline tanpa paywall.
+  - **Top Slide-Down Course Switcher & Full-Screen Course Catalog:** Panel dropdown bendera + skor kursus di bawah `FuwariTopStatsBar` serta katalog layar penuh (`+ Courses`) dengan bahasa antarmuka yang otomatis menyesuaikan kursus aktif.
+  - **Alur Onboarding 3-Tahap:** Animated Splash Screen → Social Status Screen (`FREE` / `ZEN` / `FREEZE ×N`) → Welcome Course Picker sebelum Login/Register.
+  - Jalur belajar zig-zag batu taman Jepang **Tobi-ishi (飛び石)** lengkap dengan **Placement Test** (`PlacementTestEngine`) dan mode **Legendary**.
+- **Lab Multi-Aksara, Pencarian FTS & Kanvas Goresan**
+  - Otomatis beradaptasi sesuai kursus aktif (termasuk ikon tab bawah dinamis):
+    - **Japanese Script Lab:** **92 Kana** + **2.393 Kanji** (100% Jōyō Kanji resmi Jepang) dengan pencarian FTS, filter radikal/bookmark, kanvas goresan KanjiVG (`FuwariStrokeCanvas`), sensitivitas goresan, haptik, & TTS per bacaan.
+    - **Javanese Script Lab:** 20 *Carakan Hanacaraka* (`ꦲ–ꦔ`), *Sandhangan*, & *Angka Jawa* (`꧐–꧙`).
+    - **Korean Hangul Lab:** 19 Konsonan (`ㄱ–ㅉ`), 15 Vokal (`ㅏ–ㅢ`), & Frasa inti TOPIK.
+    - **English Phonetics & Phrase Lab:** Frasa CEFR A1–B1 lengkap dengan transkripsi IPA & contoh kalimat.
+- **Healthy Dojo Leaderboard (8 Dojo Crests) & Open-Source Dojo Shop**
+  - **8 Lencana *Fuwari Dojo Crests* Kustom** (*Shiro → Sakura → Seiji Jade → Fuji Indigo → Akane Torii → Kitsune Gold → Murasaki Royal → Sumi Master*) dengan carousel horizontal, bendera kursus per anggota, **anti-farming cap 150 XP/hari**, **Zero Demotion**, dan tombol apresiasi ❤️.
+  - **Fuwari Dojo Shop (Tap 💎 XP di Top Bar):** Peti harian (*Early Bird* & *Night Owl*), status gratis **Freeze Domination Shield** (otomatis tiap 5 hari streak), *power-up* gratis permanen (`0 💎`), dan penukaran kode komunitas offline.
 - **Dojo Latihan, SRS (SM-2), Custom Flashcard Deck & Mode Listening / Dikte**
   - Penjadwalan ulasan kartu otomatis menggunakan algoritma **SuperMemo-2** (`Sm2SrsCalculator`) dan bank evaluasi kesalahan (`MistakeEntity`).
   - **Custom Flashcard Deck (Lokal):** Buat dek kartu pribadi, review *flip-card*, ekspor JSON, serta impor JSON atau **CSV/TSV (Anki)**, dilengkapi indikator visual **Pitch Accent** (*Heiban, Atamadaka, Nakadaka, Odaka*).
@@ -40,7 +47,7 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.3.5` (`versionCode = 14`) |
+| **Versi** | `1.4.0` (`versionCode = 15`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
 | **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |
@@ -61,7 +68,7 @@ Fuwari/
 │   └── src/
 │       ├── main/
 │       │   ├── assets/
-│       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5_curriculum.json)
+│       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5), EN (a1..b1), JV (ngoko/krama/aksara), & KR (hangul/topik1/topik2)
 │       │   │   ├── jft_ssw/      # Paket JFT-Basic A2, 6 bidang SSW & Mensetsu (jft_ssw_pack.json)
 │       │   │   ├── kanji/        # Data 2.393 Kanji (100% Jōyō + JLPT N1–N5) & 92 kana_strokes.json
 │       │   │   └── stories/      # 4 cerita rakyat N5–N3 & Dokkai (folktales_pack.json)
@@ -109,7 +116,7 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 
 - [Implementation Guide](./docs/implementation.md) — Detail arsitektur, database Room, algoritma SM-2, dan struktur modul.
 - [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur (`v1.0.1`–`v2.0.0`, termasuk rencana detail `v1.5.0`–`v1.9.0`).
-- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.0.9`).
+- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.4.0`).
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
 
 ---
@@ -118,3 +125,5 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 
 - Data Kanji JLPT N5–N1 dilengkapi menggunakan dataset [jlpt_kanji_json_msgpack](https://github.com/christianytan/jlpt_kanji_json_msgpack) / [kanjiapi.dev](https://kanjiapi.dev/) yang bersumber dari file kamus **EDICT** & **KANJIDIC** milik *Electronic Dictionary Research and Development Group (EDRDG)* serta daftar JLPT dari Jonathan Waller.
 - Data urutan goresan (*stroke order SVG*) untuk seluruh 92 Kana dan 2.393 Kanji bersumber dari proyek [KanjiVG](https://kanjivg.tagaini.net/) oleh Ulrich Apel (lisensi **Creative Commons Attribution-ShareAlike 3.0**).
+- Data kosakata CEFR Bahasa Inggris–Indonesia, Basa Jawa (*Ngoko/Krama/Hanacaraka* Unicode `U+A980–U+A9DF`), dan Bahasa Korea (*Hangul* Unicode `U+AC00–U+D7AF`, *NIKL Revised Romanization*, & TOPIK publik) bersumber dari koleksi leksikal open-source **Wiktionary** & **Unicode Consortium** (CC-BY-SA 4.0 / Public Domain).
+- Referensi kosakata **Bahasa Inggris CEFR A1–B1** dan **Basa Jawa (Ngoko, Krama Inggil, & Aksara Jawa Hanacaraka Unicode `U+A980–U+A9DF`)** dikurasi menggunakan sumber terbuka Wiktionary & Unicode Consortium (**CC-BY-SA 4.0 / Unicode License v3**).

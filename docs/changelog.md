@@ -5,7 +5,23 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Audio Native Offline opsional, Referensi Tata Bahasa (*Bunpou Reference*), & Simulasi Mini-Moshi (`v1.4.0`).
+- Audio Native Offline opsional, Referensi Tata Bahasa (*Bunpou Reference*), & Simulasi Mini-Moshi (`v1.4.5` / `v1.5.0`).
+
+---
+
+## [1.4.0] - 2026-12-12
+
+### Added
+- **Multi-Language Course Switcher (5 Kursus Offline):** Pemisahan penuh **Japanese (from English — 100% EN tanpa kebocoran Bahasa Indonesia)** dan **Japanese (from Indonesian — 100% ID lengkap di soal, Kana Lab, Stories, & JFT/SSW)**, ditambah **English (CEFR A1–B1)**, **Basa Jawa (Ngoko, Krama Inggil & Aksara Jawa)**, dan **Korean (Hangul, TOPIK I & TOPIK II)** — total **101 Unit, 305 Pelajaran, & 1.843 Soal** offline!
+- **Top Slide-Down Course Switcher & Full-Screen Course Catalog (`CourseSwitcherOverlay.kt`):** Panel dropdown langsung di bawah `FuwariTopStatsBar` lengkap dengan sub-flag bahasa pengantar, kartu skor kursus, jalur spesial offline, serta route layar penuh `COURSE_CATALOG` tanpa navigasi bawah.
+- **Bahasa Korea Offline (`ko_hangul`, `ko_topik1`, `ko_topik2` + `KoreanHangulLabScreen`):** 18 unit, 54 pelajaran, 324 soal, Lab Hangul (19 Konsonan, 15 Vokal, & Frasa TOPIK), bendera Taegeukgi (`ic_flag_kr`), ikon tab bawah `한` (`ic_nav_kr_lab`), serta validasi otomatis di `AssetIntegrityTest`.
+- **Remake Healthy Dojo Leaderboard (8 Custom Fuwari Dojo Crests):** Carousel lencana horizontal (*Shiro → Sakura → Seiji → Fuji → Akane → Kitsune → Murasaki → Sumi Master*), baris anggota lega dengan medali Top 3, bendera kursus (`JP`/`EN`/`JV`/`KR`), anti-farming cap 150 XP/hari, dan 1-tap ❤️.
+- **Open-Source Fuwari Dojo Shop (`DojoShopDialog.kt` & route `DOJO_SHOP`):** Akses lewat tap 💎 XP di Top Bar berisi Hero Open-Source, Peti Harian (*Early Bird* & *Night Owl*), status gratis **Freeze Shield**, *power-ups* `0 💎`, dan penukaran kode komunitas offline.
+- **Alur Onboarding 3-Tahap (`MainActivity.kt` & `OnboardingFlowScreens.kt`):** Animated Splash Screen → Social Status Screen (`FREE` / `ZEN` / `FREEZE ×N`) → Welcome Course Picker sebelum Login/Register.
+
+### Changed
+- **Bahasa Antarmuka Dinamis per Kursus:** Menghapus saklar manual *Interface Language* di Settings — seluruh antarmuka kini otomatis mengikuti bahasa pengantar kursus aktif (`LearningCourse.isIndonesianUi`).
+- **Konsistensi UI & Perbaikan Lintas Layar:** Eliminasi *flash* `Script Lab` saat berpindah tab (`SharingStarted.Eagerly` + sinkronisasi `activeCourse` di `FuwariNavGraph`), penyeragaman tinggi tombol *PairMatching* (`62.dp`), *SentenceBuilder* (`48.dp`), dan *MultipleChoice* (`56.dp`) di `LessonScreen`, serta penyelarasan posisi maskot awan di jalur *Tobi-ishi* (`LearningPathScreen`).
 
 ---
 

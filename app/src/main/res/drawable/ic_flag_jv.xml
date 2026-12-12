@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+
+    <!-- Deep Javanese Batik Indigo & Sogan Brown Base -->
+    <path
+        android:fillColor="#3B2314"
+        android:strokeColor="#F4C430"
+        android:strokeWidth="1.0"
+        android:pathData="M4,1 L24,1 C25.7,1 27,2.3 27,4 L27,16 C27,17.7 25.7,19 24,19 L4,19 C2.3,19 1,17.7 1,16 L1,4 C1,2.3 2.3,1 4,1 Z" />
+
+    <!-- Stylized Gold Gunungan (Javanese Wayang Emblem) -->
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M14,3.5 L20.5,14.5 L18.5,16.5 L9.5,16.5 L7.5,14.5 Z" />
+    <path
+        android:fillColor="#3B2314"
+        android:pathData="M14,7.5 L16.8,13.5 L11.2,13.5 Z" />
+</vector>

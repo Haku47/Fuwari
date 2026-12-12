@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+
+    <!-- Rounded White Flag Base -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.0"
+        android:pathData="M4,1 L24,1 C25.7,1 27,2.3 27,4 L27,16 C27,17.7 25.7,19 24,19 L4,19 C2.3,19 1,17.7 1,16 L1,4 C1,2.3 2.3,1 4,1 Z" />
+
+    <!-- Crimson Hinomaru Sun -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M14,5 A5,5 0 1,1 14,15 A5,5 0 1,1 14,5 Z" />
+</vector>

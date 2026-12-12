@@ -61,12 +61,12 @@
               "furiganaText": "はなす",
               "romajiText": "wa / hanasu",
               "audioText": "はなす",
-              "correctAnswer": "Speak",
+              "correctAnswer": "Speak / Berbicara",
               "options": [
-                "Speak",
-                "Map",
-                "Eat",
-                "Member"
+                "Speak / Berbicara",
+                "Map / Peta",
+                "Eat / Makan",
+                "Member / Anggota"
               ],
               "targetKanji": "話"
             },
@@ -191,12 +191,12 @@
               "furiganaText": "のむ",
               "romajiText": "in / nomu",
               "audioText": "のむ",
-              "correctAnswer": "Drink",
+              "correctAnswer": "Drink / Minum",
               "options": [
-                "Institution",
-                "Drink",
-                "Read",
-                "Shop"
+                "Institution / Institusi",
+                "Drink / Minum",
+                "Read / Membaca",
+                "Shop / Toko"
               ],
               "targetKanji": "飲"
             },
@@ -271,10 +271,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "家": "House",
-                "社": "Company",
-                "図": "Map",
-                "犬": "Dog"
+                "家": "House / Rumah",
+                "社": "Company / Perusahaan",
+                "図": "Map / Peta",
+                "犬": "Dog / Anjing"
               }
             },
             {
@@ -322,12 +322,12 @@
               "furiganaText": "シツ",
               "romajiText": "shitsu",
               "audioText": "シツ",
-              "correctAnswer": "Quality",
+              "correctAnswer": "Quality / Kualitas",
               "options": [
-                "Quality",
-                "Member",
-                "Meal",
-                "Gather"
+                "Quality / Kualitas",
+                "Member / Anggota",
+                "Meal / Nasi",
+                "Gather / Berkumpul"
               ],
               "targetKanji": "質"
             },
@@ -402,10 +402,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "作": "Make",
-                "明": "Bright",
-                "計": "Plan",
-                "冬": "Winter"
+                "作": "Make / Membuat",
+                "明": "Bright / Terang",
+                "計": "Plan / Merencanakan",
+                "冬": "Winter / Musim Dingin"
               }
             },
             {
@@ -483,12 +483,12 @@
               "furiganaText": "かんがえる",
               "romajiText": "kou / kangaeru",
               "audioText": "かんがえる",
-              "correctAnswer": "Consider",
+              "correctAnswer": "Consider / Memikirkan",
               "options": [
-                "Consider",
-                "Electricity",
-                "Older brother",
-                "Exertion"
+                "Consider / Memikirkan",
+                "Electricity / Listrik",
+                "Older brother / Kakak laki-laki",
+                "Exertion / Usaha"
               ],
               "targetKanji": "考"
             },
@@ -563,10 +563,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "勉": "Exertion",
-                "問": "Question",
-                "電": "Electricity",
-                "兄": "Older brother"
+                "勉": "Exertion / Usaha",
+                "問": "Question / Pertanyaan",
+                "電": "Electricity / Listrik",
+                "兄": "Older brother / Kakak laki-laki"
               }
             },
             {
@@ -615,12 +615,12 @@
               "furiganaText": "なつ",
               "romajiText": "ka / natsu",
               "audioText": "なつ",
-              "correctAnswer": "Summer",
+              "correctAnswer": "Summer / Musim Panas",
               "options": [
-                "Roof",
-                "Weak",
-                "Summer",
-                "Bright"
+                "Roof / Atap",
+                "Weak / Lemah",
+                "Summer / Musim Panas",
+                "Bright / Terang"
               ],
               "targetKanji": "夏"
             },
@@ -695,10 +695,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "家": "House",
-                "世": "World",
-                "好": "Like",
-                "暗": "Dark"
+                "家": "House / Rumah",
+                "世": "World / Dunia",
+                "好": "Like / Suka",
+                "暗": "Dark / Gelap"
               }
             },
             {
@@ -747,12 +747,12 @@
               "furiganaText": "カン",
               "romajiText": "kan",
               "audioText": "カン",
-              "correctAnswer": "China",
+              "correctAnswer": "China / Tiongkok",
               "options": [
-                "Walk",
-                "China",
-                "Private",
-                "Village"
+                "Walk / Berjalan",
+                "China / Tiongkok",
+                "Private / Saya",
+                "Village / Desa"
               ],
               "targetKanji": "漢"
             },
@@ -827,10 +827,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "町": "Town",
-                "借": "Borrow",
-                "書": "Write",
-                "理": "Reason"
+                "町": "Town / Kota Kecil",
+                "借": "Borrow / Meminjam",
+                "書": "Write / Menulis",
+                "理": "Reason / Alasan"
               }
             },
             {
@@ -894,7 +894,7 @@
               "options": [
                 "届きます Sampai (barang)",
                 "3 火曜日 Hari selasa minggu ke 3",
-                "Cepat-cepat matikan api",
+                "Quickly put out the fire / Cepat-cepat matikan api",
                 "Sarung tangan"
               ]
             },
@@ -961,10 +961,10 @@
               "audioText": "ふるしんぶん",
               "correctAnswer": "Koran bekas",
               "options": [
-                "Cepat-cepat matikan api",
+                "Quickly put out the fire / Cepat-cepat matikan api",
                 "Koran bekas",
                 "Menjepit",
-                "Air panas"
+                "Hot water / Air panas"
               ]
             },
             {
@@ -1010,10 +1010,10 @@
               "furiganaText": "みずあらい",
               "romajiText": "mizuarai",
               "audioText": "みずあらい",
-              "correctAnswer": "Mencuci",
+              "correctAnswer": "Wash / Mencuci",
               "options": [
                 "Binatang peliharaan",
-                "Mencuci",
+                "Wash / Mencuci",
                 "Umur",
                 "Kantor cabang"
               ]
@@ -1083,7 +1083,7 @@
               "options": [
                 "Upacara hari dewasa",
                 "Besuk, menengok orang sakit",
-                "Tenggelam",
+                "Sink, Submerge / Tenggelam",
                 "Mesin penjual otomatis"
               ]
             },
@@ -1168,7 +1168,7 @@
                 "人気": "Popularitas",
                 "しばらく": "Sementara,sementara waktu,sebentar",
                 "ちょっとおねがいがある": "Ada sedikit permintaan",
-                "味": "Rasa"
+                "味": "Taste, Flavor / Rasa"
               }
             },
             {
@@ -1200,11 +1200,11 @@
               "furiganaText": "あじ",
               "romajiText": "aji",
               "audioText": "あじ",
-              "correctAnswer": "Rasa",
+              "correctAnswer": "Taste, Flavor / Rasa",
               "options": [
                 "Bahan,material",
                 "打ちます Mengirim (telegram)",
-                "Rasa",
+                "Taste, Flavor / Rasa",
                 "Festival bintang"
               ]
             },
@@ -1275,7 +1275,7 @@
                 "Lauk pauk",
                 "Kaleng",
                 "Jatuh,roboh",
-                "Batu"
+                "Stone / Batu"
               ]
             },
             {
@@ -1389,11 +1389,11 @@
               "furiganaText": "いやな",
               "romajiText": "iyana",
               "audioText": "いやな",
-              "correctAnswer": "Tidak suka",
+              "correctAnswer": "Dislike / Tidak suka",
               "options": [
                 "Melakukan (bentuk hormat します)",
                 "Dimanapun",
-                "Tidak suka",
+                "Dislike / Tidak suka",
                 "Keju"
               ]
             },
@@ -1424,7 +1424,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "しまいます": "Memasukkan, menyimpan",
-                "植えます": "Menanam",
+                "植えます": "Plant / Menanam",
                 "前から２列目": "Baris ke 2 dari depan (barisan orang)",
                 "ほど": "Kira-kira"
               }
@@ -1514,7 +1514,7 @@
                 "Seni",
                 "Bertemu (bentuk merendah あいます)",
                 "Ucapan",
-                "Menanam"
+                "Plant / Menanam"
               ]
             },
             {
@@ -1544,7 +1544,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "結婚式": "Upacara perkawinan",
-                "美しい": "Indah",
+                "美しい": "Beautiful / Indah",
                 "専門": "Bidang keilmuan",
                 "空": "Langit"
               }
@@ -1645,7 +1645,7 @@
               "options": [
                 "Sedudah, setelah",
                 "Beristirahat",
-                "Air mata",
+                "Tears / Air mata",
                 "Membawa sial"
               ]
             },
@@ -1712,7 +1712,7 @@
               "audioText": "しっぱいします",
               "correctAnswer": "失敗します Mengalami kegagalan /gagal",
               "options": [
-                "Menciptakan",
+                "Genesis, Create / Menciptakan",
                 "Payah ya. Gawat",
                 "掛けます Mengunci",
                 "失敗します Mengalami kegagalan /gagal"
@@ -1886,10 +1886,10 @@
               "furiganaText": "しろ",
               "romajiText": "shiro",
               "audioText": "しろ",
-              "correctAnswer": "Putih",
+              "correctAnswer": "White / Putih",
               "options": [
                 "Truk",
-                "Putih",
+                "White / Putih",
                 "Sampah yang dapat dibakar",
                 "Hasil, tanda prestasi"
               ]
@@ -2044,7 +2044,7 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "方": "Orang",
+                "方": "Person / Orang",
                 "丸": "Lingkaran",
                 "（が）": "咲きます Mekar (bunga)",
                 "それなら": "Kalau begitu"
@@ -2181,7 +2181,7 @@
               "pairs": {
                 "カルシウム": "Kalsium",
                 "あまりうんどうしない": "Kurang berolahraga",
-                "すききらいがない": "Tidak pilih-pilih makanan",
+                "すききらいがない": "Not a picky eater / Tidak pilih-pilih makanan",
                 "かなり": "Lumayan, agak"
               }
             },
@@ -2429,7 +2429,7 @@
                 "年中行事": "Acara tahunan di jepang",
                 "大好きな": "Suka sekali",
                 "姉妹": "Saudara perempuan",
-                "お正月": "Tahun baru"
+                "お正月": "New Year / Tahun baru"
               }
             },
             {
@@ -2461,12 +2461,12 @@
               "furiganaText": "おしょうがつ",
               "romajiText": "oshougatsu",
               "audioText": "おしょうがつ",
-              "correctAnswer": "Tahun baru",
+              "correctAnswer": "New Year / Tahun baru",
               "options": [
                 "Penakut, berjiwa lemah",
-                "Tahun baru",
+                "New Year / Tahun baru",
                 "Bibi (orang lain)",
-                "Burung"
+                "Bird / Burung"
               ]
             },
             {
@@ -2524,10 +2524,10 @@
               "furiganaText": "かなしい",
               "romajiText": "kanashii",
               "audioText": "かなしい",
-              "correctAnswer": "Sedih",
+              "correctAnswer": "Sad / Sedih",
               "options": [
-                "Sedih",
-                "Tolong buat seperti ----",
+                "Sad / Sedih",
+                "Please make it like... / Tolong buat seperti ----",
                 "Pusat pelayanan gas",
                 "Membajak"
               ]
@@ -2716,7 +2716,7 @@
               "options": [
                 "Segitiga",
                 "Teknik",
-                "Tenggelam",
+                "Sink, Submerge / Tenggelam",
                 "付きます Ada"
               ]
             },
@@ -2761,7 +2761,7 @@
               "audioText": "りく",
               "correctAnswer": "Daratan",
               "options": [
-                "Peralatan, fasilitas",
+                "Equipment, facilities / Peralatan, fasilitas",
                 "Keadaan",
                 "Banyak berjalan kaki",
                 "Daratan"
@@ -2794,7 +2794,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "親切にします": "Bersikap ramah",
-                "お年玉": "Hadiah uang di tahun baru",
+                "お年玉": "New Year's money gift / Hadiah uang di tahun baru",
                 "お城": "Kastil, istana",
                 "指輪": "Cincin"
               }
@@ -2905,7 +2905,7 @@
                 "Merebus",
                 "Pembuka botol",
                 "Akhirnya",
-                "Tidak pilih-pilih makanan"
+                "Not a picky eater / Tidak pilih-pilih makanan"
               ]
             },
             {
@@ -2935,7 +2935,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "消す": "Menghapus",
-                "石": "Batu",
+                "石": "Stone / Batu",
                 "平和": "Damai",
                 "混ぜます": "Mencampur"
               }
@@ -3174,7 +3174,7 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "半分": "Setengah",
+                "半分": "Half / Setengah",
                 "洋食": "Makanan barat",
                 "細かい": "Kecil, receh",
                 "三つ編み": "Kepang tiga"
@@ -3274,7 +3274,7 @@
               "options": [
                 "Meminta",
                 "Menentukan",
-                "Pilih-pilih makanan",
+                "Picky eater / Pilih-pilih makanan",
                 "Menghilangkan noda"
               ]
             },
@@ -3305,7 +3305,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "うまくいきます": "Berhasil dengan baik",
-                "すばやくひのしまつ": "Cepat-cepat matikan api",
+                "すばやくひのしまつ": "Quickly put out the fire / Cepat-cepat matikan api",
                 "信じます": "Percaya",
                 "もぐる": "Berlindung"
               }
@@ -3342,7 +3342,7 @@
               "correctAnswer": "Berlindung",
               "options": [
                 "Pintu keluar",
-                "Tidak ada halangan",
+                "No problem / Available / Tidak ada halangan",
                 "Berlindung",
                 "Pintu masuk"
               ]
@@ -3461,7 +3461,7 @@
               "correctAnswer": "Pengetahuan",
               "options": [
                 "Pengetahuan",
-                "Panas lembab",
+                "Hot and humid / Panas lembab",
                 "Berawan dan hujan di beberapa tempat",
                 "Piramida"
               ]
@@ -3544,7 +3544,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "長生きします": "Berumur panjang",
-                "救急車": "Mobil ambulans",
+                "救急車": "Ambulance / Mobil ambulans",
                 "鳴る": "Petir menggelegar",
                 "女性": "Wanita"
               }
@@ -3581,7 +3581,7 @@
               "correctAnswer": "Wanita",
               "options": [
                 "Membiarkan begitu saja",
-                "Tanah",
+                "Soil, Earth / Tanah",
                 "Wanita",
                 "Pelanggaran parkir"
               ]
@@ -3675,7 +3675,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "サーカス": "Sirkus",
-                "生徒": "Murid",
+                "生徒": "Student / Murid",
                 "スケジュール": "Jadwal,rencana,daftar",
                 "とらえます": "Berkesan"
               }
@@ -3714,7 +3714,7 @@
                 "- kali",
                 "Berkesan",
                 "Jadwal",
-                "Barat"
+                "West / Barat"
               ]
             },
             {
@@ -3760,12 +3760,12 @@
               "furiganaText": "おたく",
               "romajiText": "otaku",
               "audioText": "おたく",
-              "correctAnswer": "Rumah",
+              "correctAnswer": "House / Home / Rumah",
               "options": [
                 "Lagi pula",
                 "Bidang keilmuan",
-                "Rumah",
-                "Sering minum-minuman keras"
+                "House / Home / Rumah",
+                "Heavy drinker / Sering minum-minuman keras"
               ]
             },
             {
@@ -3832,7 +3832,7 @@
               "correctAnswer": "Melakukan (bentuk hormat します)",
               "options": [
                 "Melakukan (bentuk hormat します)",
-                "Lembaran/buku petunjuk",
+                "Instruction manual / Lembaran/buku petunjuk",
                 "Lari maraton",
                 "Hanya"
               ]
@@ -3879,7 +3879,7 @@
               "correctAnswer": "Masa",
               "options": [
                 "Dengan bebas",
-                "Upacara minum teh",
+                "Tea ceremony / Upacara minum teh",
                 "Frankurt",
                 "Masa"
               ]
@@ -3947,7 +3947,7 @@
               "audioText": "おめにかかります",
               "correctAnswer": "Bertemu (bentuk merendah あいます)",
               "options": [
-                "Tempat",
+                "Place / Tempat",
                 "Merepotkan",
                 "Menjadi mendung",
                 "Bertemu (bentuk merendah あいます)"

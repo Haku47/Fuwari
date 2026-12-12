@@ -2,6 +2,7 @@ package io.github.haku47.fuwari.ui.navigation
 
 object FuwariRoutes {
     const val SPLASH = "splash"
+    const val WELCOME = "welcome"
     const val AUTH = "auth"
     const val PATH = "tab_path"
     const val AKSARA = "tab_aksara"
@@ -13,6 +14,8 @@ object FuwariRoutes {
     const val CUSTOM_DECKS = "custom_decks"
     const val JFT_SSW = "jft_ssw"
     const val STORIES = "stories"
+    const val COURSE_CATALOG = "course_catalog"
+    const val DOJO_SHOP = "dojo_shop"
     const val LESSON = "lesson/{lessonId}?refill={refill}"
 
     fun lesson(lessonId: String, isRefill: Boolean = false): String =

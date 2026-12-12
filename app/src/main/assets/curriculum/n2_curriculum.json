@@ -45,12 +45,12 @@
               "furiganaText": "ハン",
               "romajiText": "han",
               "audioText": "ハン",
-              "correctAnswer": "Judge",
+              "correctAnswer": "Judge / Menilai",
               "options": [
-                "Judge",
-                "Pass through",
-                "Elephant",
-                "Performance"
+                "Judge / Menilai",
+                "Pass through / Melalui",
+                "Elephant / Gajah",
+                "Performance / Pertunjukan"
               ],
               "targetKanji": "判"
             },
@@ -125,10 +125,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "解": "Solve",
-                "術": "Art",
-                "勢": "Force",
-                "限": "Limit"
+                "解": "Solve / Memecahkan",
+                "術": "Art / Seni",
+                "勢": "Force / Kekuatan",
+                "限": "Limit / Batas"
               }
             },
             {
@@ -189,12 +189,12 @@
               "furiganaText": "かぎる",
               "romajiText": "gen / kagiru",
               "audioText": "かぎる",
-              "correctAnswer": "Limit",
+              "correctAnswer": "Limit / Batas",
               "options": [
-                "Lean",
-                "Attitude",
-                "Limit",
-                "Sense"
+                "Lean / Cenderung",
+                "Attitude / Sikap",
+                "Limit / Batas",
+                "Sense / Pikiran"
               ],
               "targetKanji": "限"
             },
@@ -269,10 +269,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "念": "Sense",
-                "招": "Beckon",
-                "印": "Stamp",
-                "準": "Standard"
+                "念": "Sense / Pikiran",
+                "招": "Beckon / Mengundang",
+                "印": "Stamp / Cap",
+                "準": "Standard / Standar"
               }
             },
             {
@@ -404,9 +404,9 @@
               "correctAnswer": "",
               "pairs": {
                 "賢": "Cleverness",
-                "厚": "Thick",
-                "並": "Row",
-                "令": "Orders"
+                "厚": "Thick / Tebal",
+                "並": "Row / Berbaris",
+                "令": "Orders / Perintah"
               }
             },
             {
@@ -464,10 +464,10 @@
               "audioText": "手術",
               "correctAnswer": "Operasi medis",
               "options": [
-                "Panas lembab",
+                "Hot and humid / Panas lembab",
                 "Membersihkan",
                 "Operasi medis",
-                "Tanda, Triliun"
+                "Portent, Trillion / Tanda, Triliun"
               ]
             },
             {
@@ -497,9 +497,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "解決": "Penyelesaian",
-                "算": "Menghitung",
+                "算": "Calculate, Abacus / Menghitung",
                 "交通": "Lalu lintas",
-                "企": "Merencanakan, Berusaha"
+                "企": "Plan, Undertake / Merencanakan, Berusaha"
               }
             },
             {
@@ -531,9 +531,9 @@
               "furiganaText": "くわだてる",
               "romajiText": "ki",
               "audioText": "企",
-              "correctAnswer": "Merencanakan, Berusaha",
+              "correctAnswer": "Plan, Undertake / Merencanakan, Berusaha",
               "options": [
-                "Merencanakan, Berusaha",
+                "Plan, Undertake / Merencanakan, Berusaha",
                 "Brush, Sweep",
                 "Circle, Counter for wheels and flowers, Link",
                 "Association, Club, Lecture"
@@ -579,12 +579,12 @@
               "furiganaText": "いきおい",
               "romajiText": "sei / ikioi",
               "audioText": "勢",
-              "correctAnswer": "Kekuatan, Momentum",
+              "correctAnswer": "Force, Energy / Kekuatan, Momentum",
               "options": [
                 "Botol",
                 "beasiswa",
-                "Kekuatan, Momentum",
-                "～Buah (benda yang kecil)"
+                "Force, Energy / Kekuatan, Momentum",
+                "Counter for small objects / ～Buah (benda yang kecil)"
               ]
             },
             {
@@ -614,7 +614,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "製造": "Manufaktur",
-                "評": "Evaluasi, Komentar",
+                "評": "Evaluate, Comment / Evaluasi, Komentar",
                 "文芸": "Film kesusastraan",
                 "招待": "Undangan"
               }
@@ -652,8 +652,8 @@
               "options": [
                 "Badge, Chapter, Composition",
                 "Undangan",
-                "Harta karun",
-                "Meninggal, Hilang"
+                "Treasure / Harta karun",
+                "Deceased, Perish / Meninggal, Hilang"
               ]
             },
             {
@@ -707,7 +707,7 @@
               "options": [
                 "Thread",
                 "Tanda panah",
-                "Bertanya (sopan), Berkunjung",
+                "Pay respects, Visit, Ask / Bertanya (sopan), Berkunjung",
                 "kapas"
               ]
             },
@@ -737,9 +737,9 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "印": "Cap, Tanda",
+                "印": "Stamp, Mark / Cap, Tanda",
                 "傾向": "kecenderungan",
-                "具": "Alat, Bahan",
+                "具": "Tool, Ingredient / Alat, Bahan",
                 "基本": "dasar"
               }
             },
@@ -776,8 +776,8 @@
               "options": [
                 "Pertanian",
                 "dasar",
-                "Memecahkan, Mengerti",
-                "Kelompok, Organisasi"
+                "Solve, Understand / Memecahkan, Mengerti",
+                "Group, Association / Kelompok, Organisasi"
               ]
             },
             {
@@ -840,12 +840,12 @@
               "furiganaText": "かわ",
               "romajiText": "kaku / kawa",
               "audioText": "革",
-              "correctAnswer": "Kulit, Reformasi",
+              "correctAnswer": "Leather, Reform / Kulit, Reformasi",
               "options": [
                 "Primbon, ramalan zodiak",
-                "Hadiah kecil yang diberikan orang tua dan",
+                "Small gift from elders / Hadiah kecil yang diberikan orang tua dan",
                 "Rise up",
-                "Kulit, Reformasi"
+                "Leather, Reform / Kulit, Reformasi"
               ]
             },
             {
@@ -875,9 +875,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "新設（な）": "Baik hati",
-                "創": "Menciptakan",
+                "創": "Genesis, Create / Menciptakan",
                 "改善": "perbaikan, penyempurnaan",
-                "健康保険証": "Kartu asuransi kesehatan"
+                "健康保険証": "Health insurance card / Kartu asuransi kesehatan"
               }
             },
             {
@@ -909,12 +909,12 @@
               "furiganaText": "けんこうほけんしょう",
               "romajiText": "けんこうほけんしょう",
               "audioText": "健康保険証",
-              "correctAnswer": "Kartu asuransi kesehatan",
+              "correctAnswer": "Health insurance card / Kartu asuransi kesehatan",
               "options": [
-                "Memperpanjang, Menunda",
+                "Prolong, Extend / Memperpanjang, Menunda",
                 "mengandung",
-                "Kartu asuransi kesehatan",
-                "sungai"
+                "Health insurance card / Kartu asuransi kesehatan",
+                "River / sungai"
               ]
             },
             {
@@ -961,7 +961,7 @@
               "options": [
                 "Urutan",
                 "Asbak",
-                "Lulus",
+                "Graduate, Soldier / Lulus",
                 "Pos udara"
               ]
             },
@@ -991,10 +991,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "影": "Bayangan, Pengaruh",
+                "影": "Shadow, Influence / Bayangan, Pengaruh",
                 "処理": "pengolahan",
                 "戦争": "Film peperangan",
-                "針": "Jarum, Kebijakan"
+                "針": "Needle, Policy / Jarum, Kebijakan"
               }
             },
             {
@@ -1026,10 +1026,10 @@
               "furiganaText": "はり",
               "romajiText": "shin / hari",
               "audioText": "針",
-              "correctAnswer": "Jarum, Kebijakan",
+              "correctAnswer": "Needle, Policy / Jarum, Kebijakan",
               "options": [
-                "Jarum, Kebijakan",
-                "Drama, Teater",
+                "Needle, Policy / Jarum, Kebijakan",
+                "Drama, Play / Drama, Teater",
                 "publikasi",
                 "Kantor imigrasi"
               ]
@@ -1082,11 +1082,11 @@
               "furiganaText": "ビ",
               "romajiText": "bi",
               "audioText": "微",
-              "correctAnswer": "Sedikit, Halus",
+              "correctAnswer": "Delicate, Slight / Sedikit, Halus",
               "options": [
-                "Menilai, Stempel",
+                "Judge, Stamp / Menilai, Stempel",
                 "sumpit",
-                "Sedikit, Halus",
+                "Delicate, Slight / Sedikit, Halus",
                 "raksasa"
               ]
             },
@@ -1118,8 +1118,8 @@
               "pairs": {
                 "濃い": "Kental (rasa), tua (warna)",
                 "延期": "penundaan",
-                "膨": "Membengkak, Mengembang",
-                "豊": "Melimpah, Kaya"
+                "膨": "Swell, Expand / Membengkak, Mengembang",
+                "豊": "Bountiful, Rich / Melimpah, Kaya"
               }
             },
             {
@@ -1151,12 +1151,12 @@
               "furiganaText": "ゆたか",
               "romajiText": "hou / yutaka",
               "audioText": "豊",
-              "correctAnswer": "Melimpah, Kaya",
+              "correctAnswer": "Bountiful, Rich / Melimpah, Kaya",
               "options": [
                 "Announce, Conflict, Contact",
-                "Alat, Bahan",
-                "Ekor (hewan)",
-                "Melimpah, Kaya"
+                "Tool, Ingredient / Alat, Bahan",
+                "Equal, Counter for animals / Ekor (hewan)",
+                "Bountiful, Rich / Melimpah, Kaya"
               ]
             },
             {
@@ -1219,12 +1219,12 @@
               "furiganaText": "はし",
               "romajiText": "tan / hashi",
               "audioText": "端",
-              "correctAnswer": "Ujung, Tepi",
+              "correctAnswer": "Edge, Origin / Ujung, Tepi",
               "options": [
                 "Counter for houses, Door, Door radical (no. 63)",
                 "Cipher, Nothing, Overflow",
-                "Ujung, Tepi",
-                "Luar angkasa"
+                "Edge, Origin / Ujung, Tepi",
+                "Mid-air, Space / Luar angkasa"
               ]
             },
             {
@@ -1253,10 +1253,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "奥": "Bagian Dalam, Pedalaman",
-                "均": "Rata, Seimbang",
-                "劇": "Drama, Teater",
-                "域": "Wilayah, Area"
+                "奥": "Heart, Interior / Bagian Dalam, Pedalaman",
+                "均": "Level, Average / Rata, Seimbang",
+                "劇": "Drama, Play / Drama, Teater",
+                "域": "Range, Region / Wilayah, Area"
               }
             },
             {
@@ -1288,10 +1288,10 @@
               "furiganaText": "イキ",
               "romajiText": "iki",
               "audioText": "域",
-              "correctAnswer": "Wilayah, Area",
+              "correctAnswer": "Range, Region / Wilayah, Area",
               "options": [
-                "Wilayah, Area",
-                "Ujung, Tepi",
+                "Range, Region / Wilayah, Area",
+                "Edge, Origin / Ujung, Tepi",
                 "Botol",
                 "Dilarang merokok"
               ]
@@ -1338,12 +1338,12 @@
               "furiganaText": "カイ",
               "romajiText": "kai",
               "audioText": "介",
-              "correctAnswer": "Perantara, Memperkenalkan",
+              "correctAnswer": "Jammed in, Mediate / Perantara, Memperkenalkan",
               "options": [
                 "Penampilan",
                 "kandidat",
-                "Perantara, Memperkenalkan",
-                "Ada, Mengetahui"
+                "Jammed in, Mediate / Perantara, Memperkenalkan",
+                "Exist, Suppose / Ada, Mengetahui"
               ]
             },
             {
@@ -1372,10 +1372,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "お諸王月": "Tahun baru",
+                "お諸王月": "New Year / Tahun baru",
                 "徹底": "tuntas, ketuntasan",
-                "了": "Selesai",
-                "乱": "Kacau, Berantakan"
+                "了": "Complete, Finish / Selesai",
+                "乱": "Riot, Disorder / Kacau, Berantakan"
               }
             },
             {
@@ -1407,9 +1407,9 @@
               "furiganaText": "みだれる",
               "romajiText": "ran / midareru",
               "audioText": "乱",
-              "correctAnswer": "Kacau, Berantakan",
+              "correctAnswer": "Riot, Disorder / Kacau, Berantakan",
               "options": [
-                "Kacau, Berantakan",
+                "Riot, Disorder / Kacau, Berantakan",
                 "Kantor polisi",
                 "talang",
                 "Bear, Carry, Raise"
@@ -1464,7 +1464,7 @@
                 "mengenakan, memakai (untuk kaki)",
                 "iklim",
                 "tajam",
-                "Iklim, Kandidat"
+                "Climate, Season, Candidate / Iklim, Kandidat"
               ]
             },
             {
@@ -1496,7 +1496,7 @@
                 "お香典": "Uang yang diberikan kepada keluarga yang",
                 "倒れます": "Jatuh,roboh",
                 "冒険": "petualangan",
-                "冒": "Mengambil risiko"
+                "冒": "Risk, Dare / Mengambil risiko"
               }
             },
             {
@@ -1528,12 +1528,12 @@
               "furiganaText": "おかす",
               "romajiText": "bou",
               "audioText": "冒",
-              "correctAnswer": "Mengambil risiko",
+              "correctAnswer": "Risk, Dare / Mengambil risiko",
               "options": [
                 "Angle, Antlers, Corner",
-                "Peralatan olahraga",
-                "Segel, Amplop",
-                "Mengambil risiko"
+                "Sports equipment / Peralatan olahraga",
+                "Seal, Closing / Segel, Amplop",
+                "Risk, Dare / Mengambil risiko"
               ]
             },
             {
@@ -1594,12 +1594,12 @@
               "furiganaText": "すすめる",
               "romajiText": "kan / susumeru",
               "audioText": "勧",
-              "correctAnswer": "Menyarankan, Mengajak",
+              "correctAnswer": "Persuade, Recommend / Menyarankan, Mengajak",
               "options": [
-                "Total, Umum",
+                "General, Whole / Total, Umum",
                 "Ashes, Cremate, Puckery juice",
-                "Menyarankan, Mengajak",
-                "Miskin"
+                "Persuade, Recommend / Menyarankan, Mengajak",
+                "Poor / Miskin"
               ]
             },
             {
@@ -1628,10 +1628,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "卒業祝い": "Hadiah yang diberikan kepada anak yang",
-                "名刺": "Kartu nama",
-                "双": "Pasang, Ganda",
-                "占": "Menempati, Meramal"
+                "卒業祝い": "Celebration gift for a child / Hadiah yang diberikan kepada anak yang",
+                "名刺": "Business card / Kartu nama",
+                "双": "Pair, Set / Pasang, Ganda",
+                "占": "Fortune-telling, Occupy / Menempati, Meramal"
               }
             },
             {
@@ -1663,12 +1663,12 @@
               "furiganaText": "しめる",
               "romajiText": "sen / shimeru",
               "audioText": "占",
-              "correctAnswer": "Menempati, Meramal",
+              "correctAnswer": "Fortune-telling, Occupy / Menempati, Meramal",
               "options": [
-                "Jarum, Kebijakan",
+                "Needle, Policy / Jarum, Kebijakan",
                 "Musim",
-                "Individu, Satuan",
-                "Menempati, Meramal"
+                "Individual / Individu, Satuan",
+                "Fortune-telling, Occupy / Menempati, Meramal"
               ]
             },
             {
@@ -1711,11 +1711,11 @@
               "furiganaText": "うちゅう",
               "romajiText": "うちゅう",
               "audioText": "宇宙",
-              "correctAnswer": "Luar angkasa",
+              "correctAnswer": "Mid-air, Space / Luar angkasa",
               "options": [
-                "Luar angkasa",
+                "Mid-air, Space / Luar angkasa",
                 "layu, menguning",
-                "Iklim, Kandidat",
+                "Climate, Season, Candidate / Iklim, Kandidat",
                 "Biasa / Normal"
               ]
             },
@@ -1746,9 +1746,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "委員": "pegawai",
-                "宇": "Alam semesta",
-                "奨": "Mendorong, Beasiswa",
-                "器": "Wadah, Alat"
+                "宇": "Eaves, Universe / Alam semesta",
+                "奨": "Exhort, Encourage / Mendorong, Beasiswa",
+                "器": "Utensil, Vessel / Wadah, Alat"
               }
             },
             {
@@ -1780,10 +1780,10 @@
               "furiganaText": "うつわ",
               "romajiText": "ki / utsuwa",
               "audioText": "器",
-              "correctAnswer": "Wadah, Alat",
+              "correctAnswer": "Utensil, Vessel / Wadah, Alat",
               "options": [
-                "Wadah, Alat",
-                "Selesai",
+                "Utensil, Vessel / Wadah, Alat",
+                "Complete, Finish / Selesai",
                 "Craw, Crop, Paunch",
                 "Film komedi"
               ]
@@ -1840,7 +1840,7 @@
               "audioText": "注射",
               "correctAnswer": "Suntikan",
               "options": [
-                "Menembus, Menyeluruh",
+                "Penetrate, Clear / Menembus, Menyeluruh",
                 "Suntikan",
                 "Penyebab",
                 "Counter for tiny particles, Drop, Grains"
@@ -1872,10 +1872,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "復": "Memulihkan, Kembali",
-                "彫": "Memahat, Mengukir",
-                "幼": "Masa kecil, Kanak-kanak",
-                "弓": "Busur panah"
+                "復": "Restore, Return to / Memulihkan, Kembali",
+                "彫": "Carve, Engrave / Memahat, Mengukir",
+                "幼": "Infancy, Childhood / Masa kecil, Kanak-kanak",
+                "弓": "Bow / Busur panah"
               }
             },
             {
@@ -1907,11 +1907,11 @@
               "furiganaText": "ゆみ",
               "romajiText": "kyuu / yumi",
               "audioText": "弓",
-              "correctAnswer": "Busur panah",
+              "correctAnswer": "Bow / Busur panah",
               "options": [
-                "Terhormat, Mulia",
-                "Busur panah",
-                "kritik",
+                "Revered, Precious / Terhormat, Mulia",
+                "Bow / Busur panah",
+                "Criticism / kritik",
                 "Hangat"
               ]
             },
@@ -1971,8 +1971,8 @@
               "correctAnswer": "Chronicle, History",
               "options": [
                 "Bag, Pouch, Sack",
-                "Menjemur, Kering",
-                "Terhormat, Mulia",
+                "Dry, Parch / Menjemur, Kering",
+                "Revered, Precious / Terhormat, Mulia",
                 "Chronicle, History"
               ]
             },
@@ -2040,9 +2040,9 @@
               "correctAnswer": "Hide, Leather, Pelt",
               "options": [
                 "Hide, Leather, Pelt",
-                "Berbagai",
-                "Seekorpun tidak ada",
-                "Peralatan makan"
+                "Various / Berbagai",
+                "Not even one animal / Seekorpun tidak ada",
+                "Tableware / Cutlery / Peralatan makan"
               ]
             },
             {
@@ -2161,7 +2161,7 @@
               "correctAnswer": "Counter for birds, rabbits, Feathers",
               "options": [
                 "Buy, Call, Catch (cold)",
-                "Menyarankan, Mengajak",
+                "Persuade, Recommend / Menyarankan, Mengajak",
                 "Tepung kari",
                 "Counter for birds, rabbits, Feathers"
               ]
@@ -2212,7 +2212,7 @@
                 "Majalah",
                 "anggota kabinet",
                 "Mengetahui,kenal (bentuk hormat",
-                "Berbaris, Sejajar"
+                "Row, Line up / Berbaris, Sejajar"
               ]
             },
             {
@@ -2345,7 +2345,7 @@
                 "Continuation, Curriculum, Passage of time",
                 "Keputusan",
                 "Memungut,mengambil",
-                "Memberitahu"
+                "Inform, Announce / Memberitahu"
               ]
             },
             {
@@ -2377,7 +2377,7 @@
                 "版": "Edition, Impression, Label",
                 "出版": "publikasi",
                 "況": "Condition, Situation",
-                "温泉": "Sumber air panas, pemandian air panas"
+                "温泉": "Hot spring (onsen) / Sumber air panas, pemandian air panas"
               }
             },
             {
@@ -2409,12 +2409,12 @@
               "furiganaText": "おんせん",
               "romajiText": "おんせん",
               "audioText": "温泉",
-              "correctAnswer": "Sumber air panas, pemandian air panas",
+              "correctAnswer": "Hot spring (onsen) / Sumber air panas, pemandian air panas",
               "options": [
                 "Ratus juta",
                 "Boat, Ship",
                 "Contraption, Fetter, Instrument",
-                "Sumber air panas, pemandian air panas"
+                "Hot spring (onsen) / Sumber air panas, pemandian air panas"
               ]
             },
             {
@@ -2534,9 +2534,9 @@
               "correctAnswer": "Aneh,langka",
               "options": [
                 "Aneh,langka",
-                "Drama, Teater",
-                "Tipis, Encer",
-                "Menilai, Stempel"
+                "Drama, Play / Drama, Teater",
+                "Thin, Dilute / Tipis, Encer",
+                "Judge, Stamp / Menilai, Stempel"
               ]
             },
             {
@@ -2656,9 +2656,9 @@
               "correctAnswer": "Cruise, Fly, Navigate",
               "options": [
                 "Cruise, Fly, Navigate",
-                "Prajurit, Tentara",
+                "Soldier / Prajurit, Tentara",
                 "Agreement, Comply with, Consent",
-                "Mengambil risiko"
+                "Risk, Dare / Mengambil risiko"
               ]
             },
             {
@@ -2791,7 +2791,7 @@
               "correctAnswer": "bersih",
               "options": [
                 "senjata",
-                "Lulus",
+                "Graduate, Soldier / Lulus",
                 "bersih",
                 "Document, Records"
               ]
@@ -2846,8 +2846,8 @@
               "correctAnswer": "Exchange, Per-, Spare",
               "options": [
                 "Exchange, Per-, Spare",
-                "Membimbing, Memimpin",
-                "Memperbaiki, Belajar",
+                "Guidance, Lead / Membimbing, Memimpin",
+                "Discipline, Repair / Memperbaiki, Belajar",
                 "Pertunjukan musik"
               ]
             },
@@ -2915,7 +2915,7 @@
               "correctAnswer": "Kue, snack, makanan ringan",
               "options": [
                 "Langsung",
-                "Memperbarui, Mengubah",
+                "Reform, Change / Memperbarui, Mengubah",
                 "Film peperangan",
                 "Kue, snack, makanan ringan"
               ]
@@ -3002,7 +3002,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "詞": "Part of speech, Poetry, Words",
-                "お湯": "Air panas",
+                "お湯": "Hot water / Air panas",
                 "動詞": "kata kerja",
                 "湯": "Bath, Hot spring, Hot water"
               }
@@ -3038,7 +3038,7 @@
               "audioText": "湯",
               "correctAnswer": "Bath, Hot spring, Hot water",
               "options": [
-                "Luar angkasa",
+                "Mid-air, Space / Luar angkasa",
                 "Super-, Transcend, Ultra-",
                 "Bath, Hot spring, Hot water",
                 "Pelunasan"
@@ -3175,7 +3175,7 @@
               "correctAnswer": "Menambahkan saldo",
               "options": [
                 "Distress, Illness, In pain",
-                "Memahat, Mengukir",
+                "Carve, Engrave / Memahat, Mengukir",
                 "Tanda panah",
                 "Menambahkan saldo"
               ]
@@ -3236,7 +3236,7 @@
                 "Fathom, Measure, Plan",
                 "Kepala seksi",
                 "Desk, Table",
-                "Aturan, Hukum"
+                "Rule, Follow / Aturan, Hukum"
               ]
             },
             {
@@ -3302,10 +3302,10 @@
               "audioText": "雑誌",
               "correctAnswer": "Majalah",
               "options": [
-                "Sosok, Penampilan",
+                "Figure, Form / Sosok, Penampilan",
                 "Ikat pinggang tradisional jepang",
                 "Majalah",
-                "Perusahaan"
+                "Company, Shrine / Perusahaan"
               ]
             },
             {
@@ -3361,9 +3361,9 @@
               "correctAnswer": "Tempat parkir",
               "options": [
                 "Tempat parkir",
-                "Alat, Bahan",
-                "Cenderung, Miring",
-                "Mengambil"
+                "Tool, Ingredient / Alat, Bahan",
+                "Lean, Incline / Cenderung, Miring",
+                "Take / Mengambil"
               ]
             },
             {
@@ -3430,9 +3430,9 @@
               "correctAnswer": "Mengekspor",
               "options": [
                 "Mengekspor",
-                "Prajurit, Tentara",
+                "Soldier / Prajurit, Tentara",
                 "Aide, Assistant, Copy",
-                "Kritik"
+                "Criticism / Kritik"
               ]
             },
             {

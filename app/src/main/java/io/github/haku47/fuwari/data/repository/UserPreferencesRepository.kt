@@ -19,6 +19,67 @@ private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(na
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 enum class AppLanguage { EN, ID }
+enum class LearningCourse(
+    val code: String,
+    val titleEn: String,
+    val titleId: String,
+    val subtitleEn: String,
+    val subtitleId: String,
+    val defaultTrack: String,
+    val tracks: List<Pair<String, String>>
+) {
+    JAPANESE(
+        code = "JP",
+        titleEn = "Japanese",
+        titleId = "Japanese (EN)",
+        subtitleEn = "JLPT N5–N1 • From English (100% EN)",
+        subtitleId = "JLPT N5–N1 • Dari Bahasa Inggris (100% EN)",
+        defaultTrack = "N5",
+        tracks = listOf("N5" to "N5", "N4" to "N4", "N3" to "N3", "N2" to "N2", "N1" to "N1")
+    ),
+    JAPANESE_ID(
+        code = "JP",
+        titleEn = "Japanese (ID)",
+        titleId = "Bahasa Jepang",
+        subtitleEn = "JLPT N5–N1 • From Indonesian",
+        subtitleId = "JLPT N5–N1 • Dari Bahasa Indonesia",
+        defaultTrack = "N5",
+        tracks = listOf("N5" to "N5", "N4" to "N4", "N3" to "N3", "N2" to "N2", "N1" to "N1")
+    ),
+    ENGLISH(
+        code = "EN",
+        titleEn = "English (from Indonesian)",
+        titleId = "Bahasa Inggris (dari Indonesia)",
+        subtitleEn = "CEFR A1–B1 • Daily, Travel & Work",
+        subtitleId = "CEFR A1–B1 • Harian, Wisata & Kerja",
+        defaultTrack = "EN_A1",
+        tracks = listOf("EN_A1" to "A1", "EN_A2" to "A2", "EN_B1" to "B1")
+    ),
+    JAVANESE(
+        code = "JV",
+        titleEn = "Javanese (from Indonesian)",
+        titleId = "Basa Jawa (dari Indonesia)",
+        subtitleEn = "Ngoko • Krama Inggil • Aksara Jawa",
+        subtitleId = "Ngoko • Krama Inggil • Aksara Jawa",
+        defaultTrack = "JV_NGOKO",
+        tracks = listOf("JV_NGOKO" to "Ngoko", "JV_KRAMA" to "Krama", "JV_AKSARA" to "Aksara")
+    ),
+    KOREAN(
+        code = "KR",
+        titleEn = "Korean (from Indonesian)",
+        titleId = "Bahasa Korea (dari Indonesia)",
+        subtitleEn = "Hangul • TOPIK I • TOPIK II",
+        subtitleId = "Hangul • TOPIK I • TOPIK II",
+        defaultTrack = "KO_HANGUL",
+        tracks = listOf("KO_HANGUL" to "Hangul", "KO_TOPIK1" to "TOPIK I", "KO_TOPIK2" to "TOPIK II")
+    );
+
+    val isJapaneseTrack: Boolean
+        get() = this == JAPANESE || this == JAPANESE_ID
+
+    val isIndonesianUi: Boolean
+        get() = this != JAPANESE
+}
 enum class JapaneseFontScale(val multiplier: Float) {
     NORMAL(1.0f),
     LARGE(1.15f),
@@ -29,6 +90,7 @@ enum class JapaneseFontScale(val multiplier: Float) {
 data class UserPreferences(
     val themeMode: ThemeMode = ThemeMode.DARK,
     val language: AppLanguage = AppLanguage.EN,
+    val activeCourse: LearningCourse = LearningCourse.JAPANESE,
     val showFurigana: Boolean = true,
     val showRomaji: Boolean = true,
     val showStrokeGuide: Boolean = true,
@@ -50,6 +112,7 @@ class UserPreferencesRepository(private val context: Context) {
     private object Keys {
         val THEME_MODE = stringPreferencesKey("theme_mode")
         val LANGUAGE = stringPreferencesKey("app_language")
+        val ACTIVE_COURSE = stringPreferencesKey("active_course")
         val SHOW_FURIGANA = booleanPreferencesKey("show_furigana")
         val SHOW_ROMAJI = booleanPreferencesKey("show_romaji")
         val SHOW_STROKE_GUIDE = booleanPreferencesKey("show_stroke_guide")
@@ -69,6 +132,7 @@ class UserPreferencesRepository(private val context: Context) {
         UserPreferences(
             themeMode = prefs[Keys.THEME_MODE]?.let { runCatching { ThemeMode.valueOf(it) }.getOrNull() } ?: ThemeMode.DARK,
             language = prefs[Keys.LANGUAGE]?.let { runCatching { AppLanguage.valueOf(it) }.getOrNull() } ?: AppLanguage.EN,
+            activeCourse = prefs[Keys.ACTIVE_COURSE]?.let { runCatching { LearningCourse.valueOf(it) }.getOrNull() } ?: LearningCourse.JAPANESE,
             showFurigana = prefs[Keys.SHOW_FURIGANA] ?: true,
             showRomaji = prefs[Keys.SHOW_ROMAJI] ?: true,
             showStrokeGuide = prefs[Keys.SHOW_STROKE_GUIDE] ?: true,
@@ -94,6 +158,10 @@ class UserPreferencesRepository(private val context: Context) {
 
     suspend fun setLanguage(language: AppLanguage) {
         context.dataStore.edit { it[Keys.LANGUAGE] = language.name }
+    }
+
+    suspend fun setActiveCourse(course: LearningCourse) {
+        context.dataStore.edit { it[Keys.ACTIVE_COURSE] = course.name }
     }
 
     suspend fun setShowFurigana(enabled: Boolean) {

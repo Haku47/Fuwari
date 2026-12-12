@@ -9,6 +9,7 @@ import io.github.haku47.fuwari.data.model.SswTermDto
 import io.github.haku47.fuwari.data.repository.AppLanguage
 import io.github.haku47.fuwari.data.repository.CustomDeckRepository
 import io.github.haku47.fuwari.data.repository.JftSswRepository
+import io.github.haku47.fuwari.data.repository.LearningCourse
 import io.github.haku47.fuwari.data.repository.UserPreferencesRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -52,7 +53,7 @@ class JftSswViewModel(
         statusMessageFlow
     ) { prefs, pack, fieldId, notes, message ->
         JftSswUiState(
-            isIndonesian = prefs.language == AppLanguage.ID,
+            isIndonesian = prefs.activeCourse.isIndonesianUi,
             deafFriendlyMode = prefs.deafFriendlyMode,
             pack = pack,
             selectedSswFieldId = fieldId,

@@ -1,0 +1,2279 @@
+{
+  "jlptLevel": "EN_B1",
+  "units": [
+    {
+      "id": "en_b1_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Workplace & Opinions",
+      "titleId": "Unit 1: Dunia Kerja & Pendapat",
+      "descriptionEn": "Sharing ideas politely in meetings and emails",
+      "descriptionId": "Menyampaikan pendapat sopan dalam rapat dan email",
+      "guidebookEn": "Use 'In my opinion...', 'I agree with...', and 'Could you clarify...?' for professional discussions.",
+      "guidebookId": "Gunakan 'In my opinion...', 'I agree with...', dan 'Could you clarify...?' untuk diskusi profesional.",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "en_b1_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Expressing Opinions",
+          "titleId": "Menyampaikan Pendapat",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u1_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'In my opinion' mean in Indonesian?",
+              "promptId": "Apa arti dari 'In my opinion'?",
+              "japaneseText": "In my opinion",
+              "furiganaText": "/ɪn maɪ əˈpɪnjən/",
+              "romajiText": "/ɪn maɪ əˈpɪnjən/",
+              "audioText": "",
+              "correctAnswer": "Menurut pendapat saya",
+              "options": [
+                "Menurut pendapat saya",
+                "Mempertimbangkan",
+                "Keuntungan / Kelebihan",
+                "Berkolaborasi"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Mempertimbangkan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Mempertimbangkan':",
+              "japaneseText": "Mempertimbangkan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Consider",
+              "options": [
+                "Consider",
+                "In my opinion",
+                "Advantage",
+                "Collaborate"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Keuntungan / Kelebihan):",
+              "promptId": "Lengkapi kalimat berikut (Keuntungan / Kelebihan):",
+              "japaneseText": "Speed is a major ___.",
+              "furiganaText": "/ədˈvæntɪdʒ/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "advantage",
+              "options": [
+                "advantage",
+                "opinion",
+                "consider",
+                "collaborate"
+              ],
+              "hintEn": "Meaning: Keuntungan / Kelebihan",
+              "hintId": "Arti: Keuntungan / Kelebihan"
+            },
+            {
+              "id": "en_b1_u1_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Collaborate' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Collaborate'?",
+              "japaneseText": "Collaborate",
+              "furiganaText": "/kəˈlæbəreɪt/",
+              "romajiText": "/kəˈlæbəreɪt/",
+              "audioText": "",
+              "correctAnswer": "Berkolaborasi",
+              "options": [
+                "Berkolaborasi",
+                "Menurut pendapat saya",
+                "Mempertimbangkan",
+                "Keuntungan / Kelebihan"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Menurut pendapat saya):",
+              "promptId": "Lengkapi kalimat berikut (Menurut pendapat saya):",
+              "japaneseText": "In my ___, this plan works best.",
+              "furiganaText": "/ɪn maɪ əˈpɪnjən/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "opinion",
+              "options": [
+                "opinion",
+                "consider",
+                "advantage",
+                "collaborate"
+              ],
+              "hintEn": "Meaning: Menurut pendapat saya",
+              "hintId": "Arti: Menurut pendapat saya"
+            },
+            {
+              "id": "en_b1_u1_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "In my opinion": "Menurut pendapat saya",
+                "Consider": "Mempertimbangkan",
+                "Advantage": "Keuntungan / Kelebihan",
+                "Collaborate": "Berkolaborasi"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Meetings & Deadlines",
+          "titleId": "Rapat & Tenggat Waktu",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u1_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Deadline' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Deadline'?",
+              "japaneseText": "Deadline",
+              "furiganaText": "/ˈdedlaɪn/",
+              "romajiText": "/ˈdedlaɪn/",
+              "audioText": "",
+              "correctAnswer": "Tenggat waktu",
+              "options": [
+                "Tenggat waktu",
+                "Mengonfirmasi",
+                "Umpan balik / Masukan",
+                "Prioritas"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Mengonfirmasi':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Mengonfirmasi':",
+              "japaneseText": "Mengonfirmasi",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Confirm",
+              "options": [
+                "Confirm",
+                "Deadline",
+                "Feedback",
+                "Priority"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Umpan balik / Masukan):",
+              "promptId": "Lengkapi kalimat berikut (Umpan balik / Masukan):",
+              "japaneseText": "Thank you for the helpful ___.",
+              "furiganaText": "/ˈfiːdbæk/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "feedback",
+              "options": [
+                "feedback",
+                "deadline",
+                "confirm",
+                "priority"
+              ],
+              "hintEn": "Meaning: Umpan balik / Masukan",
+              "hintId": "Arti: Umpan balik / Masukan"
+            },
+            {
+              "id": "en_b1_u1_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Priority' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Priority'?",
+              "japaneseText": "Priority",
+              "furiganaText": "/praɪˈɒrəti/",
+              "romajiText": "/praɪˈɒrəti/",
+              "audioText": "",
+              "correctAnswer": "Prioritas",
+              "options": [
+                "Prioritas",
+                "Tenggat waktu",
+                "Mengonfirmasi",
+                "Umpan balik / Masukan"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Tenggat waktu):",
+              "promptId": "Lengkapi kalimat berikut (Tenggat waktu):",
+              "japaneseText": "The project ___ is Friday.",
+              "furiganaText": "/ˈdedlaɪn/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "deadline",
+              "options": [
+                "deadline",
+                "confirm",
+                "feedback",
+                "priority"
+              ],
+              "hintEn": "Meaning: Tenggat waktu",
+              "hintId": "Arti: Tenggat waktu"
+            },
+            {
+              "id": "en_b1_u1_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Deadline": "Tenggat waktu",
+                "Confirm": "Mengonfirmasi",
+                "Feedback": "Umpan balik / Masukan",
+                "Priority": "Prioritas"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u1_l3",
+          "orderIndex": 3,
+          "titleEn": "Professional Emails",
+          "titleId": "Email Profesional",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u1_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Regarding' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Regarding'?",
+              "japaneseText": "Regarding",
+              "furiganaText": "/rɪˈɡɑːrdɪŋ/",
+              "romajiText": "/rɪˈɡɑːrdɪŋ/",
+              "audioText": "",
+              "correctAnswer": "Terkait / Mengenai",
+              "options": [
+                "Terkait / Mengenai",
+                "Terlampir",
+                "Menghargai",
+                "Hormat kami"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Terlampir':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Terlampir':",
+              "japaneseText": "Terlampir",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Attached",
+              "options": [
+                "Attached",
+                "Regarding",
+                "Appreciate",
+                "Sincerely"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Menghargai):",
+              "promptId": "Lengkapi kalimat berikut (Menghargai):",
+              "japaneseText": "We truly ___ your support.",
+              "furiganaText": "/əˈpriːʃieɪt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "appreciate",
+              "options": [
+                "appreciate",
+                "regarding",
+                "attached",
+                "sincerely"
+              ],
+              "hintEn": "Meaning: Menghargai",
+              "hintId": "Arti: Menghargai"
+            },
+            {
+              "id": "en_b1_u1_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sincerely' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sincerely'?",
+              "japaneseText": "Sincerely",
+              "furiganaText": "/sɪnˈsɪərli/",
+              "romajiText": "/sɪnˈsɪərli/",
+              "audioText": "",
+              "correctAnswer": "Hormat kami",
+              "options": [
+                "Hormat kami",
+                "Terkait / Mengenai",
+                "Terlampir",
+                "Menghargai"
+              ]
+            },
+            {
+              "id": "en_b1_u1_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Terkait / Mengenai):",
+              "promptId": "Lengkapi kalimat berikut (Terkait / Mengenai):",
+              "japaneseText": "I am writing ___ our meeting.",
+              "furiganaText": "/rɪˈɡɑːrdɪŋ/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "regarding",
+              "options": [
+                "regarding",
+                "attached",
+                "appreciate",
+                "sincerely"
+              ],
+              "hintEn": "Meaning: Terkait / Mengenai",
+              "hintId": "Arti: Terkait / Mengenai"
+            },
+            {
+              "id": "en_b1_u1_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Regarding": "Terkait / Mengenai",
+                "Attached": "Terlampir",
+                "Appreciate": "Menghargai",
+                "Sincerely": "Hormat kami"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_b1_u2",
+      "orderIndex": 2,
+      "titleEn": "Unit 2: Phrasal Verbs & Conditionals",
+      "titleId": "Unit 2: Phrasal Verbs & Pengandaian",
+      "descriptionEn": "Natural everyday idioms and if-clauses",
+      "descriptionId": "Ungkapan alami sehari-hari dan kalimat pengandaian",
+      "guidebookEn": "Phrasal verbs combine a verb + preposition (figure out, look up, give up) with a new idiomatic meaning.",
+      "guidebookId": "Phrasal verb menggabungkan kata kerja + preposisi (figure out, look up, give up) dengan makna baru.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "en_b1_u2_l1",
+          "orderIndex": 1,
+          "titleEn": "Essential Phrasal Verbs",
+          "titleId": "Phrasal Verbs Penting",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u2_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Figure out' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Figure out'?",
+              "japaneseText": "Figure out",
+              "furiganaText": "/ˈfɪɡjər aʊt/",
+              "romajiText": "/ˈfɪɡjər aʊt/",
+              "audioText": "",
+              "correctAnswer": "Menemukan solusi / Memahami",
+              "options": [
+                "Menemukan solusi / Memahami",
+                "Mencari informasi/kata",
+                "Menyerah",
+                "Melanjutkan"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Mencari informasi/kata':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Mencari informasi/kata':",
+              "japaneseText": "Mencari informasi/kata",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Look up",
+              "options": [
+                "Look up",
+                "Figure out",
+                "Give up",
+                "Carry on"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Menyerah):",
+              "promptId": "Lengkapi kalimat berikut (Menyerah):",
+              "japaneseText": "Never ___ up on learning!",
+              "furiganaText": "/ɡɪv ʌp/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "give",
+              "options": [
+                "give",
+                "figure",
+                "Look",
+                "carry"
+              ],
+              "hintEn": "Meaning: Menyerah",
+              "hintId": "Arti: Menyerah"
+            },
+            {
+              "id": "en_b1_u2_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Carry on' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Carry on'?",
+              "japaneseText": "Carry on",
+              "furiganaText": "/ˈkæri ɒn/",
+              "romajiText": "/ˈkæri ɒn/",
+              "audioText": "",
+              "correctAnswer": "Melanjutkan",
+              "options": [
+                "Melanjutkan",
+                "Menemukan solusi / Memahami",
+                "Mencari informasi/kata",
+                "Menyerah"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Menemukan solusi / Memahami):",
+              "promptId": "Lengkapi kalimat berikut (Menemukan solusi / Memahami):",
+              "japaneseText": "We will ___ out the bug.",
+              "furiganaText": "/ˈfɪɡjər aʊt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "figure",
+              "options": [
+                "figure",
+                "Look",
+                "give",
+                "carry"
+              ],
+              "hintEn": "Meaning: Menemukan solusi / Memahami",
+              "hintId": "Arti: Menemukan solusi / Memahami"
+            },
+            {
+              "id": "en_b1_u2_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Figure out": "Menemukan solusi / Memahami",
+                "Look up": "Mencari informasi/kata",
+                "Give up": "Menyerah",
+                "Carry on": "Melanjutkan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u2_l2",
+          "orderIndex": 2,
+          "titleEn": "Conditionals (If-Clauses)",
+          "titleId": "Kalimat Pengandaian",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u2_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Unless' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Unless'?",
+              "japaneseText": "Unless",
+              "furiganaText": "/ənˈles/",
+              "romajiText": "/ənˈles/",
+              "audioText": "",
+              "correctAnswer": "Kecuali jika",
+              "options": [
+                "Kecuali jika",
+                "Andai / Misalkan",
+                "Hasil akhir",
+                "Memutuskan"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Andai / Misalkan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Andai / Misalkan':",
+              "japaneseText": "Andai / Misalkan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Suppose",
+              "options": [
+                "Suppose",
+                "Unless",
+                "Outcome",
+                "Decide"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Hasil akhir):",
+              "promptId": "Lengkapi kalimat berikut (Hasil akhir):",
+              "japaneseText": "Hard work improves the ___.",
+              "furiganaText": "/ˈaʊtkʌm/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "outcome",
+              "options": [
+                "outcome",
+                "unless",
+                "Suppose",
+                "decide"
+              ],
+              "hintEn": "Meaning: Hasil akhir",
+              "hintId": "Arti: Hasil akhir"
+            },
+            {
+              "id": "en_b1_u2_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Decide' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Decide'?",
+              "japaneseText": "Decide",
+              "furiganaText": "/dɪˈsaɪd/",
+              "romajiText": "/dɪˈsaɪd/",
+              "audioText": "",
+              "correctAnswer": "Memutuskan",
+              "options": [
+                "Memutuskan",
+                "Kecuali jika",
+                "Andai / Misalkan",
+                "Hasil akhir"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Kecuali jika):",
+              "promptId": "Lengkapi kalimat berikut (Kecuali jika):",
+              "japaneseText": "We won't finish ___ we start now.",
+              "furiganaText": "/ənˈles/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "unless",
+              "options": [
+                "unless",
+                "Suppose",
+                "outcome",
+                "decide"
+              ],
+              "hintEn": "Meaning: Kecuali jika",
+              "hintId": "Arti: Kecuali jika"
+            },
+            {
+              "id": "en_b1_u2_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Unless": "Kecuali jika",
+                "Suppose": "Andai / Misalkan",
+                "Outcome": "Hasil akhir",
+                "Decide": "Memutuskan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u2_l3",
+          "orderIndex": 3,
+          "titleEn": "Problem Solving",
+          "titleId": "Pemecahan Masalah",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u2_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Solution' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Solution'?",
+              "japaneseText": "Solution",
+              "furiganaText": "/səˈluːʃən/",
+              "romajiText": "/səˈluːʃən/",
+              "audioText": "",
+              "correctAnswer": "Solusi",
+              "options": [
+                "Solusi",
+                "Tantangan",
+                "Efisien",
+                "Andal / Dapat dipercaya"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Tantangan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Tantangan':",
+              "japaneseText": "Tantangan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Challenge",
+              "options": [
+                "Challenge",
+                "Solution",
+                "Efficient",
+                "Reliable"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Efisien):",
+              "promptId": "Lengkapi kalimat berikut (Efisien):",
+              "japaneseText": "Offline apps are fast and ___.",
+              "furiganaText": "/ɪˈfɪʃənt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "efficient",
+              "options": [
+                "efficient",
+                "solution",
+                "challenge",
+                "reliable"
+              ],
+              "hintEn": "Meaning: Efisien",
+              "hintId": "Arti: Efisien"
+            },
+            {
+              "id": "en_b1_u2_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Reliable' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Reliable'?",
+              "japaneseText": "Reliable",
+              "furiganaText": "/rɪˈlaɪəbəl/",
+              "romajiText": "/rɪˈlaɪəbəl/",
+              "audioText": "",
+              "correctAnswer": "Andal / Dapat dipercaya",
+              "options": [
+                "Andal / Dapat dipercaya",
+                "Solusi",
+                "Tantangan",
+                "Efisien"
+              ]
+            },
+            {
+              "id": "en_b1_u2_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Solusi):",
+              "promptId": "Lengkapi kalimat berikut (Solusi):",
+              "japaneseText": "That is a creative ___.",
+              "furiganaText": "/səˈluːʃən/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "solution",
+              "options": [
+                "solution",
+                "challenge",
+                "efficient",
+                "reliable"
+              ],
+              "hintEn": "Meaning: Solusi",
+              "hintId": "Arti: Solusi"
+            },
+            {
+              "id": "en_b1_u2_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Solution": "Solusi",
+                "Challenge": "Tantangan",
+                "Efficient": "Efisien",
+                "Reliable": "Andal / Dapat dipercaya"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_b1_u3",
+      "orderIndex": 3,
+      "titleEn": "Unit 3: Culture & Storytelling",
+      "titleId": "Unit 3: Budaya & Bercerita",
+      "descriptionEn": "Connecting paragraphs and describing traditions",
+      "descriptionId": "Merangkai cerita dan menjelaskan budaya",
+      "guidebookEn": "Use connectors like 'Although', 'However', and 'Therefore' to build smooth B1 sentences.",
+      "guidebookId": "Gunakan kata hubung seperti 'Although', 'However', dan 'Therefore' agar kalimat B1 mengalir halus.",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "en_b1_u3_l1",
+          "orderIndex": 1,
+          "titleEn": "Connectors & Flow",
+          "titleId": "Kata Hubung Kalimat",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u3_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'However' mean in Indonesian?",
+              "promptId": "Apa arti dari 'However'?",
+              "japaneseText": "However",
+              "furiganaText": "/haʊˈevər/",
+              "romajiText": "/haʊˈevər/",
+              "audioText": "",
+              "correctAnswer": "Namun / Akan tetapi",
+              "options": [
+                "Namun / Akan tetapi",
+                "Meskipun",
+                "Oleh karena itu",
+                "Sementara itu"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Meskipun':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Meskipun':",
+              "japaneseText": "Meskipun",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Although",
+              "options": [
+                "Although",
+                "However",
+                "Therefore",
+                "Meanwhile"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Oleh karena itu):",
+              "promptId": "Lengkapi kalimat berikut (Oleh karena itu):",
+              "japaneseText": "He practiced daily; ___, he passed.",
+              "furiganaText": "/ˈðerfɔːr/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "therefore",
+              "options": [
+                "therefore",
+                "however",
+                "Although",
+                "Meanwhile"
+              ],
+              "hintEn": "Meaning: Oleh karena itu",
+              "hintId": "Arti: Oleh karena itu"
+            },
+            {
+              "id": "en_b1_u3_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Meanwhile' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Meanwhile'?",
+              "japaneseText": "Meanwhile",
+              "furiganaText": "/ˈmiːnwaɪl/",
+              "romajiText": "/ˈmiːnwaɪl/",
+              "audioText": "",
+              "correctAnswer": "Sementara itu",
+              "options": [
+                "Sementara itu",
+                "Namun / Akan tetapi",
+                "Meskipun",
+                "Oleh karena itu"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Namun / Akan tetapi):",
+              "promptId": "Lengkapi kalimat berikut (Namun / Akan tetapi):",
+              "japaneseText": "It rained; ___, we still went.",
+              "furiganaText": "/haʊˈevər/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "however",
+              "options": [
+                "however",
+                "Although",
+                "therefore",
+                "Meanwhile"
+              ],
+              "hintEn": "Meaning: Namun / Akan tetapi",
+              "hintId": "Arti: Namun / Akan tetapi"
+            },
+            {
+              "id": "en_b1_u3_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "However": "Namun / Akan tetapi",
+                "Although": "Meskipun",
+                "Therefore": "Oleh karena itu",
+                "Meanwhile": "Sementara itu"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u3_l2",
+          "orderIndex": 2,
+          "titleEn": "Tradition & Community",
+          "titleId": "Tradisi & Komunitas",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u3_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Heritage' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Heritage'?",
+              "japaneseText": "Heritage",
+              "furiganaText": "/ˈherɪtɪdʒ/",
+              "romajiText": "/ˈherɪtɪdʒ/",
+              "audioText": "",
+              "correctAnswer": "Warisan budaya",
+              "options": [
+                "Warisan budaya",
+                "Komunitas",
+                "Rasa hormat",
+                "Menginspirasi"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Komunitas':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Komunitas':",
+              "japaneseText": "Komunitas",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Community",
+              "options": [
+                "Community",
+                "Heritage",
+                "Respect",
+                "Inspire"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Rasa hormat):",
+              "promptId": "Lengkapi kalimat berikut (Rasa hormat):",
+              "japaneseText": "Mutual ___ builds healthy teams.",
+              "furiganaText": "/rɪˈspekt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "respect",
+              "options": [
+                "respect",
+                "heritage",
+                "community",
+                "inspire"
+              ],
+              "hintEn": "Meaning: Rasa hormat",
+              "hintId": "Arti: Rasa hormat"
+            },
+            {
+              "id": "en_b1_u3_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Inspire' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Inspire'?",
+              "japaneseText": "Inspire",
+              "furiganaText": "/ɪnˈspaɪər/",
+              "romajiText": "/ɪnˈspaɪər/",
+              "audioText": "",
+              "correctAnswer": "Menginspirasi",
+              "options": [
+                "Menginspirasi",
+                "Warisan budaya",
+                "Komunitas",
+                "Rasa hormat"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Warisan budaya):",
+              "promptId": "Lengkapi kalimat berikut (Warisan budaya):",
+              "japaneseText": "Batik is a rich cultural ___.",
+              "furiganaText": "/ˈherɪtɪdʒ/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "heritage",
+              "options": [
+                "heritage",
+                "community",
+                "respect",
+                "inspire"
+              ],
+              "hintEn": "Meaning: Warisan budaya",
+              "hintId": "Arti: Warisan budaya"
+            },
+            {
+              "id": "en_b1_u3_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Heritage": "Warisan budaya",
+                "Community": "Komunitas",
+                "Respect": "Rasa hormat",
+                "Inspire": "Menginspirasi"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u3_l3",
+          "orderIndex": 3,
+          "titleEn": "B1 Mastery Review",
+          "titleId": "Evaluasi Penguasaan B1",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u3_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Fluent' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Fluent'?",
+              "japaneseText": "Fluent",
+              "furiganaText": "/ˈfluːənt/",
+              "romajiText": "/ˈfluːənt/",
+              "audioText": "",
+              "correctAnswer": "Fasih / Lancar",
+              "options": [
+                "Fasih / Lancar",
+                "Kepercayaan diri",
+                "Konsisten",
+                "Tonggak pencapaian"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Kepercayaan diri':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Kepercayaan diri':",
+              "japaneseText": "Kepercayaan diri",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Confidence",
+              "options": [
+                "Confidence",
+                "Fluent",
+                "Consistent",
+                "Milestone"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Konsisten):",
+              "promptId": "Lengkapi kalimat berikut (Konsisten):",
+              "japaneseText": "Stay ___ every week.",
+              "furiganaText": "/kənˈsɪstənt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "consistent",
+              "options": [
+                "consistent",
+                "fluent",
+                "confidence",
+                "milestone"
+              ],
+              "hintEn": "Meaning: Konsisten",
+              "hintId": "Arti: Konsisten"
+            },
+            {
+              "id": "en_b1_u3_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Milestone' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Milestone'?",
+              "japaneseText": "Milestone",
+              "furiganaText": "/ˈmaɪlstoʊn/",
+              "romajiText": "/ˈmaɪlstoʊn/",
+              "audioText": "",
+              "correctAnswer": "Tonggak pencapaian",
+              "options": [
+                "Tonggak pencapaian",
+                "Fasih / Lancar",
+                "Kepercayaan diri",
+                "Konsisten"
+              ]
+            },
+            {
+              "id": "en_b1_u3_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Fasih / Lancar):",
+              "promptId": "Lengkapi kalimat berikut (Fasih / Lancar):",
+              "japaneseText": "Practice makes you ___.",
+              "furiganaText": "/ˈfluːənt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "fluent",
+              "options": [
+                "fluent",
+                "confidence",
+                "consistent",
+                "milestone"
+              ],
+              "hintEn": "Meaning: Fasih / Lancar",
+              "hintId": "Arti: Fasih / Lancar"
+            },
+            {
+              "id": "en_b1_u3_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Fluent": "Fasih / Lancar",
+                "Confidence": "Kepercayaan diri",
+                "Consistent": "Konsisten",
+                "Milestone": "Tonggak pencapaian"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_b1_u4",
+      "orderIndex": 4,
+      "titleEn": "Unit 4: Finance & Everyday Banking",
+      "titleId": "Unit 4: Keuangan & Perbankan",
+      "descriptionEn": "Managing budgets, savings, and transfers",
+      "descriptionId": "Mengelola anggaran, tabungan, dan transaksi",
+      "guidebookEn": "Key financial terms: budget, savings, expense, transfer, currency.",
+      "guidebookId": "Istilah keuangan inti: budget, savings, expense, transfer, currency.",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "en_b1_u4_l1",
+          "orderIndex": 1,
+          "titleEn": "Personal Budget",
+          "titleId": "Anggaran Pribadi",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u4_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Budget' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Budget'?",
+              "japaneseText": "Budget",
+              "furiganaText": "/ˈbʌdʒɪt/",
+              "romajiText": "/ˈbʌdʒɪt/",
+              "audioText": "",
+              "correctAnswer": "Anggaran",
+              "options": [
+                "Anggaran",
+                "Tabungan",
+                "Pengeluaran",
+                "Pendapatan"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Tabungan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Tabungan':",
+              "japaneseText": "Tabungan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Savings",
+              "options": [
+                "Savings",
+                "Budget",
+                "Expense",
+                "Income"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Pengeluaran):",
+              "promptId": "Lengkapi kalimat berikut (Pengeluaran):",
+              "japaneseText": "Track every daily ___.",
+              "furiganaText": "/ɪkˈspens/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "expense",
+              "options": [
+                "expense",
+                "budget",
+                "savings",
+                "income"
+              ],
+              "hintEn": "Meaning: Pengeluaran",
+              "hintId": "Arti: Pengeluaran"
+            },
+            {
+              "id": "en_b1_u4_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Income' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Income'?",
+              "japaneseText": "Income",
+              "furiganaText": "/ˈɪnkʌm/",
+              "romajiText": "/ˈɪnkʌm/",
+              "audioText": "",
+              "correctAnswer": "Pendapatan",
+              "options": [
+                "Pendapatan",
+                "Anggaran",
+                "Tabungan",
+                "Pengeluaran"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Anggaran):",
+              "promptId": "Lengkapi kalimat berikut (Anggaran):",
+              "japaneseText": "Plan a monthly ___.",
+              "furiganaText": "/ˈbʌdʒɪt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "budget",
+              "options": [
+                "budget",
+                "savings",
+                "expense",
+                "income"
+              ],
+              "hintEn": "Meaning: Anggaran",
+              "hintId": "Arti: Anggaran"
+            },
+            {
+              "id": "en_b1_u4_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Budget": "Anggaran",
+                "Savings": "Tabungan",
+                "Expense": "Pengeluaran",
+                "Income": "Pendapatan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u4_l2",
+          "orderIndex": 2,
+          "titleEn": "Banking & Currency",
+          "titleId": "Perbankan & Mata Uang",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u4_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Exchange rate' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Exchange rate'?",
+              "japaneseText": "Exchange rate",
+              "furiganaText": "/ɪksˈtʃeɪndʒ reɪt/",
+              "romajiText": "/ɪksˈtʃeɪndʒ reɪt/",
+              "audioText": "",
+              "correctAnswer": "Nilai tukar / Kurs",
+              "options": [
+                "Nilai tukar / Kurs",
+                "Transfer / Kirim uang",
+                "Rekening / Akun",
+                "Biaya administrasi"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Transfer / Kirim uang':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Transfer / Kirim uang':",
+              "japaneseText": "Transfer / Kirim uang",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Transfer",
+              "options": [
+                "Transfer",
+                "Exchange rate",
+                "Account",
+                "Fee"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Rekening / Akun):",
+              "promptId": "Lengkapi kalimat berikut (Rekening / Akun):",
+              "japaneseText": "Open a local ___.",
+              "furiganaText": "/əˈkaʊnt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "account",
+              "options": [
+                "account",
+                "exchange",
+                "transfer",
+                "fee"
+              ],
+              "hintEn": "Meaning: Rekening / Akun",
+              "hintId": "Arti: Rekening / Akun"
+            },
+            {
+              "id": "en_b1_u4_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Fee' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Fee'?",
+              "japaneseText": "Fee",
+              "furiganaText": "/fiː/",
+              "romajiText": "/fiː/",
+              "audioText": "",
+              "correctAnswer": "Biaya administrasi",
+              "options": [
+                "Biaya administrasi",
+                "Nilai tukar / Kurs",
+                "Transfer / Kirim uang",
+                "Rekening / Akun"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Nilai tukar / Kurs):",
+              "promptId": "Lengkapi kalimat berikut (Nilai tukar / Kurs):",
+              "japaneseText": "Check the yen ___ rate.",
+              "furiganaText": "/ɪksˈtʃeɪndʒ reɪt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "exchange",
+              "options": [
+                "exchange",
+                "transfer",
+                "account",
+                "fee"
+              ],
+              "hintEn": "Meaning: Nilai tukar / Kurs",
+              "hintId": "Arti: Nilai tukar / Kurs"
+            },
+            {
+              "id": "en_b1_u4_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Exchange rate": "Nilai tukar / Kurs",
+                "Transfer": "Transfer / Kirim uang",
+                "Account": "Rekening / Akun",
+                "Fee": "Biaya administrasi"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u4_l3",
+          "orderIndex": 3,
+          "titleEn": "Financial Goals",
+          "titleId": "Tujuan Keuangan",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u4_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Invest' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Invest'?",
+              "japaneseText": "Invest",
+              "furiganaText": "/ɪnˈvest/",
+              "romajiText": "/ɪnˈvest/",
+              "audioText": "",
+              "correctAnswer": "Berinvestasi",
+              "options": [
+                "Berinvestasi",
+                "Terjangkau",
+                "Transparan",
+                "Berkelanjutan"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Terjangkau':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Terjangkau':",
+              "japaneseText": "Terjangkau",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Affordable",
+              "options": [
+                "Affordable",
+                "Invest",
+                "Transparent",
+                "Sustainable"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Transparan):",
+              "promptId": "Lengkapi kalimat berikut (Transparan):",
+              "japaneseText": "Open-source is fully ___.",
+              "furiganaText": "/trænsˈpærənt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "transparent",
+              "options": [
+                "transparent",
+                "Invest",
+                "affordable",
+                "sustainable"
+              ],
+              "hintEn": "Meaning: Transparan",
+              "hintId": "Arti: Transparan"
+            },
+            {
+              "id": "en_b1_u4_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sustainable' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sustainable'?",
+              "japaneseText": "Sustainable",
+              "furiganaText": "/səˈsteɪnəbəl/",
+              "romajiText": "/səˈsteɪnəbəl/",
+              "audioText": "",
+              "correctAnswer": "Berkelanjutan",
+              "options": [
+                "Berkelanjutan",
+                "Berinvestasi",
+                "Terjangkau",
+                "Transparan"
+              ]
+            },
+            {
+              "id": "en_b1_u4_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Berinvestasi):",
+              "promptId": "Lengkapi kalimat berikut (Berinvestasi):",
+              "japaneseText": "___ in your education.",
+              "furiganaText": "/ɪnˈvest/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Invest",
+              "options": [
+                "Invest",
+                "affordable",
+                "transparent",
+                "sustainable"
+              ],
+              "hintEn": "Meaning: Berinvestasi",
+              "hintId": "Arti: Berinvestasi"
+            },
+            {
+              "id": "en_b1_u4_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Invest": "Berinvestasi",
+                "Affordable": "Terjangkau",
+                "Transparent": "Transparan",
+                "Sustainable": "Berkelanjutan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_b1_u5",
+      "orderIndex": 5,
+      "titleEn": "Unit 5: Environment & Society",
+      "titleId": "Unit 5: Lingkungan & Masyarakat",
+      "descriptionEn": "Discussing nature, recycling, and civic life",
+      "descriptionId": "Membahas alam, daur ulang, dan kehidupan sosial",
+      "guidebookEn": "Use passive voice for processes: 'Plastic is recycled', 'Trees are planted'.",
+      "guidebookId": "Gunakan kalimat pasif untuk proses: 'Plastic is recycled', 'Trees are planted'.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "en_b1_u5_l1",
+          "orderIndex": 1,
+          "titleEn": "Protecting Nature",
+          "titleId": "Menjaga Alam",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u5_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Recycle' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Recycle'?",
+              "japaneseText": "Recycle",
+              "furiganaText": "/ˌriːˈsaɪkəl/",
+              "romajiText": "/ˌriːˈsaɪkəl/",
+              "audioText": "",
+              "correctAnswer": "Mendaur ulang",
+              "options": [
+                "Mendaur ulang",
+                "Lingkungan hidup",
+                "Terbarukan",
+                "Mengurangi"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Lingkungan hidup':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Lingkungan hidup':",
+              "japaneseText": "Lingkungan hidup",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Environment",
+              "options": [
+                "Environment",
+                "Recycle",
+                "Renewable",
+                "Reduce"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Terbarukan):",
+              "promptId": "Lengkapi kalimat berikut (Terbarukan):",
+              "japaneseText": "Solar is ___ energy.",
+              "furiganaText": "/rɪˈnjuːəbəl/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "renewable",
+              "options": [
+                "renewable",
+                "recycle",
+                "environment",
+                "Reduce"
+              ],
+              "hintEn": "Meaning: Terbarukan",
+              "hintId": "Arti: Terbarukan"
+            },
+            {
+              "id": "en_b1_u5_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Reduce' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Reduce'?",
+              "japaneseText": "Reduce",
+              "furiganaText": "/rɪˈdjuːs/",
+              "romajiText": "/rɪˈdjuːs/",
+              "audioText": "",
+              "correctAnswer": "Mengurangi",
+              "options": [
+                "Mengurangi",
+                "Mendaur ulang",
+                "Lingkungan hidup",
+                "Terbarukan"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Mendaur ulang):",
+              "promptId": "Lengkapi kalimat berikut (Mendaur ulang):",
+              "japaneseText": "Sort bottles to ___.",
+              "furiganaText": "/ˌriːˈsaɪkəl/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "recycle",
+              "options": [
+                "recycle",
+                "environment",
+                "renewable",
+                "Reduce"
+              ],
+              "hintEn": "Meaning: Mendaur ulang",
+              "hintId": "Arti: Mendaur ulang"
+            },
+            {
+              "id": "en_b1_u5_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Recycle": "Mendaur ulang",
+                "Environment": "Lingkungan hidup",
+                "Renewable": "Terbarukan",
+                "Reduce": "Mengurangi"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u5_l2",
+          "orderIndex": 2,
+          "titleEn": "Healthy Communities",
+          "titleId": "Komunitas Sehat",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u5_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Volunteer' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Volunteer'?",
+              "japaneseText": "Volunteer",
+              "furiganaText": "/ˌvɒlənˈtɪər/",
+              "romajiText": "/ˌvɒlənˈtɪər/",
+              "audioText": "",
+              "correctAnswer": "Relawan",
+              "options": [
+                "Relawan",
+                "Mudah diakses / Inklusif",
+                "Dukungan",
+                "Berkontribusi"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Mudah diakses / Inklusif':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Mudah diakses / Inklusif':",
+              "japaneseText": "Mudah diakses / Inklusif",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Accessible",
+              "options": [
+                "Accessible",
+                "Volunteer",
+                "Support",
+                "Contribute"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Dukungan):",
+              "promptId": "Lengkapi kalimat berikut (Dukungan):",
+              "japaneseText": "Give positive ___ to peers.",
+              "furiganaText": "/səˈpɔːrt/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "support",
+              "options": [
+                "support",
+                "volunteer",
+                "accessible",
+                "contribute"
+              ],
+              "hintEn": "Meaning: Dukungan",
+              "hintId": "Arti: Dukungan"
+            },
+            {
+              "id": "en_b1_u5_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Contribute' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Contribute'?",
+              "japaneseText": "Contribute",
+              "furiganaText": "/kənˈtrɪbjuːt/",
+              "romajiText": "/kənˈtrɪbjuːt/",
+              "audioText": "",
+              "correctAnswer": "Berkontribusi",
+              "options": [
+                "Berkontribusi",
+                "Relawan",
+                "Mudah diakses / Inklusif",
+                "Dukungan"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Relawan):",
+              "promptId": "Lengkapi kalimat berikut (Relawan):",
+              "japaneseText": "Join a local ___ group.",
+              "furiganaText": "/ˌvɒlənˈtɪər/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "volunteer",
+              "options": [
+                "volunteer",
+                "accessible",
+                "support",
+                "contribute"
+              ],
+              "hintEn": "Meaning: Relawan",
+              "hintId": "Arti: Relawan"
+            },
+            {
+              "id": "en_b1_u5_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Volunteer": "Relawan",
+                "Accessible": "Mudah diakses / Inklusif",
+                "Support": "Dukungan",
+                "Contribute": "Berkontribusi"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u5_l3",
+          "orderIndex": 3,
+          "titleEn": "Global Perspectives",
+          "titleId": "Wawasan Global",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u5_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Diversity' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Diversity'?",
+              "japaneseText": "Diversity",
+              "furiganaText": "/daɪˈvɜːrsəti/",
+              "romajiText": "/daɪˈvɜːrsəti/",
+              "audioText": "",
+              "correctAnswer": "Keberagaman",
+              "options": [
+                "Keberagaman",
+                "Empati",
+                "Kerja sama",
+                "Dampak"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Empati':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Empati':",
+              "japaneseText": "Empati",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Empathy",
+              "options": [
+                "Empathy",
+                "Diversity",
+                "Cooperation",
+                "Impact"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Kerja sama):",
+              "promptId": "Lengkapi kalimat berikut (Kerja sama):",
+              "japaneseText": "Peace grows from ___.",
+              "furiganaText": "/koʊˌɒpəˈreɪʃən/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "cooperation",
+              "options": [
+                "cooperation",
+                "diversity",
+                "empathy",
+                "impact"
+              ],
+              "hintEn": "Meaning: Kerja sama",
+              "hintId": "Arti: Kerja sama"
+            },
+            {
+              "id": "en_b1_u5_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Impact' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Impact'?",
+              "japaneseText": "Impact",
+              "furiganaText": "/ˈɪmpækt/",
+              "romajiText": "/ˈɪmpækt/",
+              "audioText": "",
+              "correctAnswer": "Dampak",
+              "options": [
+                "Dampak",
+                "Keberagaman",
+                "Empati",
+                "Kerja sama"
+              ]
+            },
+            {
+              "id": "en_b1_u5_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Keberagaman):",
+              "promptId": "Lengkapi kalimat berikut (Keberagaman):",
+              "japaneseText": "Celebrate language ___.",
+              "furiganaText": "/daɪˈvɜːrsəti/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "diversity",
+              "options": [
+                "diversity",
+                "empathy",
+                "cooperation",
+                "impact"
+              ],
+              "hintEn": "Meaning: Keberagaman",
+              "hintId": "Arti: Keberagaman"
+            },
+            {
+              "id": "en_b1_u5_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Diversity": "Keberagaman",
+                "Empathy": "Empati",
+                "Cooperation": "Kerja sama",
+                "Impact": "Dampak"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_b1_u6",
+      "orderIndex": 6,
+      "titleEn": "Unit 6: Presentations & Academic English",
+      "titleId": "Unit 6: Presentasi & Bahasa Akademik",
+      "descriptionEn": "Structuring talks and summarizing articles",
+      "descriptionId": "Menyusun presentasi dan merangkum artikel",
+      "guidebookEn": "Signpost your talk clearly: 'First of all...', 'Moving on to...', 'To sum up...'.",
+      "guidebookId": "Beri penanda alur presentasi: 'First of all...', 'Moving on to...', 'To sum up...'.",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "en_b1_u6_l1",
+          "orderIndex": 1,
+          "titleEn": "Opening a Talk",
+          "titleId": "Membuka Presentasi",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u6_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Overview' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Overview'?",
+              "japaneseText": "Overview",
+              "furiganaText": "/ˈoʊvərvjuː/",
+              "romajiText": "/ˈoʊvərvjuː/",
+              "audioText": "",
+              "correctAnswer": "Gambaran umum",
+              "options": [
+                "Gambaran umum",
+                "Menyoroti",
+                "Bukti",
+                "Audiens / Pendengar"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Menyoroti':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Menyoroti':",
+              "japaneseText": "Menyoroti",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Highlight",
+              "options": [
+                "Highlight",
+                "Overview",
+                "Evidence",
+                "Audience"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Bukti):",
+              "promptId": "Lengkapi kalimat berikut (Bukti):",
+              "japaneseText": "Data provides strong ___.",
+              "furiganaText": "/ˈevɪdəns/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "evidence",
+              "options": [
+                "evidence",
+                "overview",
+                "highlight",
+                "audience"
+              ],
+              "hintEn": "Meaning: Bukti",
+              "hintId": "Arti: Bukti"
+            },
+            {
+              "id": "en_b1_u6_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Audience' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Audience'?",
+              "japaneseText": "Audience",
+              "furiganaText": "/ˈɔːdiəns/",
+              "romajiText": "/ˈɔːdiəns/",
+              "audioText": "",
+              "correctAnswer": "Audiens / Pendengar",
+              "options": [
+                "Audiens / Pendengar",
+                "Gambaran umum",
+                "Menyoroti",
+                "Bukti"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Gambaran umum):",
+              "promptId": "Lengkapi kalimat berikut (Gambaran umum):",
+              "japaneseText": "Here is a brief ___.",
+              "furiganaText": "/ˈoʊvərvjuː/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "overview",
+              "options": [
+                "overview",
+                "highlight",
+                "evidence",
+                "audience"
+              ],
+              "hintEn": "Meaning: Gambaran umum",
+              "hintId": "Arti: Gambaran umum"
+            },
+            {
+              "id": "en_b1_u6_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Overview": "Gambaran umum",
+                "Highlight": "Menyoroti",
+                "Evidence": "Bukti",
+                "Audience": "Audiens / Pendengar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u6_l2",
+          "orderIndex": 2,
+          "titleEn": "Summarizing Ideas",
+          "titleId": "Merangkum Gagasan",
+          "xpReward": 30,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_b1_u6_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Summary' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Summary'?",
+              "japaneseText": "Summary",
+              "furiganaText": "/ˈsʌməri/",
+              "romajiText": "/ˈsʌməri/",
+              "audioText": "",
+              "correctAnswer": "Ringkasan",
+              "options": [
+                "Ringkasan",
+                "Kesimpulan",
+                "Sangat penting",
+                "Mencapai"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Kesimpulan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Kesimpulan':",
+              "japaneseText": "Kesimpulan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Conclusion",
+              "options": [
+                "Conclusion",
+                "Summary",
+                "Essential",
+                "Achieve"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Sangat penting):",
+              "promptId": "Lengkapi kalimat berikut (Sangat penting):",
+              "japaneseText": "Listening is ___ for fluency.",
+              "furiganaText": "/ɪˈsenʃəl/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "essential",
+              "options": [
+                "essential",
+                "summary",
+                "conclusion",
+                "achieve"
+              ],
+              "hintEn": "Meaning: Sangat penting",
+              "hintId": "Arti: Sangat penting"
+            },
+            {
+              "id": "en_b1_u6_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Achieve' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Achieve'?",
+              "japaneseText": "Achieve",
+              "furiganaText": "/əˈtʃiːv/",
+              "romajiText": "/əˈtʃiːv/",
+              "audioText": "",
+              "correctAnswer": "Mencapai",
+              "options": [
+                "Mencapai",
+                "Ringkasan",
+                "Kesimpulan",
+                "Sangat penting"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Ringkasan):",
+              "promptId": "Lengkapi kalimat berikut (Ringkasan):",
+              "japaneseText": "In ___, consistency wins.",
+              "furiganaText": "/ˈsʌməri/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "summary",
+              "options": [
+                "summary",
+                "conclusion",
+                "essential",
+                "achieve"
+              ],
+              "hintEn": "Meaning: Ringkasan",
+              "hintId": "Arti: Ringkasan"
+            },
+            {
+              "id": "en_b1_u6_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Summary": "Ringkasan",
+                "Conclusion": "Kesimpulan",
+                "Essential": "Sangat penting",
+                "Achieve": "Mencapai"
+              }
+            }
+          ]
+        },
+        {
+          "id": "en_b1_u6_l3",
+          "orderIndex": 3,
+          "titleEn": "B1 Graduation Review",
+          "titleId": "Evaluasi Kelulusan B1",
+          "xpReward": 35,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_b1_u6_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Articulate' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Articulate'?",
+              "japaneseText": "Articulate",
+              "furiganaText": "/ɑːrˈtɪkjʊlət/",
+              "romajiText": "/ɑːrˈtɪkjʊlət/",
+              "audioText": "",
+              "correctAnswer": "Fasih & jelas menyampaikan",
+              "options": [
+                "Fasih & jelas menyampaikan",
+                "Sudut pandang",
+                "Penguasaan penuh",
+                "Mandiri"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Sudut pandang':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Sudut pandang':",
+              "japaneseText": "Sudut pandang",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Perspective",
+              "options": [
+                "Perspective",
+                "Articulate",
+                "Mastery",
+                "Independent"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Penguasaan penuh):",
+              "promptId": "Lengkapi kalimat berikut (Penguasaan penuh):",
+              "japaneseText": "Step closer to ___.",
+              "furiganaText": "/ˈmæstəri/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "mastery",
+              "options": [
+                "mastery",
+                "articulate",
+                "perspective",
+                "independent"
+              ],
+              "hintEn": "Meaning: Penguasaan penuh",
+              "hintId": "Arti: Penguasaan penuh"
+            },
+            {
+              "id": "en_b1_u6_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Independent' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Independent'?",
+              "japaneseText": "Independent",
+              "furiganaText": "/ˌɪndɪˈpendənt/",
+              "romajiText": "/ˌɪndɪˈpendənt/",
+              "audioText": "",
+              "correctAnswer": "Mandiri",
+              "options": [
+                "Mandiri",
+                "Fasih & jelas menyampaikan",
+                "Sudut pandang",
+                "Penguasaan penuh"
+              ]
+            },
+            {
+              "id": "en_b1_u6_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Fasih & jelas menyampaikan):",
+              "promptId": "Lengkapi kalimat berikut (Fasih & jelas menyampaikan):",
+              "japaneseText": "Express ideas clearly and ___.",
+              "furiganaText": "/ɑːrˈtɪkjʊlət/",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "articulate",
+              "options": [
+                "articulate",
+                "perspective",
+                "mastery",
+                "independent"
+              ],
+              "hintEn": "Meaning: Fasih & jelas menyampaikan",
+              "hintId": "Arti: Fasih & jelas menyampaikan"
+            },
+            {
+              "id": "en_b1_u6_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Articulate": "Fasih & jelas menyampaikan",
+                "Perspective": "Sudut pandang",
+                "Mastery": "Penguasaan penuh",
+                "Independent": "Mandiri"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

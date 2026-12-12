@@ -51,7 +51,10 @@ private val OPEN_SOURCE_DEPENDENCIES = listOf(
     OpenSourceDependency("Kotlinx Serialization JSON", "1.7.3", "JetBrains", "Apache License 2.0"),
     OpenSourceDependency("Kotlinx Collections Immutable", "0.3.8", "JetBrains", "Apache License 2.0"),
     OpenSourceDependency("EDICT & KANJIDIC2 (kanjiapi.dev)", "JLPT N5–N1", "EDRDG / Jonathan Waller", "CC-BY-SA 4.0 / EDRDG"),
-    OpenSourceDependency("KanjiVG Stroke Order Data", "r20260714", "Ulrich Apel & KanjiVG Contributors", "CC-BY-SA 3.0")
+    OpenSourceDependency("KanjiVG Stroke Order Data", "r20260714", "Ulrich Apel & KanjiVG Contributors", "CC-BY-SA 3.0"),
+    OpenSourceDependency("CEFR English–Indonesian Lexical Data", "A1–B1", "Wiktionary & Open CEFR Contributors", "CC-BY-SA 4.0"),
+    OpenSourceDependency("Javanese Ngoko/Krama & Hanacaraka Unicode", "U+A980–U+A9DF", "Unicode Consortium & Wiktionary Javanese", "Unicode v3 / CC-BY-SA 4.0"),
+    OpenSourceDependency("Korean Hangul & TOPIK Public Lexical Data", "Hangul / TOPIK I–II", "NIKL Revised Romanization, Unicode U+AC00–U+D7AF & Wiktionary", "CC-BY-SA 4.0 / Public Domain")
 )
 
 @Composable

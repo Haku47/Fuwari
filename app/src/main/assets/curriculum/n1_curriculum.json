@@ -45,12 +45,12 @@
               "furiganaText": "まぬかれる",
               "romajiText": "men",
               "audioText": "まぬかれる",
-              "correctAnswer": "Excuse",
+              "correctAnswer": "Excuse / Bebas dari",
               "options": [
-                "Third class",
-                "Excuse",
-                "Submerge",
-                "Marquis"
+                "Third class / Kelas tiga",
+                "Excuse / Bebas dari",
+                "Submerge / Menyelam",
+                "Marquis / Bangsawan"
               ],
               "targetKanji": "免"
             },
@@ -125,10 +125,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "麗": "Lovely",
-                "伴": "Accompany",
-                "魅": "Fascination",
-                "犯": "Crime"
+                "麗": "Lovely / Indah",
+                "伴": "Accompany / Menyertai",
+                "魅": "Fascination / Pesona",
+                "犯": "Crime / Kejahatan"
               }
             },
             {
@@ -189,12 +189,12 @@
               "furiganaText": "ちかう",
               "romajiText": "sei / chikau",
               "audioText": "ちかう",
-              "correctAnswer": "Vow",
+              "correctAnswer": "Vow / Bersumpah",
               "options": [
-                "Loneliness",
-                "Seclude",
-                "Epidemic",
-                "Vow"
+                "Loneliness / Sepi, Kesepian",
+                "Seclude / Terpencil",
+                "Epidemic / Wabah",
+                "Vow / Bersumpah"
               ],
               "targetKanji": "誓"
             },
@@ -269,10 +269,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "契": "Pledge",
-                "罰": "Penalty",
-                "孤": "Orphan",
-                "飢": "Hungry"
+                "契": "Pledge / Janji",
+                "罰": "Penalty / Hukuman",
+                "孤": "Orphan / Yatim",
+                "飢": "Hungry / Kelaparan"
               }
             },
             {
@@ -329,7 +329,7 @@
               "audioText": "さす",
               "correctAnswer": "Graft",
               "options": [
-                "Order",
+                "Order / Urutan",
                 "Graft",
                 "Jasmine",
                 "Chastity"
@@ -407,10 +407,10 @@
               "audioText": "",
               "correctAnswer": "",
               "pairs": {
-                "囚": "Captured",
+                "囚": "Captured / Tawanan",
                 "巳": "9-11am",
                 "渥": "Kindness",
-                "催": "Sponsor"
+                "催": "Sponsor / Menyelenggarakan"
               }
             },
             {
@@ -512,10 +512,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "昧": "Gelap, Samar",
-                "余": "Berlebih, Sisa",
-                "久": "Lama",
-                "幽": "Terpencil, Samar"
+                "昧": "Dark, Foolish / Gelap, Samar",
+                "余": "Surplus, Excess / Berlebih, Sisa",
+                "久": "Long time / Lama",
+                "幽": "Seclude, Faint / Terpencil, Samar"
               }
             },
             {
@@ -547,12 +547,12 @@
               "furiganaText": "ユウ",
               "romajiText": "yuu",
               "audioText": "幽",
-              "correctAnswer": "Terpencil, Samar",
+              "correctAnswer": "Seclude, Faint / Terpencil, Samar",
               "options": [
                 "Auspicious, Blessed, Good fortune",
-                "miskin",
-                "Luka, Terluka",
-                "Terpencil, Samar"
+                "Poor / miskin",
+                "Wound, Hurt / Luka, Terluka",
+                "Seclude, Faint / Terpencil, Samar"
               ]
             },
             {
@@ -602,10 +602,10 @@
               "furiganaText": "うばう",
               "romajiText": "datsu / ubau",
               "audioText": "奪",
-              "correctAnswer": "Merebut, Merampas",
+              "correctAnswer": "Rob, Snatch / Merebut, Merampas",
               "options": [
-                "Membuka, Pencerahan",
-                "Merebut, Merampas",
+                "Disclose, Open / Membuka, Pencerahan",
+                "Rob, Snatch / Merebut, Merampas",
                 "Teologi",
                 "Cold, Severe, Strict"
               ]
@@ -637,9 +637,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "患者": "pasien",
-                "餓": "Kelaparan berat",
+                "餓": "Starve / Kelaparan berat",
                 "撃つ": "Menembak",
-                "伏": "Tiarap, Tersembunyi"
+                "伏": "Prostrate, Bend / Tiarap, Tersembunyi"
               }
             },
             {
@@ -671,10 +671,10 @@
               "furiganaText": "ふせる",
               "romajiText": "fuku / fuseru",
               "audioText": "伏",
-              "correctAnswer": "Tiarap, Tersembunyi",
+              "correctAnswer": "Prostrate, Bend / Tiarap, Tersembunyi",
               "options": [
-                "Terbelah, Robek",
-                "Tiarap, Tersembunyi",
+                "Split, Tear / Terbelah, Robek",
+                "Prostrate, Bend / Tiarap, Tersembunyi",
                 "Adroit, Ingenuity, Skilled",
                 "Peck, Pick up"
               ]
@@ -720,10 +720,10 @@
               "furiganaText": "いのる",
               "romajiText": "ki / inoru",
               "audioText": "祈",
-              "correctAnswer": "Berdoa",
+              "correctAnswer": "Pray / Berdoa",
               "options": [
-                "Berdoa",
-                "Semi-, Wakil",
+                "Pray / Berdoa",
+                "Quasi-, Semi- / Semi-, Wakil",
                 "syarat",
                 "Fetters, Lock, Shackles"
               ]
@@ -754,9 +754,9 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "雅": "Elegan, Anggun",
-                "忠": "Kesetiaan",
-                "徳": "Kebajikan, Moral",
+                "雅": "Gracious, Elegant / Elegan, Anggun",
+                "忠": "Loyalty / Kesetiaan",
+                "徳": "Benevolence, Virtue / Kebajikan, Moral",
                 "宗教学": "Teologi"
               }
             },
@@ -792,8 +792,8 @@
               "correctAnswer": "Teologi",
               "options": [
                 "panen",
-                "Utang, Obligasi",
-                "Ratu, Putri",
+                "Bond, Loan, Debt / Utang, Obligasi",
+                "Queen, Princess / Ratu, Putri",
                 "Teologi"
               ]
             },
@@ -858,11 +858,11 @@
               "furiganaText": "キョウ",
               "romajiText": "kyou",
               "audioText": "侠",
-              "correctAnswer": "Ksatria, Gagah",
+              "correctAnswer": "Chivalry, Tomboy / Ksatria, Gagah",
               "options": [
-                "Ksatria, Gagah",
+                "Chivalry, Tomboy / Ksatria, Gagah",
                 "Diarrhea",
-                "Anak perempuan, Gadis",
+                "Daughter, Girl / Anak perempuan, Gadis",
                 "Careful inquiry, Headstrong, Listen"
               ]
             },
@@ -892,10 +892,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "僕": "Aku (laki-laki)",
-                "俊": "Cerdas, Berbakat",
-                "兼": "Merangkap, Sekaligus",
-                "倉": "Gudang"
+                "僕": "Me, I (masc.) / Aku (laki-laki)",
+                "俊": "Sagacious, Genius / Cerdas, Berbakat",
+                "兼": "Concurrently, Combine / Merangkap, Sekaligus",
+                "倉": "Warehouse / Gudang"
               }
             },
             {
@@ -927,12 +927,12 @@
               "furiganaText": "くら",
               "romajiText": "sou / kura",
               "audioText": "倉",
-              "correctAnswer": "Gudang",
+              "correctAnswer": "Warehouse / Gudang",
               "options": [
                 "Berusaha, bekerja keras",
-                "Gudang",
+                "Warehouse / Gudang",
                 "Abuse, Breakage, Evil",
-                "Meludah, Muntah, Mengaku"
+                "Spit, Vomit, Confess / Meludah, Muntah, Mengaku"
               ]
             },
             {
@@ -978,12 +978,12 @@
               "furiganaText": "ショク",
               "romajiText": "shoku",
               "audioText": "嘱",
-              "correctAnswer": "Mempercayakan, Memesan",
+              "correctAnswer": "Entrust, Request / Mempercayakan, Memesan",
               "options": [
                 "hebat",
                 "Base(ball), Bases, Fort",
-                "Usang, Dihapuskan",
-                "Mempercayakan, Memesan"
+                "Abolish, Obsolete / Usang, Dihapuskan",
+                "Entrust, Request / Mempercayakan, Memesan"
               ]
             },
             {
@@ -1012,10 +1012,10 @@
               "promptId": "Cocokkan kata Jepang dengan artinya",
               "correctAnswer": "MATCHED",
               "pairs": {
-                "塚": "Gundukan tanah, Makam",
-                "墓": "Kuburan, Makam",
+                "塚": "Mound, Hillock / Gundukan tanah, Makam",
+                "墓": "Grave, Tomb / Kuburan, Makam",
                 "拝啓": "Dengan hormat",
-                "塾": "Bimbingan belajar (juku)"
+                "塾": "Cram school / Bimbingan belajar (juku)"
               }
             },
             {
@@ -1047,12 +1047,12 @@
               "furiganaText": "ジュク",
               "romajiText": "juku",
               "audioText": "塾",
-              "correctAnswer": "Bimbingan belajar (juku)",
+              "correctAnswer": "Cram school / Bimbingan belajar (juku)",
               "options": [
-                "Dosa, Kejahatan",
+                "Guilt, Sin, Crime / Dosa, Kejahatan",
                 "Boy (ancient), Lad",
                 "Petunjuk",
-                "Bimbingan belajar (juku)"
+                "Cram school / Bimbingan belajar (juku)"
               ]
             },
             {
@@ -1132,9 +1132,9 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "弔": "Condolences, Funeral, Mourning",
-                "威": "Wibawa, Mengancam",
+                "威": "Intimidate, Dignity, Majesty / Wibawa, Mengancam",
                 "氏": "Clan, Family name, Surname",
-                "姻": "Pernikahan"
+                "姻": "Marriage / Pernikahan"
               }
             },
             {
@@ -1166,11 +1166,11 @@
               "furiganaText": "イン",
               "romajiText": "in",
               "audioText": "姻",
-              "correctAnswer": "Pernikahan",
+              "correctAnswer": "Marriage / Pernikahan",
               "options": [
-                "Pernikahan",
+                "Marriage / Pernikahan",
                 "Cordial, Deliberate, Fervent",
-                "Iblis, Hantu",
+                "Ghost, Demon / Iblis, Hantu",
                 "Advise, Encourage, Mat"
               ]
             },
@@ -1233,7 +1233,7 @@
               "correctAnswer": "Ii, Second, Two",
               "options": [
                 "Melihat , memeriksa",
-                "Blok, Satuan",
+                "Street, Counter / Blok, Satuan",
                 "Ii, Second, Two",
                 "Ask, Investigate, Twist"
               ]
@@ -1354,7 +1354,7 @@
               "audioText": "把",
               "correctAnswer": "Bunch, Counter for bundles, Faggot",
               "options": [
-                "Ahli waris, Penerus",
+                "Heir, Succeed / Ahli waris, Penerus",
                 "Bunch, Counter for bundles, Faggot",
                 "Go, Leave, Quit",
                 "Force, Imminent, Spur on"
@@ -1680,7 +1680,7 @@
               "options": [
                 "Paulownia",
                 "Bind, Contract, Do up hair",
-                "kebijaksanaan",
+                "Intelligence, Imperial / kebijaksanaan",
                 "Bright, Shining"
               ]
             },
@@ -1732,8 +1732,8 @@
               "audioText": "玲",
               "correctAnswer": "Sound of jewels",
               "options": [
-                "Kompromi, Damai",
-                "Pemimpin, Mengatur",
+                "Gentle, Peace, Compromise / Kompromi, Damai",
+                "Director, Official / Pemimpin, Mengatur",
                 "Abhor, Death anniversary, Detestable",
                 "Sound of jewels"
               ]
@@ -1803,7 +1803,7 @@
               "options": [
                 "Be arbitrary, Be born, Declension",
                 "Hari ulang tahun kaisar",
-                "Mata-mata, Mengintai",
+                "Spy, Scout / Mata-mata, Mengintai",
                 "Article, Collusion, Friendship"
               ]
             },
@@ -1855,7 +1855,7 @@
               "audioText": "挿",
               "correctAnswer": "Graft, Insert, Put in",
               "options": [
-                "Kokoh, Keras",
+                "Strict, Hard, Solid / Kokoh, Keras",
                 "Graft, Insert, Put in",
                 "gurun",
                 "Perawat"
@@ -1924,7 +1924,7 @@
               "audioText": "紋",
               "correctAnswer": "Family crest, Figures",
               "options": [
-                "Aliansi, Persekutuan",
+                "Alliance / Aliansi, Persekutuan",
                 "Emblem, Evidence, Imprint",
                 "Family crest, Figures",
                 "Laziness, Neglect"
@@ -2117,7 +2117,7 @@
                 "Apologize, Refuse, Thank",
                 "suru melampirkan",
                 "Beat, Hit, Slap",
-                "Iri, Cemburu"
+                "Jealous, Envy / Iri, Cemburu"
               ]
             },
             {
@@ -2183,10 +2183,10 @@
               "audioText": "窒",
               "correctAnswer": "Obstruct, Plug up",
               "options": [
-                "Janji, Kontrak",
+                "Pledge, Contract / Janji, Kontrak",
                 "Obstruct, Plug up",
                 "Reef, Sunken rock",
-                "Filsafat, Bijaksana"
+                "Philosophy, Clear / Filsafat, Bijaksana"
               ]
             },
             {
@@ -2238,7 +2238,7 @@
               "audioText": "鹿",
               "correctAnswer": "Deer",
               "options": [
-                "End, Finish",
+                "End, Finish / Selesai, Berakhir",
                 "saham",
                 "Barbarian",
                 "Deer"
@@ -2271,7 +2271,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "就職します": "Mendapat pekerjaan",
-                "逮捕": "menangkap",
+                "逮捕": "Catch, Capture / menangkap",
                 "菫": "The violet",
                 "廊下": "Koridor"
               }
@@ -2375,7 +2375,7 @@
               "correctAnswer": "Allowance, Fief, Grant",
               "options": [
                 "Allowance, Fief, Grant",
-                "Cekung",
+                "Concave, Hollow / Cekung",
                 "Eventide, Opportunity, Salt water",
                 "Accumulate, Continually, Involvement"
               ]
@@ -2407,7 +2407,7 @@
               "correctAnswer": "MATCHED",
               "pairs": {
                 "棺": "Casket, Coffin",
-                "竣": "End, Finish",
+                "竣": "End, Finish / Selesai, Berakhir",
                 "愉": "Happy, Pleasure, Rejoice",
                 "敦": "Industry, Kindliness"
               }
@@ -2443,7 +2443,7 @@
               "audioText": "敦",
               "correctAnswer": "Industry, Kindliness",
               "options": [
-                "Kartu tahun baru",
+                "New Year's postcard / Kartu tahun baru",
                 "File, Five, Five-man squad",
                 "Industry, Kindliness",
                 "Adjust, Darning, Mend"
@@ -2625,7 +2625,7 @@
               "options": [
                 "Bear a grudge, Hatred, Malice",
                 "Usus buntu",
-                "Mengisi",
+                "Fill in / Mengisi",
                 "menggerakan hati, mendesak"
               ]
             },
@@ -2694,7 +2694,7 @@
               "options": [
                 "Beach, Seashore",
                 "Fail exam, Slide, Slip",
-                "Pure",
+                "Pure / Murni",
                 "After, Back, Behind"
               ]
             },
@@ -3018,7 +3018,7 @@
                 "Adjust, Darning, Mend",
                 "Blessing, Favor, Grace",
                 "Earn money, Earnings, Work",
-                "Frasa, Kalimat"
+                "Phrase, Clause / Frasa, Kalimat"
               ]
             },
             {
@@ -3086,8 +3086,8 @@
               "options": [
                 "Memuji",
                 "Immature, Young",
-                "Bangsawan",
-                "Polish"
+                "Marquis, Lord / Bangsawan",
+                "Polish / Mengasah"
               ]
             },
             {

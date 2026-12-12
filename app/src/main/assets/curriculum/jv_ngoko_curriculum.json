@@ -1,0 +1,2279 @@
+{
+  "jlptLevel": "JV_NGOKO",
+  "units": [
+    {
+      "id": "jv_ng_u1",
+      "orderIndex": 1,
+      "titleEn": "Unit 1: Salam & Perkenalan (Ngoko)",
+      "titleId": "Unit 1: Salam & Perkenalan (Ngoko)",
+      "descriptionEn": "Friendly everyday Javanese Ngoko greetings",
+      "descriptionId": "Sapaan dan perkenalan akrab dalam Basa Jawa Ngoko",
+      "guidebookEn": "Ngoko is used with close friends, peers, or younger people. Example: 'Piye kabare?' (Apa kabar?).",
+      "guidebookId": "Basa Ngoko digunakan bersama teman akrab, sebaya, atau yang lebih muda. Contoh: 'Piye kabare?' (Apa kabar?).",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "jv_ng_u1_l1",
+          "orderIndex": 1,
+          "titleEn": "Sapaan Akrab Ngoko",
+          "titleId": "Sapaan Akrab Ngoko",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u1_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Piye kabare?' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Piye kabare?'?",
+              "japaneseText": "Piye kabare?",
+              "furiganaText": "pi-ye ka-ba-re",
+              "romajiText": "pi-ye ka-ba-re",
+              "audioText": "",
+              "correctAnswer": "Apa kabar?",
+              "options": [
+                "Apa kabar?",
+                "Baik-baik saja",
+                "Terima kasih",
+                "Maaf ya"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Baik-baik saja':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Baik-baik saja':",
+              "japaneseText": "Baik-baik saja",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Apik-apik wae",
+              "options": [
+                "Apik-apik wae",
+                "Piye kabare?",
+                "Matur nuwun",
+                "Sepurane"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Terima kasih):",
+              "promptId": "Lengkapi kalimat berikut (Terima kasih):",
+              "japaneseText": "___ nuwun banget ya!",
+              "furiganaText": "ma-tur nu-wun",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Matur",
+              "options": [
+                "Matur",
+                "Piye",
+                "wae",
+                "Sepurane"
+              ],
+              "hintEn": "Meaning: Terima kasih",
+              "hintId": "Arti: Terima kasih"
+            },
+            {
+              "id": "jv_ng_u1_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sepurane' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sepurane'?",
+              "japaneseText": "Sepurane",
+              "furiganaText": "se-pu-ra-ne",
+              "romajiText": "se-pu-ra-ne",
+              "audioText": "",
+              "correctAnswer": "Maaf ya",
+              "options": [
+                "Maaf ya",
+                "Apa kabar?",
+                "Baik-baik saja",
+                "Terima kasih"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Apa kabar?):",
+              "promptId": "Lengkapi kalimat berikut (Apa kabar?):",
+              "japaneseText": "___ kabare, kanca?",
+              "furiganaText": "pi-ye ka-ba-re",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Piye",
+              "options": [
+                "Piye",
+                "wae",
+                "Matur",
+                "Sepurane"
+              ],
+              "hintEn": "Meaning: Apa kabar?",
+              "hintId": "Arti: Apa kabar?"
+            },
+            {
+              "id": "jv_ng_u1_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Piye kabare?": "Apa kabar?",
+                "Apik-apik wae": "Baik-baik saja",
+                "Matur nuwun": "Terima kasih",
+                "Sepurane": "Maaf ya"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u1_l2",
+          "orderIndex": 2,
+          "titleEn": "Kenalan & Asal",
+          "titleId": "Kenalan & Asal",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u1_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Jenengku' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Jenengku'?",
+              "japaneseText": "Jenengku",
+              "furiganaText": "je-neng-ku",
+              "romajiText": "je-neng-ku",
+              "audioText": "",
+              "correctAnswer": "Namaku",
+              "options": [
+                "Namaku",
+                "Saya berasal dari",
+                "Rumahku",
+                "Teman"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Saya berasal dari':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Saya berasal dari':",
+              "japaneseText": "Saya berasal dari",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Aku saka",
+              "options": [
+                "Aku saka",
+                "Jenengku",
+                "Omahku",
+                "Kanca"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Rumahku):",
+              "promptId": "Lengkapi kalimat berikut (Rumahku):",
+              "japaneseText": "___ ana ing Solo.",
+              "furiganaText": "o-mah-ku",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Omahku",
+              "options": [
+                "Omahku",
+                "Jenengku",
+                "saka",
+                "kanca"
+              ],
+              "hintEn": "Meaning: Rumahku",
+              "hintId": "Arti: Rumahku"
+            },
+            {
+              "id": "jv_ng_u1_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Kanca' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Kanca'?",
+              "japaneseText": "Kanca",
+              "furiganaText": "kan-ca",
+              "romajiText": "kan-ca",
+              "audioText": "",
+              "correctAnswer": "Teman",
+              "options": [
+                "Teman",
+                "Namaku",
+                "Saya berasal dari",
+                "Rumahku"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Namaku):",
+              "promptId": "Lengkapi kalimat berikut (Namaku):",
+              "japaneseText": "___ Budi.",
+              "furiganaText": "je-neng-ku",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Jenengku",
+              "options": [
+                "Jenengku",
+                "saka",
+                "Omahku",
+                "kanca"
+              ],
+              "hintEn": "Meaning: Namaku",
+              "hintId": "Arti: Namaku"
+            },
+            {
+              "id": "jv_ng_u1_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Jenengku": "Namaku",
+                "Aku saka": "Saya berasal dari",
+                "Omahku": "Rumahku",
+                "Kanca": "Teman"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u1_l3",
+          "orderIndex": 3,
+          "titleEn": "Kata Ganti & Tanya",
+          "titleId": "Kata Ganti & Tanya",
+          "xpReward": 25,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u1_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Aku / Kowe' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Aku / Kowe'?",
+              "japaneseText": "Aku / Kowe",
+              "furiganaText": "a-ku / ko-we",
+              "romajiText": "a-ku / ko-we",
+              "audioText": "",
+              "correctAnswer": "Aku / Kamu",
+              "options": [
+                "Aku / Kamu",
+                "Siapa",
+                "Di mana / Ke mana",
+                "Berapa"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Siapa':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Siapa':",
+              "japaneseText": "Siapa",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Sapa",
+              "options": [
+                "Sapa",
+                "Aku / Kowe",
+                "Ngendi",
+                "Pira"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Di mana / Ke mana):",
+              "promptId": "Lengkapi kalimat berikut (Di mana / Ke mana):",
+              "japaneseText": "Kowe arep menyang ___?",
+              "furiganaText": "ngen-di",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "ngendi",
+              "options": [
+                "ngendi",
+                "Aku",
+                "Sapa",
+                "pira"
+              ],
+              "hintEn": "Meaning: Di mana / Ke mana",
+              "hintId": "Arti: Di mana / Ke mana"
+            },
+            {
+              "id": "jv_ng_u1_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Pira' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Pira'?",
+              "japaneseText": "Pira",
+              "furiganaText": "pi-ra",
+              "romajiText": "pi-ra",
+              "audioText": "",
+              "correctAnswer": "Berapa",
+              "options": [
+                "Berapa",
+                "Aku / Kamu",
+                "Siapa",
+                "Di mana / Ke mana"
+              ]
+            },
+            {
+              "id": "jv_ng_u1_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Aku / Kamu):",
+              "promptId": "Lengkapi kalimat berikut (Aku / Kamu):",
+              "japaneseText": "___ lagi sinau basa Jawa.",
+              "furiganaText": "a-ku / ko-we",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Aku",
+              "options": [
+                "Aku",
+                "Sapa",
+                "ngendi",
+                "pira"
+              ],
+              "hintEn": "Meaning: Aku / Kamu",
+              "hintId": "Arti: Aku / Kamu"
+            },
+            {
+              "id": "jv_ng_u1_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Aku / Kowe": "Aku / Kamu",
+                "Sapa": "Siapa",
+                "Ngendi": "Di mana / Ke mana",
+                "Pira": "Berapa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ng_u2",
+      "orderIndex": 2,
+      "titleEn": "Unit 2: Angka, Waktu & Aktivitas",
+      "titleId": "Unit 2: Angka, Waktu & Aktivitas",
+      "descriptionEn": "Counting and daily actions in Javanese Ngoko",
+      "descriptionId": "Berhitung dan kegiatan harian dalam Ngoko",
+      "guidebookEn": "Javanese numbers 1–5 (Ngoko): siji, loro, telu, papat, lima.",
+      "guidebookId": "Angka Jawa 1–5 (Ngoko): siji, loro, telu, papat, lima.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "jv_ng_u2_l1",
+          "orderIndex": 1,
+          "titleEn": "Angka Ngoko 1–10",
+          "titleId": "Angka Ngoko 1–10",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u2_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Siji' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Siji'?",
+              "japaneseText": "Siji",
+              "furiganaText": "si-ji",
+              "romajiText": "si-ji",
+              "audioText": "",
+              "correctAnswer": "Satu (1)",
+              "options": [
+                "Satu (1)",
+                "Dua (2)",
+                "Tiga (3)",
+                "Lima (5)"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Dua (2)':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Dua (2)':",
+              "japaneseText": "Dua (2)",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Loro",
+              "options": [
+                "Loro",
+                "Siji",
+                "Telu",
+                "Lima"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Tiga (3)):",
+              "promptId": "Lengkapi kalimat berikut (Tiga (3)):",
+              "japaneseText": "Jam ___ sore.",
+              "furiganaText": "te-lu",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "telu",
+              "options": [
+                "telu",
+                "siji",
+                "loro",
+                "lima"
+              ],
+              "hintEn": "Meaning: Tiga (3)",
+              "hintId": "Arti: Tiga (3)"
+            },
+            {
+              "id": "jv_ng_u2_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Lima' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Lima'?",
+              "japaneseText": "Lima",
+              "furiganaText": "li-ma",
+              "romajiText": "li-ma",
+              "audioText": "",
+              "correctAnswer": "Lima (5)",
+              "options": [
+                "Lima (5)",
+                "Satu (1)",
+                "Dua (2)",
+                "Tiga (3)"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Satu (1)):",
+              "promptId": "Lengkapi kalimat berikut (Satu (1)):",
+              "japaneseText": "Aku tuku buku ___.",
+              "furiganaText": "si-ji",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "siji",
+              "options": [
+                "siji",
+                "loro",
+                "telu",
+                "lima"
+              ],
+              "hintEn": "Meaning: Satu (1)",
+              "hintId": "Arti: Satu (1)"
+            },
+            {
+              "id": "jv_ng_u2_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Siji": "Satu (1)",
+                "Loro": "Dua (2)",
+                "Telu": "Tiga (3)",
+                "Lima": "Lima (5)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u2_l2",
+          "orderIndex": 2,
+          "titleEn": "Waktu Sehari-hari",
+          "titleId": "Waktu Sehari-hari",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u2_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Esuk' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Esuk'?",
+              "japaneseText": "Esuk",
+              "furiganaText": "e-suk",
+              "romajiText": "e-suk",
+              "audioText": "",
+              "correctAnswer": "Pagi",
+              "options": [
+                "Pagi",
+                "Siang",
+                "Malam",
+                "Sekarang"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Siang':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Siang':",
+              "japaneseText": "Siang",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Awan",
+              "options": [
+                "Awan",
+                "Esuk",
+                "Bengi",
+                "Saiki"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Malam):",
+              "promptId": "Lengkapi kalimat berikut (Malam):",
+              "japaneseText": "Aja turu kewengen ing wayah ___.",
+              "furiganaText": "be-ngi",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "bengi",
+              "options": [
+                "bengi",
+                "esuk",
+                "awan",
+                "Saiki"
+              ],
+              "hintEn": "Meaning: Malam",
+              "hintId": "Arti: Malam"
+            },
+            {
+              "id": "jv_ng_u2_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Saiki' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Saiki'?",
+              "japaneseText": "Saiki",
+              "furiganaText": "sa-i-ki",
+              "romajiText": "sa-i-ki",
+              "audioText": "",
+              "correctAnswer": "Sekarang",
+              "options": [
+                "Sekarang",
+                "Pagi",
+                "Siang",
+                "Malam"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Pagi):",
+              "promptId": "Lengkapi kalimat berikut (Pagi):",
+              "japaneseText": "Sugeng ___!",
+              "furiganaText": "e-suk",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "esuk",
+              "options": [
+                "esuk",
+                "awan",
+                "bengi",
+                "Saiki"
+              ],
+              "hintEn": "Meaning: Pagi",
+              "hintId": "Arti: Pagi"
+            },
+            {
+              "id": "jv_ng_u2_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Esuk": "Pagi",
+                "Awan": "Siang",
+                "Bengi": "Malam",
+                "Saiki": "Sekarang"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u2_l3",
+          "orderIndex": 3,
+          "titleEn": "Aktivitas Harian",
+          "titleId": "Aktivitas Harian",
+          "xpReward": 25,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u2_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Mangan' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Mangan'?",
+              "japaneseText": "Mangan",
+              "furiganaText": "ma-ngan",
+              "romajiText": "ma-ngan",
+              "audioText": "",
+              "correctAnswer": "Makan",
+              "options": [
+                "Makan",
+                "Minum",
+                "Tidur",
+                "Belajar"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Minum':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Minum':",
+              "japaneseText": "Minum",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Ngombe",
+              "options": [
+                "Ngombe",
+                "Mangan",
+                "Turu",
+                "Sinau"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Tidur):",
+              "promptId": "Lengkapi kalimat berikut (Tidur):",
+              "japaneseText": "Adhik wis ___.",
+              "furiganaText": "tu-ru",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "turu",
+              "options": [
+                "turu",
+                "mangan",
+                "ngombe",
+                "sinau"
+              ],
+              "hintEn": "Meaning: Tidur",
+              "hintId": "Arti: Tidur"
+            },
+            {
+              "id": "jv_ng_u2_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sinau' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sinau'?",
+              "japaneseText": "Sinau",
+              "furiganaText": "si-na-u",
+              "romajiText": "si-na-u",
+              "audioText": "",
+              "correctAnswer": "Belajar",
+              "options": [
+                "Belajar",
+                "Makan",
+                "Minum",
+                "Tidur"
+              ]
+            },
+            {
+              "id": "jv_ng_u2_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Makan):",
+              "promptId": "Lengkapi kalimat berikut (Makan):",
+              "japaneseText": "Ayo ___ bareng!",
+              "furiganaText": "ma-ngan",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "mangan",
+              "options": [
+                "mangan",
+                "ngombe",
+                "turu",
+                "sinau"
+              ],
+              "hintEn": "Meaning: Makan",
+              "hintId": "Arti: Makan"
+            },
+            {
+              "id": "jv_ng_u2_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Mangan": "Makan",
+                "Ngombe": "Minum",
+                "Turu": "Tidur",
+                "Sinau": "Belajar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ng_u3",
+      "orderIndex": 3,
+      "titleEn": "Unit 3: Keluarga, Makanan & Sifat",
+      "titleId": "Unit 3: Keluarga, Makanan & Sifat",
+      "descriptionEn": "Describing people, food, and feelings in Ngoko",
+      "descriptionId": "Menjelaskan keluarga, makanan, dan kata sifat",
+      "guidebookEn": "Common Ngoko adjectives: enak (lezat), gedhe (besar), cilik (kecil), seneng (senang).",
+      "guidebookId": "Kata sifat Ngoko umum: enak (lezat), gedhe (besar), cilik (kecil), seneng (senang).",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "jv_ng_u3_l1",
+          "orderIndex": 1,
+          "titleEn": "Keluarga",
+          "titleId": "Keluarga",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u3_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Bapak / Ibu' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Bapak / Ibu'?",
+              "japaneseText": "Bapak / Ibu",
+              "furiganaText": "ba-pak / i-bu",
+              "romajiText": "ba-pak / i-bu",
+              "audioText": "",
+              "correctAnswer": "Ayah / Ibu",
+              "options": [
+                "Ayah / Ibu",
+                "Kakak laki-laki / perempuan",
+                "Adik",
+                "Kakek / Nenek"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Kakak laki-laki / perempuan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Kakak laki-laki / perempuan':",
+              "japaneseText": "Kakak laki-laki / perempuan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Mas / Mbak",
+              "options": [
+                "Mas / Mbak",
+                "Bapak / Ibu",
+                "Adhik",
+                "Simbah"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Adik):",
+              "promptId": "Lengkapi kalimat berikut (Adik):",
+              "japaneseText": "___ seneng dolanan.",
+              "furiganaText": "a-dhik",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Adhik",
+              "options": [
+                "Adhik",
+                "Bapak",
+                "Mbak",
+                "Simbah"
+              ],
+              "hintEn": "Meaning: Adik",
+              "hintId": "Arti: Adik"
+            },
+            {
+              "id": "jv_ng_u3_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Simbah' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Simbah'?",
+              "japaneseText": "Simbah",
+              "furiganaText": "sim-bah",
+              "romajiText": "sim-bah",
+              "audioText": "",
+              "correctAnswer": "Kakek / Nenek",
+              "options": [
+                "Kakek / Nenek",
+                "Ayah / Ibu",
+                "Kakak laki-laki / perempuan",
+                "Adik"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Ayah / Ibu):",
+              "promptId": "Lengkapi kalimat berikut (Ayah / Ibu):",
+              "japaneseText": "___ lan Ibu ana ing omah.",
+              "furiganaText": "ba-pak / i-bu",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Bapak",
+              "options": [
+                "Bapak",
+                "Mbak",
+                "Adhik",
+                "Simbah"
+              ],
+              "hintEn": "Meaning: Ayah / Ibu",
+              "hintId": "Arti: Ayah / Ibu"
+            },
+            {
+              "id": "jv_ng_u3_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Bapak / Ibu": "Ayah / Ibu",
+                "Mas / Mbak": "Kakak laki-laki / perempuan",
+                "Adhik": "Adik",
+                "Simbah": "Kakek / Nenek"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u3_l2",
+          "orderIndex": 2,
+          "titleEn": "Makanan & Minuman",
+          "titleId": "Makanan & Minuman",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u3_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sega' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sega'?",
+              "japaneseText": "Sega",
+              "furiganaText": "se-ga",
+              "romajiText": "se-ga",
+              "audioText": "",
+              "correctAnswer": "Nasi",
+              "options": [
+                "Nasi",
+                "Air",
+                "Minuman hangat",
+                "Lezat / Enak"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Air':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Air':",
+              "japaneseText": "Air",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Banyu",
+              "options": [
+                "Banyu",
+                "Sega",
+                "Wedang",
+                "Enak"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Minuman hangat):",
+              "promptId": "Lengkapi kalimat berikut (Minuman hangat):",
+              "japaneseText": "___ jahe anget banget.",
+              "furiganaText": "we-dang",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Wedang",
+              "options": [
+                "Wedang",
+                "Sega",
+                "banyu",
+                "enak"
+              ],
+              "hintEn": "Meaning: Minuman hangat",
+              "hintId": "Arti: Minuman hangat"
+            },
+            {
+              "id": "jv_ng_u3_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Enak' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Enak'?",
+              "japaneseText": "Enak",
+              "furiganaText": "e-nak",
+              "romajiText": "e-nak",
+              "audioText": "",
+              "correctAnswer": "Lezat / Enak",
+              "options": [
+                "Lezat / Enak",
+                "Nasi",
+                "Air",
+                "Minuman hangat"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Nasi):",
+              "promptId": "Lengkapi kalimat berikut (Nasi):",
+              "japaneseText": "___ goreng iki enak banget.",
+              "furiganaText": "se-ga",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Sega",
+              "options": [
+                "Sega",
+                "banyu",
+                "Wedang",
+                "enak"
+              ],
+              "hintEn": "Meaning: Nasi",
+              "hintId": "Arti: Nasi"
+            },
+            {
+              "id": "jv_ng_u3_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Sega": "Nasi",
+                "Banyu": "Air",
+                "Wedang": "Minuman hangat",
+                "Enak": "Lezat / Enak"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u3_l3",
+          "orderIndex": 3,
+          "titleEn": "Kata Sifat Sehari-hari",
+          "titleId": "Kata Sifat Sehari-hari",
+          "xpReward": 25,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u3_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Gedhe' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Gedhe'?",
+              "japaneseText": "Gedhe",
+              "furiganaText": "ge-dhe",
+              "romajiText": "ge-dhe",
+              "audioText": "",
+              "correctAnswer": "Besar",
+              "options": [
+                "Besar",
+                "Kecil",
+                "Senang / Bahagia",
+                "Dingin / Sejuk"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching phrase for 'Kecil':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Kecil':",
+              "japaneseText": "Kecil",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Cilik",
+              "options": [
+                "Cilik",
+                "Gedhe",
+                "Seneng",
+                "Adhem"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Senang / Bahagia):",
+              "promptId": "Lengkapi kalimat berikut (Senang / Bahagia):",
+              "japaneseText": "Atiku ___ banget dina iki.",
+              "furiganaText": "se-neng",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "seneng",
+              "options": [
+                "seneng",
+                "gedhe",
+                "cilik",
+                "adhem"
+              ],
+              "hintEn": "Meaning: Senang / Bahagia",
+              "hintId": "Arti: Senang / Bahagia"
+            },
+            {
+              "id": "jv_ng_u3_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Adhem' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Adhem'?",
+              "japaneseText": "Adhem",
+              "furiganaText": "a-dhem",
+              "romajiText": "a-dhem",
+              "audioText": "",
+              "correctAnswer": "Dingin / Sejuk",
+              "options": [
+                "Dingin / Sejuk",
+                "Besar",
+                "Kecil",
+                "Senang / Bahagia"
+              ]
+            },
+            {
+              "id": "jv_ng_u3_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Besar):",
+              "promptId": "Lengkapi kalimat berikut (Besar):",
+              "japaneseText": "Wite ___ banget.",
+              "furiganaText": "ge-dhe",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "gedhe",
+              "options": [
+                "gedhe",
+                "cilik",
+                "seneng",
+                "adhem"
+              ],
+              "hintEn": "Meaning: Besar",
+              "hintId": "Arti: Besar"
+            },
+            {
+              "id": "jv_ng_u3_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Gedhe": "Besar",
+                "Cilik": "Kecil",
+                "Seneng": "Senang / Bahagia",
+                "Adhem": "Dingin / Sejuk"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ng_u4",
+      "orderIndex": 4,
+      "titleEn": "Unit 4: Awak & Kasarasan (Tubuh)",
+      "titleId": "Unit 4: Bagian Tubuh & Kesehatan",
+      "descriptionEn": "Body parts and health in Ngoko",
+      "descriptionId": "Anggota tubuh dan kesehatan dalam Ngoko",
+      "guidebookEn": "Ngoko body parts: sirah (kepala), mripat (mata), tangan (tangan), sikil (kaki).",
+      "guidebookId": "Anggota tubuh Ngoko: sirah (kepala), mripat (mata), tangan (tangan), sikil (kaki).",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "jv_ng_u4_l1",
+          "orderIndex": 1,
+          "titleEn": "Bagian Kepala",
+          "titleId": "Bagian Kepala",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u4_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sirah' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sirah'?",
+              "japaneseText": "Sirah",
+              "furiganaText": "si-rah",
+              "romajiText": "si-rah",
+              "audioText": "",
+              "correctAnswer": "Kepala",
+              "options": [
+                "Kepala",
+                "Mata",
+                "Telinga",
+                "Hidung"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Mata':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Mata':",
+              "japaneseText": "Mata",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Mripat",
+              "options": [
+                "Mripat",
+                "Sirah",
+                "Kuping",
+                "Irung"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Telinga):",
+              "promptId": "Lengkapi kalimat berikut (Telinga):",
+              "japaneseText": "___ kanggo ngrungokake.",
+              "furiganaText": "ku-ping",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Kuping",
+              "options": [
+                "Kuping",
+                "Sirah",
+                "Mripat",
+                "Irung"
+              ],
+              "hintEn": "Meaning: Telinga",
+              "hintId": "Arti: Telinga"
+            },
+            {
+              "id": "jv_ng_u4_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Irung' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Irung'?",
+              "japaneseText": "Irung",
+              "furiganaText": "i-rung",
+              "romajiText": "i-rung",
+              "audioText": "",
+              "correctAnswer": "Hidung",
+              "options": [
+                "Hidung",
+                "Kepala",
+                "Mata",
+                "Telinga"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Kepala):",
+              "promptId": "Lengkapi kalimat berikut (Kepala):",
+              "japaneseText": "___ku rada mumet.",
+              "furiganaText": "si-rah",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Sirah",
+              "options": [
+                "Sirah",
+                "Mripat",
+                "Kuping",
+                "Irung"
+              ],
+              "hintEn": "Meaning: Kepala",
+              "hintId": "Arti: Kepala"
+            },
+            {
+              "id": "jv_ng_u4_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Sirah": "Kepala",
+                "Mripat": "Mata",
+                "Kuping": "Telinga",
+                "Irung": "Hidung"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u4_l2",
+          "orderIndex": 2,
+          "titleEn": "Tangan & Kaki",
+          "titleId": "Tangan & Kaki",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u4_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Tangan' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Tangan'?",
+              "japaneseText": "Tangan",
+              "furiganaText": "ta-ngan",
+              "romajiText": "ta-ngan",
+              "audioText": "",
+              "correctAnswer": "Tangan",
+              "options": [
+                "Tangan",
+                "Kaki",
+                "Perut",
+                "Hati"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Kaki':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Kaki':",
+              "japaneseText": "Kaki",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Sikil",
+              "options": [
+                "Sikil",
+                "Tangan",
+                "Weteng",
+                "Ati"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Perut):",
+              "promptId": "Lengkapi kalimat berikut (Perut):",
+              "japaneseText": "___ku wis luwe.",
+              "furiganaText": "we-teng",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Weteng",
+              "options": [
+                "Weteng",
+                "tangan",
+                "sikil",
+                "Ati"
+              ],
+              "hintEn": "Meaning: Perut",
+              "hintId": "Arti: Perut"
+            },
+            {
+              "id": "jv_ng_u4_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Ati' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Ati'?",
+              "japaneseText": "Ati",
+              "furiganaText": "a-ti",
+              "romajiText": "a-ti",
+              "audioText": "",
+              "correctAnswer": "Hati",
+              "options": [
+                "Hati",
+                "Tangan",
+                "Kaki",
+                "Perut"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Tangan):",
+              "promptId": "Lengkapi kalimat berikut (Tangan):",
+              "japaneseText": "Wisuh ___ sadurunge mangan.",
+              "furiganaText": "ta-ngan",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "tangan",
+              "options": [
+                "tangan",
+                "sikil",
+                "Weteng",
+                "Ati"
+              ],
+              "hintEn": "Meaning: Tangan",
+              "hintId": "Arti: Tangan"
+            },
+            {
+              "id": "jv_ng_u4_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Tangan": "Tangan",
+                "Sikil": "Kaki",
+                "Weteng": "Perut",
+                "Ati": "Hati"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u4_l3",
+          "orderIndex": 3,
+          "titleEn": "Kondisi Kesehatan",
+          "titleId": "Kondisi Kesehatan",
+          "xpReward": 25,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u4_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Waras / Sehat' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Waras / Sehat'?",
+              "japaneseText": "Waras / Sehat",
+              "furiganaText": "wa-ras",
+              "romajiText": "wa-ras",
+              "audioText": "",
+              "correctAnswer": "Sehat / Sembuh",
+              "options": [
+                "Sehat / Sembuh",
+                "Sakit",
+                "Pusing",
+                "Beristirahat"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Sakit':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Sakit':",
+              "japaneseText": "Sakit",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Lara",
+              "options": [
+                "Lara",
+                "Waras / Sehat",
+                "Mumet",
+                "Ngaso"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Pusing):",
+              "promptId": "Lengkapi kalimat berikut (Pusing):",
+              "japaneseText": "Aja kakehan mikir mundhak ___.",
+              "furiganaText": "mu-met",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "mumet",
+              "options": [
+                "mumet",
+                "waras",
+                "lara",
+                "ngaso"
+              ],
+              "hintEn": "Meaning: Pusing",
+              "hintId": "Arti: Pusing"
+            },
+            {
+              "id": "jv_ng_u4_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Ngaso' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Ngaso'?",
+              "japaneseText": "Ngaso",
+              "furiganaText": "nga-so",
+              "romajiText": "nga-so",
+              "audioText": "",
+              "correctAnswer": "Beristirahat",
+              "options": [
+                "Beristirahat",
+                "Sehat / Sembuh",
+                "Sakit",
+                "Pusing"
+              ]
+            },
+            {
+              "id": "jv_ng_u4_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Sehat / Sembuh):",
+              "promptId": "Lengkapi kalimat berikut (Sehat / Sembuh):",
+              "japaneseText": "Muga-muga tansah ___.",
+              "furiganaText": "wa-ras",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "waras",
+              "options": [
+                "waras",
+                "lara",
+                "mumet",
+                "ngaso"
+              ],
+              "hintEn": "Meaning: Sehat / Sembuh",
+              "hintId": "Arti: Sehat / Sembuh"
+            },
+            {
+              "id": "jv_ng_u4_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Waras / Sehat": "Sehat / Sembuh",
+                "Lara": "Sakit",
+                "Mumet": "Pusing",
+                "Ngaso": "Beristirahat"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ng_u5",
+      "orderIndex": 5,
+      "titleEn": "Unit 5: Alam, Kewan & Tanduran",
+      "titleId": "Unit 5: Alam, Hewan & Tumbuhan",
+      "descriptionEn": "Nature, animals, and weather in Ngoko",
+      "descriptionId": "Kosakata alam, hewan, dan cuaca dalam Ngoko",
+      "guidebookEn": "Javanese nature words: srengenge (matahari), rembulan (bulan), udan (hujan), angin (angin).",
+      "guidebookId": "Kosakata alam Jawa: srengenge (matahari), rembulan (bulan), udan (hujan), angin (angin).",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "jv_ng_u5_l1",
+          "orderIndex": 1,
+          "titleEn": "Langit & Cuaca",
+          "titleId": "Langit & Cuaca",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u5_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Srengenge' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Srengenge'?",
+              "japaneseText": "Srengenge",
+              "furiganaText": "sre-nge-nge",
+              "romajiText": "sre-nge-nge",
+              "audioText": "",
+              "correctAnswer": "Matahari",
+              "options": [
+                "Matahari",
+                "Bulan",
+                "Hujan",
+                "Laut"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Bulan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Bulan':",
+              "japaneseText": "Bulan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Rembulan",
+              "options": [
+                "Rembulan",
+                "Srengenge",
+                "Udan",
+                "Segara"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Hujan):",
+              "promptId": "Lengkapi kalimat berikut (Hujan):",
+              "japaneseText": "Gawa payung amarga arep ___.",
+              "furiganaText": "u-dan",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "udan",
+              "options": [
+                "udan",
+                "Srengenge",
+                "Rembulan",
+                "segara"
+              ],
+              "hintEn": "Meaning: Hujan",
+              "hintId": "Arti: Hujan"
+            },
+            {
+              "id": "jv_ng_u5_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Segara' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Segara'?",
+              "japaneseText": "Segara",
+              "furiganaText": "se-ga-ra",
+              "romajiText": "se-ga-ra",
+              "audioText": "",
+              "correctAnswer": "Laut",
+              "options": [
+                "Laut",
+                "Matahari",
+                "Bulan",
+                "Hujan"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Matahari):",
+              "promptId": "Lengkapi kalimat berikut (Matahari):",
+              "japaneseText": "___ njedhul ing wetan.",
+              "furiganaText": "sre-nge-nge",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Srengenge",
+              "options": [
+                "Srengenge",
+                "Rembulan",
+                "udan",
+                "segara"
+              ],
+              "hintEn": "Meaning: Matahari",
+              "hintId": "Arti: Matahari"
+            },
+            {
+              "id": "jv_ng_u5_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Srengenge": "Matahari",
+                "Rembulan": "Bulan",
+                "Udan": "Hujan",
+                "Segara": "Laut"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u5_l2",
+          "orderIndex": 2,
+          "titleEn": "Hewan (Kewan)",
+          "titleId": "Hewan (Kewan)",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u5_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Manuk' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Manuk'?",
+              "japaneseText": "Manuk",
+              "furiganaText": "ma-nuk",
+              "romajiText": "ma-nuk",
+              "audioText": "",
+              "correctAnswer": "Burung",
+              "options": [
+                "Burung",
+                "Ikan",
+                "Kucing",
+                "Kuda"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Ikan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Ikan':",
+              "japaneseText": "Ikan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Iwak",
+              "options": [
+                "Iwak",
+                "Manuk",
+                "Kucing",
+                "Jaran"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Kucing):",
+              "promptId": "Lengkapi kalimat berikut (Kucing):",
+              "japaneseText": "___ iku seneng turu.",
+              "furiganaText": "ku-cing",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Kucing",
+              "options": [
+                "Kucing",
+                "Manuk",
+                "Iwak",
+                "Jaran"
+              ],
+              "hintEn": "Meaning: Kucing",
+              "hintId": "Arti: Kucing"
+            },
+            {
+              "id": "jv_ng_u5_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Jaran' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Jaran'?",
+              "japaneseText": "Jaran",
+              "furiganaText": "ja-ran",
+              "romajiText": "ja-ran",
+              "audioText": "",
+              "correctAnswer": "Kuda",
+              "options": [
+                "Kuda",
+                "Burung",
+                "Ikan",
+                "Kucing"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Burung):",
+              "promptId": "Lengkapi kalimat berikut (Burung):",
+              "japaneseText": "___ mabur ing langit.",
+              "furiganaText": "ma-nuk",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Manuk",
+              "options": [
+                "Manuk",
+                "Iwak",
+                "Kucing",
+                "Jaran"
+              ],
+              "hintEn": "Meaning: Burung",
+              "hintId": "Arti: Burung"
+            },
+            {
+              "id": "jv_ng_u5_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Manuk": "Burung",
+                "Iwak": "Ikan",
+                "Kucing": "Kucing",
+                "Jaran": "Kuda"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u5_l3",
+          "orderIndex": 3,
+          "titleEn": "Tumbuhan (Tanduran)",
+          "titleId": "Tumbuhan (Tanduran)",
+          "xpReward": 25,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u5_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Wit' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Wit'?",
+              "japaneseText": "Wit",
+              "furiganaText": "wit",
+              "romajiText": "wit",
+              "audioText": "",
+              "correctAnswer": "Pohon",
+              "options": [
+                "Pohon",
+                "Bunga",
+                "Daun",
+                "Sawah"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Bunga':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Bunga':",
+              "japaneseText": "Bunga",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Kembang",
+              "options": [
+                "Kembang",
+                "Wit",
+                "Godhong",
+                "Sawah"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Daun):",
+              "promptId": "Lengkapi kalimat berikut (Daun):",
+              "japaneseText": "___ gedhang warna ijo.",
+              "furiganaText": "go-dhong",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Godhong",
+              "options": [
+                "Godhong",
+                "Wit",
+                "Kembang",
+                "sawah"
+              ],
+              "hintEn": "Meaning: Daun",
+              "hintId": "Arti: Daun"
+            },
+            {
+              "id": "jv_ng_u5_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Sawah' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Sawah'?",
+              "japaneseText": "Sawah",
+              "furiganaText": "sa-wah",
+              "romajiText": "sa-wah",
+              "audioText": "",
+              "correctAnswer": "Sawah",
+              "options": [
+                "Sawah",
+                "Pohon",
+                "Bunga",
+                "Daun"
+              ]
+            },
+            {
+              "id": "jv_ng_u5_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Pohon):",
+              "promptId": "Lengkapi kalimat berikut (Pohon):",
+              "japaneseText": "___ pelem ing ngarep omah.",
+              "furiganaText": "wit",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Wit",
+              "options": [
+                "Wit",
+                "Kembang",
+                "Godhong",
+                "sawah"
+              ],
+              "hintEn": "Meaning: Pohon",
+              "hintId": "Arti: Pohon"
+            },
+            {
+              "id": "jv_ng_u5_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Wit": "Pohon",
+                "Kembang": "Bunga",
+                "Godhong": "Daun",
+                "Sawah": "Sawah"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ng_u6",
+      "orderIndex": 6,
+      "titleEn": "Unit 6: Dalan & Pasar (Perjalanan)",
+      "titleId": "Unit 6: Perjalanan, Arah & Pasar",
+      "descriptionEn": "Directions and market shopping in Ngoko",
+      "descriptionId": "Arah mata angin dan berbelanja di pasar",
+      "guidebookEn": "Javanese compass: Lor (Utara), Kidul (Selatan), Wetan (Timur), Kulon (Barat).",
+      "guidebookId": "Arah mata angin Jawa: Lor (Utara), Kidul (Selatan), Wetan (Timur), Kulon (Barat).",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "jv_ng_u6_l1",
+          "orderIndex": 1,
+          "titleEn": "Arah Mata Angin",
+          "titleId": "Arah Mata Angin",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u6_l1_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Lor' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Lor'?",
+              "japaneseText": "Lor",
+              "furiganaText": "lor",
+              "romajiText": "lor",
+              "audioText": "",
+              "correctAnswer": "Utara",
+              "options": [
+                "Utara",
+                "Selatan",
+                "Timur",
+                "Barat"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l1_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Selatan':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Selatan':",
+              "japaneseText": "Selatan",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Kidul",
+              "options": [
+                "Kidul",
+                "Lor",
+                "Wetan",
+                "Kulon"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l1_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Timur):",
+              "promptId": "Lengkapi kalimat berikut (Timur):",
+              "japaneseText": "Srengenge mlebu saka ___.",
+              "furiganaText": "we-tan",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "wetan",
+              "options": [
+                "wetan",
+                "lor",
+                "kidul",
+                "kulon"
+              ],
+              "hintEn": "Meaning: Timur",
+              "hintId": "Arti: Timur"
+            },
+            {
+              "id": "jv_ng_u6_l1_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Kulon' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Kulon'?",
+              "japaneseText": "Kulon",
+              "furiganaText": "ku-lon",
+              "romajiText": "ku-lon",
+              "audioText": "",
+              "correctAnswer": "Barat",
+              "options": [
+                "Barat",
+                "Utara",
+                "Selatan",
+                "Timur"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l1_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Utara):",
+              "promptId": "Lengkapi kalimat berikut (Utara):",
+              "japaneseText": "Gunung Merapi ana ing sisih ___.",
+              "furiganaText": "lor",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "lor",
+              "options": [
+                "lor",
+                "kidul",
+                "wetan",
+                "kulon"
+              ],
+              "hintEn": "Meaning: Utara",
+              "hintId": "Arti: Utara"
+            },
+            {
+              "id": "jv_ng_u6_l1_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Lor": "Utara",
+                "Kidul": "Selatan",
+                "Wetan": "Timur",
+                "Kulon": "Barat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u6_l2",
+          "orderIndex": 2,
+          "titleEn": "Di Pasar",
+          "titleId": "Di Pasar",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ng_u6_l2_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Tuku' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Tuku'?",
+              "japaneseText": "Tuku",
+              "furiganaText": "tu-ku",
+              "romajiText": "tu-ku",
+              "audioText": "",
+              "correctAnswer": "Membeli",
+              "options": [
+                "Membeli",
+                "Harganya",
+                "Mahal",
+                "Murah"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l2_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Harganya':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Harganya':",
+              "japaneseText": "Harganya",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Regane",
+              "options": [
+                "Regane",
+                "Tuku",
+                "Larang",
+                "Murah"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l2_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Mahal):",
+              "promptId": "Lengkapi kalimat berikut (Mahal):",
+              "japaneseText": "Klambi iki ora ___.",
+              "furiganaText": "la-rang",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "larang",
+              "options": [
+                "larang",
+                "tuku",
+                "Regane",
+                "murah"
+              ],
+              "hintEn": "Meaning: Mahal",
+              "hintId": "Arti: Mahal"
+            },
+            {
+              "id": "jv_ng_u6_l2_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Murah' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Murah'?",
+              "japaneseText": "Murah",
+              "furiganaText": "mu-rah",
+              "romajiText": "mu-rah",
+              "audioText": "",
+              "correctAnswer": "Murah",
+              "options": [
+                "Murah",
+                "Membeli",
+                "Harganya",
+                "Mahal"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l2_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Membeli):",
+              "promptId": "Lengkapi kalimat berikut (Membeli):",
+              "japaneseText": "Ibu ___ sayur ing pasar.",
+              "furiganaText": "tu-ku",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "tuku",
+              "options": [
+                "tuku",
+                "Regane",
+                "larang",
+                "murah"
+              ],
+              "hintEn": "Meaning: Membeli",
+              "hintId": "Arti: Membeli"
+            },
+            {
+              "id": "jv_ng_u6_l2_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Tuku": "Membeli",
+                "Regane": "Harganya",
+                "Larang": "Mahal",
+                "Murah": "Murah"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jv_ng_u6_l3",
+          "orderIndex": 3,
+          "titleEn": "Evaluasi Ngoko",
+          "titleId": "Evaluasi Akhir Ngoko",
+          "xpReward": 30,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ng_u6_l3_ex1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Lunga' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Lunga'?",
+              "japaneseText": "Lunga",
+              "furiganaText": "lu-nga",
+              "romajiText": "lu-nga",
+              "audioText": "",
+              "correctAnswer": "Pergi",
+              "options": [
+                "Pergi",
+                "Pulang",
+                "Ilmu pengetahuan",
+                "Rukun / Harmonis"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l3_ex2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the matching expression for 'Pulang':",
+              "promptId": "Pilih kata/ungkapan yang berarti 'Pulang':",
+              "japaneseText": "Pulang",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "Mulih",
+              "options": [
+                "Mulih",
+                "Lunga",
+                "Ngelmu",
+                "Rukun"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l3_ex3",
+              "orderIndex": 3,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Ilmu pengetahuan):",
+              "promptId": "Lengkapi kalimat berikut (Ilmu pengetahuan):",
+              "japaneseText": "Golek ___ nganti tuwa.",
+              "furiganaText": "ngel-mu",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "ngelmu",
+              "options": [
+                "ngelmu",
+                "lunga",
+                "mulih",
+                "rukun"
+              ],
+              "hintEn": "Meaning: Ilmu pengetahuan",
+              "hintId": "Arti: Ilmu pengetahuan"
+            },
+            {
+              "id": "jv_ng_u6_l3_ex4",
+              "orderIndex": 4,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does 'Rukun' mean in Indonesian?",
+              "promptId": "Apa arti dari 'Rukun'?",
+              "japaneseText": "Rukun",
+              "furiganaText": "ru-kun",
+              "romajiText": "ru-kun",
+              "audioText": "",
+              "correctAnswer": "Rukun / Harmonis",
+              "options": [
+                "Rukun / Harmonis",
+                "Pergi",
+                "Pulang",
+                "Ilmu pengetahuan"
+              ]
+            },
+            {
+              "id": "jv_ng_u6_l3_ex5",
+              "orderIndex": 5,
+              "type": "FillInTheBlank",
+              "promptEn": "Complete the sentence (Pergi):",
+              "promptId": "Lengkapi kalimat berikut (Pergi):",
+              "japaneseText": "Sesuk aku ___ menyang Semarang.",
+              "furiganaText": "lu-nga",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "lunga",
+              "options": [
+                "lunga",
+                "mulih",
+                "ngelmu",
+                "rukun"
+              ],
+              "hintEn": "Meaning: Pergi",
+              "hintId": "Arti: Pergi"
+            },
+            {
+              "id": "jv_ng_u6_l3_ex6",
+              "orderIndex": 6,
+              "type": "PairMatching",
+              "promptEn": "Match each expression with its Indonesian meaning.",
+              "promptId": "Pasangkan setiap ungkapan dengan artinya.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "",
+              "pairs": {
+                "Lunga": "Pergi",
+                "Mulih": "Pulang",
+                "Ngelmu": "Ilmu pengetahuan",
+                "Rukun": "Rukun / Harmonis"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

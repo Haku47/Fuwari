@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Bright Royal/Sky Blue Tile -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M6,5 L26,5 C27.7,5 29,6.3 29,8 L29,24 C29,25.7 27.7,27 26,27 L6,27 C4.3,27 3,25.7 3,24 L3,8 C3,6.3 4.3,5 6,5 Z" />
+
+    <!-- Top Gloss Accent -->
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M6,5 L26,5 C27.7,5 29,6.3 29,8 L29,11 L3,11 L3,8 C3,6.3 4.3,5 6,5 Z" />
+
+    <!-- Bold "A" (Left) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7.5,21.5 L11.5,11 L15.5,21.5 M9,18.2 L14,18.2" />
+
+    <!-- Lowercase "a" (Right) -->
+    <path
+        android:strokeColor="#E0F2FE"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M19,15 C20.5,13.8 23.5,14 23.5,16.5 L23.5,21.5 M23.5,18.5 C21,17.5 18.5,18.5 18.5,20 C18.5,21.5 21,22 23.5,20.5" />
+</vector>
