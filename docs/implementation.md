@@ -46,7 +46,7 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 │   │   ├── dao/                  # CurriculumDao, KanjiDao, ProgressDao
 │   │   └── entity/               # 9 entity Room (termasuk DailyActivityEntity)
 │   ├── model/                    # DTO serialisasi (CurriculumDto, KanjiDto, LocalBackupDto v2, CustomDeckDto, JftSswDto, StoryDto)
-│   └── repository/               # Auth, Curriculum (v3), Kanji (v6), Progress, UserPreferences, CustomDeck, JftSsw, Story
+│   └── repository/               # Auth, Curriculum (JP v6 / EN,JV,KR v2), Kanji (v6), Progress, UserPreferences, CustomDeck, JftSsw, Story
 ├── domain/
 │   ├── model/                    # Domain model (Exercise, KanjiItem, LearningNode)
 │   └── usecase/
@@ -57,7 +57,7 @@ Dokumen ini menjelaskan arsitektur dan detail implementasi teknis aplikasi **Fuw
 ├── ui/
 │   ├── components/               # FuwaMascot, Fuwari3DButton, Fuwari3DCard, FuwariStrokeCanvas, FuwariTopStatsBar, PitchAccentBadge
 │   ├── navigation/               # FuwariRoutes, FuwariNavGraph
-│   ├── screens/                  # splash, auth, path, aksara, practice, deck, jft, story, profile, lesson, about
+│   ├── screens/                  # splash (+ onboarding), auth, path (+ switcher & dojo shop), aksara (+ multi-lang labs), leaderboard, practice, deck, jft, story, profile, lesson, about
 │   └── theme/                    # Color (Sumi-Indigo), Theme (fontScale & highContrast), Type
 └── widget/                       # FuwariStreakWidgetProvider (Home Screen Widget)
 ```
@@ -77,8 +77,13 @@ Database Room bernama `fuwari_offline.db` (versi `2` dengan `MIGRATION_1_2` eksp
 
 ## 5. Aset Offline (`app/src/main/assets/`)
 
-- **Kurikulum JLPT:** `curriculum/n5_curriculum.json` hingga `curriculum/n1_curriculum.json`.
-- **Kanji & Goresan Kana:** `kanji/kanji_n5.json` hingga `kanji/kanji_n1.json`, serta `kanji/kana_strokes.json`.
+- **Kurikulum Multi-Bahasa (`curriculum/`):**
+  - Bahasa Jepang (JLPT N5–N1, mendukung mode EN & ID): `n5_curriculum.json` hingga `n1_curriculum.json` (47 Unit, 143 Pelajaran, 871 Soal).
+  - Bahasa Inggris (CEFR A1–B1): `en_a1_curriculum.json`, `en_a2_curriculum.json`, `en_b1_curriculum.json` (18 Unit, 54 Pelajaran, 324 Soal).
+  - Basa Jawa (*Ngoko, Krama, Aksara*): `jv_ngoko_curriculum.json`, `jv_krama_curriculum.json`, `jv_aksara_curriculum.json` (18 Unit, 54 Pelajaran, 324 Soal).
+  - Bahasa Korea (*Hangul, TOPIK I & II*): `ko_hangul_curriculum.json`, `ko_topik1_curriculum.json`, `ko_topik2_curriculum.json` (18 Unit, 54 Pelajaran, 324 Soal).
+- **Kanji & Goresan Kana (`kanji/`):** `kanji_n5.json` hingga `kanji_n1.json` (2.393 Kanji = 100% Jōyō + ekstra JLPT), serta `kana_strokes.json` (92 Kana, 100% KanjiVG SVG).
+- **JFT-SSW & Cerita Rakyat:** `jft_ssw/jft_ssw_pack.json` dan `stories/folktales_pack.json`.
 
 ## 6. Algoritma Spaced Repetition (`Sm2SrsCalculator`)
 
@@ -89,13 +94,17 @@ Menggunakan algoritma SuperMemo-2 (SM-2) dengan skala kualitas `0` (Again), `3` 
 
 ## 7. Backup & Restore Lokal (`LocalBackupDto`)
 
-Ekspor dan impor progres pengguna dalam format JSON (`schemaVersion = 1`) mencakup profil (`displayName`, `avatarColorHex`), `currentJlpt`, `totalXp`, `streakDays`, `hearts`, `completedLessonIds`, `legendaryLessonIds`, `streakHistoryEpochDays`, `bookmarkedKanjiIds`, dan `cardMasteries`.
+Ekspor dan impor progres pengguna dalam format JSON (`schemaVersion = 2`, terisolasi per `accountId`) mencakup profil (`displayName`, `avatarColorHex`), `currentJlpt`, `totalXp`, `streakDays`, `hearts`, `completedLessonIds`, `legendaryLessonIds`, `streakHistoryEpochDays`, `bookmarkedKanjiIds`, dan `cardMasteries`.
 
 ## 8. Navigasi (`FuwariRoutes`)
 
-- `splash` — Layar splash & seeding awal database.
-- `tab_path` — Jalur belajar (Learning Path) & Placement Test.
-- `tab_aksara` — Kamus Kana/Kanji, detail kanji, & kanvas latihan goresan.
-- `tab_practice` — Sesi latihan SRS & review kesalahan.
-- `tab_profile` — Profil pengguna, statistik, & backup/restore lokal.
+- `splash` / `welcome` / `auth` — Alur onboarding 3-tahap (Animated Splash → Social Status `FREE`/`ZEN`/`FREEZE` → Welcome Course Picker → Login/Register).
+- `tab_path` — Jalur belajar *Tobi-ishi* (飛び石), Top Course Dropdown, & Placement Test.
+- `tab_aksara` — Lab Multi-Aksara dinamis (*Japanese Script Lab*, *Javanese Hanacaraka Lab*, *Korean Hangul Lab*, *English Phonetics Lab*).
+- `tab_leaderboard` — Healthy Dojo Leaderboard (8 *Fuwari Dojo Crests*, cap 150 XP/hari, tanpa degradasi).
+- `tab_practice` — Dojo Latihan, SRS SM-2, Listening/Dikte, & bank evaluasi kesalahan.
+- `tab_profile` — Profil, progres jalur kursus aktif, *heatmap* 12 minggu, backup/restore lokal, & Settings (tanpa toggle bahasa manual; otomatis mengikuti kursus aktif).
+- Layar Penuh (tanpa bottom nav): `course_catalog`, `dojo_shop`, `custom_decks`, `jft_ssw`, `stories`, `lesson/{lessonId}?refill={refill}`, `about`, & `licenses`.
+
+> Lihat juga [prompts/Gemini.MD](./prompts/Gemini.MD) untuk aturan arsitektur & pedoman kontribusi proyek.
 - `lesson/{lessonId}?refill={refill}` — Layar sesi pelajaran interaktif dan refill hearts.

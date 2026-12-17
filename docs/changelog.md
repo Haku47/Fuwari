@@ -18,6 +18,7 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 - **Remake Healthy Dojo Leaderboard (8 Custom Fuwari Dojo Crests):** Carousel lencana horizontal (*Shiro → Sakura → Seiji → Fuji → Akane → Kitsune → Murasaki → Sumi Master*), baris anggota lega dengan medali Top 3, bendera kursus (`JP`/`EN`/`JV`/`KR`), anti-farming cap 150 XP/hari, dan 1-tap ❤️.
 - **Open-Source Fuwari Dojo Shop (`DojoShopDialog.kt` & route `DOJO_SHOP`):** Akses lewat tap 💎 XP di Top Bar berisi Hero Open-Source, Peti Harian (*Early Bird* & *Night Owl*), status gratis **Freeze Shield**, *power-ups* `0 💎`, dan penukaran kode komunitas offline.
 - **Alur Onboarding 3-Tahap (`MainActivity.kt` & `OnboardingFlowScreens.kt`):** Animated Splash Screen → Social Status Screen (`FREE` / `ZEN` / `FREEZE ×N`) → Welcome Course Picker sebelum Login/Register.
+- **Pedoman Proyek & Aturan AI (`docs/prompts/Gemini.MD`):** Dokumentasi standar arsitektur offline-first, isolasi multi-bahasa, konsistensi UI Sumi-Indigo, Room migration, dan pengujian proyek.
 
 ### Changed
 - **Bahasa Antarmuka Dinamis per Kursus:** Menghapus saklar manual *Interface Language* di Settings — seluruh antarmuka kini otomatis mengikuti bahasa pengantar kursus aktif (`LearningCourse.isIndonesianUi`).

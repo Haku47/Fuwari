@@ -80,7 +80,7 @@ Fuwari/
 │       │   │   └── widget/       # Home Screen Widget (FuwariStreakWidgetProvider)
 │       │   └── res/              # Resource aplikasi (strings, themes, drawable, mipmap-anydpi-v26 adaptive icon, layout, xml)
 │       └── test/                 # Unit test (SM-2, Streak/XP, Placement, Auth Hasher, StrokeValidator, AssetIntegrity)
-├── docs/                         # Dokumentasi proyek
+├── docs/                         # Dokumentasi proyek & aturan AI (prompts/Gemini.MD)
 ├── gradle/                       # Version catalog (libs.versions.toml)
 ├── build.gradle.kts
 ├── settings.gradle.kts
@@ -118,6 +118,7 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 - [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur (`v1.0.1`–`v2.0.0`, termasuk rencana detail `v1.5.0`–`v1.9.0`).
 - [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.4.0`).
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
+- [Gemini.MD (Project Rules)](./docs/prompts/Gemini.MD) — Aturan pengembangan, standar multi-bahasa, UI/UX, dan pedoman asisten AI.
 
 ---
 

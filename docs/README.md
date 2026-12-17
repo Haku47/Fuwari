@@ -10,6 +10,8 @@
 | [future-plan.md](./future-plan.md) | Rencana pengembangan bertahap dari `v1.0.1`–`v1.0.9` hingga jangka panjang `v1.1.0`–`v2.0.0`. |
 | [changelog.md](./changelog.md) | Catatan perubahan tiap versi aplikasi (`v1.0.0`–`v1.4.0`). |
 | [help.md](./help.md) | Panduan penggunaan aplikasi serta panduan build dan troubleshooting untuk developer. |
+| [prompts/Gemini.MD](./prompts/Gemini.MD) | Aturan pengembangan proyek, standar multi-bahasa, UI/UX Sumi-Indigo, & pedoman asisten AI. |
+| [prompts/README.md](./prompts/README.md) | Indeks 7 tahap prompt bertahap (`01`–`07`) dari `v1.4.5` hingga `v2.0.0`. |
 
 ## Ringkasan Proyek
 
