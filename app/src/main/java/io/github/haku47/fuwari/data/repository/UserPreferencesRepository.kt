@@ -126,6 +126,7 @@ class UserPreferencesRepository(private val context: Context) {
         val FONT_SCALE = stringPreferencesKey("japanese_font_scale")
         val HIGH_CONTRAST = booleanPreferencesKey("high_contrast")
         val KANJI_SEED_VERSION = intPreferencesKey("kanji_seed_version")
+        val DICTIONARY_SEED_VERSION = intPreferencesKey("dictionary_seed_version")
     }
 
     val preferencesFlow: Flow<UserPreferences> = context.dataStore.data.map { prefs ->
@@ -213,6 +214,13 @@ class UserPreferencesRepository(private val context: Context) {
 
     suspend fun setKanjiSeedVersion(version: Int) {
         context.dataStore.edit { it[Keys.KANJI_SEED_VERSION] = version }
+    }
+
+    suspend fun getDictionarySeedVersion(): Int =
+        context.dataStore.data.first()[Keys.DICTIONARY_SEED_VERSION] ?: 0
+
+    suspend fun setDictionarySeedVersion(version: Int) {
+        context.dataStore.edit { it[Keys.DICTIONARY_SEED_VERSION] = version }
     }
 
     suspend fun getCurriculumSeedVersion(level: String): Int =

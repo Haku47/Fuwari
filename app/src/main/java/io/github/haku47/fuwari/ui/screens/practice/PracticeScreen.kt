@@ -28,9 +28,13 @@ import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Headphones
+import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Speed
 import androidx.compose.material.icons.rounded.Style
+import androidx.compose.material.icons.rounded.Timer
+import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.WorkOutline
 import androidx.compose.material3.ButtonDefaults
@@ -80,6 +84,9 @@ fun PracticeScreen(
     onOpenCustomDecks: () -> Unit = {},
     onOpenJftSsw: () -> Unit = {},
     onOpenStories: () -> Unit = {},
+    onOpenBunpou: () -> Unit = {},
+    onOpenMiniMoshi: () -> Unit = {},
+    onOpenDictionary: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -339,8 +346,52 @@ fun PracticeScreen(
                                 modifier = Modifier.weight(1f)
                             )
                         }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.Translate,
+                                title = if (isId) "Referensi Bunpou" else "Bunpou Reference",
+                                subtitle = if (isId) "Partikel & pola N5–N1" else "Particles & N5–N1 rules",
+                                actionLabel = if (isId) "Buka" else "Study",
+                                accent = colors.goldPrimary,
+                                accentContainer = colors.goldPrimary.copy(alpha = 0.16f),
+                                enabled = true,
+                                onClick = onOpenBunpou,
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.Rounded.Timer,
+                                title = "Mini-Moshi",
+                                subtitle = if (isId) "Ujian kilat 5 mnt gratis" else "5-min timed mock drill",
+                                actionLabel = if (isId) "Mulai" else "Start",
+                                accent = colors.coralPrimary,
+                                accentContainer = colors.coralContainer,
+                                enabled = true,
+                                onClick = onOpenMiniMoshi,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.Search,
+                                title = if (isId) "Kamus Offline" else "Offline Dictionary",
+                                subtitle = if (isId) "2.274 entri Room FTS" else "2,274 Room FTS entries",
+                                actionLabel = if (isId) "Cari" else "Search",
+                                accent = colors.skyPrimary,
+                                accentContainer = colors.skyContainer,
+                                enabled = true,
+                                onClick = onOpenDictionary,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Spacer(Modifier.weight(1f))
+                        }
                     } else {
-                        // English (EN) & Javanese (JV) Course Practice Bento (Uniform 2x1)
+                        // English (EN), Javanese (JV), & Korean (KR) Course Practice Bento (Uniform 2-Column)
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.spacedBy(12.dp)
@@ -371,6 +422,23 @@ fun PracticeScreen(
                                 onClick = onOpenCustomDecks,
                                 modifier = Modifier.weight(1f)
                             )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.Timer,
+                                title = "Mini-Moshi",
+                                subtitle = if (isId) "Ujian kilat 5 mnt tanpa nyawa" else "5-min timed mock drill",
+                                actionLabel = if (isId) "Mulai" else "Start",
+                                accent = colors.skyPrimary,
+                                accentContainer = colors.skyContainer,
+                                enabled = true,
+                                onClick = onOpenMiniMoshi,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Spacer(Modifier.weight(1f))
                         }
                     }
                 }

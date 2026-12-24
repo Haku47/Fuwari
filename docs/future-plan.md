@@ -79,14 +79,14 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [x] **Remake Healthy Dojo Leaderboard & Open-Source Dojo Shop:** 8 lencana vektor custom *Fuwari Dojo Crests* dengan carousel horizontal (tanpa degradasi, cap 150 XP/hari) serta Dojo Shop bebas paywall via tap 💎 XP.
 
 ### v1.4.5 — Audio Native Offline & Referensi Tata Bahasa (*Bunpou*)
-- [ ] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Dukungan audio rekaman native (MP3/OGG terkompresi sebagai paket unduhan opsional agar APK dasar tetap ramping) sebagai pelengkap atau pengganti TTS sistem.
-- [ ] **Bank Referensi Tata Bahasa (*Bunpou Reference*):** Referensi cepat partikel (`は, が, を, に, で, へ, と, から, まで`) dan pola kalimat per level JLPT, lengkap dengan aturan sambungan dan contoh kontras.
-- [ ] **Simulasi Mini-Moshi:** Mode ujian berwaktu (*timer*) tanpa *hearts* untuk mengukur kesiapan per level JLPT/JFT (termasuk opsi *Reading & Vocabulary Only* untuk *Deaf-Friendly Mode*).
+- [x] **Paket Audio Pre-Recorded (Opsional/Offline Pack):** Infrastruktur `OfflineAudioPlayer` yang membaca paket audio lokal `.ogg/.mp3` di `filesDir/audio_packs/` dengan fallback otomatis ke Android TTS tanpa memperbesar ukuran APK dasar.
+- [x] **Bank Referensi Tata Bahasa (*Bunpou Reference*):** Layar `BunpouScreen` & `bunpou_pack.json` mencakup partikel inti (`は, が, を, に, で, へ, と, から・まで`) dan pola kalimat JLPT N5–N1 lengkap dengan aturan sambungan, catatan kontras, contoh kalimat, & simpan ke *Custom Deck*.
+- [x] **Simulasi Mini-Moshi:** Mode ujian kilat berwaktu (`MiniMoshiScreen`) 5 menit tanpa *hearts* untuk mengukur kesiapan per level (termasuk saklar *Reading & Vocabulary Only* untuk *Deaf-Friendly Mode*).
 
 ### v1.5.0 — Kamus Offline Terpadu (JMdict / Tatoeba) & Analisis Kalimat
-- [ ] **Kamus Offline Cepat (FTS5):** Pencarian kosakata Jepang–Indonesia–Inggris secara 100% offline dengan filter kelas kata (kata kerja *Ichidan/Godan*, kata sifat *i/na*, partikel, ekspresi).
-- [ ] **Bank Kalimat Contoh & Dekomposisi Kata:** Tampilan kalimat contoh bertingkat (N5–N1) lengkap dengan pemecahan kata, bentuk dasar (*dictionary form*), dan tombol simpan ke *Custom Deck*.
-- [ ] **Pencarian Multi-Input:** Dukungan pencarian menggunakan Kanji, Kana, Romaji, arti, maupun jumlah goresan dan radikal secara gabungan.
+- [x] **Kamus Offline Cepat (Room FTS4):** Pencarian 2.274 entri kosakata Jepang–Inggris–Indonesia secara 100% offline (`DictionaryScreen` & `FuwariDatabase` v3 `MIGRATION_2_3`) dengan filter kelas kata (*Ichidan/Godan*, *i/na-Adj*, *Noun*, *Particle*, *Expression*) & level JLPT.
+- [x] **Bank Kalimat Contoh & Pitch Accent:** Tampilan kalimat contoh bertingkat lengkap dengan *dictionary form*, *Pitch Accent*, audio TTS/Offline Pack, dan tombol simpan 1-ketuk ke *Custom Deck*.
+- [x] **Pencarian Multi-Input:** Dukungan pencarian gabungan menggunakan Kanji, Kana, Romaji, arti (EN/ID), jumlah goresan, dan radikal.
 
 ### v1.6.0 — Latihan Konjugasi Kata Kerja, Kata Sifat & Keigo Lab
 - [ ] **Drill Konjugasi Interaktif:** Latihan khusus perubahan bentuk kata kerja (*Masu*, *Te*, *Ta*, *Nai*, *Potensial*, *Pasif*, *Kausatif*, *Volitional*, *Kondisional*) dan kata sifat (*i* & *na*) dengan umpan balik pola perubahan secara instan.

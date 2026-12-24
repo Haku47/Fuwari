@@ -1,0 +1,1452 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "id": "bp_wa",
+      "pattern": "は (wa)",
+      "reading": "は",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Topic marker ('as for...')",
+      "meaningId": "Penanda topik kalimat ('mengenai...')",
+      "connectionEn": "Noun + は",
+      "connectionId": "Kata Benda + は",
+      "explanationEn": "Marks the main topic of the sentence or introduces contrast between two things.",
+      "explanationId": "Menandai topik utama yang sedang dibicarakan atau membandingkan dua hal secara kontras.",
+      "contrastNoteEn": "Contrast vs が: は highlights the comment after it; が spotlights the subject before it.",
+      "contrastNoteId": "Beda dengan が: は menyoroti informasi setelahnya; が menegaskan subjek sebelumnya.",
+      "examples": [
+        {
+          "japanese": "わたしは学生です。",
+          "furigana": "わたしは がくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "translationEn": "I am a student.",
+          "translationId": "Saya adalah seorang siswa."
+        },
+        {
+          "japanese": "コーヒーは飲みますが、お茶は飲みません。",
+          "furigana": "コーヒーは のみますが、おちゃは のみません。",
+          "romaji": "Koohii wa nomimasu ga, ocha wa nomimasen.",
+          "translationEn": "I drink coffee, but I don't drink tea.",
+          "translationId": "Saya minum kopi, tetapi tidak minum teh."
+        }
+      ]
+    },
+    {
+      "id": "bp_ga",
+      "pattern": "が (ga)",
+      "reading": "が",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Subject marker / 'but'",
+      "meaningId": "Penanda subjek / 'tetapi'",
+      "connectionEn": "Noun + が / Clause + が",
+      "connectionId": "Kata Benda + が / Klausa + が",
+      "explanationEn": "Identifies the grammatical subject, new information, or the object of liking/ability (好き, わかる, できる).",
+      "explanationId": "Menandai subjek tata bahasa, informasi baru, atau objek rasa suka/kemampuan (好き, わかる, できる).",
+      "contrastNoteEn": "Always use が after question words like だれが (who?) or 何が (what?).",
+      "contrastNoteId": "Wajib pakai が setelah kata tanya seperti だれが (siapa?) atau 何が (apa?).",
+      "examples": [
+        {
+          "japanese": "日本語が好きです。",
+          "furigana": "にほんごが すきです。",
+          "romaji": "Nihongo ga suki desu.",
+          "translationEn": "I like Japanese.",
+          "translationId": "Saya suka bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bp_wo",
+      "pattern": "を (o / wo)",
+      "reading": "を",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Direct object marker",
+      "meaningId": "Penanda objek langsung",
+      "connectionEn": "Noun + を + Transitive Verb",
+      "connectionId": "Kata Benda + を + Kata Kerja Transitif",
+      "explanationEn": "Marks the direct object receiving an action, or a path moved through (公園を歩く).",
+      "explanationId": "Menandai objek langsung yang dikenai tindakan, atau jalur yang dilalui (公園を歩く).",
+      "contrastNoteEn": "Pronounced 'o' in modern speech, written を (wo).",
+      "contrastNoteId": "Dilafalkan 'o' dalam percakapan modern, ditulis dengan hiragana を.",
+      "examples": [
+        {
+          "japanese": "毎日水を飲みます。",
+          "furigana": "まいにち みずを のみます。",
+          "romaji": "Mainichi mizu o nomimasu.",
+          "translationEn": "I drink water every day.",
+          "translationId": "Saya minum air setiap hari."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni",
+      "pattern": "に (ni)",
+      "reading": "に",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Specific time, destination, or static location",
+      "meaningId": "Waktu spesifik, tujuan, atau lokasi keberadaan",
+      "connectionEn": "Time / Place / Person + に",
+      "connectionId": "Waktu / Tempat / Orang + に",
+      "explanationEn": "Marks exact clock times/days, destination of movement, recipient of an action, or static existence (います/あります).",
+      "explanationId": "Menandai jam/hari spesifik, tujuan perpindahan, penerima tindakan, atau lokasi keberadaan (います/あります).",
+      "contrastNoteEn": "Contrast vs で: に = where something exists or goes; で = where an action happens.",
+      "contrastNoteId": "Beda dengan で: に = tempat keberadaan/tujuan; で = tempat berlangsungnya aktivitas.",
+      "examples": [
+        {
+          "japanese": "七時に起きます。",
+          "furigana": "しちじに おきます。",
+          "romaji": "Shichiji ni okimasu.",
+          "translationEn": "I wake up at 7 o'clock.",
+          "translationId": "Saya bangun pada pukul tujuh."
+        }
+      ]
+    },
+    {
+      "id": "bp_de",
+      "pattern": "で (de)",
+      "reading": "で",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Location of action / means / tool",
+      "meaningId": "Lokasi aktivitas / alat / sarana",
+      "connectionEn": "Place / Tool / Transport + で",
+      "connectionId": "Tempat / Alat / Transportasi + で",
+      "explanationEn": "Indicates where an active verb takes place, or the instrument/language/transport used.",
+      "explanationId": "Menunjukkan tempat suatu aktivitas dilakukan, atau alat/bahasa/kendaraan yang dipakai.",
+      "contrastNoteEn": "Contrast vs に: 図書館で勉強します (action at library) vs 図書館に本があります (existence).",
+      "contrastNoteId": "Beda dengan に: 図書館で勉強します (belajar di perpustakaan) vs 図書館に本があります (ada buku di sana).",
+      "examples": [
+        {
+          "japanese": "電車で会社へ行きます。",
+          "furigana": "でんしゃで かいしゃへ いきます。",
+          "romaji": "Densha de kaisha e ikimasu.",
+          "translationEn": "I go to the office by train.",
+          "translationId": "Saya pergi ke kantor naik kereta."
+        }
+      ]
+    },
+    {
+      "id": "bp_he",
+      "pattern": "へ (e / he)",
+      "reading": "へ",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Direction ('toward')",
+      "meaningId": "Arah tujuan ('ke arah / menuju')",
+      "connectionEn": "Place + へ + Movement Verb",
+      "connectionId": "Tempat + へ + Kata Kerja Gerak",
+      "explanationEn": "Emphasizes the general direction of travel toward a place (行く, 来る, 帰る).",
+      "explanationId": "Menekankan arah perjalanan menuju suatu tempat (行く, 来る, 帰る).",
+      "contrastNoteEn": "Contrast vs に: へ emphasizes direction; に emphasizes the exact arrival point.",
+      "contrastNoteId": "Beda dengan に: へ menekankan arah gerak; に menekankan titik tujuan akhir.",
+      "examples": [
+        {
+          "japanese": "日本へ行きたいです。",
+          "furigana": "にほんへ いきたいです。",
+          "romaji": "Nihon e ikitai desu.",
+          "translationEn": "I want to go to Japan.",
+          "translationId": "Saya ingin pergi ke Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bp_to",
+      "pattern": "と (to)",
+      "reading": "と",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "'And' (exhaustive) / 'with' / quotation",
+      "meaningId": "'Dan' (lengkap) / 'bersama' / penanda kutipan",
+      "connectionEn": "Noun + と + Noun / Person + と",
+      "connectionId": "Kata Benda + と + Kata Benda / Orang + と",
+      "explanationEn": "Connects an exhaustive list of nouns, shows who you do something with, or quotes speech/thoughts (と思います).",
+      "explanationId": "Menghubungkan daftar kata benda lengkap, menyatakan bersama siapa, atau mengutip ucapan/pendapat (と思います).",
+      "contrastNoteEn": "Contrast vs や: と lists everything; や lists partial examples ('A, B, etc.').",
+      "contrastNoteId": "Beda dengan や: と menyebutkan semua item; や hanya sebagian contoh ('A, B, dan lain-lain').",
+      "examples": [
+        {
+          "japanese": "友達と映画を見ました。",
+          "furigana": "ともだちと えいがを みました。",
+          "romaji": "Tomodachi to eiga o mimashita.",
+          "translationEn": "I watched a movie with a friend.",
+          "translationId": "Saya menonton film bersama teman."
+        }
+      ]
+    },
+    {
+      "id": "bp_kara_made",
+      "pattern": "から・まで",
+      "reading": "から・まで",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "'From ... until / up to ...'",
+      "meaningId": "'Dari ... sampai / hingga ...'",
+      "connectionEn": "Time/Place + から + Time/Place + まで",
+      "connectionId": "Waktu/Tempat + から + Waktu/Tempat + まで",
+      "explanationEn": "Marks the starting point (から) and ending point (まで) in time or space. から after a clause also means 'because'.",
+      "explanationId": "Menandai titik awal (から) dan titik akhir (まで) waktu atau jarak. から setelah kalimat juga berarti 'karena'.",
+      "contrastNoteEn": "Don't confuse まで (until continuously) with までに (deadline 'by').",
+      "contrastNoteId": "Bedakan まで (terus sampai) dengan までに (batas tenggat 'paling lambat').",
+      "examples": [
+        {
+          "japanese": "九時から五時まで働きます。",
+          "furigana": "くじから ごじまで はたらきます。",
+          "romaji": "Kuji kara goji made hatarakimasu.",
+          "translationEn": "I work from 9 to 5.",
+          "translationId": "Saya bekerja dari jam 9 sampai jam 5."
+        }
+      ]
+    },
+    {
+      "id": "bp_no",
+      "pattern": "の (no)",
+      "reading": "の",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Possession / noun modifier ('of / 's')",
+      "meaningId": "Kepemilikan / penghubung kata benda",
+      "connectionEn": "Noun 1 + の + Noun 2",
+      "connectionId": "Kata Benda 1 + の + Kata Benda 2",
+      "explanationEn": "Links two nouns where Noun 1 modifies or owns Noun 2; can also nominalize a verb phrase.",
+      "explanationId": "Menghubungkan dua kata benda di mana KB 1 menerangkan atau memiliki KB 2; juga bisa membendakan kata kerja.",
+      "contrastNoteEn": "Order is opposite of Indonesian: わたしの本 = my book (buku saya).",
+      "contrastNoteId": "Urutannya terbalik dari bahasa Indonesia: わたしの本 = buku saya.",
+      "examples": [
+        {
+          "japanese": "これはわたしの本です。",
+          "furigana": "これは わたしの ほんです。",
+          "romaji": "Kore wa watashi no hon desu.",
+          "translationEn": "This is my book.",
+          "translationId": "Ini adalah buku saya."
+        }
+      ]
+    },
+    {
+      "id": "bp_mo",
+      "pattern": "も (mo)",
+      "reading": "も",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "'Also / too / neither'",
+      "meaningId": "'Juga / pun'",
+      "connectionEn": "Noun + も (replaces は / が / を)",
+      "connectionId": "Kata Benda + も (menggantikan は / が / を)",
+      "explanationEn": "Adds 'also/too' in affirmative sentences, or 'neither/not even' in negative sentences.",
+      "explanationId": "Menyatakan 'juga' pada kalimat positif, atau 'juga tidak' pada kalimat negatif.",
+      "contrastNoteEn": "も completely replaces は, が, and を (never write はも or をも).",
+      "contrastNoteId": "も menggantikan は, が, dan を sepenuhnya (jangan tulis はも atau をも).",
+      "examples": [
+        {
+          "japanese": "わたしも日本語を勉強しています。",
+          "furigana": "わたしも にほんごを べんきょうしています。",
+          "romaji": "Watashi mo nihongo o benkyou shite imasu.",
+          "translationEn": "I am studying Japanese too.",
+          "translationId": "Saya juga sedang belajar bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bp_ya",
+      "pattern": "や (ya)",
+      "reading": "や",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "'And (among other things)'",
+      "meaningId": "'Dan lain-lain (contoh tidak lengkap)'",
+      "connectionEn": "Noun 1 + や + Noun 2 (+ など)",
+      "connectionId": "Kata Benda 1 + や + Kata Benda 2 (+ など)",
+      "explanationEn": "Lists representative examples while implying there are additional unmentioned items.",
+      "explanationId": "Menyebutkan beberapa contoh sambil menyiratkan masih ada benda lain yang tidak disebutkan.",
+      "contrastNoteEn": "Contrast vs と: や is non-exhaustive; と is an exhaustive complete list.",
+      "contrastNoteId": "Beda dengan と: や tidak lengkap (contoh); と adalah daftar lengkap.",
+      "examples": [
+        {
+          "japanese": "かばんの中に本やペンなどがあります。",
+          "furigana": "かばんの なかに ほんや ペンなどが あります。",
+          "romaji": "Kaban no naka ni hon ya pen nado ga arimasu.",
+          "translationEn": "There are books, pens, etc. in the bag.",
+          "translationId": "Di dalam tas ada buku, pulpen, dan lain-lain."
+        }
+      ]
+    },
+    {
+      "id": "bp_ka",
+      "pattern": "か (ka)",
+      "reading": "か",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Question marker / 'or'",
+      "meaningId": "Penanda kalimat tanya / 'atau'",
+      "connectionEn": "Sentence + か / Noun 1 + か + Noun 2",
+      "connectionId": "Kalimat + か / Kata Benda 1 + か + Kata Benda 2",
+      "explanationEn": "Turns any polite statement into a question at the end of a sentence, or means 'or' between nouns.",
+      "explanationId": "Mengubah pernyataan sopan menjadi pertanyaan di akhir kalimat, atau berarti 'atau' di antara kata benda.",
+      "contrastNoteEn": "In Japanese, か already acts as the question mark (period 。 is standard in formal writing).",
+      "contrastNoteId": "Dalam bahasa Jepang, か sudah berfungsi sebagai tanda tanya.",
+      "examples": [
+        {
+          "japanese": "お茶かコーヒーを飲みますか。",
+          "furigana": "おちゃか コーヒーを のみますか。",
+          "romaji": "Ocha ka koohii o nomimasu ka.",
+          "translationEn": "Will you drink tea or coffee?",
+          "translationId": "Apakah Anda mau minum teh atau kopi?"
+        }
+      ]
+    },
+    {
+      "id": "bp_ne_yo",
+      "pattern": "ね・よ (ne / yo)",
+      "reading": "ね・よ",
+      "category": "PARTICLE",
+      "jlptLevel": "N5",
+      "meaningEn": "Sentence-ending particles (seeking agreement / emphasis)",
+      "meaningId": "Partikel akhir kalimat (konfirmasi / penegasan)",
+      "connectionEn": "Sentence + ね / よ",
+      "connectionId": "Kalimat + ね / よ",
+      "explanationEn": "ね seeks shared agreement ('isn't it?'); よ shares new information or gentle emphasis ('you know!').",
+      "explanationId": "ね mengajak setuju ('ya kan?'); よ memberi informasi baru atau penekanan ('lho!').",
+      "contrastNoteEn": "Combined よね seeks confirmation of something you think the listener also knows.",
+      "contrastNoteId": "Gabungan よね dipakai untuk memastikan sesuatu yang diduga juga diketahui lawan bicara.",
+      "examples": [
+        {
+          "japanese": "今日はいい天気ですね。",
+          "furigana": "きょうは いい てんきですね。",
+          "romaji": "Kyou wa ii tenki desu ne.",
+          "translationEn": "It's nice weather today, isn't it?",
+          "translationId": "Hari ini cuacanya bagus, ya kan?"
+        }
+      ]
+    },
+    {
+      "id": "bp_yori_hodo",
+      "pattern": "より・ほど",
+      "reading": "より・ほど",
+      "category": "PARTICLE",
+      "jlptLevel": "N4",
+      "meaningEn": "Comparison ('more than' / 'not as much as')",
+      "meaningId": "Perbandingan ('lebih dari' / 'tidak se-... ')",
+      "connectionEn": "A は B より Adj / B ほど Adj-ない",
+      "connectionId": "A は B より KS / B ほど KS-ない",
+      "explanationEn": "より marks the standard being surpassed ('than'); ほど + negative means 'not as ... as'.",
+      "explanationId": "より menandai pembanding ('daripada'); ほど + negatif berarti 'tidak se-... '.",
+      "contrastNoteEn": "Remember: ほど is usually followed by a negative adjective/verb in comparisons.",
+      "contrastNoteId": "Ingat: dalam perbandingan, ほど hampir selalu diikuti bentuk negatif.",
+      "examples": [
+        {
+          "japanese": "バスより電車のほうが速いです。",
+          "furigana": "バスより でんしゃの ほうが はやいです。",
+          "romaji": "Basu yori densha no hou ga hayai desu.",
+          "translationEn": "Trains are faster than buses.",
+          "translationId": "Kereta lebih cepat daripada bus."
+        }
+      ]
+    },
+    {
+      "id": "bp_tai",
+      "pattern": "〜たい",
+      "reading": "たい",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Want to do (first-person desire)",
+      "meaningId": "Ingin melakukan (keinginan diri sendiri)",
+      "connectionEn": "Verb (ます-stem) + たいです",
+      "connectionId": "Kata Kerja (akar ます) + たいです",
+      "explanationEn": "Expresses the speaker's own desire to do an action. Conjugates like an i-adjective (たくない, たかった).",
+      "explanationId": "Menyatakan keinginan pembicara sendiri. Berubah bentuk seperti kata sifat-i (たくない, たかった).",
+      "contrastNoteEn": "For third-person desires ('he/she wants to'), use 〜たがっている instead.",
+      "contrastNoteId": "Untuk keinginan orang ketiga ('dia ingin'), gunakan 〜たがっている.",
+      "examples": [
+        {
+          "japanese": "すしを食べたいです。",
+          "furigana": "すしを たべたいです。",
+          "romaji": "Sushi o tabetai desu.",
+          "translationEn": "I want to eat sushi.",
+          "translationId": "Saya ingin makan sushi."
+        }
+      ]
+    },
+    {
+      "id": "bp_te_kudasai",
+      "pattern": "〜てください",
+      "reading": "てください",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Please do ...",
+      "meaningId": "Tolong / Silakan lakukan ...",
+      "connectionEn": "Verb (て-form) + ください",
+      "connectionId": "Kata Kerja (bentuk て) + ください",
+      "explanationEn": "Makes a polite request or gives gentle instructions.",
+      "explanationId": "Digunakan untuk meminta bantuan dengan sopan atau memberi instruksi ramah.",
+      "contrastNoteEn": "For 'please don't...', use Verb (ない-form) + でください.",
+      "contrastNoteId": "Untuk 'tolong jangan...', gunakan Kata Kerja (bentuk ない) + でください.",
+      "examples": [
+        {
+          "japanese": "ゆっくり話してください。",
+          "furigana": "ゆっくり はなしてください。",
+          "romaji": "Yukkuri hanashite kudasai.",
+          "translationEn": "Please speak slowly.",
+          "translationId": "Tolong berbicara dengan pelan."
+        }
+      ]
+    },
+    {
+      "id": "bp_te_iru",
+      "pattern": "〜ている",
+      "reading": "ている",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Ongoing action / resulting state",
+      "meaningId": "Sedang berlangsung / keadaan hasil",
+      "connectionEn": "Verb (て-form) + いる / います",
+      "connectionId": "Kata Kerja (bentuk て) + いる / います",
+      "explanationEn": "Expresses an action in progress ('is eating'), a habit, or a current state resulting from a change ('is married').",
+      "explanationId": "Menyatakan aktivitas sedang berlangsung, kebiasaan rutin, atau keadaan hasil perubahan ('sudah menikah').",
+      "contrastNoteEn": "With instantaneous verbs like 行く or 結婚する, ている means the resulting state, not 'in progress'.",
+      "contrastNoteId": "Pada kata kerja seketika seperti 結婚する, ている berarti kondisi hasil ('sudah menikah').",
+      "examples": [
+        {
+          "japanese": "今、日本語を勉強しています。",
+          "furigana": "いま、にほんごを べんきょうしています。",
+          "romaji": "Ima, nihongo o benkyou shite imasu.",
+          "translationEn": "I am studying Japanese right now.",
+          "translationId": "Sekarang saya sedang belajar bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bp_temo_ii",
+      "pattern": "〜てもいいですか",
+      "reading": "てもいいですか",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "May I ...? / It is okay to ...",
+      "meaningId": "Bolehkah saya ...? / Boleh ...",
+      "connectionEn": "Verb (て-form) + もいいですか",
+      "connectionId": "Kata Kerja (bentuk て) + もいいですか",
+      "explanationEn": "Politely asks for or grants permission to do something.",
+      "explanationId": "Meminta atau memberikan izin secara sopan untuk melakukan sesuatu.",
+      "contrastNoteEn": "Negative permission ('must not') is 〜てはいけません.",
+      "contrastNoteId": "Larangan ('tidak boleh') menggunakan pola 〜てはいけません.",
+      "examples": [
+        {
+          "japanese": "ここで写真を撮ってもいいですか。",
+          "furigana": "ここで しゃしんを とっても いいですか。",
+          "romaji": "Koko de shashin o tottemo ii desu ka.",
+          "translationEn": "May I take a photo here?",
+          "translationId": "Bolehkah saya mengambil foto di sini?"
+        }
+      ]
+    },
+    {
+      "id": "bp_tewa_ikemasen",
+      "pattern": "〜てはいけません",
+      "reading": "てはいけません",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Must not / Not allowed to ...",
+      "meaningId": "Tidak boleh / Dilarang ...",
+      "connectionEn": "Verb (て-form) + はいけません",
+      "connectionId": "Kata Kerja (bentuk て) + はいけません",
+      "explanationEn": "States a clear rule or prohibition.",
+      "explanationId": "Menyatakan aturan atau larangan yang tegas.",
+      "contrastNoteEn": "Casual spoken version: 〜ちゃだめ / 〜てはだめ.",
+      "contrastNoteId": "Bentuk kasual lisan: 〜ちゃだめ / 〜てはだめ.",
+      "examples": [
+        {
+          "japanese": "図書館で食べてはいけません。",
+          "furigana": "としょかんで たべては いけません。",
+          "romaji": "Toshokan de tabete wa ikemasen.",
+          "translationEn": "You must not eat in the library.",
+          "translationId": "Tidak boleh makan di dalam perpustakaan."
+        }
+      ]
+    },
+    {
+      "id": "bp_naide_kudasai",
+      "pattern": "〜ないでください",
+      "reading": "ないでください",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Please don't ...",
+      "meaningId": "Tolong jangan ...",
+      "connectionEn": "Verb (ない-form) + でください",
+      "connectionId": "Kata Kerja (bentuk ない) + でください",
+      "explanationEn": "Politely asks someone not to do something.",
+      "explanationId": "Meminta seseorang dengan sopan untuk tidak melakukan sesuatu.",
+      "contrastNoteEn": "Softer and more polite than a direct prohibition (〜てはいけません).",
+      "contrastNoteId": "Lebih halus dan sopan dibanding larangan langsung (〜てはいけません).",
+      "examples": [
+        {
+          "japanese": "ここでタバコを吸わないでください。",
+          "furigana": "ここで タバコを すわないで ください。",
+          "romaji": "Koko de tabako o suwanaide kudasai.",
+          "translationEn": "Please do not smoke here.",
+          "translationId": "Tolong jangan merokok di sini."
+        }
+      ]
+    },
+    {
+      "id": "bp_koto_ga_dekiru",
+      "pattern": "〜ことができる",
+      "reading": "ことができる",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Can / be able to ...",
+      "meaningId": "Bisa / mampu melakukan ...",
+      "connectionEn": "Verb (dictionary form) + ことができます",
+      "connectionId": "Kata Kerja (bentuk kamus) + ことができます",
+      "explanationEn": "Expresses ability or possibility in a clear, slightly formal way.",
+      "explanationId": "Menyatakan kemampuan atau kemungkinan secara jelas dan sedikit lebih formal.",
+      "contrastNoteEn": "Equivalent to the potential verb form (e.g. 話せる = 話すことができる).",
+      "contrastNoteId": "Setara dengan bentuk potensial kata kerja (mis. 話せる = 話すことができる).",
+      "examples": [
+        {
+          "japanese": "漢字を書くことができます。",
+          "furigana": "かんじを かくことが できます。",
+          "romaji": "Kanji o kaku koto ga dekimasu.",
+          "translationEn": "I can write Kanji.",
+          "translationId": "Saya bisa menulis Kanji."
+        }
+      ]
+    },
+    {
+      "id": "bp_tari_tari",
+      "pattern": "〜たり〜たりする",
+      "reading": "たり〜たりする",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Do things like A and B",
+      "meaningId": "Melakukan hal seperti A dan B",
+      "connectionEn": "Verb (た-form) + り + Verb (た-form) + り + する",
+      "connectionId": "KK (bentuk た) + り + KK (bentuk た) + り + する",
+      "explanationEn": "Lists representative actions among others without specifying exact order.",
+      "explanationId": "Menyebutkan beberapa contoh aktivitas tanpa urutan waktu tertentu.",
+      "contrastNoteEn": "Always finish the chain with する / します (which carries the tense).",
+      "contrastNoteId": "Selalu akhiri rangkaian dengan する / します (yang menentukan kala waktu).",
+      "examples": [
+        {
+          "japanese": "週末は本を読んだり、音楽を聞いたりします。",
+          "furigana": "しゅうまつは ほんを よんだり、おんがくを きいたりします。",
+          "romaji": "Shuumatsu wa hon o yondari, ongaku o kiitari shimasu.",
+          "translationEn": "On weekends I read books, listen to music, and so on.",
+          "translationId": "Di akhir pekan saya membaca buku, mendengarkan musik, dan sebagainya."
+        }
+      ]
+    },
+    {
+      "id": "bp_tsumori",
+      "pattern": "〜つもり",
+      "reading": "つもり",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Intend to / plan to ...",
+      "meaningId": "Berencana / bermaksud untuk ...",
+      "connectionEn": "Verb (dictionary / ない) + つもりです",
+      "connectionId": "KK (bentuk kamus / ない) + つもりです",
+      "explanationEn": "Expresses a firm personal plan or intention for the future.",
+      "explanationId": "Menyatakan rencana atau niat pribadi yang cukup mantap di masa depan.",
+      "contrastNoteEn": "More concrete than 〜ようと思う (which can be a spur-of-the-moment thought).",
+      "contrastNoteId": "Lebih mantap daripada 〜ようと思う (yang bisa berupa niat spontan).",
+      "examples": [
+        {
+          "japanese": "来年日本へ行くつもりです。",
+          "furigana": "らいねん にほんへ いくつもりです。",
+          "romaji": "Rainen Nihon e iku tsumori desu.",
+          "translationEn": "I intend to go to Japan next year.",
+          "translationId": "Saya berencana pergi ke Jepang tahun depan."
+        }
+      ]
+    },
+    {
+      "id": "bp_hou_ga_ii",
+      "pattern": "〜ほうがいい",
+      "reading": "ほうがいい",
+      "category": "PATTERN",
+      "jlptLevel": "N5",
+      "meaningEn": "Had better / should ...",
+      "meaningId": "Sebaiknya / lebih baik ...",
+      "connectionEn": "Verb (た-form / ない-form) + ほうがいいです",
+      "connectionId": "KK (bentuk た / ない) + ほうがいいです",
+      "explanationEn": "Gives friendly advice or a strong recommendation.",
+      "explanationId": "Memberikan saran ramah atau rekomendasi yang sebaiknya dilakukan.",
+      "contrastNoteEn": "Use た-form for positive advice (行ったほうがいい) and ない-form for negative advice (行かないほうがいい).",
+      "contrastNoteId": "Gunakan bentuk た untuk saran positif (行ったほうがいい) dan bentuk ない untuk saran negatif.",
+      "examples": [
+        {
+          "japanese": "早く寝たほうがいいですよ。",
+          "furigana": "はやく ねたほうが いいですよ。",
+          "romaji": "Hayaku neta hou ga ii desu yo.",
+          "translationEn": "You should go to bed early.",
+          "translationId": "Sebaiknya kamu tidur lebih awal."
+        }
+      ]
+    },
+    {
+      "id": "bp_nagara",
+      "pattern": "〜ながら",
+      "reading": "ながら",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "While doing A, do B",
+      "meaningId": "Sambil melakukan A, melakukan B",
+      "connectionEn": "Verb (ます-stem) + ながら + Main Verb",
+      "connectionId": "Kata Kerja (akar ます) + ながら + Kata Kerja Utama",
+      "explanationEn": "Shows two simultaneous actions done by the same person; the second verb is the primary action.",
+      "explanationId": "Menunjukkan dua aktivitas bersamaan oleh subjek yang sama; kata kerja kedua adalah aksi utama.",
+      "contrastNoteEn": "Both actions must share the same subject.",
+      "contrastNoteId": "Kedua tindakan harus dilakukan oleh subjek yang sama.",
+      "examples": [
+        {
+          "japanese": "音楽を聞きながら勉強します。",
+          "furigana": "おんがくを ききながら べんきょうします。",
+          "romaji": "Ongaku o kikinagara benkyou shimasu.",
+          "translationEn": "I study while listening to music.",
+          "translationId": "Saya belajar sambil mendengarkan musik."
+        }
+      ]
+    },
+    {
+      "id": "bp_tara",
+      "pattern": "〜たら",
+      "reading": "たら",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "If / when ... (most versatile conditional)",
+      "meaningId": "Jika / apabila / setelah ...",
+      "connectionEn": "Verb/Adj/Noun (た-form) + ら",
+      "connectionId": "Kata Kerja/Sifat/Benda (bentuk た) + ら",
+      "explanationEn": "Expresses a condition ('if') or a completed sequential event ('when / after').",
+      "explanationId": "Menyatakan pengandaian ('jika') maupun kejadian berurutan setelah aksi pertama selesai ('kalau sudah').",
+      "contrastNoteEn": "Unlike ば, たら can freely be followed by requests, volition, or past discoveries.",
+      "contrastNoteId": "Berbeda dari ば, たら bebas diikuti kalimat ajakan, permintaan, atau kejadian lampau.",
+      "examples": [
+        {
+          "japanese": "時間があったら、会いましょう。",
+          "furigana": "じかんが あったら、あいましょう。",
+          "romaji": "Jikan ga attara, aimashou.",
+          "translationEn": "If you have time, let's meet.",
+          "translationId": "Jika ada waktu, mari bertemu."
+        }
+      ]
+    },
+    {
+      "id": "bp_ba",
+      "pattern": "〜ば",
+      "reading": "ば",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "If ... (hypothetical/general condition)",
+      "meaningId": "Jika ... (syarat umum / hipotesis)",
+      "connectionEn": "Verb (ば-form) / i-Adj (-ければ)",
+      "connectionId": "KK (bentuk ば) / KS-i (-ければ)",
+      "explanationEn": "Focuses on the condition needed to produce a natural or expected result.",
+      "explanationId": "Menekankan syarat yang diperlukan agar hasil tertentu tercapai.",
+      "contrastNoteEn": "Very common in proverbs and 'the more A, the more B' (〜ば〜ほど).",
+      "contrastNoteId": "Sangat sering dipakai pada pola 'semakin A, semakin B' (〜ば〜ほど).",
+      "examples": [
+        {
+          "japanese": "毎日練習すれば、上手になります。",
+          "furigana": "まいにち れんしゅうすれば、じょうずに なります。",
+          "romaji": "Mainichi renshuu sureba, jouzu ni narimasu.",
+          "translationEn": "If you practice every day, you'll become skilled.",
+          "translationId": "Jika berlatih setiap hari, kamu akan menjadi mahir."
+        }
+      ]
+    },
+    {
+      "id": "bp_nara",
+      "pattern": "〜なら",
+      "reading": "なら",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "If it's the case that ... (contextual)",
+      "meaningId": "Kalau memang / jika soal ...",
+      "connectionEn": "Plain form / Noun + なら",
+      "connectionId": "Bentuk biasa / Kata Benda + なら",
+      "explanationEn": "Responds to a topic or assumption just mentioned by the other person.",
+      "explanationId": "Menanggapi topik atau asumsi yang baru saja disebutkan lawan bicara.",
+      "contrastNoteEn": "Ideal for giving recommendations based on what the listener wants ('If it's ramen you want...').",
+      "contrastNoteId": "Cocok untuk memberi rekomendasi sesuai topik lawan bicara ('Kalau soal ramen...').",
+      "examples": [
+        {
+          "japanese": "日本へ行くなら、春がいいですよ。",
+          "furigana": "にほんへ いくなら、はるが いいですよ。",
+          "romaji": "Nihon e iku nara, haru ga ii desu yo.",
+          "translationEn": "If you're going to Japan, spring is great.",
+          "translationId": "Kalau mau pergi ke Jepang, musim semi sangat bagus."
+        }
+      ]
+    },
+    {
+      "id": "bp_te_miru",
+      "pattern": "〜てみる",
+      "reading": "てみる",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Try doing ... (to see what happens)",
+      "meaningId": "Mencoba melakukan ...",
+      "connectionEn": "Verb (て-form) + みる / みます",
+      "connectionId": "Kata Kerja (bentuk て) + みる / みます",
+      "explanationEn": "Means trying an action out of curiosity or to test the result.",
+      "explanationId": "Menyatakan mencoba melakukan sesuatu untuk melihat hasilnya atau karena penasaran.",
+      "contrastNoteEn": "Different from 努力する (making hard effort); てみる is lighthearted 'give it a try'.",
+      "contrastNoteId": "Berbeda dari 努力する (berusaha keras); てみる bernuansa santai 'coba dulu'.",
+      "examples": [
+        {
+          "japanese": "このケーキを食べてみてください。",
+          "furigana": "この ケーキを たべてみて ください。",
+          "romaji": "Kono keeki o tabete mite kudasai.",
+          "translationEn": "Please try eating this cake.",
+          "translationId": "Silakan coba makan kue ini."
+        }
+      ]
+    },
+    {
+      "id": "bp_te_shimau",
+      "pattern": "〜てしまう",
+      "reading": "てしまう",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Finish completely / accidentally do (regret)",
+      "meaningId": "Selesai tuntas / tidak sengaja (penyesalan)",
+      "connectionEn": "Verb (て-form) + しまう / しまいます",
+      "connectionId": "Kata Kerja (bentuk て) + しまう / しまいます",
+      "explanationEn": "Shows either complete completion of an action or regret over an unintended mistake.",
+      "explanationId": "Menunjukkan tindakan selesai tuntas, atau rasa penyesalan karena ketidaksengajaan.",
+      "contrastNoteEn": "Casual contraction: 〜ちゃう (for てしまう) and 〜じゃう (for でしまう).",
+      "contrastNoteId": "Singkatan kasual: 〜ちゃう (dari てしまう) dan 〜じゃう (dari でしまう).",
+      "examples": [
+        {
+          "japanese": "財布を忘れてしまいました。",
+          "furigana": "さいふを わすれて しまいました。",
+          "romaji": "Saifu o wasurete shimaimashita.",
+          "translationEn": "I accidentally forgot my wallet.",
+          "translationId": "Saya tidak sengaja lupa membawa dompet."
+        }
+      ]
+    },
+    {
+      "id": "bp_te_oku",
+      "pattern": "〜ておく",
+      "reading": "ておく",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Do something in advance (preparation)",
+      "meaningId": "Melakukan terlebih dahulu (persiapan)",
+      "connectionEn": "Verb (て-form) + おく / おきます",
+      "connectionId": "Kata Kerja (bentuk て) + おく / おきます",
+      "explanationEn": "Indicates performing an action ahead of time to prepare for a future event.",
+      "explanationId": "Menyatakan melakukan suatu tindakan lebih dulu sebagai persiapan menghadapi kejadian nanti.",
+      "contrastNoteEn": "Casual spoken contraction: 〜とく (e.g. 買っておく → 買っとく).",
+      "contrastNoteId": "Singkatan kasual lisan: 〜とく (mis. 買っておく → 買っとく).",
+      "examples": [
+        {
+          "japanese": "旅行の前にホテルを予約しておきます。",
+          "furigana": "りょこうの まえに ホテルを よやくして おきます。",
+          "romaji": "Ryokou no mae ni hoteru o yoyaku shite okimasu.",
+          "translationEn": "I'll book the hotel in advance before the trip.",
+          "translationId": "Saya akan memesan hotel terlebih dahulu sebelum perjalanan."
+        }
+      ]
+    },
+    {
+      "id": "bp_yasui_nikui",
+      "pattern": "〜やすい / 〜にくい",
+      "reading": "やすい・にくい",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Easy to do / Hard to do",
+      "meaningId": "Mudah di-... / Sulit di-...",
+      "connectionEn": "Verb (ます-stem) + やすい / にくい",
+      "connectionId": "Kata Kerja (akar ます) + やすい / にくい",
+      "explanationEn": "Turns a verb into an i-adjective describing ease or difficulty of performing that action.",
+      "explanationId": "Mengubah kata kerja menjadi kata sifat-i yang menggambarkan mudah atau sulitnya tindakan tersebut.",
+      "contrastNoteEn": "Also expresses tendency ('tends to break': 壊れやすい).",
+      "contrastNoteId": "Juga bisa menyatakan kecenderungan ('mudah rusak': 壊れやすい).",
+      "examples": [
+        {
+          "japanese": "このアプリはとても使いやすいです。",
+          "furigana": "この アプリは とても つかいやすいです。",
+          "romaji": "Kono apuri wa totemo tsukaiyasui desu.",
+          "translationEn": "This app is very easy to use.",
+          "translationId": "Aplikasi ini sangat mudah digunakan."
+        }
+      ]
+    },
+    {
+      "id": "bp_souda",
+      "pattern": "〜そうだ",
+      "reading": "そうだ",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Looks like (appearance) / I heard that (hearsay)",
+      "meaningId": "Kelihatannya / Katanya (kabar)",
+      "connectionEn": "Appearance: Stem + そうだ | Hearsay: Plain form + そうだ",
+      "connectionId": "Penampilan: Akar + そうだ | Kabar: Bentuk biasa + そうだ",
+      "explanationEn": "With a stem (おいしそう), expresses visual impression; with plain form (雨が降るそうだ), reports hearsay.",
+      "explanationId": "Dengan akar kata (おいしそう) berarti kesan visual; dengan bentuk biasa (雨が降るそうだ) berarti mendengar kabar.",
+      "contrastNoteEn": "Pay close attention to the connection rule — it completely changes the meaning!",
+      "contrastNoteId": "Perhatikan aturan sambungannya karena mengubah arti sepenuhnya!",
+      "examples": [
+        {
+          "japanese": "このラーメンはおいしそうですね。",
+          "furigana": "この ラーメンは おいしそうですね。",
+          "romaji": "Kono raamen wa oishisou desu ne.",
+          "translationEn": "This ramen looks delicious, doesn't it?",
+          "translationId": "Ramen ini kelihatannya enak, ya!"
+        }
+      ]
+    },
+    {
+      "id": "bp_kamoshirenai",
+      "pattern": "〜かもしれない",
+      "reading": "かもしれない",
+      "category": "PATTERN",
+      "jlptLevel": "N4",
+      "meaningEn": "Might / maybe / possibly",
+      "meaningId": "Mungkin / barangkali",
+      "connectionEn": "Plain form (no だ for Noun/na-Adj) + かもしれない",
+      "connectionId": "Bentuk biasa (tanpa だ utk KB/KS-na) + かもしれない",
+      "explanationEn": "Expresses uncertainty or a roughly 50% possibility.",
+      "explanationId": "Menyatakan ketidakpastian atau kemungkinan sekitar 50%.",
+      "contrastNoteEn": "More uncertain than 〜でしょう / 〜だろう ('probably').",
+      "contrastNoteId": "Lebih tidak pasti daripada 〜でしょう / 〜だろう ('kemungkinan besar').",
+      "examples": [
+        {
+          "japanese": "明日は雨が降るかもしれません。",
+          "furigana": "あしたは あめが ふるかも しれません。",
+          "romaji": "Ashita wa ame ga furu kamo shiremasen.",
+          "translationEn": "It might rain tomorrow.",
+          "translationId": "Besok mungkin akan turun hujan."
+        }
+      ]
+    },
+    {
+      "id": "bp_youni_suru",
+      "pattern": "〜ようにする",
+      "reading": "ようにする",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Try to / make a habit of ...",
+      "meaningId": "Berusaha agar / membiasakan diri untuk ...",
+      "connectionEn": "Verb (dictionary / ない) + ようにする",
+      "connectionId": "Kata Kerja (bentuk kamus / ない) + ようにする",
+      "explanationEn": "Expresses conscious ongoing effort to form a habit or avoid a bad habit.",
+      "explanationId": "Menyatakan usaha sadar dan rutin untuk membangun kebiasaan baik atau menghindari kebiasaan buruk.",
+      "contrastNoteEn": "Contrast vs ようになる (natural change in ability/state) vs ようにする (intentional effort).",
+      "contrastNoteId": "Beda dengan ようになる (perubahan alami/menjadi bisa) vs ようにする (usaha sengaja).",
+      "examples": [
+        {
+          "japanese": "毎日十分勉強するようにしています。",
+          "furigana": "まいにち じゅっぷん べんきょうする ようにしています。",
+          "romaji": "Mainichi juppun benkyou suru you ni shite imasu.",
+          "translationEn": "I make a habit of studying 10 minutes every day.",
+          "translationId": "Saya membiasakan diri belajar 10 menit setiap hari."
+        }
+      ]
+    },
+    {
+      "id": "bp_youni_naru",
+      "pattern": "〜ようになる",
+      "reading": "ようになる",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Come to / become able to ...",
+      "meaningId": "Menjadi bisa / mulai terbiasa ...",
+      "connectionEn": "Verb (dictionary / potential / ない) + ようになる",
+      "connectionId": "KK (kamus / potensial / ない) + ようになる",
+      "explanationEn": "Describes a gradual change in ability, habit, or state over time.",
+      "explanationId": "Menggambarkan perubahan bertahap dalam kemampuan, kebiasaan, atau kondisi seiring waktu.",
+      "contrastNoteEn": "Often paired with potential verbs (話せるようになった = became able to speak).",
+      "contrastNoteId": "Sering dipasangkan dengan kata kerja potensial (話せるようになった = menjadi bisa berbicara).",
+      "examples": [
+        {
+          "japanese": "少しずつ漢字が読めるようになりました。",
+          "furigana": "すこしずつ かんじが よめるように なりました。",
+          "romaji": "Sukoshizutsu kanji ga yomeru you ni narimashita.",
+          "translationEn": "Little by little, I became able to read Kanji.",
+          "translationId": "Sedikit demi sedikit, saya menjadi bisa membaca Kanji."
+        }
+      ]
+    },
+    {
+      "id": "bp_okagede",
+      "pattern": "〜おかげで / 〜せいで",
+      "reading": "おかげで・せいで",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Thanks to (positive) / Because of (negative)",
+      "meaningId": "Berkat (positif) / Gara-gara (negatif)",
+      "connectionEn": "Plain form / Noun + の + おかげで / せいで",
+      "connectionId": "Bentuk biasa / Kata Benda + の + おかげで / せいで",
+      "explanationEn": "おかげで attributes a good result with gratitude; せいで blames a negative result on a cause.",
+      "explanationId": "おかげで menyatakan sebab hasil baik dengan rasa syukur; せいで menyalahkan penyebab hasil buruk.",
+      "contrastNoteEn": "Never use おかげで for bad outcomes unless being sarcastic.",
+      "contrastNoteId": "Jangan gunakan おかげで untuk hasil buruk kecuali bernada sarkasme.",
+      "examples": [
+        {
+          "japanese": "先生のおかげで合格しました。",
+          "furigana": "せんせいの おかげで ごうかくしました。",
+          "romaji": "Sensei no okage de goukaku shimashita.",
+          "translationEn": "Thanks to my teacher, I passed.",
+          "translationId": "Berkat guru, saya berhasil lulus."
+        }
+      ]
+    },
+    {
+      "id": "bp_koto_ni_suru",
+      "pattern": "〜ことにする / 〜ことになる",
+      "reading": "ことにする・ことになる",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Decide to (personal) / It has been decided (external)",
+      "meaningId": "Memutuskan sendiri / Diputuskan (aturan/keadaan)",
+      "connectionEn": "Verb (dictionary / ない) + ことにする / ことになる",
+      "connectionId": "KK (kamus / ない) + ことにする / ことになる",
+      "explanationEn": "ことにする expresses your own decision; ことになる expresses a decision made by others or circumstances.",
+      "explanationId": "ことにする menyatakan keputusan pribadi; ことになる menyatakan keputusan pihak luar atau keadaan.",
+      "contrastNoteEn": "Using ことになる sounds humble and polite when announcing transfers or rules.",
+      "contrastNoteId": "Memakai ことになる terdengar lebih sopan dan rendah hati saat mengumumkan keputusan/aturan.",
+      "examples": [
+        {
+          "japanese": "来月、東京へ転勤することになりました。",
+          "furigana": "らいげつ、とうきょうへ てんきんする ことに なりました。",
+          "romaji": "Raigetsu, Toukyou e tenkin suru koto ni narimashita.",
+          "translationEn": "It's been decided that I will transfer to Tokyo next month.",
+          "translationId": "Diputuskan bahwa bulan depan saya pindah tugas ke Tokyo."
+        }
+      ]
+    },
+    {
+      "id": "bp_tame_ni",
+      "pattern": "〜ために",
+      "reading": "ために",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "In order to (purpose) / because of (cause)",
+      "meaningId": "Demi / untuk (tujuan) / karena (sebab)",
+      "connectionEn": "Verb (dictionary) / Noun + の + ために",
+      "connectionId": "KK (bentuk kamus) / KB + の + ために",
+      "explanationEn": "With a volitional verb, expresses goal/purpose ('in order to'); with a past event or noun, can express cause.",
+      "explanationId": "Dengan kata kerja berkemauan menyatakan tujuan ('demi/untuk'); dengan kejadian lampau dapat menyatakan sebab.",
+      "contrastNoteEn": "Contrast vs ように: ために uses volitional verbs with the same subject; ように uses non-volitional/potential verbs.",
+      "contrastNoteId": "Beda dengan ように: ために untuk aksi terkendali oleh subjek sama; ように untuk hasil potensial/tidak terkendali.",
+      "examples": [
+        {
+          "japanese": "JLPTに合格するために毎日復習します。",
+          "furigana": "JLPTに ごうかくするために まいにち ふくしゅうします。",
+          "romaji": "JLPT ni goukaku suru tame ni mainichi fukushuu shimasu.",
+          "translationEn": "I review daily in order to pass the JLPT.",
+          "translationId": "Saya mengulang pelajaran setiap hari demi lulus JLPT."
+        }
+      ]
+    },
+    {
+      "id": "bp_hazu_da",
+      "pattern": "〜はずだ",
+      "reading": "はずだ",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Should be / expected to (logical certainty)",
+      "meaningId": "Seharusnya / pasti (berdasarkan logika)",
+      "connectionEn": "Plain form / Noun + の / na-Adj + な + はずだ",
+      "connectionId": "Bentuk biasa / KB + の / KS-na + な + はずだ",
+      "explanationEn": "Expresses strong logical expectation based on solid evidence or reasoning.",
+      "explanationId": "Menyatakan dugaan kuat yang logis berdasarkan bukti atau alasan jelas.",
+      "contrastNoteEn": "〜はずがない means 'there is no way that...' (strong logical impossibility).",
+      "contrastNoteId": "〜はずがない berarti 'tidak mungkin...' secara logis.",
+      "examples": [
+        {
+          "japanese": "もう送ったので、明日届くはずです。",
+          "furigana": "もう おくったので、あした とどくはずです。",
+          "romaji": "Mou okutta node, ashita todoku hazu desu.",
+          "translationEn": "Since I already sent it, it should arrive tomorrow.",
+          "translationId": "Karena sudah dikirim, seharusnya besok sampai."
+        }
+      ]
+    },
+    {
+      "id": "bp_wake_da",
+      "pattern": "〜わけだ",
+      "reading": "わけだ",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "No wonder / that's why / it means that",
+      "meaningId": "Pantas saja / berarti / wajar kalau",
+      "connectionEn": "Plain form / na-Adj + な + わけだ",
+      "connectionId": "Bentuk biasa / KS-na + な + わけだ",
+      "explanationEn": "Draws a natural conclusion or realization from facts just presented.",
+      "explanationId": "Menarik kesimpulan alami atau pemahaman baru dari fakta yang baru diketahui.",
+      "contrastNoteEn": "Contrast vs 〜わけではない ('it doesn't necessarily mean that...').",
+      "contrastNoteId": "Beda dengan 〜わけではない ('bukan berarti selalu...').",
+      "examples": [
+        {
+          "japanese": "日本に十年住んでいたから、日本語が上手なわけだ。",
+          "furigana": "にほんに じゅうねん すんでいたから、にほんごが じょうずな わけだ。",
+          "romaji": "Nihon ni juunen sunde ita kara, nihongo ga jouzu na wake da.",
+          "translationEn": "No wonder their Japanese is so good—they lived in Japan for 10 years.",
+          "translationId": "Pantas saja bahasa Jepangnya fasih, ternyata sudah tinggal 10 tahun di Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni_tsuite_totte",
+      "pattern": "〜について / 〜にとって",
+      "reading": "について・にとって",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "About / regarding vs For / from the perspective of",
+      "meaningId": "Tentang / mengenai vs Bagi / menurut sudut pandang",
+      "connectionEn": "Noun + について / にとって",
+      "connectionId": "Kata Benda + について / にとって",
+      "explanationEn": "について introduces a topic of discussion/research; にとって marks whose perspective an evaluation is from.",
+      "explanationId": "について menandai topik bahasan/penelitian; にとって menandai sudut pandang penilaian bagi seseorang.",
+      "contrastNoteEn": "Very frequently confused on JLPT N3 — memorize: について = 'about', にとって = 'for [someone]'.",
+      "contrastNoteId": "Sering tertukar di JLPT N3 — ingat: について = 'tentang', にとって = 'bagi [seseorang]'.",
+      "examples": [
+        {
+          "japanese": "わたしにとって、家族が一番大切です。",
+          "furigana": "わたしにとって、かぞくが いちばん たいせつです。",
+          "romaji": "Watashi ni totte, kazoku ga ichiban taisetsu desu.",
+          "translationEn": "For me, family is the most important thing.",
+          "translationId": "Bagi saya, keluarga adalah yang paling berharga."
+        }
+      ]
+    },
+    {
+      "id": "bp_saichuu_ni",
+      "pattern": "〜最中に (さいちゅうに)",
+      "reading": "さいちゅうに",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Right in the middle of ... (interrupted)",
+      "meaningId": "Tepat di tengah-tengah ... (terganggu)",
+      "connectionEn": "Verb (ている) / Noun + の + 最中に",
+      "connectionId": "KK (ている) / KB + の + 最中に",
+      "explanationEn": "Describes an unexpected event occurring right in the middle of an ongoing action.",
+      "explanationId": "Menggambarkan kejadian tak terduga yang terjadi tepat di tengah aktivitas yang sedang berlangsung.",
+      "contrastNoteEn": "Usually followed by a surprising or inconvenient interruption.",
+      "contrastNoteId": "Biasanya diikuti kejadian mendadak atau gangguan yang tidak diharapkan.",
+      "examples": [
+        {
+          "japanese": "会議の最中に電話が鳴った。",
+          "furigana": "かいぎの さいちゅうに でんわが なった。",
+          "romaji": "Kaigi no saichuu ni denwa ga natta.",
+          "translationEn": "The phone rang right in the middle of the meeting.",
+          "translationId": "Telepon berdering tepat di tengah rapat."
+        }
+      ]
+    },
+    {
+      "id": "bp_wari_ni",
+      "pattern": "〜わりに",
+      "reading": "わりに",
+      "category": "PATTERN",
+      "jlptLevel": "N3",
+      "meaningEn": "Considering / relatively ... for ...",
+      "meaningId": "Untuk ukuran ... termasuk ...",
+      "connectionEn": "Plain form / Noun + の / na-Adj + な + わりに",
+      "connectionId": "Bentuk biasa / KB + の / KS-na + な + わりに",
+      "explanationEn": "States that a result is surprising relative to a standard or expectation.",
+      "explanationId": "Menyatakan hasil yang di luar dugaan dibandingkan standar atau ukurannya.",
+      "contrastNoteEn": "Often used for pleasant surprises ('cheap for how good it tastes').",
+      "contrastNoteId": "Sering dipakai untuk kejutan positif ('murah untuk ukuran rasanya yang enak').",
+      "examples": [
+        {
+          "japanese": "この店は安いわりに、とてもおいしい。",
+          "furigana": "この みせは やすいわりに、とても おいしい。",
+          "romaji": "Kono mise wa yasui wari ni, totemo oishii.",
+          "translationEn": "Considering how cheap this shop is, it's very delicious.",
+          "translationId": "Untuk ukuran harganya yang murah, toko ini sangat enak."
+        }
+      ]
+    },
+    {
+      "id": "bp_wake_niwa_ikanai",
+      "pattern": "〜わけにはいかない",
+      "reading": "わけにはいかない",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "Cannot possibly do (due to duty/morals)",
+      "meaningId": "Tidak mungkin / tidak bisa begitu saja (karena tanggung jawab)",
+      "connectionEn": "Verb (dictionary form) + わけにはいかない",
+      "connectionId": "Kata Kerja (bentuk kamus) + わけにはいかない",
+      "explanationEn": "States that social responsibility, morals, or circumstances prevent you from doing something.",
+      "explanationId": "Menyatakan bahwa tanggung jawab sosial, etika, atau situasi membuat kita tidak bisa melakukan hal tersebut.",
+      "contrastNoteEn": "Verb-ない + わけにはいかない means 'cannot afford NOT to do it' (must do).",
+      "contrastNoteId": "Bentuk ない + わけにはいかない berarti 'mau tidak mau harus dilakukan'.",
+      "examples": [
+        {
+          "japanese": "約束したから、休むわけにはいかない。",
+          "furigana": "やくそくしたから、やすむわけには いかない。",
+          "romaji": "Yakusoku shita kara, yasumu wake ni wa ikanai.",
+          "translationEn": "Since I promised, I can't just take a day off.",
+          "translationId": "Karena sudah berjanji, saya tidak bisa begitu saja libur."
+        }
+      ]
+    },
+    {
+      "id": "bp_nimokakawarazu",
+      "pattern": "〜にもかかわらず",
+      "reading": "にもかかわらず",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "Despite / in spite of (formal)",
+      "meaningId": "Meskipun / kendati demikian (formal)",
+      "connectionEn": "Plain form / Noun + にもかかわらず",
+      "connectionId": "Bentuk biasa / Kata Benda + にもかかわらず",
+      "explanationEn": "Formal way to express an unexpected outcome despite a strong condition.",
+      "explanationId": "Cara formal untuk menyatakan hasil tak terduga meskipun ada kondisi yang bertentangan.",
+      "contrastNoteEn": "More formal than のに; common in news articles and reports.",
+      "contrastNoteId": "Lebih formal daripada のに; sering muncul di berita dan laporan tertulis.",
+      "examples": [
+        {
+          "japanese": "雨にもかかわらず、大勢の人が来た。",
+          "furigana": "あめにもかかわらず、おおぜいの ひとが きた。",
+          "romaji": "Ame ni mo kakawarazu, oozei no hito ga kita.",
+          "translationEn": "Despite the rain, many people came.",
+          "translationId": "Meskipun hujan, banyak orang tetap datang."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni_atatte",
+      "pattern": "〜にあたって",
+      "reading": "にあたって",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "On the occasion of / when starting ...",
+      "meaningId": "Dalam rangka / pada saat memulai ...",
+      "connectionEn": "Verb (dictionary) / Noun + にあたって",
+      "connectionId": "KK (kamus) / KB + にあたって",
+      "explanationEn": "Formal expression used when embarking on an important milestone, ceremony, or project.",
+      "explanationId": "Ungkapan formal saat memulai momen penting, upacara, atau proyek besar.",
+      "contrastNoteEn": "Used for positive/significant milestones, never trivial daily habits.",
+      "contrastNoteId": "Dipakai untuk momen penting/bermakna, bukan rutinitas sepele harian.",
+      "examples": [
+        {
+          "japanese": "新しいプロジェクトを始めるにあたって、計画を確認しましょう。",
+          "furigana": "あたらしい プロジェクトを はじめるにあたって、けいかくを かくにんしましょう。",
+          "romaji": "Atarashii purojekuto o hajimeru ni atatte, keikaku o kakunin shimashou.",
+          "translationEn": "As we begin the new project, let's review the plan.",
+          "translationId": "Dalam rangka memulai proyek baru, mari kita periksa rencananya."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni_saishite",
+      "pattern": "〜に際して (にさいして)",
+      "reading": "にさいして",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "At the time of / on the occasion of (formal)",
+      "meaningId": "Pada kesempatan / ketika (formal)",
+      "connectionEn": "Verb (dictionary) / Noun + に際して",
+      "connectionId": "KK (kamus) / KB + に際して",
+      "explanationEn": "Marks a specific formal occasion or turning point ('when signing a contract', 'upon departure').",
+      "explanationId": "Menandai momen formal atau titik peristiwa tertentu ('saat menandatangani kontrak', 'saat keberangkatan').",
+      "contrastNoteEn": "Often used in notices, announcements, and workplace instructions.",
+      "contrastNoteId": "Sering muncul di pengumuman resmi dan instruksi dunia kerja.",
+      "examples": [
+        {
+          "japanese": "お申し込みに際して、注意事項をお読みください。",
+          "furigana": "おもうしこみに さいして、ちゅういじこうを およみください。",
+          "romaji": "Omoushikomi ni saishite, chuuijikou o oyomi kudasai.",
+          "translationEn": "When applying, please read the precautions.",
+          "translationId": "Saat mendaftar, mohon baca ketentuan perhatian terlebih dahulu."
+        }
+      ]
+    },
+    {
+      "id": "bp_wo_hajime",
+      "pattern": "〜をはじめ",
+      "reading": "をはじめ",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "Starting with / including ... (top example)",
+      "meaningId": "Dimulai dari / termasuk di antaranya ...",
+      "connectionEn": "Noun + をはじめ (として)",
+      "connectionId": "Kata Benda + をはじめ (として)",
+      "explanationEn": "Highlights the most representative example first, followed by other members of the same group.",
+      "explanationId": "Menyebutkan contoh paling utama terlebih dahulu, diikuti anggota lain dalam kelompok yang sama.",
+      "contrastNoteEn": "Always pick the most prominent/famous example right before をはじめ.",
+      "contrastNoteId": "Selalu tempatkan contoh paling menonjol tepat sebelum をはじめ.",
+      "examples": [
+        {
+          "japanese": "東京をはじめ、日本の大都市は電車が便利だ。",
+          "furigana": "とうきょうを はじめ、にほんの だいとしは でんしゃが べんりだ。",
+          "romaji": "Toukyou o hajime, Nihon no daitoshi wa densha ga benri da.",
+          "translationEn": "Starting with Tokyo, major Japanese cities have convenient trains.",
+          "translationId": "Dimulai dari Tokyo, kota-kota besar Jepang memiliki kereta yang praktis."
+        }
+      ]
+    },
+    {
+      "id": "bp_kaneru",
+      "pattern": "〜かねる",
+      "reading": "かねる",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "Unable to / find it difficult to (polite refusal)",
+      "meaningId": "Sulit untuk / tidak dapat (penolakan sopan)",
+      "connectionEn": "Verb (ます-stem) + かねる / かねます",
+      "connectionId": "Kata Kerja (akar ます) + かねる / かねます",
+      "explanationEn": "Very polite business way to decline a request or say you cannot answer/comply.",
+      "explanationId": "Cara bisnis yang sangat sopan untuk menolak permintaan atau menyatakan tidak bisa menjawab.",
+      "contrastNoteEn": "Contrast vs 〜かねない ('might possibly happen' — negative possibility).",
+      "contrastNoteId": "Beda dengan 〜かねない ('berisiko / bisa saja terjadi' — hal negatif).",
+      "examples": [
+        {
+          "japanese": "その件についてはお答えしかねます。",
+          "furigana": "その けんについては おこたえしかねます。",
+          "romaji": "Sono ken ni tsuite wa okotae shikanemasu.",
+          "translationEn": "I am afraid I cannot answer regarding that matter.",
+          "translationId": "Mohon maaf, mengenai hal tersebut saya tidak dapat menjawab."
+        }
+      ]
+    },
+    {
+      "id": "bp_dokoro_dewa_nai",
+      "pattern": "〜どころではない",
+      "reading": "どころではない",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "Far from / no time for / not the situation for ...",
+      "meaningId": "Jauh dari / tidak sempat / bukan waktunya ...",
+      "connectionEn": "Verb (dictionary) / Noun + どころではない",
+      "connectionId": "KK (kamus) / KB + どころではない",
+      "explanationEn": "Emphasizes that a situation is too busy, urgent, or extreme to even think about doing X.",
+      "explanationId": "Menegaskan bahwa situasi terlalu sibuk, darurat, atau ekstrem sehingga mustahil melakukan X.",
+      "contrastNoteEn": "Strong emotional emphasis common in both conversation and N2 reading.",
+      "contrastNoteId": "Penekanan kuat yang sering muncul di percakapan maupun bacaan N2.",
+      "examples": [
+        {
+          "japanese": "忙しくて、旅行どころではない。",
+          "furigana": "いそがしくて、りょこうどころではない。",
+          "romaji": "Isogashikute, ryokou dokoro dewa nai.",
+          "translationEn": "I'm so busy that traveling is out of the question.",
+          "translationId": "Saking sibuknya, jangankan berwisata, istirahat saja tidak sempat."
+        }
+      ]
+    },
+    {
+      "id": "bp_shidai",
+      "pattern": "〜次第 (しだい)",
+      "reading": "しだい",
+      "category": "PATTERN",
+      "jlptLevel": "N2",
+      "meaningEn": "As soon as ... / depends on ...",
+      "meaningId": "Segera setelah ... / tergantung pada ...",
+      "connectionEn": "Verb (ます-stem) + 次第 (as soon as) | Noun + 次第 (depends on)",
+      "connectionId": "KK (akar ます) + 次第 (segera setelah) | KB + 次第 (tergantung)",
+      "explanationEn": "After a verb stem means 'as soon as X happens, I will do Y' (formal); after a noun means 'depends on X'.",
+      "explanationId": "Setelah akar kata kerja berarti 'segera setelah' (formal); setelah kata benda berarti 'tergantung pada'.",
+      "contrastNoteEn": "Very frequent in Japanese workplace emails (分かり次第ご連絡します).",
+      "contrastNoteId": "Sangat sering dipakai di email kerja Jepang (分かり次第ご連絡します).",
+      "examples": [
+        {
+          "japanese": "準備ができ次第、出発します。",
+          "furigana": "じゅんびが できしだい、しゅっぱつします。",
+          "romaji": "Junbi ga dekishidai, shuppatsu shimasu.",
+          "translationEn": "We will depart as soon as preparations are ready.",
+          "translationId": "Kami akan berangkat segera setelah persiapan selesai."
+        }
+      ]
+    },
+    {
+      "id": "bp_zaru_wo_enai",
+      "pattern": "〜ざるを得ない",
+      "reading": "ざるをえない",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "Have no choice but to ...",
+      "meaningId": "Tidak punya pilihan lain selain ...",
+      "connectionEn": "Verb (ない-stem) + ざるを得ない (する → せざるを得ない)",
+      "connectionId": "Kata Kerja (akar ない) + ざるを得ない (する → せざるを得ない)",
+      "explanationEn": "Formal expression meaning you are reluctantly forced to do something because no alternative exists.",
+      "explanationId": "Ungkapan formal bahwa seseorang terpaksa melakukan sesuatu karena tidak ada alternatif lain.",
+      "contrastNoteEn": "Note the irregular stem for する: せざるを得ない.",
+      "contrastNoteId": "Perhatikan bentuk khusus untuk する: せざるを得ない.",
+      "examples": [
+        {
+          "japanese": "台風のため、予定を変更せざるを得ない。",
+          "furigana": "たいふうのため、よていを へんこうせざるを えない。",
+          "romaji": "Taifuu no tame, yotei o henkou sezaru o enai.",
+          "translationEn": "Due to the typhoon, we have no choice but to change plans.",
+          "translationId": "Karena topan, kami terpaksa mengubah rencana."
+        }
+      ]
+    },
+    {
+      "id": "bp_wo_yoginakusareru",
+      "pattern": "〜を余儀なくされる",
+      "reading": "をよぎなくされる",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "Be forced to / have no alternative but to ...",
+      "meaningId": "Terpaksa harus ... (karena keadaan tak terelakkan)",
+      "connectionEn": "Noun + を余儀なくされる",
+      "connectionId": "Kata Benda + を余儀なくされる",
+      "explanationEn": "Formal journalistic expression for being compelled to take an undesirable action due to external circumstances.",
+      "explanationId": "Ungkapan berita/formal ketika terpaksa mengambil keputusan sulit akibat situasi eksternal.",
+      "contrastNoteEn": "Very common in news reports about disasters, economics, or cancellations.",
+      "contrastNoteId": "Sangat umum di berita tentang bencana, ekonomi, atau pembatalan acara.",
+      "examples": [
+        {
+          "japanese": "大雪のため、イベントは中止を余儀なくされた。",
+          "furigana": "おおゆきの ため、イベントは ちゅうしを よぎなくされた。",
+          "romaji": "Ooyuki no tame, ibento wa chuushi o yoginaku sareta.",
+          "translationEn": "Due to heavy snow, the event was forced to be canceled.",
+          "translationId": "Akibat salju lebat, acara tersebut terpaksa dibatalkan."
+        }
+      ]
+    },
+    {
+      "id": "bp_kiwamarinai",
+      "pattern": "〜極まりない (きわまりない)",
+      "reading": "きわまりない",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "Extremely / exceedingly ...",
+      "meaningId": "Sangat keterlaluan / teramat sangat ...",
+      "connectionEn": "na-Adj (stem) / Noun + 極まりない",
+      "connectionId": "KS-na (akar) / KB + 極まりない",
+      "explanationEn": "Literary/formal way to express the extreme degree of a quality (often negative, like rude or dangerous).",
+      "explanationId": "Ungkapan formal/sastra untuk menyatakan tingkat yang paling ekstrem (sering bernuansa negatif).",
+      "contrastNoteEn": "Common collocations: 失礼極まりない (utterly rude), 危険極まりない (extremely dangerous).",
+      "contrastNoteId": "Pasangan populer: 失礼極まりない (sangat tidak sopan), 危険極まりない (sangat berbahaya).",
+      "examples": [
+        {
+          "japanese": "夜中に騒ぐのは迷惑極まりない。",
+          "furigana": "よなかに さわぐのは めいわくきわまりない。",
+          "romaji": "Yonaka ni sawagu no wa meiwaku kiwamarinai.",
+          "translationEn": "Making noise in the middle of the night is utterly annoying.",
+          "translationId": "Berisik di tengah malam itu teramat sangat mengganggu."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni_itatte_wa",
+      "pattern": "〜に至っては (にいたっては)",
+      "reading": "にいたっては",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "When it comes to / as for (extreme case) ...",
+      "meaningId": "Bahkan sampai pada ... (contoh paling ekstrem)",
+      "connectionEn": "Noun + に至っては",
+      "connectionId": "Kata Benda + に至っては",
+      "explanationEn": "Singles out an extreme example to emphasize how severe or unusual a situation has become.",
+      "explanationId": "Menyoroti contoh paling ekstrem untuk menegaskan betapa parah atau luar biasanya suatu situasi.",
+      "contrastNoteEn": "Often contrasts an already notable situation with an even more extreme case.",
+      "contrastNoteId": "Sering mengontraskan situasi biasa dengan kasus yang jauh lebih ekstrem.",
+      "examples": [
+        {
+          "japanese": "今年の夏は暑く、八月に至っては毎日三十五度を超えた。",
+          "furigana": "ことしの なつは あつく、はちがつに いたっては まいにち さんじゅうごどを こえた。",
+          "romaji": "Kotoshi no natsu wa atsuku, hachigatsu ni itatte wa mainichi sanjuugodo o koeta.",
+          "translationEn": "This summer was hot, and by August it exceeded 35°C every single day.",
+          "translationId": "Musim panas tahun ini panas, bahkan di bulan Agustus melampaui 35°C tiap hari."
+        }
+      ]
+    },
+    {
+      "id": "bp_wo_motte",
+      "pattern": "〜をもって",
+      "reading": "をもって",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "By means of / as of (formal closing/time)",
+      "meaningId": "Dengan / terhitung mulai (formal)",
+      "connectionEn": "Noun + をもって",
+      "connectionId": "Kata Benda + をもって",
+      "explanationEn": "Formal written equivalent of で, used for methods ('through effort') or official deadlines ('effective today').",
+      "explanationId": "Padanan formal tertulis dari で, dipakai untuk sarana atau batas waktu resmi ('terhitung hari ini').",
+      "contrastNoteEn": "Frequently heard in official closing announcements (本日をもって終了いたします).",
+      "contrastNoteId": "Sering terdengar di pengumuman resmi penutupan acara/layanan.",
+      "examples": [
+        {
+          "japanese": "本日をもって、受付を終了いたします。",
+          "furigana": "ほんじつを もって、うけつけを しゅうりょういたします。",
+          "romaji": "Honjitsu o motte, uketsuke o shuuryou itashimasu.",
+          "translationEn": "Applications will officially close as of today.",
+          "translationId": "Terhitung hari ini, pendaftaran resmi ditutup."
+        }
+      ]
+    },
+    {
+      "id": "bp_ni_taenai",
+      "pattern": "〜に堪えない (にたえない)",
+      "reading": "にたえない",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "Cannot bear to / deeply filled with ...",
+      "meaningId": "Tidak tahan melihat / teramat sangat (emosi mendalam)",
+      "connectionEn": "Verb (dictionary) / Emotion Noun + に堪えない",
+      "connectionId": "KK (kamus) / KB Emosi + に堪えない",
+      "explanationEn": "With a verb (見るに堪えない), means 'unbearable to watch'; with an emotion noun (感謝に堪えない), means 'deeply grateful'.",
+      "explanationId": "Dengan kata kerja berarti 'tidak sanggup melihat'; dengan kata benda emosi (感謝) berarti 'sangat mendalam'.",
+      "contrastNoteEn": "Written form frequently uses 堪えない or 耐えない depending on nuance.",
+      "contrastNoteId": "Bentuk tulisan bisa memakai kanji 堪えない atau 耐えない sesuai nuansa.",
+      "examples": [
+        {
+          "japanese": "皆様のご支援に感謝に堪えません。",
+          "furigana": "みなさまの ごしえんに かんしゃに たえません。",
+          "romaji": "Minasama no goshien ni kansha ni taemasen.",
+          "translationEn": "We are deeply grateful for everyone's support.",
+          "translationId": "Kami sangat berterima kasih atas dukungan Anda semua."
+        }
+      ]
+    },
+    {
+      "id": "bp_bekarazu",
+      "pattern": "〜べからず",
+      "reading": "べからず",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "Must not / Do not ... (classical prohibition)",
+      "meaningId": "Dilarang keras / Jangan ... (larangan klasik)",
+      "connectionEn": "Verb (dictionary form) + べからず (する → すべからず)",
+      "connectionId": "KK (bentuk kamus) + べからず (する → すべからず)",
+      "explanationEn": "Classical/formal prohibition seen on traditional signs, rules, and proverbs.",
+      "explanationId": "Larangan bergaya klasik/formal yang sering terlihat di papan aturan tradisional dan peribahasa.",
+      "contrastNoteEn": "Famous sign example: 芝生に入るべからず (Keep off the grass).",
+      "contrastNoteId": "Contoh papan populer: 芝生に入るべからず (Dilarang menginjak rumput).",
+      "examples": [
+        {
+          "japanese": "芝生に入るべからず。",
+          "furigana": "しばふに はいるべからず。",
+          "romaji": "Shibafu ni hairu bekarazu.",
+          "translationEn": "Do not enter the lawn.",
+          "translationId": "Dilarang masuk ke area rumput."
+        }
+      ]
+    },
+    {
+      "id": "bp_nbakari_ni",
+      "pattern": "〜んばかりに",
+      "reading": "んばかりに",
+      "category": "PATTERN",
+      "jlptLevel": "N1",
+      "meaningEn": "As if about to ... (vivid exaggeration)",
+      "meaningId": "Seakan-akan hampir ... (hiperbola hidup)",
+      "connectionEn": "Verb (ない-stem) + んばかりに (する → せんばかりに)",
+      "connectionId": "KK (akar ない) + んばかりに (する → せんばかりに)",
+      "explanationEn": "Vividly describes an intense appearance or emotion that looks like it is on the verge of happening.",
+      "explanationId": "Menggambarkan ekspresi atau keadaan yang begitu intens seolah-olah hampir terjadi.",
+      "contrastNoteEn": "Never used for the speaker's own actions; describes observing someone/something else.",
+      "contrastNoteId": "Dipakai untuk menggambarkan pengamatan terhadap orang/benda lain.",
+      "examples": [
+        {
+          "japanese": "彼女は泣き出さんばかりに喜んだ。",
+          "furigana": "かのじょは なきださんばかりに よろこんだ。",
+          "romaji": "Kanojo wa nakidasan bakari ni yorokonda.",
+          "translationEn": "She was so happy she looked about to burst into tears.",
+          "translationId": "Ia begitu gembira seakan-akan hampir menangis haru."
+        }
+      ]
+    }
+  ]
+}

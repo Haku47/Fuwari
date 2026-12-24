@@ -2,10 +2,13 @@ package io.github.haku47.fuwari.core.di
 
 import android.content.Context
 import io.github.haku47.fuwari.core.perf.JapaneseTtsManager
+import io.github.haku47.fuwari.core.perf.OfflineAudioPlayer
 import io.github.haku47.fuwari.data.local.FuwariDatabase
 import io.github.haku47.fuwari.data.repository.AuthRepository
+import io.github.haku47.fuwari.data.repository.BunpouRepository
 import io.github.haku47.fuwari.data.repository.CurriculumRepository
 import io.github.haku47.fuwari.data.repository.CustomDeckRepository
+import io.github.haku47.fuwari.data.repository.DictionaryRepository
 import io.github.haku47.fuwari.data.repository.JftSswRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
 import io.github.haku47.fuwari.data.repository.LocalAuthRepository
@@ -36,6 +39,23 @@ class AppContainer(context: Context) {
 
     val ttsManager: JapaneseTtsManager by lazy {
         JapaneseTtsManager(appContext)
+    }
+
+    val offlineAudioPlayer: OfflineAudioPlayer by lazy {
+        OfflineAudioPlayer(appContext, ttsManager)
+    }
+
+    val bunpouRepository: BunpouRepository by lazy {
+        BunpouRepository(appContext, json)
+    }
+
+    val dictionaryRepository: DictionaryRepository by lazy {
+        DictionaryRepository(
+            context = appContext,
+            dictionaryDao = database.dictionaryDao(),
+            preferencesRepository = preferencesRepository,
+            json = json
+        )
     }
 
     val preferencesRepository: UserPreferencesRepository by lazy {

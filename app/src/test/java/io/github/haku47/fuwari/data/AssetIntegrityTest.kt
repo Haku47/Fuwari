@@ -1,6 +1,8 @@
 package io.github.haku47.fuwari.data
 
+import io.github.haku47.fuwari.data.model.BunpouPackDto
 import io.github.haku47.fuwari.data.model.CurriculumPackDto
+import io.github.haku47.fuwari.data.model.DictionaryPackDto
 import io.github.haku47.fuwari.data.model.JftSswPackDto
 import io.github.haku47.fuwari.data.model.KanjiDto
 import io.github.haku47.fuwari.data.model.StoryPackDto
@@ -78,7 +80,7 @@ class AssetIntegrityTest {
             assertEquals(kana.strokePathsSvg.size, kana.strokeCount, "strokeCount mismatch for kana ${kana.character}")
         }
 
-        val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json")
+        val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json", "kanji_extra.json")
         var totalKanji = 0
         val kanjiChars = mutableSetOf<String>()
 
@@ -97,7 +99,7 @@ class AssetIntegrityTest {
             }
         }
 
-        assertTrue(totalKanji >= 2000, "Expected full JLPT kanji dataset (>=2000), got $totalKanji")
+        assertTrue(totalKanji >= 3000, "Expected full Joyo + Jinmeiyo kanji dataset (>=3000), got $totalKanji")
 
         // Verify targetKanji referenced in curriculum exercises exist in Kana/Kanji datasets
         val allChars = kanjiChars + kanaList.map { it.character }
@@ -162,6 +164,38 @@ class AssetIntegrityTest {
                     assertTrue(l.exercises.size >= 6, "Lesson ${l.id} should have at least 6 exercises")
                 }
             }
+        }
+    }
+
+    @Test
+    fun bunpouReferencePackParsesCleanly() {
+        val file = File(assetsDir(), "bunpou/bunpou_pack.json")
+        assertTrue(file.exists(), "Missing bunpou_pack.json")
+        val pack = json.decodeFromString<BunpouPackDto>(file.readText())
+        assertTrue(pack.entries.size >= 55, "Expected at least 55 Bunpou entries, got ${pack.entries.size}")
+        val seenIds = mutableSetOf<String>()
+        pack.entries.forEach { e ->
+            assertTrue(seenIds.add(e.id), "Duplicate bunpou id: ${e.id}")
+            assertTrue(e.meaningEn.isNotBlank() && e.meaningId.isNotBlank(), "Missing EN/ID meaning for ${e.id}")
+            assertTrue(e.examples.isNotEmpty(), "Missing examples for ${e.id}")
+        }
+        listOf("N5", "N4", "N3", "N2", "N1").forEach { lvl ->
+            val count = pack.entries.count { it.jlptLevel == lvl }
+            assertTrue(count >= 8, "Expected at least 8 Bunpou entries for $lvl, got $count")
+        }
+    }
+
+    @Test
+    fun offlineDictionaryPackParsesCleanly() {
+        val file = File(assetsDir(), "dictionary/core_dictionary.json")
+        assertTrue(file.exists(), "Missing core_dictionary.json")
+        val pack = json.decodeFromString<DictionaryPackDto>(file.readText())
+        assertTrue(pack.entries.size >= 2000, "Expected at least 2000 dictionary entries, got ${pack.entries.size}")
+        val seenIds = mutableSetOf<String>()
+        pack.entries.forEach { e ->
+            assertTrue(seenIds.add(e.id), "Duplicate dictionary id: ${e.id}")
+            assertTrue(e.word.isNotBlank(), "Blank dictionary word for ${e.id}")
+            assertTrue(e.meaningEn.isNotBlank() || e.meaningId.isNotBlank(), "Missing meaning for ${e.id}")
         }
     }
 }

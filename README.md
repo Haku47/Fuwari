@@ -18,7 +18,7 @@
   - Jalur belajar zig-zag batu taman Jepang **Tobi-ishi (飛び石)** lengkap dengan **Placement Test** (`PlacementTestEngine`) dan mode **Legendary**.
 - **Lab Multi-Aksara, Pencarian FTS & Kanvas Goresan**
   - Otomatis beradaptasi sesuai kursus aktif (termasuk ikon tab bawah dinamis):
-    - **Japanese Script Lab:** **92 Kana** + **2.393 Kanji** (100% Jōyō Kanji resmi Jepang) dengan pencarian FTS, filter radikal/bookmark, kanvas goresan KanjiVG (`FuwariStrokeCanvas`), sensitivitas goresan, haptik, & TTS per bacaan.
+    - **Japanese Script Lab:** **92 Kana** + **3.009 Kanji** (**100% Jōyō + 100% Jinmeiyō resmi Jepang**, 616 di antaranya di luar N1!) dengan filter `N5–N1 / EXTRA / ALL`, pencarian FTS, filter radikal/bookmark, kanvas goresan KanjiVG (`FuwariStrokeCanvas`), sensitivitas goresan, haptik, & TTS per bacaan.
     - **Javanese Script Lab:** 20 *Carakan Hanacaraka* (`ꦲ–ꦔ`), *Sandhangan*, & *Angka Jawa* (`꧐–꧙`).
     - **Korean Hangul Lab:** 19 Konsonan (`ㄱ–ㅉ`), 15 Vokal (`ㅏ–ㅢ`), & Frasa inti TOPIK.
     - **English Phonetics & Phrase Lab:** Frasa CEFR A1–B1 lengkap dengan transkripsi IPA & contoh kalimat.
@@ -47,12 +47,12 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.4.0` (`versionCode = 15`) |
+| **Versi** | `1.5.0` (`versionCode = 17`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
 | **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |
 | **UI Framework** | Jetpack Compose (BOM `2024.12.01`), Material 3, Navigation Compose `2.8.5` |
-| **Database & Storage** | Room `2.6.1` (v2 + `MIGRATION_1_2` + FTS + Schema Export), DataStore Preferences `1.1.1` |
+| **Database & Storage** | Room `2.6.1` (v3 + `MIGRATION_1_2` + `MIGRATION_2_3` + FTS + Schema Export), DataStore Preferences `1.1.1` |
 | **Async & Serialization** | Kotlinx Coroutines `1.9.0`, Kotlinx Serialization JSON `1.7.3`, Immutable Collections `0.3.8` |
 | **Arsitektur** | Single-Activity (`MainActivity`), Manual DI (`AppContainer`), Baseline Profile (`ProfileInstaller 1.4.1`) |
 
@@ -70,7 +70,7 @@ Fuwari/
 │       │   ├── assets/
 │       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5), EN (a1..b1), JV (ngoko/krama/aksara), & KR (hangul/topik1/topik2)
 │       │   │   ├── jft_ssw/      # Paket JFT-Basic A2, 6 bidang SSW & Mensetsu (jft_ssw_pack.json)
-│       │   │   ├── kanji/        # Data 2.393 Kanji (100% Jōyō + JLPT N1–N5) & 92 kana_strokes.json
+│       │   │   ├── kanji/        # Data 3.009 Kanji (100% Jōyō + Jinmeiyō) & 92 kana_strokes.json
 │       │   │   └── stories/      # 4 cerita rakyat N5–N3 & Dokkai (folktales_pack.json)
 │       │   ├── java/io/github/haku47/fuwari/
 │       │   │   ├── core/         # DI, Perf/TTS, Security, Reminder, Stroke parser & validator
@@ -116,7 +116,7 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 
 - [Implementation Guide](./docs/implementation.md) — Detail arsitektur, database Room, algoritma SM-2, dan struktur modul.
 - [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur (`v1.0.1`–`v2.0.0`, termasuk rencana detail `v1.5.0`–`v1.9.0`).
-- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.4.0`).
+- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.5.0`).
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
 - [Gemini.MD (Project Rules)](./docs/prompts/Gemini.MD) — Aturan pengembangan, standar multi-bahasa, UI/UX, dan pedoman asisten AI.
 

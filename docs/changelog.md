@@ -5,7 +5,27 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Audio Native Offline opsional, Referensi Tata Bahasa (*Bunpou Reference*), & Simulasi Mini-Moshi (`v1.4.5` / `v1.5.0`).
+- Drill Konjugasi Kata Kerja/Sifat, Keigo Lab, & Time Attack 60 Detik (`v1.6.0`).
+
+---
+
+## [1.5.0] - 2026-12-25
+
+### Added
+- **Kamus Offline Terpadu (`DictionaryScreen` & `core_dictionary.json`):** **2.274 entri kosakata** Jepang–Inggris–Indonesia (dari seluruh 2.709 *compounds* Kanji N5–N1, 60 pola Bunpou, JFT/SSW, Cerita Rakyat, serta kata kerja/sifat inti) lengkap dengan *Romaji*, *Pitch Accent*, kelas kata (*Ichidan/Godan*, *i/na-Adj*, *Noun*, *Particle*, *Expression*), jumlah goresan, radikal, kalimat contoh, audio TTS/Offline Pack, dan simpan 1-ketuk ke *Custom Deck*.
+- **Room Database v3 (`MIGRATION_2_3`) & FTS4 Sync Triggers:** Penambahan tabel `dictionary_entries`, `dictionary_fts`, serta 4 *content sync trigger* otomatis tanpa `fallbackToDestructiveMigration()` (skema v3 diekspor di `app/schemas/`).
+- **Ekspansi 616 Jinmeiyō Kanji Resmi di Luar N1 (`kanji_extra.json`, `seed v7`):** Menambahkan seluruh **616 Jinmeiyō Kanji** (*人名用漢字* — nama orang, sastra & penggunaan di luar Jōyō/N1) lengkap dengan urutan goresan asli **KanjiVG SVG** (`100%`). Total koleksi aksara Jepang melonjak menjadi **3.009 Kanji + 92 Kana = 3.101 karakter**, lengkap dengan filter **`EXTRA`** di `AksaraScreen`.
+- **Validasi Aset & Atribusi Lisensi:** Penambahan `offlineDictionaryPackParsesCleanly()` di `AssetIntegrityTest`, validasi `kanji_extra.json` (`>= 3.000 Kanji`), serta atribusi JMdict/Tatoeba di `OpenSourceLicensesScreen`.
+
+---
+
+## [1.4.5] - 2026-12-17
+
+### Added
+- **Bank Referensi Tata Bahasa (`BunpouScreen` & `bunpou_pack.json`):** **60 pola tata bahasa & partikel inti lengkap** (14 Partikel inti + 10 pola N5, 10 pola N4, 10 pola N3, 8 pola N2, & 8 pola N1) lengkap dengan aturan sambungan, catatan kontras (`は vs が`, `に vs で`, `について vs にとって`, dll.), contoh kalimat ber-Furigana, pemutar audio, pencarian, dan simpan 1-ketuk ke *Custom Deck*.
+- **Simulasi Mini-Moshi (`MiniMoshiScreen` & `MiniMoshiViewModel`):** Ujian kilat berwaktu 5 menit (10 soal acak, target lulus ≥ 70%, tanpa penalti *Hearts*) untuk seluruh 5 kursus, lengkap dengan opsi **Reading & Vocabulary Only** khusus *Deaf-Friendly Mode* dan ulasan jawaban terlewat.
+- **Infrastruktur Audio Native Offline Opsional (`OfflineAudioPlayer`):** Mendukung paket audio lokal `.ogg/.mp3` di `filesDir/audio_packs/` dengan fallback mulus ke Android TTS tanpa membengkakkan ukuran APK dasar.
+- **Validasi Integritas Aset (`AssetIntegrityTest`):** Penambahan unit test `bunpouReferencePackParsesCleanly()`.
 
 ---
 

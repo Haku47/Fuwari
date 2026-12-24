@@ -59,8 +59,12 @@ import io.github.haku47.fuwari.ui.screens.aksara.AksaraScreen
 import io.github.haku47.fuwari.ui.screens.aksara.AksaraViewModel
 import io.github.haku47.fuwari.ui.screens.auth.AuthScreen
 import io.github.haku47.fuwari.ui.screens.auth.AuthViewModel
+import io.github.haku47.fuwari.ui.screens.bunpou.BunpouScreen
+import io.github.haku47.fuwari.ui.screens.bunpou.BunpouViewModel
 import io.github.haku47.fuwari.ui.screens.deck.CustomDeckScreen
 import io.github.haku47.fuwari.ui.screens.deck.CustomDeckViewModel
+import io.github.haku47.fuwari.ui.screens.dictionary.DictionaryScreen
+import io.github.haku47.fuwari.ui.screens.dictionary.DictionaryViewModel
 import io.github.haku47.fuwari.ui.screens.jft.JftSswScreen
 import io.github.haku47.fuwari.ui.screens.jft.JftSswViewModel
 import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardScreen
@@ -71,6 +75,8 @@ import io.github.haku47.fuwari.ui.screens.path.CourseCatalogFullScreenDialog
 import io.github.haku47.fuwari.ui.screens.path.DojoShopDialog
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
 import io.github.haku47.fuwari.ui.screens.path.LearningPathViewModel
+import io.github.haku47.fuwari.ui.screens.practice.MiniMoshiScreen
+import io.github.haku47.fuwari.ui.screens.practice.MiniMoshiViewModel
 import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
 import io.github.haku47.fuwari.ui.screens.practice.PracticeViewModel
 import io.github.haku47.fuwari.ui.screens.profile.ProfileScreen
@@ -163,6 +169,22 @@ fun FuwariNavGraph(
         LeaderboardViewModel(
             progressRepository = container.progressRepository,
             preferencesRepository = container.preferencesRepository
+        )
+    }
+    val bunpouViewModel = remember {
+        BunpouViewModel(
+            bunpouRepository = container.bunpouRepository,
+            customDeckRepository = container.customDeckRepository,
+            preferencesRepository = container.preferencesRepository,
+            offlineAudioPlayer = container.offlineAudioPlayer
+        )
+    }
+    val dictionaryViewModel = remember {
+        DictionaryViewModel(
+            dictionaryRepository = container.dictionaryRepository,
+            customDeckRepository = container.customDeckRepository,
+            preferencesRepository = container.preferencesRepository,
+            offlineAudioPlayer = container.offlineAudioPlayer
         )
     }
 
@@ -494,7 +516,10 @@ fun FuwariNavGraph(
                     onCloseListeningDrill = practiceViewModel::closeListeningDrill,
                     onOpenCustomDecks = { navController.navigate(FuwariRoutes.CUSTOM_DECKS) },
                     onOpenJftSsw = { navController.navigate(FuwariRoutes.JFT_SSW) },
-                    onOpenStories = { navController.navigate(FuwariRoutes.STORIES) }
+                    onOpenStories = { navController.navigate(FuwariRoutes.STORIES) },
+                    onOpenBunpou = { navController.navigate(FuwariRoutes.BUNPOU) },
+                    onOpenMiniMoshi = { navController.navigate(FuwariRoutes.MINI_MOSHI) },
+                    onOpenDictionary = { navController.navigate(FuwariRoutes.DICTIONARY) }
                 )
             }
 
@@ -612,6 +637,54 @@ fun FuwariNavGraph(
                     onSaveVocabToDeck = storyViewModel::saveVocabToDeck,
                     onSpeak = storyViewModel::speak,
                     onClearMessage = storyViewModel::clearMessage
+                )
+            }
+
+            composable(FuwariRoutes.BUNPOU) {
+                val bpState by bunpouViewModel.uiState.collectAsStateWithLifecycle()
+                BunpouScreen(
+                    uiState = bpState,
+                    onSelectFilter = bunpouViewModel::selectFilter,
+                    onQueryChange = bunpouViewModel::updateQuery,
+                    onSpeak = bunpouViewModel::speak,
+                    onSaveToDeck = bunpouViewModel::saveToDeck,
+                    onClearMessage = bunpouViewModel::clearMessage,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+
+            composable(FuwariRoutes.MINI_MOSHI) {
+                val moshiVm = remember {
+                    MiniMoshiViewModel(
+                        curriculumRepository = container.curriculumRepository,
+                        progressRepository = container.progressRepository,
+                        preferencesRepository = container.preferencesRepository,
+                        offlineAudioPlayer = container.offlineAudioPlayer
+                    )
+                }
+                val moshiState by moshiVm.uiState.collectAsStateWithLifecycle()
+                MiniMoshiScreen(
+                    uiState = moshiState,
+                    onSelectTrack = moshiVm::selectTrack,
+                    onSetReadingVocabOnly = moshiVm::setReadingVocabOnly,
+                    onStartExam = moshiVm::startExam,
+                    onSubmitAnswer = moshiVm::submitAnswer,
+                    onResetExam = moshiVm::resetExam,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+
+            composable(FuwariRoutes.DICTIONARY) {
+                val dictState by dictionaryViewModel.uiState.collectAsStateWithLifecycle()
+                DictionaryScreen(
+                    uiState = dictState,
+                    onQueryChange = dictionaryViewModel::updateQuery,
+                    onSelectPosFilter = dictionaryViewModel::selectPosFilter,
+                    onSelectJlptFilter = dictionaryViewModel::selectJlptFilter,
+                    onSpeak = dictionaryViewModel::speak,
+                    onSaveToDeck = dictionaryViewModel::saveToDeck,
+                    onClearMessage = dictionaryViewModel::clearMessage,
+                    onBack = { navController.popBackStack() }
                 )
             }
 
