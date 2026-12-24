@@ -55,7 +55,7 @@ import androidx.compose.ui.unit.sp
 import io.github.haku47.fuwari.domain.model.KanjiItem
 import io.github.haku47.fuwari.ui.theme.FuwariTheme
 
-private val JLPT_FILTERS = listOf("N5", "N4", "N3", "N2", "N1", "EXTRA", "ALL")
+private val JLPT_FILTERS = listOf("N5", "N4", "N3", "N2", "N1", "EXTRA", "HYOGAI", "JIS", "ALL")
 
 @Composable
 fun AksaraScreen(

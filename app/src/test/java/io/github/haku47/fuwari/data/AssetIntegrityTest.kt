@@ -80,7 +80,7 @@ class AssetIntegrityTest {
             assertEquals(kana.strokePathsSvg.size, kana.strokeCount, "strokeCount mismatch for kana ${kana.character}")
         }
 
-        val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json", "kanji_extra.json")
+        val kanjiFiles = listOf("kanji_n5.json", "kanji_n4.json", "kanji_n3.json", "kanji_n2.json", "kanji_n1.json", "kanji_extra.json", "kanji_hyogai.json", "kanji_jis.json")
         var totalKanji = 0
         val kanjiChars = mutableSetOf<String>()
 
@@ -99,7 +99,7 @@ class AssetIntegrityTest {
             }
         }
 
-        assertTrue(totalKanji >= 3000, "Expected full Joyo + Jinmeiyo kanji dataset (>=3000), got $totalKanji")
+        assertTrue(totalKanji >= 6600, "Expected full Joyo + Jinmeiyo + Heisig + JIS X 0208 kanji dataset (>=6600), got $totalKanji")
 
         // Verify targetKanji referenced in curriculum exercises exist in Kana/Kanji datasets
         val allChars = kanjiChars + kanaList.map { it.character }

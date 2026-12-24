@@ -29,7 +29,7 @@ class KanjiRepository(
     private val json: Json
 ) {
     companion object {
-        const val CURRENT_KANJI_SEED_VERSION = 7
+        const val CURRENT_KANJI_SEED_VERSION = 9
     }
 
     @OptIn(ExperimentalSerializationApi::class)
@@ -38,7 +38,7 @@ class KanjiRepository(
         val savedSeedVersion = preferencesRepository.getKanjiSeedVersion()
         val hasStaleData = count > 0 && (
             savedSeedVersion < CURRENT_KANJI_SEED_VERSION ||
-                count < 3101 ||
+                count < 6761 ||
                 kanjiDao.getById("kanji_n4_go") != null ||
                 kanjiDao.getById("kanji_n2_k構") != null ||
                 kanjiDao.getById("kanji_ichi")?.strokePathsSvg?.firstOrNull()?.startsWith("M15,15c2.5") == true
@@ -57,7 +57,9 @@ class KanjiRepository(
             "kanji/kanji_n3.json",
             "kanji/kanji_n2.json",
             "kanji/kanji_n1.json",
-            "kanji/kanji_extra.json"
+            "kanji/kanji_extra.json",
+            "kanji/kanji_hyogai.json",
+            "kanji/kanji_jis.json"
         )
 
         val entities = ArrayList<KanjiEntity>()

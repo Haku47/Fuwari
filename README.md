@@ -18,7 +18,7 @@
   - Jalur belajar zig-zag batu taman Jepang **Tobi-ishi (飛び石)** lengkap dengan **Placement Test** (`PlacementTestEngine`) dan mode **Legendary**.
 - **Lab Multi-Aksara, Pencarian FTS & Kanvas Goresan**
   - Otomatis beradaptasi sesuai kursus aktif (termasuk ikon tab bawah dinamis):
-    - **Japanese Script Lab:** **92 Kana** + **3.009 Kanji** (**100% Jōyō + 100% Jinmeiyō resmi Jepang**, 616 di antaranya di luar N1!) dengan filter `N5–N1 / EXTRA / ALL`, pencarian FTS, filter radikal/bookmark, kanvas goresan KanjiVG (`FuwariStrokeCanvas`), sensitivitas goresan, haptik, & TTS per bacaan.
+    - **Japanese Script Lab:** **92 Kana** + **6.669 Kanji** (**100% Jōyō + 100% Jinmeiyō + 100% Heisig RTK + seluruh JIS X 0208 Level 1+2 KanjiVG**, **100% goresan asli KanjiVG SVG**) dengan filter `N5–N1 / EXTRA / HYOGAI / JIS / ALL`, pencarian FTS, filter radikal/bookmark, kanvas goresan KanjiVG (`FuwariStrokeCanvas`), sensitivitas goresan, haptik, & TTS per bacaan.
     - **Javanese Script Lab:** 20 *Carakan Hanacaraka* (`ꦲ–ꦔ`), *Sandhangan*, & *Angka Jawa* (`꧐–꧙`).
     - **Korean Hangul Lab:** 19 Konsonan (`ㄱ–ㅉ`), 15 Vokal (`ㅏ–ㅢ`), & Frasa inti TOPIK.
     - **English Phonetics & Phrase Lab:** Frasa CEFR A1–B1 lengkap dengan transkripsi IPA & contoh kalimat.
@@ -70,7 +70,7 @@ Fuwari/
 │       │   ├── assets/
 │       │   │   ├── curriculum/   # Kurikulum offline JLPT (n1..n5), EN (a1..b1), JV (ngoko/krama/aksara), & KR (hangul/topik1/topik2)
 │       │   │   ├── jft_ssw/      # Paket JFT-Basic A2, 6 bidang SSW & Mensetsu (jft_ssw_pack.json)
-│       │   │   ├── kanji/        # Data 3.009 Kanji (100% Jōyō + Jinmeiyō) & 92 kana_strokes.json
+│       │   │   ├── kanji/        # Data 6.669 Kanji (Jōyō + Jinmeiyō + Heisig + JIS X 0208 L1+2) & 92 kana_strokes.json
 │       │   │   └── stories/      # 4 cerita rakyat N5–N3 & Dokkai (folktales_pack.json)
 │       │   ├── java/io/github/haku47/fuwari/
 │       │   │   ├── core/         # DI, Perf/TTS, Security, Reminder, Stroke parser & validator

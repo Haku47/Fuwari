@@ -14,7 +14,8 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ### Added
 - **Kamus Offline Terpadu (`DictionaryScreen` & `core_dictionary.json`):** **2.274 entri kosakata** Jepang–Inggris–Indonesia (dari seluruh 2.709 *compounds* Kanji N5–N1, 60 pola Bunpou, JFT/SSW, Cerita Rakyat, serta kata kerja/sifat inti) lengkap dengan *Romaji*, *Pitch Accent*, kelas kata (*Ichidan/Godan*, *i/na-Adj*, *Noun*, *Particle*, *Expression*), jumlah goresan, radikal, kalimat contoh, audio TTS/Offline Pack, dan simpan 1-ketuk ke *Custom Deck*.
 - **Room Database v3 (`MIGRATION_2_3`) & FTS4 Sync Triggers:** Penambahan tabel `dictionary_entries`, `dictionary_fts`, serta 4 *content sync trigger* otomatis tanpa `fallbackToDestructiveMigration()` (skema v3 diekspor di `app/schemas/`).
-- **Ekspansi 616 Jinmeiyō Kanji Resmi di Luar N1 (`kanji_extra.json`, `seed v7`):** Menambahkan seluruh **616 Jinmeiyō Kanji** (*人名用漢字* — nama orang, sastra & penggunaan di luar Jōyō/N1) lengkap dengan urutan goresan asli **KanjiVG SVG** (`100%`). Total koleksi aksara Jepang melonjak menjadi **3.009 Kanji + 92 Kana = 3.101 karakter**, lengkap dengan filter **`EXTRA`** di `AksaraScreen`.
+- **Ekspansi Lengkap Kanji Jepang — 6.669 Kanji + 92 Kana (`seed v9`):**
+  - **100% Jōyō (`2.140/2.140`)** + **100% Jinmeiyō (`864/864` — `kanji_extra.json`)** + **100% Heisig RTK (`3.034/3.034` — `kanji_hyogai.json`)** + **3.351 Kanji JIS X 0208 Level 1+2 (`kanji_jis.json`, 98,5% bermakna KANJIDIC)** dengan **100% goresan asli KanjiVG SVG** (`6.761` total karakter offline), lengkap dengan filter **`EXTRA`**, **`HYOGAI`**, & **`JIS`** di `AksaraScreen`.
 - **Validasi Aset & Atribusi Lisensi:** Penambahan `offlineDictionaryPackParsesCleanly()` di `AssetIntegrityTest`, validasi `kanji_extra.json` (`>= 3.000 Kanji`), serta atribusi JMdict/Tatoeba di `OpenSourceLicensesScreen`.
 
 ---
