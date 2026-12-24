@@ -2,7 +2,7 @@
 
 > **Weightless Multi-Language Learning • 100% Free & Offline**
 
-**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar multi-bahasa bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung **5 kursus bahasa offline** (**Japanese from English**, **Japanese from Indonesian**, **English from Indonesian**, **Basa Jawa from Indonesian**, dan **Korean from Indonesian** — total **101 Unit, 305 Pelajaran, & 1.843 Soal**), 2.393 Kanji (100% Jōyō Kanji) & 92 Kana dengan goresan KanjiVG, Lab Aksara Jawa (Hanacaraka), Lab Hangul Korea, Lab Fonetik Inggris, Healthy Dojo Leaderboard, Dojo Shop open-source, SRS SM-2, pengingat lokal, serta Home Screen Widget.
+**Fuwari** (`io.github.haku47.fuwari`) adalah aplikasi Android belajar multi-bahasa bertema **Sumi-Indigo** yang dirancang **100% offline-first** untuk komunitas open-source (tanpa iklan, tanpa paywall, dan tanpa izin `INTERNET`). Mendukung **5 kursus bahasa offline** (**Japanese from English**, **Japanese from Indonesian**, **English from Indonesian**, **Basa Jawa from Indonesian**, dan **Korean from Indonesian** — total **128 Unit, 386 Pelajaran, & 2.329 Soal**), 6.669 Kanji (100% Jōyō + Jinmeiyō + Heisig RTK + JIS X 0208 L1+2) & 92 Kana dengan goresan KanjiVG, 8 ekspresi animasi **Maskot Fuwa** berbasis Compose Canvas, Lab Aksara Jawa (Hanacaraka), Lab Hangul Korea, Lab Fonetik Inggris, Healthy Dojo Leaderboard, Dojo Shop open-source, SRS SM-2, pengingat lokal, serta Home Screen Widget.
 
 ---
 
@@ -12,7 +12,7 @@
   - Tidak memerlukan koneksi internet (`AndroidManifest.xml` tidak mendeklarasikan izin `INTERNET`), namun tetap menyediakan autentikasi lokal (Daftar, Masuk, Lupa Password, Mode Tamu, & Logout) dengan isolasi progres per akun.
   - Seluruh data kurikulum dan kanji dimuat langsung dari aset lokal ke database SQLite melalui Room (`fuwari_offline.db`, v2 dengan `MIGRATION_1_2` eksplisit) dan *seed versioning* via `DataStore`.
 - **Multi-Language Course Switcher (5 Kursus Offline) & Jalur *Tobi-ishi* (飛び石)**
-  - **5 Kursus Bebas Pilih:** **Japanese (from English — 100% EN)**, **Japanese (from Indonesian — 100% ID)**, **English (CEFR A1–B1 dari Indonesia)**, **Basa Jawa (Ngoko, Krama Inggil & Aksara Jawa)**, dan **Korean (Hangul, TOPIK I & TOPIK II)** — total **101 Unit, 305 Pelajaran, & 1.843 Soal** offline tanpa paywall.
+  - **5 Kursus Bebas Pilih:** **Japanese (from English — 100% EN)**, **Japanese (from Indonesian — 100% ID)**, **English (CEFR A1–B1 dari Indonesia)**, **Basa Jawa (Ngoko, Krama Inggil & Aksara Jawa)**, dan **Korean (Hangul, TOPIK I & TOPIK II)** — total **128 Unit, 386 Pelajaran, & 2.329 Soal** offline tanpa paywall, ditemani **8 ekspresi animasi Maskot Fuwa** (*Happy, Cheering, Thinking, Sad, Proud, Sleepy, Excited, Love* — pure Compose Canvas).
   - **Top Slide-Down Course Switcher & Full-Screen Course Catalog:** Panel dropdown bendera + skor kursus di bawah `FuwariTopStatsBar` serta katalog layar penuh (`+ Courses`) dengan bahasa antarmuka yang otomatis menyesuaikan kursus aktif.
   - **Alur Onboarding 3-Tahap:** Animated Splash Screen → Social Status Screen (`FREE` / `ZEN` / `FREEZE ×N`) → Welcome Course Picker sebelum Login/Register.
   - Jalur belajar zig-zag batu taman Jepang **Tobi-ishi (飛び石)** lengkap dengan **Placement Test** (`PlacementTestEngine`) dan mode **Legendary**.
@@ -47,7 +47,7 @@
 | Komponen | Detail |
 |---|---|
 | **Application ID** | `io.github.haku47.fuwari` |
-| **Versi** | `1.5.0` (`versionCode = 17`) |
+| **Versi** | `1.6.0` (`versionCode = 18`) |
 | **SDK** | `minSdk = 26`, `targetSdk = 35`, `compileSdk = 36` |
 | **Bahasa & JVM** | Kotlin `2.0.21` (JVM Target `17`) |
 | **Build System** | Android Gradle Plugin `8.8.2`, KSP `2.0.21-1.0.28`, R8 Full Mode, GitHub Actions CI |
@@ -116,7 +116,7 @@ Informasi lebih rinci tersedia di folder [`docs/`](./docs/README.md):
 
 - [Implementation Guide](./docs/implementation.md) — Detail arsitektur, database Room, algoritma SM-2, dan struktur modul.
 - [Future Plan](./docs/future-plan.md) — Roadmap pengembangan fitur (`v1.0.1`–`v2.0.0`, termasuk rencana detail `v1.5.0`–`v1.9.0`).
-- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.5.0`).
+- [Changelog](./docs/changelog.md) — Riwayat perubahan versi aplikasi (`v1.0.0`–`v1.6.0`).
 - [Help & Troubleshooting](./docs/help.md) — Panduan penggunaan fitur dan solusi kendala umum.
 - [Gemini.MD (Project Rules)](./docs/prompts/Gemini.MD) — Aturan pengembangan, standar multi-bahasa, UI/UX, dan pedoman asisten AI.
 

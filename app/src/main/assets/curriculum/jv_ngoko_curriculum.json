@@ -2274,6 +2274,1134 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jv_ngoko_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Pasar & Tuku",
+      "titleId": "Unit 7: Pasar & Belanja",
+      "descriptionEn": "Bargain politely in Ngoko.",
+      "descriptionId": "Belanja santai di pasar pakai Ngoko.",
+      "guidebookEn": "Common market words: pira (how much), larang (expensive), murah (cheap).",
+      "guidebookId": "Kosakata pasar: pira (berapa), larang (mahal), murah (murah).",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "jv_ngoko_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Takon Rega",
+          "titleId": "Menanyakan Harga",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Pira regane",
+              "furiganaText": "pira regane",
+              "romajiText": "pira regane",
+              "audioText": "Pira regane",
+              "correctAnswer": "Berapa harganya?",
+              "options": [
+                "Berapa harganya?",
+                "Mahal",
+                "Murah",
+                "Boleh kurang?"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Larang",
+              "furiganaText": "larang",
+              "romajiText": "larang",
+              "audioText": "Larang",
+              "correctAnswer": "Mahal",
+              "options": [
+                "Mahal",
+                "Murah",
+                "Boleh kurang?",
+                "Berapa harganya?"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Pira regane": "Berapa harganya?",
+                "Larang": "Mahal",
+                "Murah": "Murah",
+                "Kurang": "Boleh kurang?"
+              }
+            },
+            {
+              "id": "jv_ngoko_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Murah':",
+              "promptId": "Pilih kata yang berarti 'Murah':",
+              "japaneseText": "___ (Murah)",
+              "furiganaText": "",
+              "romajiText": "murah",
+              "audioText": "Murah",
+              "correctAnswer": "Murah",
+              "options": [
+                "Murah",
+                "Pira regane",
+                "Kurang",
+                "Larang"
+              ],
+              "hintEn": "Hint: murah",
+              "hintId": "Petunjuk: murah"
+            },
+            {
+              "id": "jv_ngoko_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bisa kurang sedikit?\"",
+              "promptId": "Susun kalimat untuk: \"Bisa kurang sedikit?\"",
+              "japaneseText": "Bisa kurang sedikit?",
+              "furiganaText": "",
+              "romajiText": "kurang",
+              "audioText": "Iso kurang sithik",
+              "correctAnswer": "Iso kurang sithik",
+              "wordBank": [
+                "Iso",
+                "kurang",
+                "sithik",
+                "Larang",
+                "Murah"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Kurang",
+              "furiganaText": "kurang",
+              "romajiText": "kurang",
+              "audioText": "Kurang",
+              "correctAnswer": "Boleh kurang?",
+              "options": [
+                "Boleh kurang?",
+                "Berapa harganya?",
+                "Mahal",
+                "Murah"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Jajanan Pasar",
+          "titleId": "Jajanan Tradisional",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Klepon",
+              "furiganaText": "klepon",
+              "romajiText": "klepon",
+              "audioText": "Klepon",
+              "correctAnswer": "Jajan klepon gula jawa",
+              "options": [
+                "Jajan klepon gula jawa",
+                "Minuman es dawet",
+                "Lemper ketan",
+                "Lumpia khas Semarang"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Dawet",
+              "furiganaText": "dawet",
+              "romajiText": "dawet",
+              "audioText": "Dawet",
+              "correctAnswer": "Minuman es dawet",
+              "options": [
+                "Minuman es dawet",
+                "Lemper ketan",
+                "Lumpia khas Semarang",
+                "Jajan klepon gula jawa"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Klepon": "Jajan klepon gula jawa",
+                "Dawet": "Minuman es dawet",
+                "Lemper": "Lemper ketan",
+                "Lumpia": "Lumpia khas Semarang"
+              }
+            },
+            {
+              "id": "jv_ngoko_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Lemper ketan':",
+              "promptId": "Pilih kata yang berarti 'Lemper ketan':",
+              "japaneseText": "___ (Lemper ketan)",
+              "furiganaText": "",
+              "romajiText": "lemper",
+              "audioText": "Lemper",
+              "correctAnswer": "Lemper",
+              "options": [
+                "Lemper",
+                "Klepon",
+                "Lumpia",
+                "Dawet"
+              ],
+              "hintEn": "Hint: lemper",
+              "hintId": "Petunjuk: lemper"
+            },
+            {
+              "id": "jv_ngoko_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Beli lumpia panas\"",
+              "promptId": "Susun kalimat untuk: \"Beli lumpia panas\"",
+              "japaneseText": "Beli lumpia panas",
+              "furiganaText": "",
+              "romajiText": "lumpia",
+              "audioText": "Tuku lumpia panas",
+              "correctAnswer": "Tuku lumpia panas",
+              "wordBank": [
+                "Tuku",
+                "lumpia",
+                "panas",
+                "Dawet",
+                "Lemper"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Lumpia",
+              "furiganaText": "lumpia",
+              "romajiText": "lumpia",
+              "audioText": "Lumpia",
+              "correctAnswer": "Lumpia khas Semarang",
+              "options": [
+                "Lumpia khas Semarang",
+                "Jajan klepon gula jawa",
+                "Minuman es dawet",
+                "Lemper ketan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Bayar & Bungkus",
+          "titleId": "Bayar & Bungkus",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Dhuwit",
+              "furiganaText": "dhuwit",
+              "romajiText": "dhuwit",
+              "audioText": "Dhuwit",
+              "correctAnswer": "Uang",
+              "options": [
+                "Uang",
+                "Uang kembalian",
+                "Bungkus bawa pulang",
+                "Terima kasih"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Susuk",
+              "furiganaText": "susuk",
+              "romajiText": "susuk",
+              "audioText": "Susuk",
+              "correctAnswer": "Uang kembalian",
+              "options": [
+                "Uang kembalian",
+                "Bungkus bawa pulang",
+                "Terima kasih",
+                "Uang"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Dhuwit": "Uang",
+                "Susuk": "Uang kembalian",
+                "Bungkus": "Bungkus bawa pulang",
+                "Matur nuwun": "Terima kasih"
+              }
+            },
+            {
+              "id": "jv_ngoko_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Bungkus bawa pulang':",
+              "promptId": "Pilih kata yang berarti 'Bungkus bawa pulang':",
+              "japaneseText": "___ (Bungkus bawa pulang)",
+              "furiganaText": "",
+              "romajiText": "bungkus",
+              "audioText": "Bungkus",
+              "correctAnswer": "Bungkus",
+              "options": [
+                "Bungkus",
+                "Dhuwit",
+                "Matur nuwun",
+                "Susuk"
+              ],
+              "hintEn": "Hint: bungkus",
+              "hintId": "Petunjuk: bungkus"
+            },
+            {
+              "id": "jv_ngoko_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Terima kasih banyak\"",
+              "promptId": "Susun kalimat untuk: \"Terima kasih banyak\"",
+              "japaneseText": "Terima kasih banyak",
+              "furiganaText": "",
+              "romajiText": "matur nuwun",
+              "audioText": "Matur nuwun sanget",
+              "correctAnswer": "Matur nuwun sanget",
+              "wordBank": [
+                "Matur",
+                "nuwun",
+                "sanget",
+                "Susuk",
+                "Bungkus"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Matur nuwun",
+              "furiganaText": "matur nuwun",
+              "romajiText": "matur nuwun",
+              "audioText": "Matur nuwun",
+              "correctAnswer": "Terima kasih",
+              "options": [
+                "Terima kasih",
+                "Uang",
+                "Uang kembalian",
+                "Bungkus bawa pulang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ngoko_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Cuaca & Alam",
+      "titleId": "Unit 8: Cuaca & Alam Sekitar",
+      "descriptionEn": "Talk about rain, sun, and wind.",
+      "descriptionId": "Bahasa seputar hujan, panas, dan angin.",
+      "guidebookEn": "Descriptive nature terms: udan (rain), panas (hot), adem (cold), angin (wind).",
+      "guidebookId": "Istilah alam: udan (hujan), panas (panas), adem (dingin).",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "jv_ngoko_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Kahanan Cuaca",
+          "titleId": "Keadaan Cuaca",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Udan",
+              "furiganaText": "udan",
+              "romajiText": "udan",
+              "audioText": "Udan",
+              "correctAnswer": "Hujan",
+              "options": [
+                "Hujan",
+                "Panas",
+                "Dingin / Sejuk",
+                "Mendung"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Panas",
+              "furiganaText": "panas",
+              "romajiText": "panas",
+              "audioText": "Panas",
+              "correctAnswer": "Panas",
+              "options": [
+                "Panas",
+                "Dingin / Sejuk",
+                "Mendung",
+                "Hujan"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Udan": "Hujan",
+                "Panas": "Panas",
+                "Adem": "Dingin / Sejuk",
+                "Mendhung": "Mendung"
+              }
+            },
+            {
+              "id": "jv_ngoko_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Dingin / Sejuk':",
+              "promptId": "Pilih kata yang berarti 'Dingin / Sejuk':",
+              "japaneseText": "___ (Dingin / Sejuk)",
+              "furiganaText": "",
+              "romajiText": "adem",
+              "audioText": "Adem",
+              "correctAnswer": "Adem",
+              "options": [
+                "Adem",
+                "Udan",
+                "Mendhung",
+                "Panas"
+              ],
+              "hintEn": "Hint: adem",
+              "hintId": "Petunjuk: adem"
+            },
+            {
+              "id": "jv_ngoko_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Langitnya sudah mendung\"",
+              "promptId": "Susun kalimat untuk: \"Langitnya sudah mendung\"",
+              "japaneseText": "Langitnya sudah mendung",
+              "furiganaText": "",
+              "romajiText": "mendhung",
+              "audioText": "Langite wis mendhung",
+              "correctAnswer": "Langite wis mendhung",
+              "wordBank": [
+                "Langite",
+                "wis",
+                "mendhung",
+                "Panas",
+                "Adem"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Mendhung",
+              "furiganaText": "mendhung",
+              "romajiText": "mendhung",
+              "audioText": "Mendhung",
+              "correctAnswer": "Mendung",
+              "options": [
+                "Mendung",
+                "Hujan",
+                "Panas",
+                "Dingin / Sejuk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Papan Alam",
+          "titleId": "Tempat Alam",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Gunung",
+              "furiganaText": "gunung",
+              "romajiText": "gunung",
+              "audioText": "Gunung",
+              "correctAnswer": "Gunung",
+              "options": [
+                "Gunung",
+                "Sungai",
+                "Laut / Pantai",
+                "Sawah"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Kali",
+              "furiganaText": "kali",
+              "romajiText": "kali",
+              "audioText": "Kali",
+              "correctAnswer": "Sungai",
+              "options": [
+                "Sungai",
+                "Laut / Pantai",
+                "Sawah",
+                "Gunung"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Gunung": "Gunung",
+                "Kali": "Sungai",
+                "Segara": "Laut / Pantai",
+                "Sawah": "Sawah"
+              }
+            },
+            {
+              "id": "jv_ngoko_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Laut / Pantai':",
+              "promptId": "Pilih kata yang berarti 'Laut / Pantai':",
+              "japaneseText": "___ (Laut / Pantai)",
+              "furiganaText": "",
+              "romajiText": "segara",
+              "audioText": "Segara",
+              "correctAnswer": "Segara",
+              "options": [
+                "Segara",
+                "Gunung",
+                "Sawah",
+                "Kali"
+              ],
+              "hintEn": "Hint: segara",
+              "hintId": "Petunjuk: segara"
+            },
+            {
+              "id": "jv_ngoko_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Sawahnya hijau subur\"",
+              "promptId": "Susun kalimat untuk: \"Sawahnya hijau subur\"",
+              "japaneseText": "Sawahnya hijau subur",
+              "furiganaText": "",
+              "romajiText": "sawah",
+              "audioText": "Sawahe ijo royo-royo",
+              "correctAnswer": "Sawahe ijo royo-royo",
+              "wordBank": [
+                "Sawahe",
+                "ijo",
+                "royo-royo",
+                "Kali",
+                "Segara"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sawah",
+              "furiganaText": "sawah",
+              "romajiText": "sawah",
+              "audioText": "Sawah",
+              "correctAnswer": "Sawah",
+              "options": [
+                "Sawah",
+                "Gunung",
+                "Sungai",
+                "Laut / Pantai"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Kewan",
+          "titleId": "Hewan Sekitar",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Pitik",
+              "furiganaText": "pitik",
+              "romajiText": "pitik",
+              "audioText": "Pitik",
+              "correctAnswer": "Ayam",
+              "options": [
+                "Ayam",
+                "Kucing",
+                "Burung",
+                "Ikan"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Kucing",
+              "furiganaText": "kucing",
+              "romajiText": "kucing",
+              "audioText": "Kucing",
+              "correctAnswer": "Kucing",
+              "options": [
+                "Kucing",
+                "Burung",
+                "Ikan",
+                "Ayam"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Pitik": "Ayam",
+                "Kucing": "Kucing",
+                "Manuk": "Burung",
+                "Iwak": "Ikan"
+              }
+            },
+            {
+              "id": "jv_ngoko_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Burung':",
+              "promptId": "Pilih kata yang berarti 'Burung':",
+              "japaneseText": "___ (Burung)",
+              "furiganaText": "",
+              "romajiText": "manuk",
+              "audioText": "Manuk",
+              "correctAnswer": "Manuk",
+              "options": [
+                "Manuk",
+                "Pitik",
+                "Iwak",
+                "Kucing"
+              ],
+              "hintEn": "Hint: manuk",
+              "hintId": "Petunjuk: manuk"
+            },
+            {
+              "id": "jv_ngoko_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Ikan goreng enak\"",
+              "promptId": "Susun kalimat untuk: \"Ikan goreng enak\"",
+              "japaneseText": "Ikan goreng enak",
+              "furiganaText": "",
+              "romajiText": "iwak",
+              "audioText": "Iwak goreng enak",
+              "correctAnswer": "Iwak goreng enak",
+              "wordBank": [
+                "Iwak",
+                "goreng",
+                "enak",
+                "Kucing",
+                "Manuk"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Iwak",
+              "furiganaText": "iwak",
+              "romajiText": "iwak",
+              "audioText": "Iwak",
+              "correctAnswer": "Ikan",
+              "options": [
+                "Ikan",
+                "Ayam",
+                "Kucing",
+                "Burung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_ngoko_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Rasa & Emosi",
+      "titleId": "Unit 9: Perasaan & Emosi",
+      "descriptionEn": "Share happy, tired, and proud feelings.",
+      "descriptionId": "Ungkapkan rasa senang, lelah, dan bangga.",
+      "guidebookEn": "Express feelings warmly: seneng (happy), kesel (tired), kangen (miss).",
+      "guidebookId": "Ungkapan rasa: seneng (senang), kesel (lelah), kangen (rindu).",
+      "bannerColorHex": "#FF6B8B",
+      "lessons": [
+        {
+          "id": "jv_ngoko_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Rasa Seneng",
+          "titleId": "Perasaan Bahagia",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Seneng",
+              "furiganaText": "seneng",
+              "romajiText": "seneng",
+              "audioText": "Seneng",
+              "correctAnswer": "Senang / Gembira",
+              "options": [
+                "Senang / Gembira",
+                "Sangat gembira",
+                "Bangga",
+                "Tenang / Tenteram"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Bungah",
+              "furiganaText": "bungah",
+              "romajiText": "bungah",
+              "audioText": "Bungah",
+              "correctAnswer": "Sangat gembira",
+              "options": [
+                "Sangat gembira",
+                "Bangga",
+                "Tenang / Tenteram",
+                "Senang / Gembira"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Seneng": "Senang / Gembira",
+                "Bungah": "Sangat gembira",
+                "Bangga": "Bangga",
+                "Ayem": "Tenang / Tenteram"
+              }
+            },
+            {
+              "id": "jv_ngoko_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Bangga':",
+              "promptId": "Pilih kata yang berarti 'Bangga':",
+              "japaneseText": "___ (Bangga)",
+              "furiganaText": "",
+              "romajiText": "bangga",
+              "audioText": "Bangga",
+              "correctAnswer": "Bangga",
+              "options": [
+                "Bangga",
+                "Seneng",
+                "Ayem",
+                "Bungah"
+              ],
+              "hintEn": "Hint: bangga",
+              "hintId": "Petunjuk: bangga"
+            },
+            {
+              "id": "jv_ngoko_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Hidup tenang tenteram\"",
+              "promptId": "Susun kalimat untuk: \"Hidup tenang tenteram\"",
+              "japaneseText": "Hidup tenang tenteram",
+              "furiganaText": "",
+              "romajiText": "ayem",
+              "audioText": "Urip ayem tentrem",
+              "correctAnswer": "Urip ayem tentrem",
+              "wordBank": [
+                "Urip",
+                "ayem",
+                "tentrem",
+                "Bungah",
+                "Bangga"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Ayem",
+              "furiganaText": "ayem",
+              "romajiText": "ayem",
+              "audioText": "Ayem",
+              "correctAnswer": "Tenang / Tenteram",
+              "options": [
+                "Tenang / Tenteram",
+                "Senang / Gembira",
+                "Sangat gembira",
+                "Bangga"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Rasa Kesel",
+          "titleId": "Rasa Lelah",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Kesel",
+              "furiganaText": "kesel",
+              "romajiText": "kesel",
+              "audioText": "Kesel",
+              "correctAnswer": "Capek / Lelah",
+              "options": [
+                "Capek / Lelah",
+                "Mengantuk",
+                "Haus",
+                "Lapar"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Ngantuk",
+              "furiganaText": "ngantuk",
+              "romajiText": "ngantuk",
+              "audioText": "Ngantuk",
+              "correctAnswer": "Mengantuk",
+              "options": [
+                "Mengantuk",
+                "Haus",
+                "Lapar",
+                "Capek / Lelah"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Kesel": "Capek / Lelah",
+                "Ngantuk": "Mengantuk",
+                "Ngelak": "Haus",
+                "Luwe": "Lapar"
+              }
+            },
+            {
+              "id": "jv_ngoko_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Haus':",
+              "promptId": "Pilih kata yang berarti 'Haus':",
+              "japaneseText": "___ (Haus)",
+              "furiganaText": "",
+              "romajiText": "ngelak",
+              "audioText": "Ngelak",
+              "correctAnswer": "Ngelak",
+              "options": [
+                "Ngelak",
+                "Kesel",
+                "Luwe",
+                "Ngantuk"
+              ],
+              "hintEn": "Hint: ngelak",
+              "hintId": "Petunjuk: ngelak"
+            },
+            {
+              "id": "jv_ngoko_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Sudah lapar sekali\"",
+              "promptId": "Susun kalimat untuk: \"Sudah lapar sekali\"",
+              "japaneseText": "Sudah lapar sekali",
+              "furiganaText": "",
+              "romajiText": "luwe",
+              "audioText": "Wis luwe tenan",
+              "correctAnswer": "Wis luwe tenan",
+              "wordBank": [
+                "Wis",
+                "luwe",
+                "tenan",
+                "Ngantuk",
+                "Ngelak"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Luwe",
+              "furiganaText": "luwe",
+              "romajiText": "luwe",
+              "audioText": "Luwe",
+              "correctAnswer": "Lapar",
+              "options": [
+                "Lapar",
+                "Capek / Lelah",
+                "Mengantuk",
+                "Haus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_ngoko_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Kangen & Guyub",
+          "titleId": "Rindu & Kebersamaan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_ngoko_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Kangen",
+              "furiganaText": "kangen",
+              "romajiText": "kangen",
+              "audioText": "Kangen",
+              "correctAnswer": "Rindu / Kangen",
+              "options": [
+                "Rindu / Kangen",
+                "Akur / Rukun",
+                "Akrab & kompak",
+                "Tetap semangat"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Rukun",
+              "furiganaText": "rukun",
+              "romajiText": "rukun",
+              "audioText": "Rukun",
+              "correctAnswer": "Akur / Rukun",
+              "options": [
+                "Akur / Rukun",
+                "Akrab & kompak",
+                "Tetap semangat",
+                "Rindu / Kangen"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Kangen": "Rindu / Kangen",
+                "Rukun": "Akur / Rukun",
+                "Guyub": "Akrab & kompak",
+                "Semangat": "Tetap semangat"
+              }
+            },
+            {
+              "id": "jv_ngoko_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Akrab & kompak':",
+              "promptId": "Pilih kata yang berarti 'Akrab & kompak':",
+              "japaneseText": "___ (Akrab & kompak)",
+              "furiganaText": "",
+              "romajiText": "guyub",
+              "audioText": "Guyub",
+              "correctAnswer": "Guyub",
+              "options": [
+                "Guyub",
+                "Kangen",
+                "Semangat",
+                "Rukun"
+              ],
+              "hintEn": "Hint: guyub",
+              "hintId": "Petunjuk: guyub"
+            },
+            {
+              "id": "jv_ngoko_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Tetap semangat belajar\"",
+              "promptId": "Susun kalimat untuk: \"Tetap semangat belajar\"",
+              "japaneseText": "Tetap semangat belajar",
+              "furiganaText": "",
+              "romajiText": "semangat",
+              "audioText": "Tetep semangat sinau",
+              "correctAnswer": "Tetep semangat sinau",
+              "wordBank": [
+                "Tetep",
+                "semangat",
+                "sinau",
+                "Rukun",
+                "Guyub"
+              ]
+            },
+            {
+              "id": "jv_ngoko_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Semangat",
+              "furiganaText": "semangat",
+              "romajiText": "semangat",
+              "audioText": "Semangat",
+              "correctAnswer": "Tetap semangat",
+              "options": [
+                "Tetap semangat",
+                "Rindu / Kangen",
+                "Akur / Rukun",
+                "Akrab & kompak"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

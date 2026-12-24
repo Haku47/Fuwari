@@ -618,7 +618,7 @@ fun CourseCatalogFullScreenDialog(
                                 flagRes = R.drawable.ic_flag_jp,
                                 title = if (isIndonesian) "Bahasa Jepang (dari Indonesia)" else "Japanese (from Indonesian)",
                                 subtitle = if (isIndonesian) {
-                                    "JLPT N5–N1 • 47 Unit • 871 Soal • 2.393 Kanji & Goresan"
+                                    "JLPT N5–N1 • 47 Unit • 871 Soal • 6.669 Kanji & Goresan"
                                 } else {
                                     "JLPT N5–N1 • 47 Units • 871 Exercises • Indonesian Guide"
                                 },
@@ -633,9 +633,9 @@ fun CourseCatalogFullScreenDialog(
                                 flagRes = R.drawable.ic_flag_en,
                                 title = if (isIndonesian) "Bahasa Inggris" else "English (from Indonesian)",
                                 subtitle = if (isIndonesian) {
-                                    "CEFR A1–B1 • 18 Unit • 324 Soal • Phonetics Lab"
+                                    "CEFR A1–B1 • 27 Unit • 486 Soal • Phonetics Lab"
                                 } else {
-                                    "CEFR A1–B1 • 18 Units • 324 Exercises • Phonetics Lab"
+                                    "CEFR A1–B1 • 27 Units • 486 Exercises • Phonetics Lab"
                                 },
                                 badgeText = null,
                                 selected = pendingCourse == LearningCourse.ENGLISH,
@@ -648,9 +648,9 @@ fun CourseCatalogFullScreenDialog(
                                 flagRes = R.drawable.ic_flag_jv,
                                 title = if (isIndonesian) "Bahasa Jawa" else "Javanese (from Indonesian)",
                                 subtitle = if (isIndonesian) {
-                                    "Ngoko, Krama & Aksara • 18 Unit • 324 Soal"
+                                    "Ngoko, Krama & Aksara • 27 Unit • 486 Soal"
                                 } else {
-                                    "Ngoko, Krama & Aksara • 18 Units • 324 Exercises"
+                                    "Ngoko, Krama & Aksara • 27 Units • 486 Exercises"
                                 },
                                 badgeText = null,
                                 selected = pendingCourse == LearningCourse.JAVANESE,
@@ -663,9 +663,9 @@ fun CourseCatalogFullScreenDialog(
                                 flagRes = R.drawable.ic_flag_kr,
                                 title = if (isIndonesian) "Bahasa Korea" else "Korean (from Indonesian)",
                                 subtitle = if (isIndonesian) {
-                                    "Hangul, TOPIK I & II • 18 Unit • 324 Soal • Lab Hangul"
+                                    "Hangul, TOPIK I & II • 27 Unit • 486 Soal • Lab Hangul"
                                 } else {
-                                    "Hangul, TOPIK I & II • 18 Units • 324 Exercises • Hangul Lab"
+                                    "Hangul, TOPIK I & II • 27 Units • 486 Exercises • Hangul Lab"
                                 },
                                 badgeText = if (isIndonesian) "BARU" else "NEW",
                                 selected = pendingCourse == LearningCourse.KOREAN,

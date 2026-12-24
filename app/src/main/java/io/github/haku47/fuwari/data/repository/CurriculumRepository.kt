@@ -31,7 +31,7 @@ class CurriculumRepository(
 ) {
     private fun targetSeedVersion(jlptLevel: String): Int = when (jlptLevel.uppercase()) {
         "N5", "N4", "N3", "N2", "N1" -> 6
-        "EN_A1", "EN_A2", "EN_B1", "JV_NGOKO", "JV_KRAMA", "JV_AKSARA", "KO_HANGUL", "KO_TOPIK1", "KO_TOPIK2" -> 2
+        "EN_A1", "EN_A2", "EN_B1", "JV_NGOKO", "JV_KRAMA", "JV_AKSARA", "KO_HANGUL", "KO_TOPIK1", "KO_TOPIK2" -> 3
         else -> 1
     }
 

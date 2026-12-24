@@ -2274,6 +2274,1125 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jv_aksara_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Pasangan Carakan I",
+      "titleId": "Unit 7: Pasangan Hanacaraka I",
+      "descriptionEn": "Read consonant clusters using Pasangan ꦲ–ꦭ.",
+      "descriptionId": "Baca gugus konsonan memakai Pasangan ꦲ–ꦭ.",
+      "guidebookEn": "Pasangan removes the inherent 'a' of the previous aksara to join two consonants smoothly.",
+      "guidebookId": "Pasangan mematikan vokal 'a' aksara sebelumnya agar dua konsonan tersambung.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "jv_aksara_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Pasangan ꦲ ꦤ ꦕ ꦫ ꦏ",
+          "titleId": "Pasangan ꦲ–ꦏ",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧀ꦲ",
+              "furiganaText": "pasangan ha",
+              "romajiText": "pasangan ha",
+              "audioText": "꧀ꦲ",
+              "correctAnswer": "Pasangan Ha",
+              "options": [
+                "Pasangan Ha",
+                "Pasangan Na",
+                "Pasangan Ca",
+                "Pasangan Ka"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "꧀ꦤ",
+              "furiganaText": "pasangan na",
+              "romajiText": "pasangan na",
+              "audioText": "꧀ꦤ",
+              "correctAnswer": "Pasangan Na",
+              "options": [
+                "Pasangan Na",
+                "Pasangan Ca",
+                "Pasangan Ka",
+                "Pasangan Ha"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "꧀ꦲ": "Pasangan Ha",
+                "꧀ꦤ": "Pasangan Na",
+                "꧀ꦕ": "Pasangan Ca",
+                "꧀ꦏ": "Pasangan Ka"
+              }
+            },
+            {
+              "id": "jv_aksara_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Pasangan Ca':",
+              "promptId": "Pilih kata yang berarti 'Pasangan Ca':",
+              "japaneseText": "___ (Pasangan Ca)",
+              "furiganaText": "",
+              "romajiText": "pasangan ca",
+              "audioText": "꧀ꦕ",
+              "correctAnswer": "꧀ꦕ",
+              "options": [
+                "꧀ꦕ",
+                "꧀ꦲ",
+                "꧀ꦏ",
+                "꧀ꦤ"
+              ],
+              "hintEn": "Hint: pasangan ca",
+              "hintId": "Petunjuk: pasangan ca"
+            },
+            {
+              "id": "jv_aksara_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Contoh pasangan ka\"",
+              "promptId": "Susun kalimat untuk: \"Contoh pasangan ka\"",
+              "japaneseText": "Contoh pasangan ka",
+              "furiganaText": "",
+              "romajiText": "pasangan ka",
+              "audioText": "꧀ꦏ ꧀ꦲ",
+              "correctAnswer": "꧀ꦏ ꧀ꦲ",
+              "wordBank": [
+                "꧀ꦏ",
+                "꧀ꦲ",
+                "꧀ꦤ",
+                "꧀ꦕ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧀ꦏ",
+              "furiganaText": "pasangan ka",
+              "romajiText": "pasangan ka",
+              "audioText": "꧀ꦏ",
+              "correctAnswer": "Pasangan Ka",
+              "options": [
+                "Pasangan Ka",
+                "Pasangan Ha",
+                "Pasangan Na",
+                "Pasangan Ca"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Pasangan ꦢ ꦠ ꦱ ꦮ ꦭ",
+          "titleId": "Pasangan ꦢ–ꦭ",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧀ꦢ",
+              "furiganaText": "pasangan da",
+              "romajiText": "pasangan da",
+              "audioText": "꧀ꦢ",
+              "correctAnswer": "Pasangan Da",
+              "options": [
+                "Pasangan Da",
+                "Pasangan Ta",
+                "Pasangan Sa",
+                "Pasangan La"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "꧀ꦠ",
+              "furiganaText": "pasangan ta",
+              "romajiText": "pasangan ta",
+              "audioText": "꧀ꦠ",
+              "correctAnswer": "Pasangan Ta",
+              "options": [
+                "Pasangan Ta",
+                "Pasangan Sa",
+                "Pasangan La",
+                "Pasangan Da"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "꧀ꦢ": "Pasangan Da",
+                "꧀ꦠ": "Pasangan Ta",
+                "꧀ꦱ": "Pasangan Sa",
+                "꧀ꦭ": "Pasangan La"
+              }
+            },
+            {
+              "id": "jv_aksara_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Pasangan Sa':",
+              "promptId": "Pilih kata yang berarti 'Pasangan Sa':",
+              "japaneseText": "___ (Pasangan Sa)",
+              "furiganaText": "",
+              "romajiText": "pasangan sa",
+              "audioText": "꧀ꦱ",
+              "correctAnswer": "꧀ꦱ",
+              "options": [
+                "꧀ꦱ",
+                "꧀ꦢ",
+                "꧀ꦭ",
+                "꧀ꦠ"
+              ],
+              "hintEn": "Hint: pasangan sa",
+              "hintId": "Petunjuk: pasangan sa"
+            },
+            {
+              "id": "jv_aksara_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Pasangan la\"",
+              "promptId": "Susun kalimat untuk: \"Pasangan la\"",
+              "japaneseText": "Pasangan la",
+              "furiganaText": "",
+              "romajiText": "pasangan la",
+              "audioText": "꧀ꦭ ꧀ꦢ",
+              "correctAnswer": "꧀ꦭ ꧀ꦢ",
+              "wordBank": [
+                "꧀ꦭ",
+                "꧀ꦢ",
+                "꧀ꦠ",
+                "꧀ꦱ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧀ꦭ",
+              "furiganaText": "pasangan la",
+              "romajiText": "pasangan la",
+              "audioText": "꧀ꦭ",
+              "correctAnswer": "Pasangan La",
+              "options": [
+                "Pasangan La",
+                "Pasangan Da",
+                "Pasangan Ta",
+                "Pasangan Sa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Tembung Pasangan",
+          "titleId": "Latihan Kata Pasangan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_aksara_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦩꦔꦤ꧀ꦱꦼꦒ",
+              "furiganaText": "mangan sega",
+              "romajiText": "mangan sega",
+              "audioText": "ꦩꦔꦤ꧀ꦱꦼꦒ",
+              "correctAnswer": "Makan nasi",
+              "options": [
+                "Makan nasi",
+                "Minum teh",
+                "Beli buku",
+                "Subur makmur"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "ꦩꦶꦤꦸꦩ꧀ꦠꦺꦃ",
+              "furiganaText": "minum teh",
+              "romajiText": "minum teh",
+              "audioText": "ꦩꦶꦤꦸꦩ꧀ꦠꦺꦃ",
+              "correctAnswer": "Minum teh",
+              "options": [
+                "Minum teh",
+                "Beli buku",
+                "Subur makmur",
+                "Makan nasi"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "ꦩꦔꦤ꧀ꦱꦼꦒ": "Makan nasi",
+                "ꦩꦶꦤꦸꦩ꧀ꦠꦺꦃ": "Minum teh",
+                "ꦠꦸꦏꦸꦧꦸꦏꦸ": "Beli buku",
+                "ꦒꦼꦩꦃꦫꦶꦥꦃ": "Subur makmur"
+              }
+            },
+            {
+              "id": "jv_aksara_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Beli buku':",
+              "promptId": "Pilih kata yang berarti 'Beli buku':",
+              "japaneseText": "___ (Beli buku)",
+              "furiganaText": "",
+              "romajiText": "tuku buku",
+              "audioText": "ꦠꦸꦏꦸꦧꦸꦏꦸ",
+              "correctAnswer": "ꦠꦸꦏꦸꦧꦸꦏꦸ",
+              "options": [
+                "ꦠꦸꦏꦸꦧꦸꦏꦸ",
+                "ꦩꦔꦤ꧀ꦱꦼꦒ",
+                "ꦒꦼꦩꦃꦫꦶꦥꦃ",
+                "ꦩꦶꦤꦸꦩ꧀ꦠꦺꦃ"
+              ],
+              "hintEn": "Hint: tuku buku",
+              "hintId": "Petunjuk: tuku buku"
+            },
+            {
+              "id": "jv_aksara_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Subur makmur\"",
+              "promptId": "Susun kalimat untuk: \"Subur makmur\"",
+              "japaneseText": "Subur makmur",
+              "furiganaText": "",
+              "romajiText": "gemah ripah",
+              "audioText": "ꦒꦼꦩꦃꦫꦶꦥꦃ ꦩꦔꦤ꧀ꦱꦼꦒ",
+              "correctAnswer": "ꦒꦼꦩꦃꦫꦶꦥꦃ ꦩꦔꦤ꧀ꦱꦼꦒ",
+              "wordBank": [
+                "ꦒꦼꦩꦃꦫꦶꦥꦃ",
+                "ꦩꦔꦤ꧀ꦱꦼꦒ",
+                "ꦩꦶꦤꦸꦩ꧀ꦠꦺꦃ",
+                "ꦠꦸꦏꦸꦧꦸꦏꦸ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦒꦼꦩꦃꦫꦶꦥꦃ",
+              "furiganaText": "gemah ripah",
+              "romajiText": "gemah ripah",
+              "audioText": "ꦒꦼꦩꦃꦫꦶꦥꦃ",
+              "correctAnswer": "Subur makmur",
+              "options": [
+                "Subur makmur",
+                "Makan nasi",
+                "Minum teh",
+                "Beli buku"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_aksara_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Sandhangan Panyigeg",
+      "titleId": "Unit 8: Sandhangan Akhir Suku Kata",
+      "descriptionEn": "Use Layar (ꦂ), Wignyan (ꦃ), and Cecak (ꦁ).",
+      "descriptionId": "Gunakan Layar (-r), Wignyan (-h), dan Cecak (-ng).",
+      "guidebookEn": "Panyigeg wanda adds final consonants directly: ꦂ (-r), ꦃ (-h), ꦁ (-ng).",
+      "guidebookId": "Panyigeg wanda menambah konsonan akhir: ꦂ (-r), ꦃ (-h), ꦁ (-ng).",
+      "bannerColorHex": "#38BDF8",
+      "lessons": [
+        {
+          "id": "jv_aksara_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Layar, Wignyan, Cecak",
+          "titleId": "Tiga Panyigeg Utama",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦂ",
+              "furiganaText": "layar (-r)",
+              "romajiText": "layar (-r)",
+              "audioText": "ꦂ",
+              "correctAnswer": "Bunyi akhir '-r'",
+              "options": [
+                "Bunyi akhir '-r'",
+                "Bunyi akhir '-h'",
+                "Bunyi akhir '-ng'",
+                "Mematikan vokal akhir"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "ꦃ",
+              "furiganaText": "wignyan (-h)",
+              "romajiText": "wignyan (-h)",
+              "audioText": "ꦃ",
+              "correctAnswer": "Bunyi akhir '-h'",
+              "options": [
+                "Bunyi akhir '-h'",
+                "Bunyi akhir '-ng'",
+                "Mematikan vokal akhir",
+                "Bunyi akhir '-r'"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "ꦂ": "Bunyi akhir '-r'",
+                "ꦃ": "Bunyi akhir '-h'",
+                "ꦁ": "Bunyi akhir '-ng'",
+                "꧀": "Mematikan vokal akhir"
+              }
+            },
+            {
+              "id": "jv_aksara_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Bunyi akhir '-ng'':",
+              "promptId": "Pilih kata yang berarti 'Bunyi akhir '-ng'':",
+              "japaneseText": "___ (Bunyi akhir '-ng')",
+              "furiganaText": "",
+              "romajiText": "cecak (-ng)",
+              "audioText": "ꦁ",
+              "correctAnswer": "ꦁ",
+              "options": [
+                "ꦁ",
+                "ꦂ",
+                "꧀",
+                "ꦃ"
+              ],
+              "hintEn": "Hint: cecak (-ng)",
+              "hintId": "Petunjuk: cecak (-ng)"
+            },
+            {
+              "id": "jv_aksara_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bapak\"",
+              "promptId": "Susun kalimat untuk: \"Bapak\"",
+              "japaneseText": "Bapak",
+              "furiganaText": "",
+              "romajiText": "pangkon",
+              "audioText": "꧀ ꦂ",
+              "correctAnswer": "꧀ ꦂ",
+              "wordBank": [
+                "꧀",
+                "ꦂ",
+                "ꦃ",
+                "ꦁ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧀",
+              "furiganaText": "pangkon",
+              "romajiText": "pangkon",
+              "audioText": "꧀",
+              "correctAnswer": "Mematikan vokal akhir",
+              "options": [
+                "Mematikan vokal akhir",
+                "Bunyi akhir '-r'",
+                "Bunyi akhir '-h'",
+                "Bunyi akhir '-ng'"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Cakra & Pengkal",
+          "titleId": "Sandhangan Wyanjana",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦿ",
+              "furiganaText": "cakra (-ra-)",
+              "romajiText": "cakra (-ra-)",
+              "audioText": "ꦿ",
+              "correctAnswer": "Sisipan '-ra-'",
+              "options": [
+                "Sisipan '-ra-'",
+                "Sisipan '-re-'",
+                "Sisipan '-ya-'",
+                "Vokal panjang 'i'"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "ꦽ",
+              "furiganaText": "keret (-re-)",
+              "romajiText": "keret (-re-)",
+              "audioText": "ꦽ",
+              "correctAnswer": "Sisipan '-re-'",
+              "options": [
+                "Sisipan '-re-'",
+                "Sisipan '-ya-'",
+                "Vokal panjang 'i'",
+                "Sisipan '-ra-'"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "ꦿ": "Sisipan '-ra-'",
+                "ꦽ": "Sisipan '-re-'",
+                "ꦾ": "Sisipan '-ya-'",
+                "ꦷ": "Vokal panjang 'i'"
+              }
+            },
+            {
+              "id": "jv_aksara_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Sisipan '-ya-'':",
+              "promptId": "Pilih kata yang berarti 'Sisipan '-ya-'':",
+              "japaneseText": "___ (Sisipan '-ya-')",
+              "furiganaText": "",
+              "romajiText": "pengkal (-ya-)",
+              "audioText": "ꦾ",
+              "correctAnswer": "ꦾ",
+              "options": [
+                "ꦾ",
+                "ꦿ",
+                "ꦷ",
+                "ꦽ"
+              ],
+              "hintEn": "Hint: pengkal (-ya-)",
+              "hintId": "Petunjuk: pengkal (-ya-)"
+            },
+            {
+              "id": "jv_aksara_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Vokal ii\"",
+              "promptId": "Susun kalimat untuk: \"Vokal ii\"",
+              "japaneseText": "Vokal ii",
+              "furiganaText": "",
+              "romajiText": "wulu melik",
+              "audioText": "ꦷ ꦿ",
+              "correctAnswer": "ꦷ ꦿ",
+              "wordBank": [
+                "ꦷ",
+                "ꦿ",
+                "ꦽ",
+                "ꦾ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦷ",
+              "furiganaText": "wulu melik",
+              "romajiText": "wulu melik",
+              "audioText": "ꦷ",
+              "correctAnswer": "Vokal panjang 'i'",
+              "options": [
+                "Vokal panjang 'i'",
+                "Sisipan '-ra-'",
+                "Sisipan '-re-'",
+                "Sisipan '-ya-'"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Maca Tembung",
+          "titleId": "Membaca Kata Lengkap",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_aksara_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦥꦱꦂ",
+              "furiganaText": "pasar",
+              "romajiText": "pasar",
+              "audioText": "ꦥꦱꦂ",
+              "correctAnswer": "Pasar",
+              "options": [
+                "Pasar",
+                "Wayang kulit",
+                "Nasi",
+                "Jawa"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "ꦮꦪꦁ",
+              "furiganaText": "wayang",
+              "romajiText": "wayang",
+              "audioText": "ꦮꦪꦁ",
+              "correctAnswer": "Wayang kulit",
+              "options": [
+                "Wayang kulit",
+                "Nasi",
+                "Jawa",
+                "Pasar"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "ꦥꦱꦂ": "Pasar",
+                "ꦮꦪꦁ": "Wayang kulit",
+                "ꦱꦼꦒꦺꦴ": "Nasi",
+                "ꦗꦮ": "Jawa"
+              }
+            },
+            {
+              "id": "jv_aksara_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Nasi':",
+              "promptId": "Pilih kata yang berarti 'Nasi':",
+              "japaneseText": "___ (Nasi)",
+              "furiganaText": "",
+              "romajiText": "sego",
+              "audioText": "ꦱꦼꦒꦺꦴ",
+              "correctAnswer": "ꦱꦼꦒꦺꦴ",
+              "options": [
+                "ꦱꦼꦒꦺꦴ",
+                "ꦥꦱꦂ",
+                "ꦗꦮ",
+                "ꦮꦪꦁ"
+              ],
+              "hintEn": "Hint: sego",
+              "hintId": "Petunjuk: sego"
+            },
+            {
+              "id": "jv_aksara_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bahasa Jawa\"",
+              "promptId": "Susun kalimat untuk: \"Bahasa Jawa\"",
+              "japaneseText": "Bahasa Jawa",
+              "furiganaText": "",
+              "romajiText": "jawa",
+              "audioText": "꧋ꦧꦱ ꦗꦮ",
+              "correctAnswer": "꧋ꦧꦱ ꦗꦮ",
+              "wordBank": [
+                "꧋ꦧꦱ",
+                "ꦗꦮ",
+                "ꦮꦪꦁ",
+                "ꦱꦼꦒꦺꦴ"
+              ]
+            },
+            {
+              "id": "jv_aksara_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦗꦮ",
+              "furiganaText": "jawa",
+              "romajiText": "jawa",
+              "audioText": "ꦗꦮ",
+              "correctAnswer": "Jawa",
+              "options": [
+                "Jawa",
+                "Pasar",
+                "Wayang kulit",
+                "Nasi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_aksara_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Ukara & Pada Aksara",
+      "titleId": "Unit 9: Kalimat & Tanda Baca Aksara",
+      "descriptionEn": "Read short Javanese sentences with Pada punctuation.",
+      "descriptionId": "Baca kalimat Jawa utuh dengan tanda Pada.",
+      "guidebookEn": "Adeg-adeg (꧋) starts a sentence, Pada Lingsa (꧈) is a comma, and Pada Lungsi (꧉) is a period.",
+      "guidebookId": "Adeg-adeg (꧋) mengawali kalimat, Lingsa (꧈) koma, Lungsi (꧉) titik.",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "jv_aksara_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Tanda Baca Pada",
+          "titleId": "Tanda Baca Jawa",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧋",
+              "furiganaText": "adeg-adeg",
+              "romajiText": "adeg-adeg",
+              "audioText": "꧋",
+              "correctAnswer": "Pembuka kalimat",
+              "options": [
+                "Pembuka kalimat",
+                "Tanda koma (,)",
+                "Tanda titik (.)",
+                "Pengapit angka Jawa"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "꧈",
+              "furiganaText": "pada lingsa",
+              "romajiText": "pada lingsa",
+              "audioText": "꧈",
+              "correctAnswer": "Tanda koma (,)",
+              "options": [
+                "Tanda koma (,)",
+                "Tanda titik (.)",
+                "Pengapit angka Jawa",
+                "Pembuka kalimat"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "꧋": "Pembuka kalimat",
+                "꧈": "Tanda koma (,)",
+                "꧉": "Tanda titik (.)",
+                "꧊": "Pengapit angka Jawa"
+              }
+            },
+            {
+              "id": "jv_aksara_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Tanda titik (.)':",
+              "promptId": "Pilih kata yang berarti 'Tanda titik (.)':",
+              "japaneseText": "___ (Tanda titik (.))",
+              "furiganaText": "",
+              "romajiText": "pada lungsi",
+              "audioText": "꧉",
+              "correctAnswer": "꧉",
+              "options": [
+                "꧉",
+                "꧋",
+                "꧊",
+                "꧈"
+              ],
+              "hintEn": "Hint: pada lungsi",
+              "hintId": "Petunjuk: pada lungsi"
+            },
+            {
+              "id": "jv_aksara_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Angka 12\"",
+              "promptId": "Susun kalimat untuk: \"Angka 12\"",
+              "japaneseText": "Angka 12",
+              "furiganaText": "",
+              "romajiText": "pada pangkat",
+              "audioText": "꧊ ꧋",
+              "correctAnswer": "꧊ ꧋",
+              "wordBank": [
+                "꧊",
+                "꧋",
+                "꧈",
+                "꧉"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧊",
+              "furiganaText": "pada pangkat",
+              "romajiText": "pada pangkat",
+              "audioText": "꧊",
+              "correctAnswer": "Pengapit angka Jawa",
+              "options": [
+                "Pengapit angka Jawa",
+                "Pembuka kalimat",
+                "Tanda koma (,)",
+                "Tanda titik (.)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Sapaan Aksara",
+          "titleId": "Sapaan Beraksara",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_aksara_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦱꦸꦒꦼꦁ ꦲꦺꦤ꧀ꦗꦶꦁ",
+              "furiganaText": "sugeng enjing",
+              "romajiText": "sugeng enjing",
+              "audioText": "ꦱꦸꦒꦼꦁ ꦲꦺꦤ꧀ꦗꦶꦁ",
+              "correctAnswer": "Selamat pagi",
+              "options": [
+                "Selamat pagi",
+                "Selamat siang",
+                "Selamat sore",
+                "Selamat malam"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "ꦱꦸꦒꦼꦁ ꦱꦶꦪꦁ",
+              "furiganaText": "sugeng siang",
+              "romajiText": "sugeng siang",
+              "audioText": "ꦱꦸꦒꦼꦁ ꦱꦶꦪꦁ",
+              "correctAnswer": "Selamat siang",
+              "options": [
+                "Selamat siang",
+                "Selamat sore",
+                "Selamat malam",
+                "Selamat pagi"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "ꦱꦸꦒꦼꦁ ꦲꦺꦤ꧀ꦗꦶꦁ": "Selamat pagi",
+                "ꦱꦸꦒꦼꦁ ꦱꦶꦪꦁ": "Selamat siang",
+                "ꦱꦸꦒꦼꦁ ꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀": "Selamat sore",
+                "ꦱꦸꦒꦼꦁ ꦢꦭꦸ": "Selamat malam"
+              }
+            },
+            {
+              "id": "jv_aksara_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Selamat sore':",
+              "promptId": "Pilih kata yang berarti 'Selamat sore':",
+              "japaneseText": "___ (Selamat sore)",
+              "furiganaText": "",
+              "romajiText": "sugeng sonten",
+              "audioText": "ꦱꦸꦒꦼꦁ ꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀",
+              "correctAnswer": "ꦱꦸꦒꦼꦁ ꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀",
+              "options": [
+                "ꦱꦸꦒꦼꦁ ꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀",
+                "ꦱꦸꦒꦼꦁ ꦲꦺꦤ꧀ꦗꦶꦁ",
+                "ꦱꦸꦒꦼꦁ ꦢꦭꦸ",
+                "ꦱꦸꦒꦼꦁ ꦱꦶꦪꦁ"
+              ],
+              "hintEn": "Hint: sugeng sonten",
+              "hintId": "Petunjuk: sugeng sonten"
+            },
+            {
+              "id": "jv_aksara_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Selamat malam.\"",
+              "promptId": "Susun kalimat untuk: \"Selamat malam.\"",
+              "japaneseText": "Selamat malam.",
+              "furiganaText": "",
+              "romajiText": "sugeng dalu",
+              "audioText": "꧋ꦱꦸꦒꦼꦁ ꦢꦭꦸ꧉",
+              "correctAnswer": "꧋ꦱꦸꦒꦼꦁ ꦢꦭꦸ꧉",
+              "wordBank": [
+                "꧋ꦱꦸꦒꦼꦁ",
+                "ꦢꦭꦸ꧉",
+                "ꦱꦸꦒꦼꦁ ꦱꦶꦪꦁ",
+                "ꦱꦸꦒꦼꦁ ꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "ꦱꦸꦒꦼꦁ ꦢꦭꦸ",
+              "furiganaText": "sugeng dalu",
+              "romajiText": "sugeng dalu",
+              "audioText": "ꦱꦸꦒꦼꦁ ꦢꦭꦸ",
+              "correctAnswer": "Selamat malam",
+              "options": [
+                "Selamat malam",
+                "Selamat pagi",
+                "Selamat siang",
+                "Selamat sore"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_aksara_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Wacan Cendhak",
+          "titleId": "Bacaan Pendek",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_aksara_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧋ꦲꦏꦸ ꦱꦶꦤꦲꦸ꧉",
+              "furiganaText": "aku sinau",
+              "romajiText": "aku sinau",
+              "audioText": "꧋ꦲꦏꦸ ꦱꦶꦤꦲꦸ꧉",
+              "correctAnswer": "Aku belajar",
+              "options": [
+                "Aku belajar",
+                "Terima kasih",
+                "Selamat / Rahayu",
+                "Bahasa Jawa"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "꧋ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀꧉",
+              "furiganaText": "matur nuwun",
+              "romajiText": "matur nuwun",
+              "audioText": "꧋ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀꧉",
+              "correctAnswer": "Terima kasih",
+              "options": [
+                "Terima kasih",
+                "Selamat / Rahayu",
+                "Bahasa Jawa",
+                "Aku belajar"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "꧋ꦲꦏꦸ ꦱꦶꦤꦲꦸ꧉": "Aku belajar",
+                "꧋ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀꧉": "Terima kasih",
+                "꧋ꦫꦲꦪꦸ꧉": "Selamat / Rahayu",
+                "꧋ꦧꦱ ꦗꦮ꧉": "Bahasa Jawa"
+              }
+            },
+            {
+              "id": "jv_aksara_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Selamat / Rahayu':",
+              "promptId": "Pilih kata yang berarti 'Selamat / Rahayu':",
+              "japaneseText": "___ (Selamat / Rahayu)",
+              "furiganaText": "",
+              "romajiText": "rahayu",
+              "audioText": "꧋ꦫꦲꦪꦸ꧉",
+              "correctAnswer": "꧋ꦫꦲꦪꦸ꧉",
+              "options": [
+                "꧋ꦫꦲꦪꦸ꧉",
+                "꧋ꦲꦏꦸ ꦱꦶꦤꦲꦸ꧉",
+                "꧋ꦧꦱ ꦗꦮ꧉",
+                "꧋ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀꧉"
+              ],
+              "hintEn": "Hint: rahayu",
+              "hintId": "Petunjuk: rahayu"
+            },
+            {
+              "id": "jv_aksara_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bahasa Jawa.\"",
+              "promptId": "Susun kalimat untuk: \"Bahasa Jawa.\"",
+              "japaneseText": "Bahasa Jawa.",
+              "furiganaText": "",
+              "romajiText": "basa jawa",
+              "audioText": "꧋ꦧꦱ ꦗꦮ꧉",
+              "correctAnswer": "꧋ꦧꦱ ꦗꦮ꧉",
+              "wordBank": [
+                "꧋ꦧꦱ",
+                "ꦗꦮ꧉",
+                "꧋ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀꧉",
+                "꧋ꦫꦲꦪꦸ꧉"
+              ]
+            },
+            {
+              "id": "jv_aksara_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "꧋ꦧꦱ ꦗꦮ꧉",
+              "furiganaText": "basa jawa",
+              "romajiText": "basa jawa",
+              "audioText": "꧋ꦧꦱ ꦗꦮ꧉",
+              "correctAnswer": "Bahasa Jawa",
+              "options": [
+                "Bahasa Jawa",
+                "Aku belajar",
+                "Terima kasih",
+                "Selamat / Rahayu"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

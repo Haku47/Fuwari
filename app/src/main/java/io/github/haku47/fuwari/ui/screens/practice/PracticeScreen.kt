@@ -87,6 +87,8 @@ fun PracticeScreen(
     onOpenBunpou: () -> Unit = {},
     onOpenMiniMoshi: () -> Unit = {},
     onOpenDictionary: () -> Unit = {},
+    onOpenConjugation: () -> Unit = {},
+    onOpenKeigoLab: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val colors = FuwariTheme.colors
@@ -386,6 +388,33 @@ fun PracticeScreen(
                                 accentContainer = colors.skyContainer,
                                 enabled = true,
                                 onClick = onOpenDictionary,
+                                modifier = Modifier.weight(1f)
+                            )
+                            DojoActionTile(
+                                icon = Icons.Rounded.Speed,
+                                title = if (isId) "Drill Konjugasi" else "Conjugation Drill",
+                                subtitle = if (isId) "9 bentuk & Time Attack 60d" else "9 forms & 60s Time Attack",
+                                actionLabel = if (isId) "Latih" else "Drill",
+                                accent = colors.matchaPrimary,
+                                accentContainer = colors.matchaContainer,
+                                enabled = true,
+                                onClick = onOpenConjugation,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            DojoActionTile(
+                                icon = Icons.Rounded.WorkOutline,
+                                title = if (isId) "Keigo Lab" else "Keigo Lab",
+                                subtitle = if (isId) "Sopan, Hormat & Merendah" else "Teineigo, Sonkeigo & Humble",
+                                actionLabel = if (isId) "Pelajari" else "Study",
+                                accent = Color(0xFFB388FF),
+                                accentContainer = Color(0xFFB388FF).copy(alpha = 0.16f),
+                                enabled = true,
+                                onClick = onOpenKeigoLab,
                                 modifier = Modifier.weight(1f)
                             )
                             Spacer(Modifier.weight(1f))

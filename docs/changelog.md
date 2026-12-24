@@ -5,7 +5,18 @@ Semua perubahan penting pada proyek **Fuwari** dicatat di dokumen ini mengikuti 
 ## [Unreleased]
 
 ### Planned
-- Drill Konjugasi Kata Kerja/Sifat, Keigo Lab, & Time Attack 60 Detik (`v1.6.0`).
+- Roleplay Dialog Situasional, Shadowing Lokal & Visualisasi Mora (`v1.7.0`).
+
+---
+
+## [1.6.0] - 2026-12-25
+
+### Added
+- **Mesin & Drill Konjugasi Interaktif (`JapaneseConjugationEngine` & `ConjugationDrillScreen`):** Latihan refleks 9 bentuk konjugasi (*Masu, Te, Ta, Nai, Potential, Passive, Causative, Volitional, Conditional -ba*) untuk kata kerja *Ichidan*, *Godan*, *Irregular (する/来る)*, serta kata sifat *i/na*, lengkap dengan penjelasan aturan instan dan **Mode Time Attack 60 Detik** (maupun *Calm Untimed*).
+- **Keigo Lab (`KeigoLabScreen` & `keigo_lab_pack.json`):** Perbandingan lengkap 12 kata kerja inti dunia kerja Jepang dalam bentuk *Teineigo* (Sopan), *Sonkeigo* (Hormat), & *Kenjougo* (Merendah), lengkap dengan contoh kalimat, audio TTS/Offline Pack, dan simpan 1-ketuk ke *Custom Deck*.
+- **Unit Test Baru:** Penambahan `JapaneseConjugationEngineTest` & validasi `keigoLabPackParsesCleanly()` di `AssetIntegrityTest`.
+- **8 Ekspresi Maskot Fuwa (`FuwaMascot` — Pure Compose Canvas):** Menambahkan 4 ekspresi baru (*`PROUD`* dengan mahkota emas, *`SLEEPY`* dengan huruf `Z`, *`EXCITED`* mata bintang berlian, dan *`LOVE`* mata hati) melengkapi 4 ekspresi awal (`HAPPY`, `CHEERING`, `THINKING`, `SAD`) tanpa tambahan ukuran aset PNG — tampil reaktif sesuai progres tiap bab di `LearningPathScreen`.
+- **Ekspansi Kurikulum Multi-Bahasa (`seed v3`):** Memperluas seluruh 9 track **English (CEFR A1–B1)**, **Basa Jawa (Ngoko, Krama, Aksara)**, dan **Korean (Hangul, TOPIK I & II)** dari 6 menjadi **9 Unit per track** (+27 Unit, +81 Pelajaran, +486 Soal). Total keseluruhan kini mencapai **128 Unit, 386 Pelajaran, & 2.329 Soal** offline di seluruh 5 kursus.
 
 ---
 

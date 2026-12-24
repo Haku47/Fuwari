@@ -462,17 +462,30 @@ private fun TobiIshiUnitSection(
 
         // Distinct Japanese Tobi-ishi (飛び石) Zig-Zag Rounded-Square Stepping Stones
         Box(modifier = Modifier.fillMaxWidth()) {
-            // Consistent Floating Fuwa Mascot placed cleanly in the open garden curve opposite the stones
+            // Consistent Expressive Fuwa Mascot reacting to each chapter's status
             if (unit.lessons.size >= 2) {
                 val mascotOnLeft = chapterNumber % 2 == 1
+                val hasCurrent = unit.lessons.any { it.status == LessonNodeStatus.CURRENT }
+                val allCompleted = unit.lessons.all { it.status == LessonNodeStatus.COMPLETED || it.status == LessonNodeStatus.LEGENDARY }
+                val chapterMood = when {
+                    allCompleted -> MascotMood.PROUD
+                    hasCurrent -> MascotMood.EXCITED
+                    else -> listOf(
+                        MascotMood.HAPPY,
+                        MascotMood.THINKING,
+                        MascotMood.LOVE,
+                        MascotMood.SLEEPY,
+                        MascotMood.CHEERING
+                    )[(chapterNumber - 1) % 5]
+                }
                 FuwaMascot(
-                    mood = MascotMood.HAPPY,
-                    size = 64.dp,
+                    mood = chapterMood,
+                    size = 66.dp,
                     accentColor = accent,
                     modifier = Modifier
                         .align(if (mascotOnLeft) Alignment.CenterStart else Alignment.CenterEnd)
-                        .padding(horizontal = 16.dp)
-                        .alpha(0.88f)
+                        .padding(horizontal = 14.dp)
+                        .alpha(0.92f)
                 )
             }
 

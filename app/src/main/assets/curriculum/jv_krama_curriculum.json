@@ -2274,6 +2274,1136 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jv_krama_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Pasugatan & Dhahar",
+      "titleId": "Unit 7: Jamuan & Makan Halus",
+      "descriptionEn": "Host guests with refined Krama Inggil.",
+      "descriptionId": "Menjamu tamu dengan tata krama halus.",
+      "guidebookEn": "Refined hosting verbs: mangga (please), dhahar (eat), ngunjuk (drink).",
+      "guidebookId": "Kata kerja jamuan: mangga (silakan), dhahar (makan), ngunjuk (minum).",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "jv_krama_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Ngaturi Tamu",
+          "titleId": "Menyambut Tamu",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Mangga pinarak",
+              "furiganaText": "mangga pinarak",
+              "romajiText": "mangga pinarak",
+              "audioText": "Mangga pinarak",
+              "correctAnswer": "Silakan duduk / mampir",
+              "options": [
+                "Silakan duduk / mampir",
+                "Selamat datang",
+                "Minum (Krama Inggil)",
+                "Makan (Krama Inggil)"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Sugeng rawuh",
+              "furiganaText": "sugeng rawuh",
+              "romajiText": "sugeng rawuh",
+              "audioText": "Sugeng rawuh",
+              "correctAnswer": "Selamat datang",
+              "options": [
+                "Selamat datang",
+                "Minum (Krama Inggil)",
+                "Makan (Krama Inggil)",
+                "Silakan duduk / mampir"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Mangga pinarak": "Silakan duduk / mampir",
+                "Sugeng rawuh": "Selamat datang",
+                "Ngunjuk": "Minum (Krama Inggil)",
+                "Dhahar": "Makan (Krama Inggil)"
+              }
+            },
+            {
+              "id": "jv_krama_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Minum (Krama Inggil)':",
+              "promptId": "Pilih kata yang berarti 'Minum (Krama Inggil)':",
+              "japaneseText": "___ (Minum (Krama Inggil))",
+              "furiganaText": "",
+              "romajiText": "ngunjuk",
+              "audioText": "Ngunjuk",
+              "correctAnswer": "Ngunjuk",
+              "options": [
+                "Ngunjuk",
+                "Mangga pinarak",
+                "Dhahar",
+                "Sugeng rawuh"
+              ],
+              "hintEn": "Hint: ngunjuk",
+              "hintId": "Petunjuk: ngunjuk"
+            },
+            {
+              "id": "jv_krama_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Silakan dimakan\"",
+              "promptId": "Susun kalimat untuk: \"Silakan dimakan\"",
+              "japaneseText": "Silakan dimakan",
+              "furiganaText": "",
+              "romajiText": "dhahar",
+              "audioText": "Mangga dipun dhahar",
+              "correctAnswer": "Mangga dipun dhahar",
+              "wordBank": [
+                "Mangga",
+                "dipun",
+                "dhahar",
+                "Sugeng rawuh",
+                "Ngunjuk"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Dhahar",
+              "furiganaText": "dhahar",
+              "romajiText": "dhahar",
+              "audioText": "Dhahar",
+              "correctAnswer": "Makan (Krama Inggil)",
+              "options": [
+                "Makan (Krama Inggil)",
+                "Silakan duduk / mampir",
+                "Selamat datang",
+                "Minum (Krama Inggil)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Ukara Sopan",
+          "titleId": "Kalimat Sopan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Nyuwun sewu",
+              "furiganaText": "nyuwun sewu",
+              "romajiText": "nyuwun sewu",
+              "audioText": "Nyuwun sewu",
+              "correctAnswer": "Permisi / Mohon maaf",
+              "options": [
+                "Permisi / Mohon maaf",
+                "Terima kasih",
+                "Mohon maaf lahir batin",
+                "Tidak apa-apa"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Matur nuwun",
+              "furiganaText": "matur nuwun",
+              "romajiText": "matur nuwun",
+              "audioText": "Matur nuwun",
+              "correctAnswer": "Terima kasih",
+              "options": [
+                "Terima kasih",
+                "Mohon maaf lahir batin",
+                "Tidak apa-apa",
+                "Permisi / Mohon maaf"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Nyuwun sewu": "Permisi / Mohon maaf",
+                "Matur nuwun": "Terima kasih",
+                "Nyuwun pangapunten": "Mohon maaf lahir batin",
+                "Mboten menapa": "Tidak apa-apa"
+              }
+            },
+            {
+              "id": "jv_krama_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Mohon maaf lahir batin':",
+              "promptId": "Pilih kata yang berarti 'Mohon maaf lahir batin':",
+              "japaneseText": "___ (Mohon maaf lahir batin)",
+              "furiganaText": "",
+              "romajiText": "nyuwun pangapunten",
+              "audioText": "Nyuwun pangapunten",
+              "correctAnswer": "Nyuwun pangapunten",
+              "options": [
+                "Nyuwun pangapunten",
+                "Nyuwun sewu",
+                "Mboten menapa",
+                "Matur nuwun"
+              ],
+              "hintEn": "Hint: nyuwun pangapunten",
+              "hintId": "Petunjuk: nyuwun pangapunten"
+            },
+            {
+              "id": "jv_krama_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Tidak apa-apa, sudah baik\"",
+              "promptId": "Susun kalimat untuk: \"Tidak apa-apa, sudah baik\"",
+              "japaneseText": "Tidak apa-apa, sudah baik",
+              "furiganaText": "",
+              "romajiText": "mboten menapa",
+              "audioText": "Mboten menapa sampun sae",
+              "correctAnswer": "Mboten menapa sampun sae",
+              "wordBank": [
+                "Mboten",
+                "menapa",
+                "sampun",
+                "sae",
+                "Matur nuwun",
+                "Nyuwun pangapunten"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Mboten menapa",
+              "furiganaText": "mboten menapa",
+              "romajiText": "mboten menapa",
+              "audioText": "Mboten menapa",
+              "correctAnswer": "Tidak apa-apa",
+              "options": [
+                "Tidak apa-apa",
+                "Permisi / Mohon maaf",
+                "Terima kasih",
+                "Mohon maaf lahir batin"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Ngundang & Pamit",
+          "titleId": "Mengundang & Berpamitan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_krama_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Rawuh",
+              "furiganaText": "rawuh",
+              "romajiText": "rawuh",
+              "audioText": "Rawuh",
+              "correctAnswer": "Datang / Hadir",
+              "options": [
+                "Datang / Hadir",
+                "Pulang (hormat)",
+                "Ikut / Menyertai",
+                "Selamat jalan"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Kondur",
+              "furiganaText": "kondur",
+              "romajiText": "kondur",
+              "audioText": "Kondur",
+              "correctAnswer": "Pulang (hormat)",
+              "options": [
+                "Pulang (hormat)",
+                "Ikut / Menyertai",
+                "Selamat jalan",
+                "Datang / Hadir"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Rawuh": "Datang / Hadir",
+                "Kondur": "Pulang (hormat)",
+                "Ndherek": "Ikut / Menyertai",
+                "Sugeng tindak": "Selamat jalan"
+              }
+            },
+            {
+              "id": "jv_krama_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Ikut / Menyertai':",
+              "promptId": "Pilih kata yang berarti 'Ikut / Menyertai':",
+              "japaneseText": "___ (Ikut / Menyertai)",
+              "furiganaText": "",
+              "romajiText": "ndherek",
+              "audioText": "Ndherek",
+              "correctAnswer": "Ndherek",
+              "options": [
+                "Ndherek",
+                "Rawuh",
+                "Sugeng tindak",
+                "Kondur"
+              ],
+              "hintEn": "Hint: ndherek",
+              "hintId": "Petunjuk: ndherek"
+            },
+            {
+              "id": "jv_krama_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Selamat jalan, semoga selamat\"",
+              "promptId": "Susun kalimat untuk: \"Selamat jalan, semoga selamat\"",
+              "japaneseText": "Selamat jalan, semoga selamat",
+              "furiganaText": "",
+              "romajiText": "sugeng tindak",
+              "audioText": "Sugeng tindak mugi wilujeng",
+              "correctAnswer": "Sugeng tindak mugi wilujeng",
+              "wordBank": [
+                "Sugeng",
+                "tindak",
+                "mugi",
+                "wilujeng",
+                "Kondur",
+                "Ndherek"
+              ]
+            },
+            {
+              "id": "jv_krama_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sugeng tindak",
+              "furiganaText": "sugeng tindak",
+              "romajiText": "sugeng tindak",
+              "audioText": "Sugeng tindak",
+              "correctAnswer": "Selamat jalan",
+              "options": [
+                "Selamat jalan",
+                "Datang / Hadir",
+                "Pulang (hormat)",
+                "Ikut / Menyertai"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_krama_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Basa Kantor & Rapat",
+      "titleId": "Unit 8: Bahasa Kerja & Rapat",
+      "descriptionEn": "Communicate respectfully with elders and leaders.",
+      "descriptionId": "Berkomunikasi hormat dengan atasan & sesepuh.",
+      "guidebookEn": "Use 'kula' for yourself and 'panjenengan' for respected listeners.",
+      "guidebookId": "Gunakan 'kula' untuk diri sendiri & 'panjenengan' untuk lawan bicara.",
+      "bannerColorHex": "#FFA94D",
+      "lessons": [
+        {
+          "id": "jv_krama_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Pangandikan Rapat",
+          "titleId": "Ungkapan Rapat",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Pangertosan",
+              "furiganaText": "pangertosan",
+              "romajiText": "pangertosan",
+              "audioText": "Pangertosan",
+              "correctAnswer": "Pengertian / Pemahaman",
+              "options": [
+                "Pengertian / Pemahaman",
+                "Pendapat / Masukan",
+                "Musyawarah / Diskusi",
+                "Setuju / Sepakat"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Pamanggih",
+              "furiganaText": "pamanggih",
+              "romajiText": "pamanggih",
+              "audioText": "Pamanggih",
+              "correctAnswer": "Pendapat / Masukan",
+              "options": [
+                "Pendapat / Masukan",
+                "Musyawarah / Diskusi",
+                "Setuju / Sepakat",
+                "Pengertian / Pemahaman"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Pangertosan": "Pengertian / Pemahaman",
+                "Pamanggih": "Pendapat / Masukan",
+                "Rembagan": "Musyawarah / Diskusi",
+                "Sarujuk": "Setuju / Sepakat"
+              }
+            },
+            {
+              "id": "jv_krama_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Musyawarah / Diskusi':",
+              "promptId": "Pilih kata yang berarti 'Musyawarah / Diskusi':",
+              "japaneseText": "___ (Musyawarah / Diskusi)",
+              "furiganaText": "",
+              "romajiText": "rembagan",
+              "audioText": "Rembagan",
+              "correctAnswer": "Rembagan",
+              "options": [
+                "Rembagan",
+                "Pangertosan",
+                "Sarujuk",
+                "Pamanggih"
+              ],
+              "hintEn": "Hint: rembagan",
+              "hintId": "Petunjuk: rembagan"
+            },
+            {
+              "id": "jv_krama_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Saya sangat setuju\"",
+              "promptId": "Susun kalimat untuk: \"Saya sangat setuju\"",
+              "japaneseText": "Saya sangat setuju",
+              "furiganaText": "",
+              "romajiText": "sarujuk",
+              "audioText": "Kula sarujuk sanget",
+              "correctAnswer": "Kula sarujuk sanget",
+              "wordBank": [
+                "Kula",
+                "sarujuk",
+                "sanget",
+                "Pamanggih",
+                "Rembagan"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sarujuk",
+              "furiganaText": "sarujuk",
+              "romajiText": "sarujuk",
+              "audioText": "Sarujuk",
+              "correctAnswer": "Setuju / Sepakat",
+              "options": [
+                "Setuju / Sepakat",
+                "Pengertian / Pemahaman",
+                "Pendapat / Masukan",
+                "Musyawarah / Diskusi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Tata Krama Surat",
+          "titleId": "Etika Pesan/Surat",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Wosipun",
+              "furiganaText": "wosipun",
+              "romajiText": "wosipun",
+              "audioText": "Wosipun",
+              "correctAnswer": "Inti / Isinya",
+              "options": [
+                "Inti / Isinya",
+                "Kepada yang terhormat",
+                "Harapan / Doa",
+                "Selamat / Sejahtera"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Katur",
+              "furiganaText": "katur",
+              "romajiText": "katur",
+              "audioText": "Katur",
+              "correctAnswer": "Kepada yang terhormat",
+              "options": [
+                "Kepada yang terhormat",
+                "Harapan / Doa",
+                "Selamat / Sejahtera",
+                "Inti / Isinya"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Wosipun": "Inti / Isinya",
+                "Katur": "Kepada yang terhormat",
+                "Pangarep-arep": "Harapan / Doa",
+                "Rahayu": "Selamat / Sejahtera"
+              }
+            },
+            {
+              "id": "jv_krama_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Harapan / Doa':",
+              "promptId": "Pilih kata yang berarti 'Harapan / Doa':",
+              "japaneseText": "___ (Harapan / Doa)",
+              "furiganaText": "",
+              "romajiText": "pangarep-arep",
+              "audioText": "Pangarep-arep",
+              "correctAnswer": "Pangarep-arep",
+              "options": [
+                "Pangarep-arep",
+                "Wosipun",
+                "Rahayu",
+                "Katur"
+              ],
+              "hintEn": "Hint: pangarep-arep",
+              "hintId": "Petunjuk: pangarep-arep"
+            },
+            {
+              "id": "jv_krama_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Semoga selamat sejahtera\"",
+              "promptId": "Susun kalimat untuk: \"Semoga selamat sejahtera\"",
+              "japaneseText": "Semoga selamat sejahtera",
+              "furiganaText": "",
+              "romajiText": "rahayu",
+              "audioText": "Rahayu wilujeng sedaya",
+              "correctAnswer": "Rahayu wilujeng sedaya",
+              "wordBank": [
+                "Rahayu",
+                "wilujeng",
+                "sedaya",
+                "Katur",
+                "Pangarep-arep"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Rahayu",
+              "furiganaText": "rahayu",
+              "romajiText": "rahayu",
+              "audioText": "Rahayu",
+              "correctAnswer": "Selamat / Sejahtera",
+              "options": [
+                "Selamat / Sejahtera",
+                "Inti / Isinya",
+                "Kepada yang terhormat",
+                "Harapan / Doa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Ngapunten & Panuwun",
+          "titleId": "Maaf & Terima Kasih",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_krama_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Ngapunten",
+              "furiganaText": "ngapunten",
+              "romajiText": "ngapunten",
+              "audioText": "Ngapunten",
+              "correctAnswer": "Mohon maaf",
+              "options": [
+                "Mohon maaf",
+                "Memberi (hormat)",
+                "Menerima",
+                "Abadi / Terjaga"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Paring",
+              "furiganaText": "paring",
+              "romajiText": "paring",
+              "audioText": "Paring",
+              "correctAnswer": "Memberi (hormat)",
+              "options": [
+                "Memberi (hormat)",
+                "Menerima",
+                "Abadi / Terjaga",
+                "Mohon maaf"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Ngapunten": "Mohon maaf",
+                "Paring": "Memberi (hormat)",
+                "Nampi": "Menerima",
+                "Lestari": "Abadi / Terjaga"
+              }
+            },
+            {
+              "id": "jv_krama_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Menerima':",
+              "promptId": "Pilih kata yang berarti 'Menerima':",
+              "japaneseText": "___ (Menerima)",
+              "furiganaText": "",
+              "romajiText": "nampi",
+              "audioText": "Nampi",
+              "correctAnswer": "Nampi",
+              "options": [
+                "Nampi",
+                "Ngapunten",
+                "Lestari",
+                "Paring"
+              ],
+              "hintEn": "Hint: nampi",
+              "hintId": "Petunjuk: nampi"
+            },
+            {
+              "id": "jv_krama_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Semoga budaya lestari\"",
+              "promptId": "Susun kalimat untuk: \"Semoga budaya lestari\"",
+              "japaneseText": "Semoga budaya lestari",
+              "furiganaText": "",
+              "romajiText": "lestari",
+              "audioText": "Mugi budaya lestari",
+              "correctAnswer": "Mugi budaya lestari",
+              "wordBank": [
+                "Mugi",
+                "budaya",
+                "lestari",
+                "Paring",
+                "Nampi"
+              ]
+            },
+            {
+              "id": "jv_krama_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Lestari",
+              "furiganaText": "lestari",
+              "romajiText": "lestari",
+              "audioText": "Lestari",
+              "correctAnswer": "Abadi / Terjaga",
+              "options": [
+                "Abadi / Terjaga",
+                "Mohon maaf",
+                "Memberi (hormat)",
+                "Menerima"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv_krama_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Paribasan & Pepatah",
+      "titleId": "Unit 9: Paribasan & Peribahasa Jawa",
+      "descriptionEn": "Understand classic Javanese wisdom.",
+      "descriptionId": "Pahami kearifan pepatah tradisional Jawa.",
+      "guidebookEn": "Javanese proverbs (Paribasan/Bebasan) teach humility, harmony, and perseverance.",
+      "guidebookId": "Paribasan mengajarkan kerendahan hati, kerukunan, dan ketekunan.",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "jv_krama_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Kearifan Urip",
+          "titleId": "Kearifan Hidup",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Alon-alon waton kelakon",
+              "furiganaText": "alon-alon waton kelakon",
+              "romajiText": "alon-alon waton kelakon",
+              "audioText": "Alon-alon waton kelakon",
+              "correctAnswer": "Pelan-pelan asal terlaksana",
+              "options": [
+                "Pelan-pelan asal terlaksana",
+                "Hidup itu menyala / bermanfaat",
+                "Memperindah dunia",
+                "Keangkuhan kalah oleh budi luhur"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Urip iku urup",
+              "furiganaText": "urip iku urup",
+              "romajiText": "urip iku urup",
+              "audioText": "Urip iku urup",
+              "correctAnswer": "Hidup itu menyala / bermanfaat",
+              "options": [
+                "Hidup itu menyala / bermanfaat",
+                "Memperindah dunia",
+                "Keangkuhan kalah oleh budi luhur",
+                "Pelan-pelan asal terlaksana"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Alon-alon waton kelakon": "Pelan-pelan asal terlaksana",
+                "Urip iku urup": "Hidup itu menyala / bermanfaat",
+                "Memayu hayuning bawana": "Memperindah dunia",
+                "Sura dira jayaningrat": "Keangkuhan kalah oleh budi luhur"
+              }
+            },
+            {
+              "id": "jv_krama_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Memperindah dunia':",
+              "promptId": "Pilih kata yang berarti 'Memperindah dunia':",
+              "japaneseText": "___ (Memperindah dunia)",
+              "furiganaText": "",
+              "romajiText": "memayu hayuning bawana",
+              "audioText": "Memayu hayuning bawana",
+              "correctAnswer": "Memayu hayuning bawana",
+              "options": [
+                "Memayu hayuning bawana",
+                "Alon-alon waton kelakon",
+                "Sura dira jayaningrat",
+                "Urip iku urup"
+              ],
+              "hintEn": "Hint: memayu hayuning bawana",
+              "hintId": "Petunjuk: memayu hayuning bawana"
+            },
+            {
+              "id": "jv_krama_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Luluh oleh kebaikan\"",
+              "promptId": "Susun kalimat untuk: \"Luluh oleh kebaikan\"",
+              "japaneseText": "Luluh oleh kebaikan",
+              "furiganaText": "",
+              "romajiText": "sura dira jayaningrat",
+              "audioText": "Lebur dening pangastuti",
+              "correctAnswer": "Lebur dening pangastuti",
+              "wordBank": [
+                "Lebur",
+                "dening",
+                "pangastuti",
+                "Urip iku urup",
+                "Memayu hayuning bawana"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sura dira jayaningrat",
+              "furiganaText": "sura dira jayaningrat",
+              "romajiText": "sura dira jayaningrat",
+              "audioText": "Sura dira jayaningrat",
+              "correctAnswer": "Keangkuhan kalah oleh budi luhur",
+              "options": [
+                "Keangkuhan kalah oleh budi luhur",
+                "Pelan-pelan asal terlaksana",
+                "Hidup itu menyala / bermanfaat",
+                "Memperindah dunia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Tata Krama",
+          "titleId": "Budi Pekerti",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "jv_krama_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Tepa slira",
+              "furiganaText": "tepa slira",
+              "romajiText": "tepa slira",
+              "audioText": "Tepa slira",
+              "correctAnswer": "Tenggang rasa",
+              "options": [
+                "Tenggang rasa",
+                "Rendah hati",
+                "Saling membantu bersama",
+                "Ikhlas menerima bagian"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Andhap asor",
+              "furiganaText": "andhap asor",
+              "romajiText": "andhap asor",
+              "audioText": "Andhap asor",
+              "correctAnswer": "Rendah hati",
+              "options": [
+                "Rendah hati",
+                "Saling membantu bersama",
+                "Ikhlas menerima bagian",
+                "Tenggang rasa"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Tepa slira": "Tenggang rasa",
+                "Andhap asor": "Rendah hati",
+                "Gotong royong": "Saling membantu bersama",
+                "Nrimo ing pandum": "Ikhlas menerima bagian"
+              }
+            },
+            {
+              "id": "jv_krama_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Saling membantu bersama':",
+              "promptId": "Pilih kata yang berarti 'Saling membantu bersama':",
+              "japaneseText": "___ (Saling membantu bersama)",
+              "furiganaText": "",
+              "romajiText": "gotong royong",
+              "audioText": "Gotong royong",
+              "correctAnswer": "Gotong royong",
+              "options": [
+                "Gotong royong",
+                "Tepa slira",
+                "Nrimo ing pandum",
+                "Andhap asor"
+              ],
+              "hintEn": "Hint: gotong royong",
+              "hintId": "Petunjuk: gotong royong"
+            },
+            {
+              "id": "jv_krama_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Ikhlas dan bersyukur\"",
+              "promptId": "Susun kalimat untuk: \"Ikhlas dan bersyukur\"",
+              "japaneseText": "Ikhlas dan bersyukur",
+              "furiganaText": "",
+              "romajiText": "nrimo ing pandum",
+              "audioText": "Nrimo ing pandum",
+              "correctAnswer": "Nrimo ing pandum",
+              "wordBank": [
+                "Nrimo",
+                "ing",
+                "pandum",
+                "Andhap asor",
+                "Gotong royong"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Nrimo ing pandum",
+              "furiganaText": "nrimo ing pandum",
+              "romajiText": "nrimo ing pandum",
+              "audioText": "Nrimo ing pandum",
+              "correctAnswer": "Ikhlas menerima bagian",
+              "options": [
+                "Ikhlas menerima bagian",
+                "Tenggang rasa",
+                "Rendah hati",
+                "Saling membantu bersama"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jv_krama_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Semangat Sinau",
+          "titleId": "Semangat Belajar",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "jv_krama_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sapa temen bakal tinemu",
+              "furiganaText": "sapa temen bakal tinemu",
+              "romajiText": "sapa temen bakal tinemu",
+              "audioText": "Sapa temen bakal tinemu",
+              "correctAnswer": "Siapa tekun pasti berhasil",
+              "options": [
+                "Siapa tekun pasti berhasil",
+                "Keberhasilan butuh usaha",
+                "Rukun membuat kuat",
+                "Perpecahan merusak"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Javanese expression mean?",
+              "promptId": "Apa arti ungkapan Basa Jawa ini?",
+              "japaneseText": "Jer basuki mawa beya",
+              "furiganaText": "jer basuki mawa beya",
+              "romajiText": "jer basuki mawa beya",
+              "audioText": "Jer basuki mawa beya",
+              "correctAnswer": "Keberhasilan butuh usaha",
+              "options": [
+                "Keberhasilan butuh usaha",
+                "Rukun membuat kuat",
+                "Perpecahan merusak",
+                "Siapa tekun pasti berhasil"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Javanese phrase with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Jawa dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Sapa temen bakal tinemu": "Siapa tekun pasti berhasil",
+                "Jer basuki mawa beya": "Keberhasilan butuh usaha",
+                "Rukun agawe santosa": "Rukun membuat kuat",
+                "Crah agawe bubrah": "Perpecahan merusak"
+              }
+            },
+            {
+              "id": "jv_krama_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Rukun membuat kuat':",
+              "promptId": "Pilih kata yang berarti 'Rukun membuat kuat':",
+              "japaneseText": "___ (Rukun membuat kuat)",
+              "furiganaText": "",
+              "romajiText": "rukun agawe santosa",
+              "audioText": "Rukun agawe santosa",
+              "correctAnswer": "Rukun agawe santosa",
+              "options": [
+                "Rukun agawe santosa",
+                "Sapa temen bakal tinemu",
+                "Crah agawe bubrah",
+                "Jer basuki mawa beya"
+              ],
+              "hintEn": "Hint: rukun agawe santosa",
+              "hintId": "Petunjuk: rukun agawe santosa"
+            },
+            {
+              "id": "jv_krama_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bertengkar membawa kerusakan\"",
+              "promptId": "Susun kalimat untuk: \"Bertengkar membawa kerusakan\"",
+              "japaneseText": "Bertengkar membawa kerusakan",
+              "furiganaText": "",
+              "romajiText": "crah agawe bubrah",
+              "audioText": "Crah agawe bubrah",
+              "correctAnswer": "Crah agawe bubrah",
+              "wordBank": [
+                "Crah",
+                "agawe",
+                "bubrah",
+                "Jer basuki mawa beya",
+                "Rukun agawe santosa"
+              ]
+            },
+            {
+              "id": "jv_krama_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Crah agawe bubrah",
+              "furiganaText": "crah agawe bubrah",
+              "romajiText": "crah agawe bubrah",
+              "audioText": "Crah agawe bubrah",
+              "correctAnswer": "Perpecahan merusak",
+              "options": [
+                "Perpecahan merusak",
+                "Siapa tekun pasti berhasil",
+                "Keberhasilan butuh usaha",
+                "Rukun membuat kuat"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

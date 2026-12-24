@@ -2274,6 +2274,1134 @@
           ]
         }
       ]
+    },
+    {
+      "id": "en_a2_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Cooking & Recipes",
+      "titleId": "Unit 7: Memasak & Resep",
+      "descriptionEn": "Follow steps and describe tastes.",
+      "descriptionId": "Ikuti langkah resep dan jelaskan rasa.",
+      "guidebookEn": "Use sequence words: First, Then, Next, Finally.",
+      "guidebookId": "Gunakan kata urutan: First, Then, Next, Finally.",
+      "bannerColorHex": "#FFA94D",
+      "lessons": [
+        {
+          "id": "en_a2_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Kitchen Verbs",
+          "titleId": "Kata Kerja Dapur",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Boil",
+              "furiganaText": "/bɔɪl/",
+              "romajiText": "/bɔɪl/",
+              "audioText": "Boil",
+              "correctAnswer": "Merebus",
+              "options": [
+                "Merebus",
+                "Menggoreng",
+                "Memotong / Mencincang",
+                "Mencampur"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Fry",
+              "furiganaText": "/fraɪ/",
+              "romajiText": "/fraɪ/",
+              "audioText": "Fry",
+              "correctAnswer": "Menggoreng",
+              "options": [
+                "Menggoreng",
+                "Memotong / Mencincang",
+                "Mencampur",
+                "Merebus"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Boil": "Merebus",
+                "Fry": "Menggoreng",
+                "Chop": "Memotong / Mencincang",
+                "Mix": "Mencampur"
+              }
+            },
+            {
+              "id": "en_a2_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Memotong / Mencincang':",
+              "promptId": "Pilih kata yang berarti 'Memotong / Mencincang':",
+              "japaneseText": "___ (Memotong / Mencincang)",
+              "furiganaText": "",
+              "romajiText": "/tʃɒp/",
+              "audioText": "Chop",
+              "correctAnswer": "Chop",
+              "options": [
+                "Chop",
+                "Boil",
+                "Mix",
+                "Fry"
+              ],
+              "hintEn": "Hint: /tʃɒp/",
+              "hintId": "Petunjuk: /tʃɒp/"
+            },
+            {
+              "id": "en_a2_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Campurkan sampai rata\"",
+              "promptId": "Susun kalimat untuk: \"Campurkan sampai rata\"",
+              "japaneseText": "Campurkan sampai rata",
+              "furiganaText": "",
+              "romajiText": "/mɪks/",
+              "audioText": "Mix them well",
+              "correctAnswer": "Mix them well",
+              "wordBank": [
+                "Mix",
+                "them",
+                "well",
+                "Fry",
+                "Chop"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Mix",
+              "furiganaText": "/mɪks/",
+              "romajiText": "/mɪks/",
+              "audioText": "Mix",
+              "correctAnswer": "Mencampur",
+              "options": [
+                "Mencampur",
+                "Merebus",
+                "Menggoreng",
+                "Memotong / Mencincang"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Flavor Words",
+          "titleId": "Kata Rasa",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Spicy",
+              "furiganaText": "/ˈspaɪsi/",
+              "romajiText": "/ˈspaɪsi/",
+              "audioText": "Spicy",
+              "correctAnswer": "Pedas",
+              "options": [
+                "Pedas",
+                "Asin",
+                "Manis",
+                "Asam"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Salty",
+              "furiganaText": "/ˈsɔːlti/",
+              "romajiText": "/ˈsɔːlti/",
+              "audioText": "Salty",
+              "correctAnswer": "Asin",
+              "options": [
+                "Asin",
+                "Manis",
+                "Asam",
+                "Pedas"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Spicy": "Pedas",
+                "Salty": "Asin",
+                "Sweet": "Manis",
+                "Sour": "Asam"
+              }
+            },
+            {
+              "id": "en_a2_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Manis':",
+              "promptId": "Pilih kata yang berarti 'Manis':",
+              "japaneseText": "___ (Manis)",
+              "furiganaText": "",
+              "romajiText": "/swiːt/",
+              "audioText": "Sweet",
+              "correctAnswer": "Sweet",
+              "options": [
+                "Sweet",
+                "Spicy",
+                "Sour",
+                "Salty"
+              ],
+              "hintEn": "Hint: /swiːt/",
+              "hintId": "Petunjuk: /swiːt/"
+            },
+            {
+              "id": "en_a2_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Lemon rasanya asam\"",
+              "promptId": "Susun kalimat untuk: \"Lemon rasanya asam\"",
+              "japaneseText": "Lemon rasanya asam",
+              "furiganaText": "",
+              "romajiText": "/ˈsaʊər/",
+              "audioText": "Lemon tastes sour",
+              "correctAnswer": "Lemon tastes sour",
+              "wordBank": [
+                "Lemon",
+                "tastes",
+                "sour",
+                "Salty",
+                "Sweet"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sour",
+              "furiganaText": "/ˈsaʊər/",
+              "romajiText": "/ˈsaʊər/",
+              "audioText": "Sour",
+              "correctAnswer": "Asam",
+              "options": [
+                "Asam",
+                "Pedas",
+                "Asin",
+                "Manis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Ingredients",
+          "titleId": "Bahan Makanan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a2_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Garlic",
+              "furiganaText": "/ˈɡɑːrlɪk/",
+              "romajiText": "/ˈɡɑːrlɪk/",
+              "audioText": "Garlic",
+              "correctAnswer": "Bawang putih",
+              "options": [
+                "Bawang putih",
+                "Gula",
+                "Lada / Merica",
+                "Resep"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Sugar",
+              "furiganaText": "/ˈʃʊɡər/",
+              "romajiText": "/ˈʃʊɡər/",
+              "audioText": "Sugar",
+              "correctAnswer": "Gula",
+              "options": [
+                "Gula",
+                "Lada / Merica",
+                "Resep",
+                "Bawang putih"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Garlic": "Bawang putih",
+                "Sugar": "Gula",
+                "Pepper": "Lada / Merica",
+                "Recipe": "Resep"
+              }
+            },
+            {
+              "id": "en_a2_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Lada / Merica':",
+              "promptId": "Pilih kata yang berarti 'Lada / Merica':",
+              "japaneseText": "___ (Lada / Merica)",
+              "furiganaText": "",
+              "romajiText": "/ˈpepər/",
+              "audioText": "Pepper",
+              "correctAnswer": "Pepper",
+              "options": [
+                "Pepper",
+                "Garlic",
+                "Recipe",
+                "Sugar"
+              ],
+              "hintEn": "Hint: /ˈpepər/",
+              "hintId": "Petunjuk: /ˈpepər/"
+            },
+            {
+              "id": "en_a2_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Ikuti resep ini\"",
+              "promptId": "Susun kalimat untuk: \"Ikuti resep ini\"",
+              "japaneseText": "Ikuti resep ini",
+              "furiganaText": "",
+              "romajiText": "/ˈresəpi/",
+              "audioText": "Follow this recipe",
+              "correctAnswer": "Follow this recipe",
+              "wordBank": [
+                "Follow",
+                "this",
+                "recipe",
+                "Sugar",
+                "Pepper"
+              ]
+            },
+            {
+              "id": "en_a2_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Recipe",
+              "furiganaText": "/ˈresəpi/",
+              "romajiText": "/ˈresəpi/",
+              "audioText": "Recipe",
+              "correctAnswer": "Resep",
+              "options": [
+                "Resep",
+                "Bawang putih",
+                "Gula",
+                "Lada / Merica"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_a2_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Digital Life & Apps",
+      "titleId": "Unit 8: Kehidupan Digital & Aplikasi",
+      "descriptionEn": "Discuss smartphones, privacy, and offline apps.",
+      "descriptionId": "Bahasa seputar ponsel, privasi, dan aplikasi offline.",
+      "guidebookEn": "Useful tech terms: backup, offline, update, password.",
+      "guidebookId": "Istilah teknologi praktis: backup, offline, update, password.",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "en_a2_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Device Actions",
+          "titleId": "Aksi Perangkat",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Download",
+              "furiganaText": "/ˌdaʊnˈloʊd/",
+              "romajiText": "/ˌdaʊnˈloʊd/",
+              "audioText": "Download",
+              "correctAnswer": "Mengunduh",
+              "options": [
+                "Mengunduh",
+                "Mengunggah",
+                "Cadangan data",
+                "Memperbarui"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Upload",
+              "furiganaText": "/ˌʌpˈloʊd/",
+              "romajiText": "/ˌʌpˈloʊd/",
+              "audioText": "Upload",
+              "correctAnswer": "Mengunggah",
+              "options": [
+                "Mengunggah",
+                "Cadangan data",
+                "Memperbarui",
+                "Mengunduh"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Download": "Mengunduh",
+                "Upload": "Mengunggah",
+                "Backup": "Cadangan data",
+                "Update": "Memperbarui"
+              }
+            },
+            {
+              "id": "en_a2_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Cadangan data':",
+              "promptId": "Pilih kata yang berarti 'Cadangan data':",
+              "japaneseText": "___ (Cadangan data)",
+              "furiganaText": "",
+              "romajiText": "/ˈbækʌp/",
+              "audioText": "Backup",
+              "correctAnswer": "Backup",
+              "options": [
+                "Backup",
+                "Download",
+                "Update",
+                "Upload"
+              ],
+              "hintEn": "Hint: /ˈbækʌp/",
+              "hintId": "Petunjuk: /ˈbækʌp/"
+            },
+            {
+              "id": "en_a2_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Perbarui aplikasinya\"",
+              "promptId": "Susun kalimat untuk: \"Perbarui aplikasinya\"",
+              "japaneseText": "Perbarui aplikasinya",
+              "furiganaText": "",
+              "romajiText": "/ʌpˈdeɪt/",
+              "audioText": "Update the app",
+              "correctAnswer": "Update the app",
+              "wordBank": [
+                "Update",
+                "the",
+                "app",
+                "Upload",
+                "Backup"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Update",
+              "furiganaText": "/ʌpˈdeɪt/",
+              "romajiText": "/ʌpˈdeɪt/",
+              "audioText": "Update",
+              "correctAnswer": "Memperbarui",
+              "options": [
+                "Memperbarui",
+                "Mengunduh",
+                "Mengunggah",
+                "Cadangan data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Security Basics",
+          "titleId": "Dasar Keamanan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Password",
+              "furiganaText": "/ˈpæswɜːrd/",
+              "romajiText": "/ˈpæswɜːrd/",
+              "audioText": "Password",
+              "correctAnswer": "Kata sandi",
+              "options": [
+                "Kata sandi",
+                "Privasi",
+                "Luring / Tanpa internet",
+                "Sumber terbuka"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Privacy",
+              "furiganaText": "/ˈpraɪvəsi/",
+              "romajiText": "/ˈpraɪvəsi/",
+              "audioText": "Privacy",
+              "correctAnswer": "Privasi",
+              "options": [
+                "Privasi",
+                "Luring / Tanpa internet",
+                "Sumber terbuka",
+                "Kata sandi"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Password": "Kata sandi",
+                "Privacy": "Privasi",
+                "Offline": "Luring / Tanpa internet",
+                "Open source": "Sumber terbuka"
+              }
+            },
+            {
+              "id": "en_a2_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Luring / Tanpa internet':",
+              "promptId": "Pilih kata yang berarti 'Luring / Tanpa internet':",
+              "japaneseText": "___ (Luring / Tanpa internet)",
+              "furiganaText": "",
+              "romajiText": "/ˈɒflaɪn/",
+              "audioText": "Offline",
+              "correctAnswer": "Offline",
+              "options": [
+                "Offline",
+                "Password",
+                "Open source",
+                "Privacy"
+              ],
+              "hintEn": "Hint: /ˈɒflaɪn/",
+              "hintId": "Petunjuk: /ˈɒflaɪn/"
+            },
+            {
+              "id": "en_a2_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Dukung open source\"",
+              "promptId": "Susun kalimat untuk: \"Dukung open source\"",
+              "japaneseText": "Dukung open source",
+              "furiganaText": "",
+              "romajiText": "/ˈoʊpən sɔːrs/",
+              "audioText": "Support open source",
+              "correctAnswer": "Support open source",
+              "wordBank": [
+                "Support",
+                "open",
+                "source",
+                "Privacy",
+                "Offline"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Open source",
+              "furiganaText": "/ˈoʊpən sɔːrs/",
+              "romajiText": "/ˈoʊpən sɔːrs/",
+              "audioText": "Open source",
+              "correctAnswer": "Sumber terbuka",
+              "options": [
+                "Sumber terbuka",
+                "Kata sandi",
+                "Privasi",
+                "Luring / Tanpa internet"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Smart Habits",
+          "titleId": "Kebiasaan Cerdas",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a2_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Battery",
+              "furiganaText": "/ˈbætəri/",
+              "romajiText": "/ˈbætəri/",
+              "audioText": "Battery",
+              "correctAnswer": "Baterai",
+              "options": [
+                "Baterai",
+                "Notifikasi",
+                "Layar",
+                "Pengaturan"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Notification",
+              "furiganaText": "/ˌnoʊtɪfɪˈkeɪʃən/",
+              "romajiText": "/ˌnoʊtɪfɪˈkeɪʃən/",
+              "audioText": "Notification",
+              "correctAnswer": "Notifikasi",
+              "options": [
+                "Notifikasi",
+                "Layar",
+                "Pengaturan",
+                "Baterai"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Battery": "Baterai",
+                "Notification": "Notifikasi",
+                "Screen": "Layar",
+                "Settings": "Pengaturan"
+              }
+            },
+            {
+              "id": "en_a2_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Layar':",
+              "promptId": "Pilih kata yang berarti 'Layar':",
+              "japaneseText": "___ (Layar)",
+              "furiganaText": "",
+              "romajiText": "/skriːn/",
+              "audioText": "Screen",
+              "correctAnswer": "Screen",
+              "options": [
+                "Screen",
+                "Battery",
+                "Settings",
+                "Notification"
+              ],
+              "hintEn": "Hint: /skriːn/",
+              "hintId": "Petunjuk: /skriːn/"
+            },
+            {
+              "id": "en_a2_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Buka pengaturan aplikasi\"",
+              "promptId": "Susun kalimat untuk: \"Buka pengaturan aplikasi\"",
+              "japaneseText": "Buka pengaturan aplikasi",
+              "furiganaText": "",
+              "romajiText": "/ˈsetɪŋz/",
+              "audioText": "Open app settings",
+              "correctAnswer": "Open app settings",
+              "wordBank": [
+                "Open",
+                "app",
+                "settings",
+                "Notification",
+                "Screen"
+              ]
+            },
+            {
+              "id": "en_a2_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Settings",
+              "furiganaText": "/ˈsetɪŋz/",
+              "romajiText": "/ˈsetɪŋz/",
+              "audioText": "Settings",
+              "correctAnswer": "Pengaturan",
+              "options": [
+                "Pengaturan",
+                "Baterai",
+                "Notifikasi",
+                "Layar"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_a2_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Events & Celebrations",
+      "titleId": "Unit 9: Acara & Perayaan",
+      "descriptionEn": "Invite friends and congratulate others.",
+      "descriptionId": "Undang teman dan ucapkan selamat.",
+      "guidebookEn": "Use 'Would you like to...?' for polite invitations.",
+      "guidebookId": "Gunakan 'Would you like to...?' untuk undangan sopan.",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "en_a2_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Invitations",
+          "titleId": "Undangan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Invite",
+              "furiganaText": "/ɪnˈvaɪt/",
+              "romajiText": "/ɪnˈvaɪt/",
+              "audioText": "Invite",
+              "correctAnswer": "Mengundang",
+              "options": [
+                "Mengundang",
+                "Menghadiri",
+                "Merayakan",
+                "Jadwal"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Attend",
+              "furiganaText": "/əˈtend/",
+              "romajiText": "/əˈtend/",
+              "audioText": "Attend",
+              "correctAnswer": "Menghadiri",
+              "options": [
+                "Menghadiri",
+                "Merayakan",
+                "Jadwal",
+                "Mengundang"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Invite": "Mengundang",
+                "Attend": "Menghadiri",
+                "Celebrate": "Merayakan",
+                "Schedule": "Jadwal"
+              }
+            },
+            {
+              "id": "en_a2_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Merayakan':",
+              "promptId": "Pilih kata yang berarti 'Merayakan':",
+              "japaneseText": "___ (Merayakan)",
+              "furiganaText": "",
+              "romajiText": "/ˈseləbreɪt/",
+              "audioText": "Celebrate",
+              "correctAnswer": "Celebrate",
+              "options": [
+                "Celebrate",
+                "Invite",
+                "Schedule",
+                "Attend"
+              ],
+              "hintEn": "Hint: /ˈseləbreɪt/",
+              "hintId": "Petunjuk: /ˈseləbreɪt/"
+            },
+            {
+              "id": "en_a2_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Periksa jadwalmu\"",
+              "promptId": "Susun kalimat untuk: \"Periksa jadwalmu\"",
+              "japaneseText": "Periksa jadwalmu",
+              "furiganaText": "",
+              "romajiText": "/ˈskedʒuːl/",
+              "audioText": "Check your schedule",
+              "correctAnswer": "Check your schedule",
+              "wordBank": [
+                "Check",
+                "your",
+                "schedule",
+                "Attend",
+                "Celebrate"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Schedule",
+              "furiganaText": "/ˈskedʒuːl/",
+              "romajiText": "/ˈskedʒuːl/",
+              "audioText": "Schedule",
+              "correctAnswer": "Jadwal",
+              "options": [
+                "Jadwal",
+                "Mengundang",
+                "Menghadiri",
+                "Merayakan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Kind Wishes",
+          "titleId": "Ucapan Baik",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a2_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Congratulations",
+              "furiganaText": "/kənˌɡrætʃuˈleɪʃənz/",
+              "romajiText": "/kənˌɡrætʃuˈleɪʃənz/",
+              "audioText": "Congratulations",
+              "correctAnswer": "Selamat!",
+              "options": [
+                "Selamat!",
+                "Doa terbaik",
+                "Bersyukur",
+                "Bangga"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Best wishes",
+              "furiganaText": "/best ˈwɪʃɪz/",
+              "romajiText": "/best ˈwɪʃɪz/",
+              "audioText": "Best wishes",
+              "correctAnswer": "Doa terbaik",
+              "options": [
+                "Doa terbaik",
+                "Bersyukur",
+                "Bangga",
+                "Selamat!"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Congratulations": "Selamat!",
+                "Best wishes": "Doa terbaik",
+                "Thankful": "Bersyukur",
+                "Proud": "Bangga"
+              }
+            },
+            {
+              "id": "en_a2_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Bersyukur':",
+              "promptId": "Pilih kata yang berarti 'Bersyukur':",
+              "japaneseText": "___ (Bersyukur)",
+              "furiganaText": "",
+              "romajiText": "/ˈθæŋkfl/",
+              "audioText": "Thankful",
+              "correctAnswer": "Thankful",
+              "options": [
+                "Thankful",
+                "Congratulations",
+                "Proud",
+                "Best wishes"
+              ],
+              "hintEn": "Hint: /ˈθæŋkfl/",
+              "hintId": "Petunjuk: /ˈθæŋkfl/"
+            },
+            {
+              "id": "en_a2_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Bangga padamu\"",
+              "promptId": "Susun kalimat untuk: \"Bangga padamu\"",
+              "japaneseText": "Bangga padamu",
+              "furiganaText": "",
+              "romajiText": "/praʊd/",
+              "audioText": "Proud of you",
+              "correctAnswer": "Proud of you",
+              "wordBank": [
+                "Proud",
+                "of",
+                "you",
+                "Best wishes",
+                "Thankful"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Proud",
+              "furiganaText": "/praʊd/",
+              "romajiText": "/praʊd/",
+              "audioText": "Proud",
+              "correctAnswer": "Bangga",
+              "options": [
+                "Bangga",
+                "Selamat!",
+                "Doa terbaik",
+                "Bersyukur"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a2_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Gift Giving",
+          "titleId": "Memberi Hadiah",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a2_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Present",
+              "furiganaText": "/ˈpreznt/",
+              "romajiText": "/ˈpreznt/",
+              "audioText": "Present",
+              "correctAnswer": "Hadiah",
+              "options": [
+                "Hadiah",
+                "Kartu ucapan",
+                "Pesta",
+                "Kenangan"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Card",
+              "furiganaText": "/kɑːrd/",
+              "romajiText": "/kɑːrd/",
+              "audioText": "Card",
+              "correctAnswer": "Kartu ucapan",
+              "options": [
+                "Kartu ucapan",
+                "Pesta",
+                "Kenangan",
+                "Hadiah"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Present": "Hadiah",
+                "Card": "Kartu ucapan",
+                "Party": "Pesta",
+                "Memory": "Kenangan"
+              }
+            },
+            {
+              "id": "en_a2_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Pesta':",
+              "promptId": "Pilih kata yang berarti 'Pesta':",
+              "japaneseText": "___ (Pesta)",
+              "furiganaText": "",
+              "romajiText": "/ˈpɑːrti/",
+              "audioText": "Party",
+              "correctAnswer": "Party",
+              "options": [
+                "Party",
+                "Present",
+                "Memory",
+                "Card"
+              ],
+              "hintEn": "Hint: /ˈpɑːrti/",
+              "hintId": "Petunjuk: /ˈpɑːrti/"
+            },
+            {
+              "id": "en_a2_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Kenangan yang indah\"",
+              "promptId": "Susun kalimat untuk: \"Kenangan yang indah\"",
+              "japaneseText": "Kenangan yang indah",
+              "furiganaText": "",
+              "romajiText": "/ˈmeməri/",
+              "audioText": "A happy memory",
+              "correctAnswer": "A happy memory",
+              "wordBank": [
+                "A",
+                "happy",
+                "memory",
+                "Card",
+                "Party"
+              ]
+            },
+            {
+              "id": "en_a2_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Memory",
+              "furiganaText": "/ˈmeməri/",
+              "romajiText": "/ˈmeməri/",
+              "audioText": "Memory",
+              "correctAnswer": "Kenangan",
+              "options": [
+                "Kenangan",
+                "Hadiah",
+                "Kartu ucapan",
+                "Pesta"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

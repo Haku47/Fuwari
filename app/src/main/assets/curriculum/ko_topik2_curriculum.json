@@ -2261,6 +2261,1131 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ko_topik2_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Economy & Career",
+      "titleId": "Unit 7: Ekonomi & Karier",
+      "descriptionEn": "Discuss budgets, savings, and interviews.",
+      "descriptionId": "Bahasa seputar anggaran, tabungan, dan karier.",
+      "guidebookEn": "Key TOPIK II terms: 경제 (economy), 예산 (budget), 저축 (savings).",
+      "guidebookId": "Istilah penting: 경제 (ekonomi), 예산 (anggaran), 저축 (tabungan).",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "ko_topik2_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Personal Finance",
+          "titleId": "Keuangan Pribadi",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "경제",
+              "furiganaText": "gyeongje",
+              "romajiText": "gyeongje",
+              "audioText": "경제",
+              "correctAnswer": "Ekonomi",
+              "options": [
+                "Ekonomi",
+                "Anggaran",
+                "Menabung",
+                "Diskon / Potongan"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "예산",
+              "furiganaText": "yesan",
+              "romajiText": "yesan",
+              "audioText": "예산",
+              "correctAnswer": "Anggaran",
+              "options": [
+                "Anggaran",
+                "Menabung",
+                "Diskon / Potongan",
+                "Ekonomi"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "경제": "Ekonomi",
+                "예산": "Anggaran",
+                "저축": "Menabung",
+                "할인": "Diskon / Potongan"
+              }
+            },
+            {
+              "id": "ko_topik2_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Menabung':",
+              "promptId": "Pilih kata yang berarti 'Menabung':",
+              "japaneseText": "___ (Menabung)",
+              "furiganaText": "",
+              "romajiText": "jeochuk",
+              "audioText": "저축",
+              "correctAnswer": "저축",
+              "options": [
+                "저축",
+                "경제",
+                "할인",
+                "예산"
+              ],
+              "hintEn": "Hint: jeochuk",
+              "hintId": "Petunjuk: jeochuk"
+            },
+            {
+              "id": "ko_topik2_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Diskon dua puluh persen\"",
+              "promptId": "Susun kalimat untuk: \"Diskon dua puluh persen\"",
+              "japaneseText": "Diskon dua puluh persen",
+              "furiganaText": "",
+              "romajiText": "harin",
+              "audioText": "이십 퍼센트 할인",
+              "correctAnswer": "이십 퍼센트 할인",
+              "wordBank": [
+                "이십",
+                "퍼센트",
+                "할인",
+                "예산",
+                "저축"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "할인",
+              "furiganaText": "harin",
+              "romajiText": "harin",
+              "audioText": "할인",
+              "correctAnswer": "Diskon / Potongan",
+              "options": [
+                "Diskon / Potongan",
+                "Ekonomi",
+                "Anggaran",
+                "Menabung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Career Growth",
+          "titleId": "Perkembangan Karier",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "경력",
+              "furiganaText": "gyeongnyeok",
+              "romajiText": "gyeongnyeok",
+              "audioText": "경력",
+              "correctAnswer": "Pengalaman kerja",
+              "options": [
+                "Pengalaman kerja",
+                "Wawancara kerja",
+                "Kemampuan / Skill",
+                "Kenaikan jabatan"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "면접",
+              "furiganaText": "myeonjeop",
+              "romajiText": "myeonjeop",
+              "audioText": "면접",
+              "correctAnswer": "Wawancara kerja",
+              "options": [
+                "Wawancara kerja",
+                "Kemampuan / Skill",
+                "Kenaikan jabatan",
+                "Pengalaman kerja"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "경력": "Pengalaman kerja",
+                "면접": "Wawancara kerja",
+                "능력": "Kemampuan / Skill",
+                "승진": "Kenaikan jabatan"
+              }
+            },
+            {
+              "id": "ko_topik2_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Kemampuan / Skill':",
+              "promptId": "Pilih kata yang berarti 'Kemampuan / Skill':",
+              "japaneseText": "___ (Kemampuan / Skill)",
+              "furiganaText": "",
+              "romajiText": "neungnyeok",
+              "audioText": "능력",
+              "correctAnswer": "능력",
+              "options": [
+                "능력",
+                "경력",
+                "승진",
+                "면접"
+              ],
+              "hintEn": "Hint: neungnyeok",
+              "hintId": "Petunjuk: neungnyeok"
+            },
+            {
+              "id": "ko_topik2_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Selamat atas promosinya\"",
+              "promptId": "Susun kalimat untuk: \"Selamat atas promosinya\"",
+              "japaneseText": "Selamat atas promosinya",
+              "furiganaText": "",
+              "romajiText": "seungjin",
+              "audioText": "승진을 축하해요",
+              "correctAnswer": "승진을 축하해요",
+              "wordBank": [
+                "승진을",
+                "축하해요",
+                "면접",
+                "능력"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "승진",
+              "furiganaText": "seungjin",
+              "romajiText": "seungjin",
+              "audioText": "승진",
+              "correctAnswer": "Kenaikan jabatan",
+              "options": [
+                "Kenaikan jabatan",
+                "Pengalaman kerja",
+                "Wawancara kerja",
+                "Kemampuan / Skill"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Workplace Values",
+          "titleId": "Nilai Dunia Kerja",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik2_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "책임감",
+              "furiganaText": "chaegimgam",
+              "romajiText": "chaegimgam",
+              "audioText": "책임감",
+              "correctAnswer": "Rasa tanggung jawab",
+              "options": [
+                "Rasa tanggung jawab",
+                "Kerja sama",
+                "Efisiensi",
+                "Hasil / Pencapaian"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "협력",
+              "furiganaText": "hyeomnyeok",
+              "romajiText": "hyeomnyeok",
+              "audioText": "협력",
+              "correctAnswer": "Kerja sama",
+              "options": [
+                "Kerja sama",
+                "Efisiensi",
+                "Hasil / Pencapaian",
+                "Rasa tanggung jawab"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "책임감": "Rasa tanggung jawab",
+                "협력": "Kerja sama",
+                "효율": "Efisiensi",
+                "성과": "Hasil / Pencapaian"
+              }
+            },
+            {
+              "id": "ko_topik2_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Efisiensi':",
+              "promptId": "Pilih kata yang berarti 'Efisiensi':",
+              "japaneseText": "___ (Efisiensi)",
+              "furiganaText": "",
+              "romajiText": "hyoyul",
+              "audioText": "효율",
+              "correctAnswer": "효율",
+              "options": [
+                "효율",
+                "책임감",
+                "성과",
+                "협력"
+              ],
+              "hintEn": "Hint: hyoyul",
+              "hintId": "Petunjuk: hyoyul"
+            },
+            {
+              "id": "ko_topik2_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Meraih hasil yang baik\"",
+              "promptId": "Susun kalimat untuk: \"Meraih hasil yang baik\"",
+              "japaneseText": "Meraih hasil yang baik",
+              "furiganaText": "",
+              "romajiText": "seonggwa",
+              "audioText": "좋은 성과를 냈어요",
+              "correctAnswer": "좋은 성과를 냈어요",
+              "wordBank": [
+                "좋은",
+                "성과를",
+                "냈어요",
+                "협력",
+                "효율"
+              ]
+            },
+            {
+              "id": "ko_topik2_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "성과",
+              "furiganaText": "seonggwa",
+              "romajiText": "seonggwa",
+              "audioText": "성과",
+              "correctAnswer": "Hasil / Pencapaian",
+              "options": [
+                "Hasil / Pencapaian",
+                "Rasa tanggung jawab",
+                "Kerja sama",
+                "Efisiensi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik2_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Science & Media",
+      "titleId": "Unit 8: Sains & Media",
+      "descriptionEn": "Read news articles and research summaries.",
+      "descriptionId": "Baca artikel berita dan ringkasan riset.",
+      "guidebookEn": "Common formal verbs: 발표하다 (announce), 연구하다 (research), 분석하다 (analyze).",
+      "guidebookId": "Kata kerja formal: 발표하다, 연구하다, 분석하다.",
+      "bannerColorHex": "#38BDF8",
+      "lessons": [
+        {
+          "id": "ko_topik2_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Research & Data",
+          "titleId": "Riset & Data",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "연구",
+              "furiganaText": "yeongu",
+              "romajiText": "yeongu",
+              "audioText": "연구",
+              "correctAnswer": "Penelitian",
+              "options": [
+                "Penelitian",
+                "Analisis",
+                "Hasil",
+                "Kemajuan / Perkembangan"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "분석",
+              "furiganaText": "bunseok",
+              "romajiText": "bunseok",
+              "audioText": "분석",
+              "correctAnswer": "Analisis",
+              "options": [
+                "Analisis",
+                "Hasil",
+                "Kemajuan / Perkembangan",
+                "Penelitian"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "연구": "Penelitian",
+                "분석": "Analisis",
+                "결과": "Hasil",
+                "발전": "Kemajuan / Perkembangan"
+              }
+            },
+            {
+              "id": "ko_topik2_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Hasil':",
+              "promptId": "Pilih kata yang berarti 'Hasil':",
+              "japaneseText": "___ (Hasil)",
+              "furiganaText": "",
+              "romajiText": "gyeolgwa",
+              "audioText": "결과",
+              "correctAnswer": "결과",
+              "options": [
+                "결과",
+                "연구",
+                "발전",
+                "분석"
+              ],
+              "hintEn": "Hint: gyeolgwa",
+              "hintId": "Petunjuk: gyeolgwa"
+            },
+            {
+              "id": "ko_topik2_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Terus berkembang\"",
+              "promptId": "Susun kalimat untuk: \"Terus berkembang\"",
+              "japaneseText": "Terus berkembang",
+              "furiganaText": "",
+              "romajiText": "baljeon",
+              "audioText": "계속 발전해요",
+              "correctAnswer": "계속 발전해요",
+              "wordBank": [
+                "계속",
+                "발전해요",
+                "분석",
+                "결과"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "발전",
+              "furiganaText": "baljeon",
+              "romajiText": "baljeon",
+              "audioText": "발전",
+              "correctAnswer": "Kemajuan / Perkembangan",
+              "options": [
+                "Kemajuan / Perkembangan",
+                "Penelitian",
+                "Analisis",
+                "Hasil"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Media & Reading",
+          "titleId": "Media & Bacaan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "기사",
+              "furiganaText": "gisa",
+              "romajiText": "gisa",
+              "audioText": "기사",
+              "correctAnswer": "Artikel berita",
+              "options": [
+                "Artikel berita",
+                "Pengumuman / Presentasi",
+                "Wawancara",
+                "Pengaruh / Dampak"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "발표",
+              "furiganaText": "balpyo",
+              "romajiText": "balpyo",
+              "audioText": "발표",
+              "correctAnswer": "Pengumuman / Presentasi",
+              "options": [
+                "Pengumuman / Presentasi",
+                "Wawancara",
+                "Pengaruh / Dampak",
+                "Artikel berita"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "기사": "Artikel berita",
+                "발표": "Pengumuman / Presentasi",
+                "인터뷰": "Wawancara",
+                "영향": "Pengaruh / Dampak"
+              }
+            },
+            {
+              "id": "ko_topik2_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Wawancara':",
+              "promptId": "Pilih kata yang berarti 'Wawancara':",
+              "japaneseText": "___ (Wawancara)",
+              "furiganaText": "",
+              "romajiText": "inteobyu",
+              "audioText": "인터뷰",
+              "correctAnswer": "인터뷰",
+              "options": [
+                "인터뷰",
+                "기사",
+                "영향",
+                "발표"
+              ],
+              "hintEn": "Hint: inteobyu",
+              "hintId": "Petunjuk: inteobyu"
+            },
+            {
+              "id": "ko_topik2_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Pengaruh yang positif\"",
+              "promptId": "Susun kalimat untuk: \"Pengaruh yang positif\"",
+              "japaneseText": "Pengaruh yang positif",
+              "furiganaText": "",
+              "romajiText": "yeonghyang",
+              "audioText": "긍정적인 영향 이에요",
+              "correctAnswer": "긍정적인 영향 이에요",
+              "wordBank": [
+                "긍정적인",
+                "영향",
+                "이에요",
+                "발표",
+                "인터뷰"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "영향",
+              "furiganaText": "yeonghyang",
+              "romajiText": "yeonghyang",
+              "audioText": "영향",
+              "correctAnswer": "Pengaruh / Dampak",
+              "options": [
+                "Pengaruh / Dampak",
+                "Artikel berita",
+                "Pengumuman / Presentasi",
+                "Wawancara"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Open Knowledge",
+          "titleId": "Pengetahuan Terbuka",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik2_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "공유",
+              "furiganaText": "gongyu",
+              "romajiText": "gongyu",
+              "audioText": "공유",
+              "correctAnswer": "Berbagi",
+              "options": [
+                "Berbagi",
+                "Kebebasan",
+                "Akses",
+                "Kontribusi"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "자유",
+              "furiganaText": "jayu",
+              "romajiText": "jayu",
+              "audioText": "자유",
+              "correctAnswer": "Kebebasan",
+              "options": [
+                "Kebebasan",
+                "Akses",
+                "Kontribusi",
+                "Berbagi"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "공유": "Berbagi",
+                "자유": "Kebebasan",
+                "접근": "Akses",
+                "기여": "Kontribusi"
+              }
+            },
+            {
+              "id": "ko_topik2_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Akses':",
+              "promptId": "Pilih kata yang berarti 'Akses':",
+              "japaneseText": "___ (Akses)",
+              "furiganaText": "",
+              "romajiText": "jeopgeun",
+              "audioText": "접근",
+              "correctAnswer": "접근",
+              "options": [
+                "접근",
+                "공유",
+                "기여",
+                "자유"
+              ],
+              "hintEn": "Hint: jeopgeun",
+              "hintId": "Petunjuk: jeopgeun"
+            },
+            {
+              "id": "ko_topik2_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Berkontribusi ke komunitas\"",
+              "promptId": "Susun kalimat untuk: \"Berkontribusi ke komunitas\"",
+              "japaneseText": "Berkontribusi ke komunitas",
+              "furiganaText": "",
+              "romajiText": "giyeo",
+              "audioText": "커뮤니티에 기여해요",
+              "correctAnswer": "커뮤니티에 기여해요",
+              "wordBank": [
+                "커뮤니티에",
+                "기여해요",
+                "자유",
+                "접근"
+              ]
+            },
+            {
+              "id": "ko_topik2_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "기여",
+              "furiganaText": "giyeo",
+              "romajiText": "giyeo",
+              "audioText": "기여",
+              "correctAnswer": "Kontribusi",
+              "options": [
+                "Kontribusi",
+                "Berbagi",
+                "Kebebasan",
+                "Akses"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik2_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Community & Ethics",
+      "titleId": "Unit 9: Komunitas & Etika",
+      "descriptionEn": "Build respectful, inclusive communities.",
+      "descriptionId": "Bangun komunitas yang ramah dan saling menghargai.",
+      "guidebookEn": "TOPIK II essays often celebrate mutual respect (존중), trust (신뢰), and empathy (공감).",
+      "guidebookId": "Esai TOPIK II sering membahas 존중 (saling menghormati), 신뢰 (kepercayaan), 공감 (empati).",
+      "bannerColorHex": "#F4C430",
+      "lessons": [
+        {
+          "id": "ko_topik2_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Positive Values",
+          "titleId": "Nilai Positif",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "존중",
+              "furiganaText": "jonjung",
+              "romajiText": "jonjung",
+              "audioText": "존중",
+              "correctAnswer": "Saling menghormati",
+              "options": [
+                "Saling menghormati",
+                "Kepercayaan",
+                "Empati",
+                "Perhatian / Tenggang rasa"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "신뢰",
+              "furiganaText": "silloe",
+              "romajiText": "silloe",
+              "audioText": "신뢰",
+              "correctAnswer": "Kepercayaan",
+              "options": [
+                "Kepercayaan",
+                "Empati",
+                "Perhatian / Tenggang rasa",
+                "Saling menghormati"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "존중": "Saling menghormati",
+                "신뢰": "Kepercayaan",
+                "공감": "Empati",
+                "배려": "Perhatian / Tenggang rasa"
+              }
+            },
+            {
+              "id": "ko_topik2_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Empati':",
+              "promptId": "Pilih kata yang berarti 'Empati':",
+              "japaneseText": "___ (Empati)",
+              "furiganaText": "",
+              "romajiText": "gonggam",
+              "audioText": "공감",
+              "correctAnswer": "공감",
+              "options": [
+                "공감",
+                "존중",
+                "배려",
+                "신뢰"
+              ],
+              "hintEn": "Hint: gonggam",
+              "hintId": "Petunjuk: gonggam"
+            },
+            {
+              "id": "ko_topik2_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Terima kasih atas perhatiannya\"",
+              "promptId": "Susun kalimat untuk: \"Terima kasih atas perhatiannya\"",
+              "japaneseText": "Terima kasih atas perhatiannya",
+              "furiganaText": "",
+              "romajiText": "baeryeo",
+              "audioText": "따뜻한 배려 감사합니다",
+              "correctAnswer": "따뜻한 배려 감사합니다",
+              "wordBank": [
+                "따뜻한",
+                "배려",
+                "감사합니다",
+                "신뢰",
+                "공감"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "배려",
+              "furiganaText": "baeryeo",
+              "romajiText": "baeryeo",
+              "audioText": "배려",
+              "correctAnswer": "Perhatian / Tenggang rasa",
+              "options": [
+                "Perhatian / Tenggang rasa",
+                "Saling menghormati",
+                "Kepercayaan",
+                "Empati"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Volunteering",
+          "titleId": "Kerja Sukarela",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik2_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "봉사",
+              "furiganaText": "bongsa",
+              "romajiText": "bongsa",
+              "audioText": "봉사",
+              "correctAnswer": "Pengabdian / Sukarela",
+              "options": [
+                "Pengabdian / Sukarela",
+                "Berbagi kepada sesama",
+                "Dukungan / Semangat",
+                "Rasa syukur / Terima kasih"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "나눔",
+              "furiganaText": "nanum",
+              "romajiText": "nanum",
+              "audioText": "나눔",
+              "correctAnswer": "Berbagi kepada sesama",
+              "options": [
+                "Berbagi kepada sesama",
+                "Dukungan / Semangat",
+                "Rasa syukur / Terima kasih",
+                "Pengabdian / Sukarela"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "봉사": "Pengabdian / Sukarela",
+                "나눔": "Berbagi kepada sesama",
+                "응원": "Dukungan / Semangat",
+                "감사": "Rasa syukur / Terima kasih"
+              }
+            },
+            {
+              "id": "ko_topik2_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Dukungan / Semangat':",
+              "promptId": "Pilih kata yang berarti 'Dukungan / Semangat':",
+              "japaneseText": "___ (Dukungan / Semangat)",
+              "furiganaText": "",
+              "romajiText": "eungwon",
+              "audioText": "응원",
+              "correctAnswer": "응원",
+              "options": [
+                "응원",
+                "봉사",
+                "감사",
+                "나눔"
+              ],
+              "hintEn": "Hint: eungwon",
+              "hintId": "Petunjuk: eungwon"
+            },
+            {
+              "id": "ko_topik2_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Menyampaikan terima kasih\"",
+              "promptId": "Susun kalimat untuk: \"Menyampaikan terima kasih\"",
+              "japaneseText": "Menyampaikan terima kasih",
+              "furiganaText": "",
+              "romajiText": "gamsa",
+              "audioText": "깊은 감사를 전해요",
+              "correctAnswer": "깊은 감사를 전해요",
+              "wordBank": [
+                "깊은",
+                "감사를",
+                "전해요",
+                "나눔",
+                "응원"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "감사",
+              "furiganaText": "gamsa",
+              "romajiText": "gamsa",
+              "audioText": "감사",
+              "correctAnswer": "Rasa syukur / Terima kasih",
+              "options": [
+                "Rasa syukur / Terima kasih",
+                "Pengabdian / Sukarela",
+                "Berbagi kepada sesama",
+                "Dukungan / Semangat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik2_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Future Vision",
+          "titleId": "Visi Masa Depan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik2_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "희망",
+              "furiganaText": "huimang",
+              "romajiText": "huimang",
+              "audioText": "희망",
+              "correctAnswer": "Harapan",
+              "options": [
+                "Harapan",
+                "Pertumbuhan",
+                "Kedamaian",
+                "Masa depan"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "성장",
+              "furiganaText": "seongjang",
+              "romajiText": "seongjang",
+              "audioText": "성장",
+              "correctAnswer": "Pertumbuhan",
+              "options": [
+                "Pertumbuhan",
+                "Kedamaian",
+                "Masa depan",
+                "Harapan"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "희망": "Harapan",
+                "성장": "Pertumbuhan",
+                "평화": "Kedamaian",
+                "미래": "Masa depan"
+              }
+            },
+            {
+              "id": "ko_topik2_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Kedamaian':",
+              "promptId": "Pilih kata yang berarti 'Kedamaian':",
+              "japaneseText": "___ (Kedamaian)",
+              "furiganaText": "",
+              "romajiText": "pyeonghwa",
+              "audioText": "평화",
+              "correctAnswer": "평화",
+              "options": [
+                "평화",
+                "희망",
+                "미래",
+                "성장"
+              ],
+              "hintEn": "Hint: pyeonghwa",
+              "hintId": "Petunjuk: pyeonghwa"
+            },
+            {
+              "id": "ko_topik2_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Membangun masa depan cerah\"",
+              "promptId": "Susun kalimat untuk: \"Membangun masa depan cerah\"",
+              "japaneseText": "Membangun masa depan cerah",
+              "furiganaText": "",
+              "romajiText": "mirae",
+              "audioText": "밝은 미래를 만들어요",
+              "correctAnswer": "밝은 미래를 만들어요",
+              "wordBank": [
+                "밝은",
+                "미래를",
+                "만들어요",
+                "성장",
+                "평화"
+              ]
+            },
+            {
+              "id": "ko_topik2_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "미래",
+              "furiganaText": "mirae",
+              "romajiText": "mirae",
+              "audioText": "미래",
+              "correctAnswer": "Masa depan",
+              "options": [
+                "Masa depan",
+                "Harapan",
+                "Pertumbuhan",
+                "Kedamaian"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

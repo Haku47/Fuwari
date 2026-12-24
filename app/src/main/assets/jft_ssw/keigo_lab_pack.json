@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "kg_suru",
+      "baseVerb": "する",
+      "meaningEn": "to do",
+      "meaningId": "melakukan",
+      "teineigo": "します",
+      "sonkeigo": "なさる / されます",
+      "kenjougo": "いたす / いたします",
+      "exampleEn": "I will review the documents right away.",
+      "exampleId": "Saya akan segera memeriksa dokumennya.",
+      "exampleJp": "すぐに資料を確認いたします。"
+    },
+    {
+      "id": "kg_iku_kuru",
+      "baseVerb": "行く・来る",
+      "meaningEn": "to go / to come",
+      "meaningId": "pergi / datang",
+      "teineigo": "行きます・来ます",
+      "sonkeigo": "いらっしゃる / お見えになる",
+      "kenjougo": "参る (まいる) / 伺う (うかがう)",
+      "exampleEn": "I will visit your office at 3 PM.",
+      "exampleId": "Saya akan berkunjung ke kantor Anda jam 3 sore.",
+      "exampleJp": "午後三時に御社へ伺います。"
+    },
+    {
+      "id": "kg_iru",
+      "baseVerb": "いる",
+      "meaningEn": "to be (present)",
+      "meaningId": "ada / berada",
+      "teineigo": "います",
+      "sonkeigo": "いらっしゃる",
+      "kenjougo": "おる / おります",
+      "exampleEn": "The manager is currently in a meeting.",
+      "exampleId": "Manajer sedang berada di dalam rapat.",
+      "exampleJp": "部長はただいま会議室にいらっしゃいます。"
+    },
+    {
+      "id": "kg_taberu_nomu",
+      "baseVerb": "食べる・飲む",
+      "meaningEn": "to eat / to drink",
+      "meaningId": "makan / minum",
+      "teineigo": "食べます・飲みます",
+      "sonkeigo": "召し上がる (めしあがる)",
+      "kenjougo": "いただく / いただきます",
+      "exampleEn": "Please help yourself to the tea.",
+      "exampleId": "Silakan dinikmati tehnya.",
+      "exampleJp": "どうぞお茶を召し上がってください。"
+    },
+    {
+      "id": "kg_iu",
+      "baseVerb": "言う",
+      "meaningEn": "to say / to tell",
+      "meaningId": "mengatakan / menyampaikan",
+      "teineigo": "言います",
+      "sonkeigo": "おっしゃる",
+      "kenjougo": "申す (もうす) / 申し上げる",
+      "exampleEn": "My name is Tanaka.",
+      "exampleId": "Nama saya Tanaka.",
+      "exampleJp": "田中と申します。"
+    },
+    {
+      "id": "kg_miru",
+      "baseVerb": "見る",
+      "meaningEn": "to see / to check",
+      "meaningId": "melihat / memeriksa",
+      "teineigo": "見ます",
+      "sonkeigo": "ご覧になる (ごらんになる)",
+      "kenjougo": "拝見する (はいけんする)",
+      "exampleEn": "I have read your email.",
+      "exampleId": "Saya sudah membaca email Anda.",
+      "exampleJp": "メールを拝見いたしました。"
+    },
+    {
+      "id": "kg_kiku",
+      "baseVerb": "聞く",
+      "meaningEn": "to ask / to hear",
+      "meaningId": "bertanya / mendengar",
+      "teineigo": "聞きます",
+      "sonkeigo": "お聞きになる",
+      "kenjougo": "伺う (うかがう) / 拝聴する",
+      "exampleEn": "May I ask one question?",
+      "exampleId": "Bolehkah saya mengajukan satu pertanyaan?",
+      "exampleJp": "一つ伺ってもよろしいでしょうか。"
+    },
+    {
+      "id": "kg_shiru",
+      "baseVerb": "知る",
+      "meaningEn": "to know",
+      "meaningId": "mengetahui / kenal",
+      "teineigo": "知っています",
+      "sonkeigo": "ご存じです (ごぞんじです)",
+      "kenjougo": "存じている / 存じております",
+      "exampleEn": "Yes, I am aware of that schedule.",
+      "exampleId": "Ya, saya sudah mengetahui jadwal tersebut.",
+      "exampleJp": "はい、その予定は存じております。"
+    },
+    {
+      "id": "kg_au",
+      "baseVerb": "会う",
+      "meaningEn": "to meet",
+      "meaningId": "bertemu",
+      "teineigo": "会います",
+      "sonkeigo": "お会いになる",
+      "kenjougo": "お目にかかる (おめにかかる)",
+      "exampleEn": "I look forward to meeting you tomorrow.",
+      "exampleId": "Saya menantikan pertemuan dengan Anda besok.",
+      "exampleJp": "明日お目にかかるのを楽しみにしております。"
+    },
+    {
+      "id": "kg_morau",
+      "baseVerb": "もらう",
+      "meaningEn": "to receive",
+      "meaningId": "menerima",
+      "teineigo": "もらいます",
+      "sonkeigo": "お受け取りになる",
+      "kenjougo": "いただく / 頂戴する (ちょうだいする)",
+      "exampleEn": "I have received your feedback.",
+      "exampleId": "Saya telah menerima masukan Anda.",
+      "exampleJp": "貴重なご意見をいただきました。"
+    },
+    {
+      "id": "kg_ageru",
+      "baseVerb": "あげる",
+      "meaningEn": "to give",
+      "meaningId": "memberikan",
+      "teineigo": "あげます",
+      "sonkeigo": "くださる",
+      "kenjougo": "差し上げる (さしあげる)",
+      "exampleEn": "I will send the updated report shortly.",
+      "exampleId": "Saya akan segera mengirimkan laporan terbaru.",
+      "exampleJp": "後ほど資料を差し上げます。"
+    },
+    {
+      "id": "kg_miseru",
+      "baseVerb": "見せる",
+      "meaningEn": "to show",
+      "meaningId": "memperlihatkan",
+      "teineigo": "見せます",
+      "sonkeigo": "お見せになる",
+      "kenjougo": "お目にかける / ご覧に入れる",
+      "exampleEn": "Let me show you our latest design.",
+      "exampleId": "Izinkan saya memperlihatkan desain terbaru kami.",
+      "exampleJp": "最新のデザインをご覧に入れます。"
+    }
+  ]
+}

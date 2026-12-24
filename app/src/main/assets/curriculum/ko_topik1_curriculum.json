@@ -2250,6 +2250,1130 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ko_topik1_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Future Tense -(으)ㄹ 거예요",
+      "titleId": "Unit 7: Bentuk Akan -(으)ㄹ 거예요",
+      "descriptionEn": "Talk about plans and predictions.",
+      "descriptionId": "Ceritakan rencana dan perkiraan masa depan.",
+      "guidebookEn": "Use -(으)ㄹ 거예요 to express 'will / going to' in polite Korean.",
+      "guidebookId": "Gunakan -(으)ㄹ 거예요 untuk menyatakan 'akan / berencana'.",
+      "bannerColorHex": "#FFA94D",
+      "lessons": [
+        {
+          "id": "ko_topik1_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Making Plans",
+          "titleId": "Membuat Rencana",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "갈 거예요",
+              "furiganaText": "gal geoyeyo",
+              "romajiText": "gal geoyeyo",
+              "audioText": "갈 거예요",
+              "correctAnswer": "Akan pergi",
+              "options": [
+                "Akan pergi",
+                "Akan bertemu",
+                "Akan belajar",
+                "Akan membeli"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "만날 거예요",
+              "furiganaText": "mannal geoyeyo",
+              "romajiText": "mannal geoyeyo",
+              "audioText": "만날 거예요",
+              "correctAnswer": "Akan bertemu",
+              "options": [
+                "Akan bertemu",
+                "Akan belajar",
+                "Akan membeli",
+                "Akan pergi"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "갈 거예요": "Akan pergi",
+                "만날 거예요": "Akan bertemu",
+                "공부할 거예요": "Akan belajar",
+                "살 거예요": "Akan membeli"
+              }
+            },
+            {
+              "id": "ko_topik1_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Akan belajar':",
+              "promptId": "Pilih kata yang berarti 'Akan belajar':",
+              "japaneseText": "___ (Akan belajar)",
+              "furiganaText": "",
+              "romajiText": "gongbuhal geoyeyo",
+              "audioText": "공부할 거예요",
+              "correctAnswer": "공부할 거예요",
+              "options": [
+                "공부할 거예요",
+                "갈 거예요",
+                "살 거예요",
+                "만날 거예요"
+              ],
+              "hintEn": "Hint: gongbuhal geoyeyo",
+              "hintId": "Petunjuk: gongbuhal geoyeyo"
+            },
+            {
+              "id": "ko_topik1_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Akan membeli hadiah\"",
+              "promptId": "Susun kalimat untuk: \"Akan membeli hadiah\"",
+              "japaneseText": "Akan membeli hadiah",
+              "furiganaText": "",
+              "romajiText": "sal geoyeyo",
+              "audioText": "선물을 살 거예요",
+              "correctAnswer": "선물을 살 거예요",
+              "wordBank": [
+                "선물을",
+                "살",
+                "거예요",
+                "만날 거예요",
+                "공부할 거예요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "살 거예요",
+              "furiganaText": "sal geoyeyo",
+              "romajiText": "sal geoyeyo",
+              "audioText": "살 거예요",
+              "correctAnswer": "Akan membeli",
+              "options": [
+                "Akan membeli",
+                "Akan pergi",
+                "Akan bertemu",
+                "Akan belajar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Future Time Words",
+          "titleId": "Waktu Masa Depan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "다음 주",
+              "furiganaText": "daeum ju",
+              "romajiText": "daeum ju",
+              "audioText": "다음 주",
+              "correctAnswer": "Minggu depan",
+              "options": [
+                "Minggu depan",
+                "Bulan ini",
+                "Tahun depan",
+                "Nanti / Kemudian"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "이번 달",
+              "furiganaText": "ibeon dal",
+              "romajiText": "ibeon dal",
+              "audioText": "이번 달",
+              "correctAnswer": "Bulan ini",
+              "options": [
+                "Bulan ini",
+                "Tahun depan",
+                "Nanti / Kemudian",
+                "Minggu depan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "다음 주": "Minggu depan",
+                "이번 달": "Bulan ini",
+                "내년": "Tahun depan",
+                "나중에": "Nanti / Kemudian"
+              }
+            },
+            {
+              "id": "ko_topik1_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Tahun depan':",
+              "promptId": "Pilih kata yang berarti 'Tahun depan':",
+              "japaneseText": "___ (Tahun depan)",
+              "furiganaText": "",
+              "romajiText": "naenyeon",
+              "audioText": "내년",
+              "correctAnswer": "내년",
+              "options": [
+                "내년",
+                "다음 주",
+                "나중에",
+                "이번 달"
+              ],
+              "hintEn": "Hint: naenyeon",
+              "hintId": "Petunjuk: naenyeon"
+            },
+            {
+              "id": "ko_topik1_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Nanti saya telepon\"",
+              "promptId": "Susun kalimat untuk: \"Nanti saya telepon\"",
+              "japaneseText": "Nanti saya telepon",
+              "furiganaText": "",
+              "romajiText": "najunge",
+              "audioText": "나중에 전화해요",
+              "correctAnswer": "나중에 전화해요",
+              "wordBank": [
+                "나중에",
+                "전화해요",
+                "이번 달",
+                "내년"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "나중에",
+              "furiganaText": "najunge",
+              "romajiText": "najunge",
+              "audioText": "나중에",
+              "correctAnswer": "Nanti / Kemudian",
+              "options": [
+                "Nanti / Kemudian",
+                "Minggu depan",
+                "Bulan ini",
+                "Tahun depan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Promises & Wishes",
+          "titleId": "Janji & Harapan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "약속해요",
+              "furiganaText": "yaksokaeyo",
+              "romajiText": "yaksokaeyo",
+              "audioText": "약속해요",
+              "correctAnswer": "Berjanji",
+              "options": [
+                "Berjanji",
+                "Ingin belajar",
+                "Ingin pergi",
+                "Dengan tekun"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "배우고 싶어요",
+              "furiganaText": "baeugo sipeoyo",
+              "romajiText": "baeugo sipeoyo",
+              "audioText": "배우고 싶어요",
+              "correctAnswer": "Ingin belajar",
+              "options": [
+                "Ingin belajar",
+                "Ingin pergi",
+                "Dengan tekun",
+                "Berjanji"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "약속해요": "Berjanji",
+                "배우고 싶어요": "Ingin belajar",
+                "가고 싶어요": "Ingin pergi",
+                "열심히": "Dengan tekun"
+              }
+            },
+            {
+              "id": "ko_topik1_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Ingin pergi':",
+              "promptId": "Pilih kata yang berarti 'Ingin pergi':",
+              "japaneseText": "___ (Ingin pergi)",
+              "furiganaText": "",
+              "romajiText": "gago sipeoyo",
+              "audioText": "가고 싶어요",
+              "correctAnswer": "가고 싶어요",
+              "options": [
+                "가고 싶어요",
+                "약속해요",
+                "열심히",
+                "배우고 싶어요"
+              ],
+              "hintEn": "Hint: gago sipeoyo",
+              "hintId": "Petunjuk: gago sipeoyo"
+            },
+            {
+              "id": "ko_topik1_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Berlatih dengan tekun\"",
+              "promptId": "Susun kalimat untuk: \"Berlatih dengan tekun\"",
+              "japaneseText": "Berlatih dengan tekun",
+              "furiganaText": "",
+              "romajiText": "yeolsimhi",
+              "audioText": "열심히 연습해요",
+              "correctAnswer": "열심히 연습해요",
+              "wordBank": [
+                "열심히",
+                "연습해요",
+                "배우고 싶어요",
+                "가고 싶어요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "열심히",
+              "furiganaText": "yeolsimhi",
+              "romajiText": "yeolsimhi",
+              "audioText": "열심히",
+              "correctAnswer": "Dengan tekun",
+              "options": [
+                "Dengan tekun",
+                "Berjanji",
+                "Ingin belajar",
+                "Ingin pergi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Phone & Messaging",
+      "titleId": "Unit 8: Telepon & Pesan",
+      "descriptionEn": "Make quick calls and text politely.",
+      "descriptionId": "Bertelepon dan mengirim pesan dengan sopan.",
+      "guidebookEn": "Start phone calls with 여보세요 (yeoboseyo = Hello?).",
+      "guidebookId": "Awali panggilan telepon dengan 여보세요 (Halo?).",
+      "bannerColorHex": "#B388FF",
+      "lessons": [
+        {
+          "id": "ko_topik1_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Phone Calls",
+          "titleId": "Panggilan Telepon",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "여보세요",
+              "furiganaText": "yeoboseyo",
+              "romajiText": "yeoboseyo",
+              "audioText": "여보세요",
+              "correctAnswer": "Halo (telepon)",
+              "options": [
+                "Halo (telepon)",
+                "Menelepon",
+                "Pesan teks / SMS",
+                "Kontak / Nomor HP"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "전화해요",
+              "furiganaText": "jeonhwahaeyo",
+              "romajiText": "jeonhwahaeyo",
+              "audioText": "전화해요",
+              "correctAnswer": "Menelepon",
+              "options": [
+                "Menelepon",
+                "Pesan teks / SMS",
+                "Kontak / Nomor HP",
+                "Halo (telepon)"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "여보세요": "Halo (telepon)",
+                "전화해요": "Menelepon",
+                "문자": "Pesan teks / SMS",
+                "연락처": "Kontak / Nomor HP"
+              }
+            },
+            {
+              "id": "ko_topik1_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Pesan teks / SMS':",
+              "promptId": "Pilih kata yang berarti 'Pesan teks / SMS':",
+              "japaneseText": "___ (Pesan teks / SMS)",
+              "furiganaText": "",
+              "romajiText": "munja",
+              "audioText": "문자",
+              "correctAnswer": "문자",
+              "options": [
+                "문자",
+                "여보세요",
+                "연락처",
+                "전화해요"
+              ],
+              "hintEn": "Hint: munja",
+              "hintId": "Petunjuk: munja"
+            },
+            {
+              "id": "ko_topik1_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Tolong beri tahu kontaknya\"",
+              "promptId": "Susun kalimat untuk: \"Tolong beri tahu kontaknya\"",
+              "japaneseText": "Tolong beri tahu kontaknya",
+              "furiganaText": "",
+              "romajiText": "yeollakcheo",
+              "audioText": "연락처 알려 주세요",
+              "correctAnswer": "연락처 알려 주세요",
+              "wordBank": [
+                "연락처",
+                "알려",
+                "주세요",
+                "전화해요",
+                "문자"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "연락처",
+              "furiganaText": "yeollakcheo",
+              "romajiText": "yeollakcheo",
+              "audioText": "연락처",
+              "correctAnswer": "Kontak / Nomor HP",
+              "options": [
+                "Kontak / Nomor HP",
+                "Halo (telepon)",
+                "Menelepon",
+                "Pesan teks / SMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Digital Words",
+          "titleId": "Kosakata Digital",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "메시지",
+              "furiganaText": "mesiji",
+              "romajiText": "mesiji",
+              "audioText": "메시지",
+              "correctAnswer": "Pesan",
+              "options": [
+                "Pesan",
+                "Email",
+                "Internet",
+                "Kata sandi"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "이메일",
+              "furiganaText": "imeil",
+              "romajiText": "imeil",
+              "audioText": "이메일",
+              "correctAnswer": "Email",
+              "options": [
+                "Email",
+                "Internet",
+                "Kata sandi",
+                "Pesan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "메시지": "Pesan",
+                "이메일": "Email",
+                "인터넷": "Internet",
+                "비밀번호": "Kata sandi"
+              }
+            },
+            {
+              "id": "ko_topik1_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Internet':",
+              "promptId": "Pilih kata yang berarti 'Internet':",
+              "japaneseText": "___ (Internet)",
+              "furiganaText": "",
+              "romajiText": "inteonet",
+              "audioText": "인터넷",
+              "correctAnswer": "인터넷",
+              "options": [
+                "인터넷",
+                "메시지",
+                "비밀번호",
+                "이메일"
+              ],
+              "hintEn": "Hint: inteonet",
+              "hintId": "Petunjuk: inteonet"
+            },
+            {
+              "id": "ko_topik1_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Hati-hati dengan kata sandi\"",
+              "promptId": "Susun kalimat untuk: \"Hati-hati dengan kata sandi\"",
+              "japaneseText": "Hati-hati dengan kata sandi",
+              "furiganaText": "",
+              "romajiText": "bimilbeonho",
+              "audioText": "비밀번호 조심하세요",
+              "correctAnswer": "비밀번호 조심하세요",
+              "wordBank": [
+                "비밀번호",
+                "조심하세요",
+                "이메일",
+                "인터넷"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "비밀번호",
+              "furiganaText": "bimilbeonho",
+              "romajiText": "bimilbeonho",
+              "audioText": "비밀번호",
+              "correctAnswer": "Kata sandi",
+              "options": [
+                "Kata sandi",
+                "Pesan",
+                "Email",
+                "Internet"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Polite Closings",
+          "titleId": "Penutup Sopan",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "잘 지냈어요",
+              "furiganaText": "jal jinaesseoyo",
+              "romajiText": "jal jinaesseoyo",
+              "audioText": "잘 지냈어요",
+              "correctAnswer": "Apa kabar baik?",
+              "options": [
+                "Apa kabar baik?",
+                "Hati-hati di jalan",
+                "Nanti saya hubungi",
+                "Semoga hari menyenangkan"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "조심히 가세요",
+              "furiganaText": "josimhi gaseyo",
+              "romajiText": "josimhi gaseyo",
+              "audioText": "조심히 가세요",
+              "correctAnswer": "Hati-hati di jalan",
+              "options": [
+                "Hati-hati di jalan",
+                "Nanti saya hubungi",
+                "Semoga hari menyenangkan",
+                "Apa kabar baik?"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "잘 지냈어요": "Apa kabar baik?",
+                "조심히 가세요": "Hati-hati di jalan",
+                "연락할게요": "Nanti saya hubungi",
+                "좋은 하루": "Semoga hari menyenangkan"
+              }
+            },
+            {
+              "id": "ko_topik1_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Nanti saya hubungi':",
+              "promptId": "Pilih kata yang berarti 'Nanti saya hubungi':",
+              "japaneseText": "___ (Nanti saya hubungi)",
+              "furiganaText": "",
+              "romajiText": "yeollakhalgeyo",
+              "audioText": "연락할게요",
+              "correctAnswer": "연락할게요",
+              "options": [
+                "연락할게요",
+                "잘 지냈어요",
+                "좋은 하루",
+                "조심히 가세요"
+              ],
+              "hintEn": "Hint: yeollakhalgeyo",
+              "hintId": "Petunjuk: yeollakhalgeyo"
+            },
+            {
+              "id": "ko_topik1_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Semoga harimu menyenangkan\"",
+              "promptId": "Susun kalimat untuk: \"Semoga harimu menyenangkan\"",
+              "japaneseText": "Semoga harimu menyenangkan",
+              "furiganaText": "",
+              "romajiText": "joeun haru",
+              "audioText": "좋은 하루 보내세요",
+              "correctAnswer": "좋은 하루 보내세요",
+              "wordBank": [
+                "좋은",
+                "하루",
+                "보내세요",
+                "조심히 가세요",
+                "연락할게요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "좋은 하루",
+              "furiganaText": "joeun haru",
+              "romajiText": "joeun haru",
+              "audioText": "좋은 하루",
+              "correctAnswer": "Semoga hari menyenangkan",
+              "options": [
+                "Semoga hari menyenangkan",
+                "Apa kabar baik?",
+                "Hati-hati di jalan",
+                "Nanti saya hubungi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko_topik1_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Appointments & Time",
+      "titleId": "Unit 9: Janji & Jam",
+      "descriptionEn": "Ask for and tell exact clock times.",
+      "descriptionId": "Tanyakan dan sebutkan jam dengan tepat.",
+      "guidebookEn": "Hours use Native Korean (한 시, 두 시); minutes use Sino-Korean (십 분, 삼십 분).",
+      "guidebookId": "Jam pakai Korea Asli; menit pakai Sino-Korea.",
+      "bannerColorHex": "#6C7BFF",
+      "lessons": [
+        {
+          "id": "ko_topik1_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Telling Time",
+          "titleId": "Menyebutkan Jam",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "몇 시예요",
+              "furiganaText": "myeot siyeyo",
+              "romajiText": "myeot siyeyo",
+              "audioText": "몇 시예요",
+              "correctAnswer": "Jam berapa sekarang?",
+              "options": [
+                "Jam berapa sekarang?",
+                "Setengah (30 menit)",
+                "Pagi / AM",
+                "Siang/Sore / PM"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "반",
+              "furiganaText": "ban",
+              "romajiText": "ban",
+              "audioText": "반",
+              "correctAnswer": "Setengah (30 menit)",
+              "options": [
+                "Setengah (30 menit)",
+                "Pagi / AM",
+                "Siang/Sore / PM",
+                "Jam berapa sekarang?"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "몇 시예요": "Jam berapa sekarang?",
+                "반": "Setengah (30 menit)",
+                "오전": "Pagi / AM",
+                "오후": "Siang/Sore / PM"
+              }
+            },
+            {
+              "id": "ko_topik1_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Pagi / AM':",
+              "promptId": "Pilih kata yang berarti 'Pagi / AM':",
+              "japaneseText": "___ (Pagi / AM)",
+              "furiganaText": "",
+              "romajiText": "ojeon",
+              "audioText": "오전",
+              "correctAnswer": "오전",
+              "options": [
+                "오전",
+                "몇 시예요",
+                "오후",
+                "반"
+              ],
+              "hintEn": "Hint: ojeon",
+              "hintId": "Petunjuk: ojeon"
+            },
+            {
+              "id": "ko_topik1_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Jam tiga sore\"",
+              "promptId": "Susun kalimat untuk: \"Jam tiga sore\"",
+              "japaneseText": "Jam tiga sore",
+              "furiganaText": "",
+              "romajiText": "ohu",
+              "audioText": "오후 세 시",
+              "correctAnswer": "오후 세 시",
+              "wordBank": [
+                "오후",
+                "세",
+                "시",
+                "반",
+                "오전"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "오후",
+              "furiganaText": "ohu",
+              "romajiText": "ohu",
+              "audioText": "오후",
+              "correctAnswer": "Siang/Sore / PM",
+              "options": [
+                "Siang/Sore / PM",
+                "Jam berapa sekarang?",
+                "Setengah (30 menit)",
+                "Pagi / AM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Making Appointments",
+          "titleId": "Membuat Janji",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "ko_topik1_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "시간 있어요",
+              "furiganaText": "sigan isseoyo",
+              "romajiText": "sigan isseoyo",
+              "audioText": "시간 있어요",
+              "correctAnswer": "Apakah ada waktu?",
+              "options": [
+                "Apakah ada waktu?",
+                "Ayo bertemu",
+                "Terlambat",
+                "Lebih awal"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "만나자",
+              "furiganaText": "mannaja",
+              "romajiText": "mannaja",
+              "audioText": "만나자",
+              "correctAnswer": "Ayo bertemu",
+              "options": [
+                "Ayo bertemu",
+                "Terlambat",
+                "Lebih awal",
+                "Apakah ada waktu?"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "시간 있어요": "Apakah ada waktu?",
+                "만나자": "Ayo bertemu",
+                "늦었어요": "Terlambat",
+                "일찍": "Lebih awal"
+              }
+            },
+            {
+              "id": "ko_topik1_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Terlambat':",
+              "promptId": "Pilih kata yang berarti 'Terlambat':",
+              "japaneseText": "___ (Terlambat)",
+              "furiganaText": "",
+              "romajiText": "neujeosseoyo",
+              "audioText": "늦었어요",
+              "correctAnswer": "늦었어요",
+              "options": [
+                "늦었어요",
+                "시간 있어요",
+                "일찍",
+                "만나자"
+              ],
+              "hintEn": "Hint: neujeosseoyo",
+              "hintId": "Petunjuk: neujeosseoyo"
+            },
+            {
+              "id": "ko_topik1_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Tiba lebih awal\"",
+              "promptId": "Susun kalimat untuk: \"Tiba lebih awal\"",
+              "japaneseText": "Tiba lebih awal",
+              "furiganaText": "",
+              "romajiText": "iljjik",
+              "audioText": "일찍 도착했어요",
+              "correctAnswer": "일찍 도착했어요",
+              "wordBank": [
+                "일찍",
+                "도착했어요",
+                "만나자",
+                "늦었어요"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "일찍",
+              "furiganaText": "iljjik",
+              "romajiText": "iljjik",
+              "audioText": "일찍",
+              "correctAnswer": "Lebih awal",
+              "options": [
+                "Lebih awal",
+                "Apakah ada waktu?",
+                "Ayo bertemu",
+                "Terlambat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ko_topik1_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "Frequency Words",
+          "titleId": "Kata Frekuensi",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "ko_topik1_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "항상",
+              "furiganaText": "hangsang",
+              "romajiText": "hangsang",
+              "audioText": "항상",
+              "correctAnswer": "Selalu",
+              "options": [
+                "Selalu",
+                "Sering",
+                "Kadang-kadang",
+                "Setiap hari"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this Korean expression mean?",
+              "promptId": "Apa arti ungkapan Korea ini?",
+              "japaneseText": "자주",
+              "furiganaText": "jaju",
+              "romajiText": "jaju",
+              "audioText": "자주",
+              "correctAnswer": "Sering",
+              "options": [
+                "Sering",
+                "Kadang-kadang",
+                "Setiap hari",
+                "Selalu"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each Korean word with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap kata Korea dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "항상": "Selalu",
+                "자주": "Sering",
+                "가끔": "Kadang-kadang",
+                "매일": "Setiap hari"
+              }
+            },
+            {
+              "id": "ko_topik1_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Kadang-kadang':",
+              "promptId": "Pilih kata yang berarti 'Kadang-kadang':",
+              "japaneseText": "___ (Kadang-kadang)",
+              "furiganaText": "",
+              "romajiText": "gakkeum",
+              "audioText": "가끔",
+              "correctAnswer": "가끔",
+              "options": [
+                "가끔",
+                "항상",
+                "매일",
+                "자주"
+              ],
+              "hintEn": "Hint: gakkeum",
+              "hintId": "Petunjuk: gakkeum"
+            },
+            {
+              "id": "ko_topik1_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Setiap hari belajar sedikit\"",
+              "promptId": "Susun kalimat untuk: \"Setiap hari belajar sedikit\"",
+              "japaneseText": "Setiap hari belajar sedikit",
+              "furiganaText": "",
+              "romajiText": "maeil",
+              "audioText": "매일 조금씩 공부해요",
+              "correctAnswer": "매일 조금씩 공부해요",
+              "wordBank": [
+                "매일",
+                "조금씩",
+                "공부해요",
+                "자주",
+                "가끔"
+              ]
+            },
+            {
+              "id": "ko_topik1_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "매일",
+              "furiganaText": "maeil",
+              "romajiText": "maeil",
+              "audioText": "매일",
+              "correctAnswer": "Setiap hari",
+              "options": [
+                "Setiap hari",
+                "Selalu",
+                "Sering",
+                "Kadang-kadang"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -17,6 +17,8 @@ object FuwariRoutes {
     const val BUNPOU = "bunpou"
     const val MINI_MOSHI = "mini_moshi"
     const val DICTIONARY = "dictionary"
+    const val CONJUGATION = "conjugation"
+    const val KEIGO_LAB = "keigo_lab"
     const val COURSE_CATALOG = "course_catalog"
     const val DOJO_SHOP = "dojo_shop"
     const val LESSON = "lesson/{lessonId}?refill={refill}"

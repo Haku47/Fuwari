@@ -89,9 +89,9 @@ Rencana pengembangan bertahap **Fuwari** dari **v1.0.1** hingga **v1.0.9** (fase
 - [x] **Pencarian Multi-Input:** Dukungan pencarian gabungan menggunakan Kanji, Kana, Romaji, arti (EN/ID), jumlah goresan, dan radikal.
 
 ### v1.6.0 — Latihan Konjugasi Kata Kerja, Kata Sifat & Keigo Lab
-- [ ] **Drill Konjugasi Interaktif:** Latihan khusus perubahan bentuk kata kerja (*Masu*, *Te*, *Ta*, *Nai*, *Potensial*, *Pasif*, *Kausatif*, *Volitional*, *Kondisional*) dan kata sifat (*i* & *na*) dengan umpan balik pola perubahan secara instan.
-- [ ] **Keigo Lab (*Sonkeigo*, *Kenjougo*, *Teineigo*):** Modul perbandingan bahasa sopan, hormat, dan merendah untuk konteks dunia kerja Jepang (mendukung jalur N3–N1 dan SSW).
-- [ ] **Mode Cepat *Time Attack* Konjugasi:** Sesi latihan singkat 60 detik untuk membangun refleks konjugasi sehari-hari.
+- [x] **Drill Konjugasi Interaktif:** `JapaneseConjugationEngine` & `ConjugationDrillScreen` untuk 9 bentuk (*Masu, Te, Ta, Nai, Potensial, Pasif, Kausatif, Volitional, Kondisional*) pada *Ichidan, Godan, Irregular*, dan kata sifat *i/na* dengan umpan balik aturan instan.
+- [x] **Keigo Lab (*Sonkeigo*, *Kenjougo*, *Teineigo*):** `KeigoLabScreen` & `keigo_lab_pack.json` dengan contoh kalimat dunia kerja, audio, & simpan ke *Custom Deck*.
+- [x] **Mode Cepat *Time Attack* Konjugasi:** Saklar latihan 60 detik (beserta opsi *Calm Untimed Mode*).
 
 ### v1.7.0 — Skenario Percakapan & Shadowing Interaktif
 - [ ] **Roleplay Dialog Situasional (Offline):** Percakapan interaktif sehari-hari (*Konbini*, stasiun kereta, rumah sakit, kantor pos, apartemen, tempat kerja) dengan cabang respons pilihan ganda.

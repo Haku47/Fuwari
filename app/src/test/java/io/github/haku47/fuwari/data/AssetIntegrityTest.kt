@@ -3,6 +3,7 @@ package io.github.haku47.fuwari.data
 import io.github.haku47.fuwari.data.model.BunpouPackDto
 import io.github.haku47.fuwari.data.model.CurriculumPackDto
 import io.github.haku47.fuwari.data.model.DictionaryPackDto
+import io.github.haku47.fuwari.data.model.KeigoLabPackDto
 import io.github.haku47.fuwari.data.model.JftSswPackDto
 import io.github.haku47.fuwari.data.model.KanjiDto
 import io.github.haku47.fuwari.data.model.StoryPackDto
@@ -155,7 +156,7 @@ class AssetIntegrityTest {
             assertTrue(file.exists(), "Missing ${file.name}")
             val pack = json.decodeFromString<CurriculumPackDto>(file.readText())
             assertEquals(track.uppercase(), pack.jlptLevel)
-            assertTrue(pack.units.size >= 6, "${file.name} should have at least 6 units")
+            assertTrue(pack.units.size >= 9, "${file.name} should have at least 9 units")
             pack.units.forEach { u ->
                 assertTrue(seenIds.add(u.id), "Duplicate unit id: ${u.id}")
                 assertTrue(u.lessons.size >= 3, "Unit ${u.id} should have at least 3 lessons")
@@ -196,6 +197,17 @@ class AssetIntegrityTest {
             assertTrue(seenIds.add(e.id), "Duplicate dictionary id: ${e.id}")
             assertTrue(e.word.isNotBlank(), "Blank dictionary word for ${e.id}")
             assertTrue(e.meaningEn.isNotBlank() || e.meaningId.isNotBlank(), "Missing meaning for ${e.id}")
+        }
+    }
+
+    @Test
+    fun keigoLabPackParsesCleanly() {
+        val file = File(assetsDir(), "jft_ssw/keigo_lab_pack.json")
+        assertTrue(file.exists(), "Missing keigo_lab_pack.json")
+        val pack = json.decodeFromString<KeigoLabPackDto>(file.readText())
+        assertTrue(pack.entries.size >= 10, "Expected at least 10 Keigo entries, got ${pack.entries.size}")
+        pack.entries.forEach { e ->
+            assertTrue(e.teineigo.isNotBlank() && e.sonkeigo.isNotBlank() && e.kenjougo.isNotBlank())
         }
     }
 }

@@ -28,11 +28,14 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -67,6 +70,7 @@ import io.github.haku47.fuwari.ui.screens.dictionary.DictionaryScreen
 import io.github.haku47.fuwari.ui.screens.dictionary.DictionaryViewModel
 import io.github.haku47.fuwari.ui.screens.jft.JftSswScreen
 import io.github.haku47.fuwari.ui.screens.jft.JftSswViewModel
+import io.github.haku47.fuwari.ui.screens.jft.KeigoLabScreen
 import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardScreen
 import io.github.haku47.fuwari.ui.screens.leaderboard.LeaderboardViewModel
 import io.github.haku47.fuwari.ui.screens.lesson.LessonScreen
@@ -75,6 +79,7 @@ import io.github.haku47.fuwari.ui.screens.path.CourseCatalogFullScreenDialog
 import io.github.haku47.fuwari.ui.screens.path.DojoShopDialog
 import io.github.haku47.fuwari.ui.screens.path.LearningPathScreen
 import io.github.haku47.fuwari.ui.screens.path.LearningPathViewModel
+import io.github.haku47.fuwari.ui.screens.practice.ConjugationDrillScreen
 import io.github.haku47.fuwari.ui.screens.practice.MiniMoshiScreen
 import io.github.haku47.fuwari.ui.screens.practice.MiniMoshiViewModel
 import io.github.haku47.fuwari.ui.screens.practice.PracticeScreen
@@ -519,7 +524,9 @@ fun FuwariNavGraph(
                     onOpenStories = { navController.navigate(FuwariRoutes.STORIES) },
                     onOpenBunpou = { navController.navigate(FuwariRoutes.BUNPOU) },
                     onOpenMiniMoshi = { navController.navigate(FuwariRoutes.MINI_MOSHI) },
-                    onOpenDictionary = { navController.navigate(FuwariRoutes.DICTIONARY) }
+                    onOpenDictionary = { navController.navigate(FuwariRoutes.DICTIONARY) },
+                    onOpenConjugation = { navController.navigate(FuwariRoutes.CONJUGATION) },
+                    onOpenKeigoLab = { navController.navigate(FuwariRoutes.KEIGO_LAB) }
                 )
             }
 
@@ -684,6 +691,38 @@ fun FuwariNavGraph(
                     onSpeak = dictionaryViewModel::speak,
                     onSaveToDeck = dictionaryViewModel::saveToDeck,
                     onClearMessage = dictionaryViewModel::clearMessage,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+
+            composable(FuwariRoutes.CONJUGATION) {
+                ConjugationDrillScreen(
+                    isIndonesian = pathState.isIndonesian,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+
+            composable(FuwariRoutes.KEIGO_LAB) {
+                var keigoEntries by remember { mutableStateOf<List<io.github.haku47.fuwari.data.model.KeigoLabEntryDto>>(emptyList()) }
+                val scope = rememberCoroutineScope()
+                val practiceState by practiceViewModel.uiState.collectAsStateWithLifecycle()
+                LaunchedEffect(Unit) {
+                    keigoEntries = runCatching { container.keigoLabRepository.loadEntries() }.getOrDefault(emptyList())
+                }
+                KeigoLabScreen(
+                    entries = keigoEntries,
+                    isIndonesian = pathState.isIndonesian,
+                    deafFriendlyMode = practiceState.deafFriendlyMode,
+                    onSpeak = { text -> container.offlineAudioPlayer.playOrSpeak(null, text) },
+                    onSaveToDeck = { entry ->
+                        scope.launch {
+                            container.customDeckRepository.quickSaveKanjiCard(
+                                front = "${entry.baseVerb} (${entry.sonkeigo})",
+                                reading = entry.kenjougo,
+                                back = if (pathState.isIndonesian) entry.meaningId else entry.meaningEn
+                            )
+                        }
+                    },
                     onBack = { navController.popBackStack() }
                 )
             }

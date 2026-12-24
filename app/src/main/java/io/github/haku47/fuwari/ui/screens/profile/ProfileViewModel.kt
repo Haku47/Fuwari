@@ -208,19 +208,19 @@ class ProfileViewModel(
                 "N1" to ("n1_" to 27)
             )
             LearningCourse.ENGLISH -> mapOf(
-                "EN_A1" to ("en_a1_" to 18),
-                "EN_A2" to ("en_a2_" to 18),
-                "EN_B1" to ("en_b1_" to 18)
+                "EN_A1" to ("en_a1_" to 27),
+                "EN_A2" to ("en_a2_" to 27),
+                "EN_B1" to ("en_b1_" to 27)
             )
             LearningCourse.JAVANESE -> mapOf(
-                "JV_NGOKO" to ("jv_ng_" to 18),
-                "JV_KRAMA" to ("jv_kr_" to 18),
-                "JV_AKSARA" to ("jv_ak_" to 18)
+                "JV_NGOKO" to ("jv_ng_" to 27),
+                "JV_KRAMA" to ("jv_kr_" to 27),
+                "JV_AKSARA" to ("jv_ak_" to 27)
             )
             LearningCourse.KOREAN -> mapOf(
-                "KO_HANGUL" to ("ko_hangul_" to 18),
-                "KO_TOPIK1" to ("ko_topik1_" to 18),
-                "KO_TOPIK2" to ("ko_topik2_" to 18)
+                "KO_HANGUL" to ("ko_hangul_" to 27),
+                "KO_TOPIK1" to ("ko_topik1_" to 27),
+                "KO_TOPIK2" to ("ko_topik2_" to 27)
             )
         }
         return totals.mapValues { (_, pair) ->

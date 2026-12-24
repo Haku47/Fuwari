@@ -2274,6 +2274,1137 @@
           ]
         }
       ]
+    },
+    {
+      "id": "en_a1_u7",
+      "orderIndex": 7,
+      "titleEn": "Unit 7: Weather & Seasons",
+      "titleId": "Unit 7: Cuaca & Musim",
+      "descriptionEn": "Describe sunny, rainy, and windy days.",
+      "descriptionId": "Jelaskan hari cerah, hujan, dan berangin.",
+      "guidebookEn": "Use 'It is + weather adjective' (It is sunny, It is raining).",
+      "guidebookId": "Gunakan 'It is + kata sifat cuaca'.",
+      "bannerColorHex": "#38BDF8",
+      "lessons": [
+        {
+          "id": "en_a1_u7_l1",
+          "orderIndex": 1,
+          "titleEn": "Daily Weather",
+          "titleId": "Cuaca Harian",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u7_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sunny",
+              "furiganaText": "/ˈsʌni/",
+              "romajiText": "/ˈsʌni/",
+              "audioText": "Sunny",
+              "correctAnswer": "Cerah",
+              "options": [
+                "Cerah",
+                "Hujan",
+                "Berawan",
+                "Berangin"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Rainy",
+              "furiganaText": "/ˈreɪni/",
+              "romajiText": "/ˈreɪni/",
+              "audioText": "Rainy",
+              "correctAnswer": "Hujan",
+              "options": [
+                "Hujan",
+                "Berawan",
+                "Berangin",
+                "Cerah"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Sunny": "Cerah",
+                "Rainy": "Hujan",
+                "Cloudy": "Berawan",
+                "Windy": "Berangin"
+              }
+            },
+            {
+              "id": "en_a1_u7_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Berawan':",
+              "promptId": "Pilih kata yang berarti 'Berawan':",
+              "japaneseText": "___ (Berawan)",
+              "furiganaText": "",
+              "romajiText": "/ˈklaʊdi/",
+              "audioText": "Cloudy",
+              "correctAnswer": "Cloudy",
+              "options": [
+                "Cloudy",
+                "Sunny",
+                "Windy",
+                "Rainy"
+              ],
+              "hintEn": "Hint: /ˈklaʊdi/",
+              "hintId": "Petunjuk: /ˈklaʊdi/"
+            },
+            {
+              "id": "en_a1_u7_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Hari ini berangin\"",
+              "promptId": "Susun kalimat untuk: \"Hari ini berangin\"",
+              "japaneseText": "Hari ini berangin",
+              "furiganaText": "",
+              "romajiText": "/ˈwɪndi/",
+              "audioText": "It is windy today",
+              "correctAnswer": "It is windy today",
+              "wordBank": [
+                "It",
+                "is",
+                "windy",
+                "today",
+                "Rainy",
+                "Cloudy"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Windy",
+              "furiganaText": "/ˈwɪndi/",
+              "romajiText": "/ˈwɪndi/",
+              "audioText": "Windy",
+              "correctAnswer": "Berangin",
+              "options": [
+                "Berangin",
+                "Cerah",
+                "Hujan",
+                "Berawan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u7_l2",
+          "orderIndex": 2,
+          "titleEn": "Temperatures",
+          "titleId": "Suhu Udara",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u7_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Hot",
+              "furiganaText": "/hɒt/",
+              "romajiText": "/hɒt/",
+              "audioText": "Hot",
+              "correctAnswer": "Panas",
+              "options": [
+                "Panas",
+                "Dingin",
+                "Hangat",
+                "Sejuk"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Cold",
+              "furiganaText": "/koʊld/",
+              "romajiText": "/koʊld/",
+              "audioText": "Cold",
+              "correctAnswer": "Dingin",
+              "options": [
+                "Dingin",
+                "Hangat",
+                "Sejuk",
+                "Panas"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Hot": "Panas",
+                "Cold": "Dingin",
+                "Warm": "Hangat",
+                "Cool": "Sejuk"
+              }
+            },
+            {
+              "id": "en_a1_u7_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Hangat':",
+              "promptId": "Pilih kata yang berarti 'Hangat':",
+              "japaneseText": "___ (Hangat)",
+              "furiganaText": "",
+              "romajiText": "/wɔːrm/",
+              "audioText": "Warm",
+              "correctAnswer": "Warm",
+              "options": [
+                "Warm",
+                "Hot",
+                "Cool",
+                "Cold"
+              ],
+              "hintEn": "Hint: /wɔːrm/",
+              "hintId": "Petunjuk: /wɔːrm/"
+            },
+            {
+              "id": "en_a1_u7_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Paginya terasa sejuk\"",
+              "promptId": "Susun kalimat untuk: \"Paginya terasa sejuk\"",
+              "japaneseText": "Paginya terasa sejuk",
+              "furiganaText": "",
+              "romajiText": "/kuːl/",
+              "audioText": "Morning feels cool",
+              "correctAnswer": "Morning feels cool",
+              "wordBank": [
+                "Morning",
+                "feels",
+                "cool",
+                "Cold",
+                "Warm"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Cool",
+              "furiganaText": "/kuːl/",
+              "romajiText": "/kuːl/",
+              "audioText": "Cool",
+              "correctAnswer": "Sejuk",
+              "options": [
+                "Sejuk",
+                "Panas",
+                "Dingin",
+                "Hangat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u7_l3",
+          "orderIndex": 3,
+          "titleEn": "Clothing for Weather",
+          "titleId": "Pakaian Sesuai Cuaca",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a1_u7_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Umbrella",
+              "furiganaText": "/ʌmˈbrelə/",
+              "romajiText": "/ʌmˈbrelə/",
+              "audioText": "Umbrella",
+              "correctAnswer": "Payung",
+              "options": [
+                "Payung",
+                "Jaket",
+                "Kacamata hitam",
+                "Topi"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Jacket",
+              "furiganaText": "/ˈdʒækɪt/",
+              "romajiText": "/ˈdʒækɪt/",
+              "audioText": "Jacket",
+              "correctAnswer": "Jaket",
+              "options": [
+                "Jaket",
+                "Kacamata hitam",
+                "Topi",
+                "Payung"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Umbrella": "Payung",
+                "Jacket": "Jaket",
+                "Sunglasses": "Kacamata hitam",
+                "Hat": "Topi"
+              }
+            },
+            {
+              "id": "en_a1_u7_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Kacamata hitam':",
+              "promptId": "Pilih kata yang berarti 'Kacamata hitam':",
+              "japaneseText": "___ (Kacamata hitam)",
+              "furiganaText": "",
+              "romajiText": "/ˈsʌnɡlæsɪz/",
+              "audioText": "Sunglasses",
+              "correctAnswer": "Sunglasses",
+              "options": [
+                "Sunglasses",
+                "Umbrella",
+                "Hat",
+                "Jacket"
+              ],
+              "hintEn": "Hint: /ˈsʌnɡlæsɪz/",
+              "hintId": "Petunjuk: /ˈsʌnɡlæsɪz/"
+            },
+            {
+              "id": "en_a1_u7_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Topi ini bagus\"",
+              "promptId": "Susun kalimat untuk: \"Topi ini bagus\"",
+              "japaneseText": "Topi ini bagus",
+              "furiganaText": "",
+              "romajiText": "/hæt/",
+              "audioText": "This hat is nice",
+              "correctAnswer": "This hat is nice",
+              "wordBank": [
+                "This",
+                "hat",
+                "is",
+                "nice",
+                "Jacket",
+                "Sunglasses"
+              ]
+            },
+            {
+              "id": "en_a1_u7_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Hat",
+              "furiganaText": "/hæt/",
+              "romajiText": "/hæt/",
+              "audioText": "Hat",
+              "correctAnswer": "Topi",
+              "options": [
+                "Topi",
+                "Payung",
+                "Jaket",
+                "Kacamata hitam"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_a1_u8",
+      "orderIndex": 8,
+      "titleEn": "Unit 8: Hobbies & Free Time",
+      "titleId": "Unit 8: Hobi & Waktu Luang",
+      "descriptionEn": "Talk about music, reading, and sports.",
+      "descriptionId": "Ceritakan musik, membaca, dan olahraga.",
+      "guidebookEn": "Use 'I like + verb-ing' (I like reading, I like cooking).",
+      "guidebookId": "Gunakan 'I like + V-ing' untuk menyatakan hobi.",
+      "bannerColorHex": "#F472B6",
+      "lessons": [
+        {
+          "id": "en_a1_u8_l1",
+          "orderIndex": 1,
+          "titleEn": "Indoor Hobbies",
+          "titleId": "Hobi Dalam Ruangan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u8_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Reading",
+              "furiganaText": "/ˈriːdɪŋ/",
+              "romajiText": "/ˈriːdɪŋ/",
+              "audioText": "Reading",
+              "correctAnswer": "Membaca",
+              "options": [
+                "Membaca",
+                "Memasak",
+                "Menggambar",
+                "Mendengarkan musik"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Cooking",
+              "furiganaText": "/ˈkʊkɪŋ/",
+              "romajiText": "/ˈkʊkɪŋ/",
+              "audioText": "Cooking",
+              "correctAnswer": "Memasak",
+              "options": [
+                "Memasak",
+                "Menggambar",
+                "Mendengarkan musik",
+                "Membaca"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Reading": "Membaca",
+                "Cooking": "Memasak",
+                "Drawing": "Menggambar",
+                "Listening to music": "Mendengarkan musik"
+              }
+            },
+            {
+              "id": "en_a1_u8_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Menggambar':",
+              "promptId": "Pilih kata yang berarti 'Menggambar':",
+              "japaneseText": "___ (Menggambar)",
+              "furiganaText": "",
+              "romajiText": "/ˈdrɔːɪŋ/",
+              "audioText": "Drawing",
+              "correctAnswer": "Drawing",
+              "options": [
+                "Drawing",
+                "Reading",
+                "Listening to music",
+                "Cooking"
+              ],
+              "hintEn": "Hint: /ˈdrɔːɪŋ/",
+              "hintId": "Petunjuk: /ˈdrɔːɪŋ/"
+            },
+            {
+              "id": "en_a1_u8_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Saya mendengarkan musik\"",
+              "promptId": "Susun kalimat untuk: \"Saya mendengarkan musik\"",
+              "japaneseText": "Saya mendengarkan musik",
+              "furiganaText": "",
+              "romajiText": "/ˈlɪsnɪŋ/",
+              "audioText": "I listen to music",
+              "correctAnswer": "I listen to music",
+              "wordBank": [
+                "I",
+                "listen",
+                "to",
+                "music",
+                "Cooking",
+                "Drawing"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Listening to music",
+              "furiganaText": "/ˈlɪsnɪŋ/",
+              "romajiText": "/ˈlɪsnɪŋ/",
+              "audioText": "Listening to music",
+              "correctAnswer": "Mendengarkan musik",
+              "options": [
+                "Mendengarkan musik",
+                "Membaca",
+                "Memasak",
+                "Menggambar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u8_l2",
+          "orderIndex": 2,
+          "titleEn": "Outdoor Sports",
+          "titleId": "Olahraga Luar Ruangan",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u8_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Running",
+              "furiganaText": "/ˈrʌnɪŋ/",
+              "romajiText": "/ˈrʌnɪŋ/",
+              "audioText": "Running",
+              "correctAnswer": "Berlari",
+              "options": [
+                "Berlari",
+                "Berenang",
+                "Bersepeda",
+                "Sepak bola"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Swimming",
+              "furiganaText": "/ˈswɪmɪŋ/",
+              "romajiText": "/ˈswɪmɪŋ/",
+              "audioText": "Swimming",
+              "correctAnswer": "Berenang",
+              "options": [
+                "Berenang",
+                "Bersepeda",
+                "Sepak bola",
+                "Berlari"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Running": "Berlari",
+                "Swimming": "Berenang",
+                "Cycling": "Bersepeda",
+                "Football": "Sepak bola"
+              }
+            },
+            {
+              "id": "en_a1_u8_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Bersepeda':",
+              "promptId": "Pilih kata yang berarti 'Bersepeda':",
+              "japaneseText": "___ (Bersepeda)",
+              "furiganaText": "",
+              "romajiText": "/ˈsaɪklɪŋ/",
+              "audioText": "Cycling",
+              "correctAnswer": "Cycling",
+              "options": [
+                "Cycling",
+                "Running",
+                "Football",
+                "Swimming"
+              ],
+              "hintEn": "Hint: /ˈsaɪklɪŋ/",
+              "hintId": "Petunjuk: /ˈsaɪklɪŋ/"
+            },
+            {
+              "id": "en_a1_u8_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Mereka bermain sepak bola\"",
+              "promptId": "Susun kalimat untuk: \"Mereka bermain sepak bola\"",
+              "japaneseText": "Mereka bermain sepak bola",
+              "furiganaText": "",
+              "romajiText": "/ˈfʊtbɔːl/",
+              "audioText": "They play football",
+              "correctAnswer": "They play football",
+              "wordBank": [
+                "They",
+                "play",
+                "football",
+                "Swimming",
+                "Cycling"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Football",
+              "furiganaText": "/ˈfʊtbɔːl/",
+              "romajiText": "/ˈfʊtbɔːl/",
+              "audioText": "Football",
+              "correctAnswer": "Sepak bola",
+              "options": [
+                "Sepak bola",
+                "Berlari",
+                "Berenang",
+                "Bersepeda"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u8_l3",
+          "orderIndex": 3,
+          "titleEn": "Weekend Fun",
+          "titleId": "Akhir Pekan Seru",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a1_u8_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Movie",
+              "furiganaText": "/ˈmuːvi/",
+              "romajiText": "/ˈmuːvi/",
+              "audioText": "Movie",
+              "correctAnswer": "Film",
+              "options": [
+                "Film",
+                "Piknik",
+                "Kamera",
+                "Istirahat"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Picnic",
+              "furiganaText": "/ˈpɪknɪk/",
+              "romajiText": "/ˈpɪknɪk/",
+              "audioText": "Picnic",
+              "correctAnswer": "Piknik",
+              "options": [
+                "Piknik",
+                "Kamera",
+                "Istirahat",
+                "Film"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Movie": "Film",
+                "Picnic": "Piknik",
+                "Camera": "Kamera",
+                "Rest": "Istirahat"
+              }
+            },
+            {
+              "id": "en_a1_u8_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Kamera':",
+              "promptId": "Pilih kata yang berarti 'Kamera':",
+              "japaneseText": "___ (Kamera)",
+              "furiganaText": "",
+              "romajiText": "/ˈkæmrə/",
+              "audioText": "Camera",
+              "correctAnswer": "Camera",
+              "options": [
+                "Camera",
+                "Movie",
+                "Rest",
+                "Picnic"
+              ],
+              "hintEn": "Hint: /ˈkæmrə/",
+              "hintId": "Petunjuk: /ˈkæmrə/"
+            },
+            {
+              "id": "en_a1_u8_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Saya perlu istirahat\"",
+              "promptId": "Susun kalimat untuk: \"Saya perlu istirahat\"",
+              "japaneseText": "Saya perlu istirahat",
+              "furiganaText": "",
+              "romajiText": "/rest/",
+              "audioText": "I need rest",
+              "correctAnswer": "I need rest",
+              "wordBank": [
+                "I",
+                "need",
+                "rest",
+                "Picnic",
+                "Camera"
+              ]
+            },
+            {
+              "id": "en_a1_u8_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Rest",
+              "furiganaText": "/rest/",
+              "romajiText": "/rest/",
+              "audioText": "Rest",
+              "correctAnswer": "Istirahat",
+              "options": [
+                "Istirahat",
+                "Film",
+                "Piknik",
+                "Kamera"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_a1_u9",
+      "orderIndex": 9,
+      "titleEn": "Unit 9: Health & Body",
+      "titleId": "Unit 9: Kesehatan & Tubuh",
+      "descriptionEn": "Describe simple aches and healthy habits.",
+      "descriptionId": "Sebutkan keluhan ringan dan kebiasaan sehat.",
+      "guidebookEn": "Use 'I have a + symptom' (I have a headache / fever).",
+      "guidebookId": "Gunakan 'I have a + keluhan' untuk gejala sakit.",
+      "bannerColorHex": "#2EC4B6",
+      "lessons": [
+        {
+          "id": "en_a1_u9_l1",
+          "orderIndex": 1,
+          "titleEn": "Common Symptoms",
+          "titleId": "Keluhan Umum",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u9_l1_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Headache",
+              "furiganaText": "/ˈhedeɪk/",
+              "romajiText": "/ˈhedeɪk/",
+              "audioText": "Headache",
+              "correctAnswer": "Sakit kepala",
+              "options": [
+                "Sakit kepala",
+                "Demam",
+                "Batuk",
+                "Lelah"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l1_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Fever",
+              "furiganaText": "/ˈfiːvər/",
+              "romajiText": "/ˈfiːvər/",
+              "audioText": "Fever",
+              "correctAnswer": "Demam",
+              "options": [
+                "Demam",
+                "Batuk",
+                "Lelah",
+                "Sakit kepala"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l1_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Headache": "Sakit kepala",
+                "Fever": "Demam",
+                "Cough": "Batuk",
+                "Tired": "Lelah"
+              }
+            },
+            {
+              "id": "en_a1_u9_l1_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Batuk':",
+              "promptId": "Pilih kata yang berarti 'Batuk':",
+              "japaneseText": "___ (Batuk)",
+              "furiganaText": "",
+              "romajiText": "/kɒf/",
+              "audioText": "Cough",
+              "correctAnswer": "Cough",
+              "options": [
+                "Cough",
+                "Headache",
+                "Tired",
+                "Fever"
+              ],
+              "hintEn": "Hint: /kɒf/",
+              "hintId": "Petunjuk: /kɒf/"
+            },
+            {
+              "id": "en_a1_u9_l1_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Saya merasa lelah\"",
+              "promptId": "Susun kalimat untuk: \"Saya merasa lelah\"",
+              "japaneseText": "Saya merasa lelah",
+              "furiganaText": "",
+              "romajiText": "/ˈtaɪərd/",
+              "audioText": "I feel tired",
+              "correctAnswer": "I feel tired",
+              "wordBank": [
+                "I",
+                "feel",
+                "tired",
+                "Fever",
+                "Cough"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l1_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Tired",
+              "furiganaText": "/ˈtaɪərd/",
+              "romajiText": "/ˈtaɪərd/",
+              "audioText": "Tired",
+              "correctAnswer": "Lelah",
+              "options": [
+                "Lelah",
+                "Sakit kepala",
+                "Demam",
+                "Batuk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u9_l2",
+          "orderIndex": 2,
+          "titleEn": "Healthy Habits",
+          "titleId": "Kebiasaan Sehat",
+          "xpReward": 20,
+          "isLegendary": false,
+          "exercises": [
+            {
+              "id": "en_a1_u9_l2_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Sleep early",
+              "furiganaText": "/sliːp ˈɜːrli/",
+              "romajiText": "/sliːp ˈɜːrli/",
+              "audioText": "Sleep early",
+              "correctAnswer": "Tidur lebih awal",
+              "options": [
+                "Tidur lebih awal",
+                "Minum air",
+                "Berolahraga",
+                "Obat"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l2_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Drink water",
+              "furiganaText": "/drɪŋk ˈwɔːtər/",
+              "romajiText": "/drɪŋk ˈwɔːtər/",
+              "audioText": "Drink water",
+              "correctAnswer": "Minum air",
+              "options": [
+                "Minum air",
+                "Berolahraga",
+                "Obat",
+                "Tidur lebih awal"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l2_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Sleep early": "Tidur lebih awal",
+                "Drink water": "Minum air",
+                "Exercise": "Berolahraga",
+                "Medicine": "Obat"
+              }
+            },
+            {
+              "id": "en_a1_u9_l2_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Berolahraga':",
+              "promptId": "Pilih kata yang berarti 'Berolahraga':",
+              "japaneseText": "___ (Berolahraga)",
+              "furiganaText": "",
+              "romajiText": "/ˈeksərsaɪz/",
+              "audioText": "Exercise",
+              "correctAnswer": "Exercise",
+              "options": [
+                "Exercise",
+                "Sleep early",
+                "Medicine",
+                "Drink water"
+              ],
+              "hintEn": "Hint: /ˈeksərsaɪz/",
+              "hintId": "Petunjuk: /ˈeksərsaɪz/"
+            },
+            {
+              "id": "en_a1_u9_l2_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Minum obatmu\"",
+              "promptId": "Susun kalimat untuk: \"Minum obatmu\"",
+              "japaneseText": "Minum obatmu",
+              "furiganaText": "",
+              "romajiText": "/ˈmedɪsɪn/",
+              "audioText": "Take your medicine",
+              "correctAnswer": "Take your medicine",
+              "wordBank": [
+                "Take",
+                "your",
+                "medicine",
+                "Drink water",
+                "Exercise"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l2_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Medicine",
+              "furiganaText": "/ˈmedɪsɪn/",
+              "romajiText": "/ˈmedɪsɪn/",
+              "audioText": "Medicine",
+              "correctAnswer": "Obat",
+              "options": [
+                "Obat",
+                "Tidur lebih awal",
+                "Minum air",
+                "Berolahraga"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_a1_u9_l3",
+          "orderIndex": 3,
+          "titleEn": "At the Clinic",
+          "titleId": "Di Klinik",
+          "xpReward": 20,
+          "isLegendary": true,
+          "exercises": [
+            {
+              "id": "en_a1_u9_l3_e1",
+              "orderIndex": 1,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Doctor",
+              "furiganaText": "/ˈdɒktər/",
+              "romajiText": "/ˈdɒktər/",
+              "audioText": "Doctor",
+              "correctAnswer": "Dokter",
+              "options": [
+                "Dokter",
+                "Rumah sakit",
+                "Sehat",
+                "Pemeriksaan"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l3_e2",
+              "orderIndex": 2,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "What does this English expression mean?",
+              "promptId": "Apa arti ungkapan bahasa Inggris ini?",
+              "japaneseText": "Hospital",
+              "furiganaText": "/ˈhɒspɪtl/",
+              "romajiText": "/ˈhɒspɪtl/",
+              "audioText": "Hospital",
+              "correctAnswer": "Rumah sakit",
+              "options": [
+                "Rumah sakit",
+                "Sehat",
+                "Pemeriksaan",
+                "Dokter"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l3_e3",
+              "orderIndex": 3,
+              "type": "PairMatching",
+              "promptEn": "Match each English expression with its Indonesian meaning.",
+              "promptId": "Cocokkan setiap ungkapan Inggris dengan artinya dalam bahasa Indonesia.",
+              "japaneseText": "",
+              "furiganaText": "",
+              "romajiText": "",
+              "audioText": "",
+              "correctAnswer": "MATCHED",
+              "pairs": {
+                "Doctor": "Dokter",
+                "Hospital": "Rumah sakit",
+                "Healthy": "Sehat",
+                "Checkup": "Pemeriksaan"
+              }
+            },
+            {
+              "id": "en_a1_u9_l3_e4",
+              "orderIndex": 4,
+              "type": "FillInTheBlank",
+              "promptEn": "Select the word meaning 'Sehat':",
+              "promptId": "Pilih kata yang berarti 'Sehat':",
+              "japaneseText": "___ (Sehat)",
+              "furiganaText": "",
+              "romajiText": "/ˈhelθi/",
+              "audioText": "Healthy",
+              "correctAnswer": "Healthy",
+              "options": [
+                "Healthy",
+                "Doctor",
+                "Checkup",
+                "Hospital"
+              ],
+              "hintEn": "Hint: /ˈhelθi/",
+              "hintId": "Petunjuk: /ˈhelθi/"
+            },
+            {
+              "id": "en_a1_u9_l3_e5",
+              "orderIndex": 5,
+              "type": "SentenceBuilder",
+              "promptEn": "Build the sentence for: \"Jadwalkan pemeriksaan\"",
+              "promptId": "Susun kalimat untuk: \"Jadwalkan pemeriksaan\"",
+              "japaneseText": "Jadwalkan pemeriksaan",
+              "furiganaText": "",
+              "romajiText": "/ˈtʃekʌp/",
+              "audioText": "Schedule a checkup",
+              "correctAnswer": "Schedule a checkup",
+              "wordBank": [
+                "Schedule",
+                "a",
+                "checkup",
+                "Hospital",
+                "Healthy"
+              ]
+            },
+            {
+              "id": "en_a1_u9_l3_e6",
+              "orderIndex": 6,
+              "type": "MultipleChoiceMeaning",
+              "promptEn": "Choose the Indonesian meaning:",
+              "promptId": "Pilih arti bahasa Indonesia:",
+              "japaneseText": "Checkup",
+              "furiganaText": "/ˈtʃekʌp/",
+              "romajiText": "/ˈtʃekʌp/",
+              "audioText": "Checkup",
+              "correctAnswer": "Pemeriksaan",
+              "options": [
+                "Pemeriksaan",
+                "Dokter",
+                "Rumah sakit",
+                "Sehat"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

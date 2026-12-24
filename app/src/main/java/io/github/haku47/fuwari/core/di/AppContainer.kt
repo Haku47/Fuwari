@@ -11,6 +11,7 @@ import io.github.haku47.fuwari.data.repository.CustomDeckRepository
 import io.github.haku47.fuwari.data.repository.DictionaryRepository
 import io.github.haku47.fuwari.data.repository.JftSswRepository
 import io.github.haku47.fuwari.data.repository.KanjiRepository
+import io.github.haku47.fuwari.data.repository.KeigoLabRepository
 import io.github.haku47.fuwari.data.repository.LocalAuthRepository
 import io.github.haku47.fuwari.data.repository.ProgressRepository
 import io.github.haku47.fuwari.data.repository.StoryRepository
@@ -56,6 +57,10 @@ class AppContainer(context: Context) {
             preferencesRepository = preferencesRepository,
             json = json
         )
+    }
+
+    val keigoLabRepository: KeigoLabRepository by lazy {
+        KeigoLabRepository(appContext, json)
     }
 
     val preferencesRepository: UserPreferencesRepository by lazy {
